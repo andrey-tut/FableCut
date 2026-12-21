@@ -1,0 +1,407 @@
+"""Build a HyperFrames project for one pilot from script.json + words.json + scenes.json.
+
+The voice is the clock: every scene starts on an anchor word of the real VO (words.json from vo.py).
+Video only — the audio (VO + ducked music + SFX) is mixed by mix.py and muxed after the render.
+
+  promo/.venv/bin/python promo/compose.py promo/pilots/01-jobs      → <pilot>/hf/index.html (+ assets), <pilot>/timeline.json
+
+scenes.json: {"lead": 0.3, "tail": 2.2, "scenes": [ {type, from, ...}, ... ], "sfx": [...]}
+  from: an anchor — "0" (start), a caption word ("Відкриваєш"), or "w:12" (word index); searched forward from the
+        previous scene's anchor. A scene lasts until the next scene starts (the last one until the end).
+  types: illus {img, headline, sub?}, wall {headline, items}, chats {headline, items, stamp}, tabs {headline, tabs},
+         phone {shots:[{src, at, poster?}], taps:[{at,x,y}], zooms:[{at,scale,x,y,dur?}], labels:[{at,text}]},
+         chips {img, headline, chips:[...]}, cta {}
+  headline: HTML, <em>…</em> = yellow accent.
+"""
+import html, json, os, pathlib, re, shutil, sys
+
+W, H = 1080, 1920
+NAVY, YELLOW, BLUE, PAPER, RED = "#0b1b3a", "#ffd500", "#0057b7", "#f6f1e7", "#c8102e"
+PHONE_W = 700                       # phone screen width on the canvas (css px of a 390-wide viewport × 1.795)
+PHONE_SCALE = PHONE_W / 390
+PHONE_TOP = 560
+
+
+def esc(s):
+    return html.escape(s, quote=True)
+
+
+class Clock:
+    def __init__(self, words, lead):
+        self.w, self.lead, self.cur = words, lead, 0
+
+    def at(self, a, move=True):
+        if a in (0, "0", None):
+            return 0.0
+        if isinstance(a, (int, float)):
+            return float(a)
+        if a.startswith("w:"):
+            i = int(a[2:])
+        elif a.startswith("t:"):
+            return float(a[2:])
+        else:
+            key = a.lower().strip("«»,.?!—:;")
+            i = next((k for k in range(self.cur, len(self.w))
+                      if self.w[k]["w"].lower().strip("«»,.?!—:;… ") == key), None)
+            if i is None:
+                raise SystemExit(f"anchor not found after word {self.cur}: {a!r}")
+        if move:
+            self.cur = i
+        return round(self.lead + self.w[i]["s"], 3)
+
+
+def headline_html(h, cls="hl"):
+    lines = h.split("\n")
+    return "".join(f'<div class="{cls}-line"><span>{ln}</span></div>' for ln in lines)
+
+
+def build(d):
+    d = pathlib.Path(d)
+    words = json.loads((d / "words.json").read_text())
+    spec = json.loads((d / "scenes.json").read_text())
+    lead, tail = spec.get("lead", 0.3), spec.get("tail", 2.2)
+    W_ = words["words"]
+    total = round(lead + W_[-1]["e"] + tail, 2)
+    clk = Clock(W_, lead)
+    scenes = spec["scenes"]
+    for s in scenes:
+        s["t0"] = clk.at(s["from"]) if s["from"] not in (0, "0") else 0.0
+        if s["t0"] > 0:
+            s["t0"] = round(s["t0"] - spec.get("pre", 0.12), 3)     # picture lands a beat before the word
+    for i, s in enumerate(scenes):
+        s["t1"] = scenes[i + 1]["t0"] if i + 1 < len(scenes) else total
+    # inner anchors (searched from each scene's own anchor)
+    for s in scenes:
+        for sh in s.get("shots", []):   # recorded taps (capture.py sidecar) → tap rings at the recorded spot and time
+            side = d / "assets" / "screens" / (pathlib.Path(sh["src"]).stem + ".json")
+            if sh["src"].endswith(".mp4") and side.exists():
+                sh["_rec"] = json.loads(side.read_text()).get("taps", [])
+    for s in scenes:
+        c2 = Clock(W_, lead); c2.cur = clk.cur = 0
+        if s["from"] not in (0, "0"):
+            c2.at(s["from"])
+        for k in ("shots", "taps", "zooms", "labels", "chips_at"):
+            for it in s.get(k, []):
+                it["t"] = c2.at(it["at"], move=False) if "at" in it else s["t0"]
+        for sh in s.get("shots", []):
+            for tp in sh.get("_rec", []):
+                s.setdefault("taps", []).append({"t": round(sh["t"] + tp["t"] - sh.get("media_start", 0) + 0.18, 3),
+                                                 "x": tp["x"], "y": tp["y"], "rec": True})
+
+    out = d / "hf"; (out / "assets").mkdir(parents=True, exist_ok=True)
+    root = pathlib.Path(__file__).resolve().parent
+    for sub, src in (("fonts", root / "media" / "fonts"), ("img", d / "assets" / "img"), ("screens", d / "assets" / "screens")):
+        if src.exists():
+            shutil.copytree(src, out / "assets" / sub, dirs_exist_ok=True)
+
+    body, js = [], []
+    z = 1
+    for n, s in enumerate(scenes):
+        sid = f"s{n}"; t0, t1 = s["t0"], s["t1"]; dur = round(t1 - t0, 3)
+        typ = s["type"]
+        inner, tw = SCENES[typ](sid, s, t0, dur)
+        if typ == "phone" and any(sh["src"].endswith((".mp4", ".webm", ".mov")) for sh in s.get("shots", [])):
+            # a <video> takes no timing from a timed wrapper: this scene's wrapper stays untimed, GSAP shows/hides it
+            body.append(f'<div id="{sid}" class="scene scene-{typ} untimed" style="z-index:{z};opacity:0">{inner}</div>')
+            js.append(f'tl.set("#{sid}", {{opacity:1}}, {t0}); tl.set("#{sid}", {{opacity:0}}, {t1});')
+        else:
+            body.append(f'<div id="{sid}" class="clip scene scene-{typ}" data-start="{t0}" data-duration="{dur}" '
+                        f'data-track-index="1" style="z-index:{z}">{inner}</div>')
+        js += tw
+        # scene entrance: a quick push (except the first)
+        if n > 0 and typ != "phone":
+            js.append(f'tl.fromTo("#{sid}-in", {{scale:1.06, opacity:0}}, {{scale:1, opacity:1, duration:0.35, ease:"power3.out"}}, {t0});')
+        z += 1
+
+    # captions
+    cap_html, cap_js = captions(W_, words["groups"], lead, total, [(x["t0"], x["t1"]) for x in scenes if x["type"] == "phone"])
+    body.append(cap_html); js += cap_js
+
+    page = TEMPLATE.replace("{{TOTAL}}", str(total)).replace("{{BODY}}", "\n".join(body)).replace("{{JS}}", "\n".join(js))
+    (out / "index.html").write_text(page)
+    tl = {"total": total, "lead": lead, "scenes": [{k: s[k] for k in ("type", "from", "t0", "t1")} for s in scenes],
+          "sfx": []}
+    # sfx timeline: explicit ones + automatic whoosh on scene changes, click on taps, pop on labels
+    wh = ["whoosh1", "whoosh2", "whoosh3"]; k = 0
+    for s in scenes[1:]:
+        if s["type"] in ("cta",):
+            tl["sfx"].append({"t": s["t0"], "name": "whoosh2", "gain": -10}); continue
+        tl["sfx"].append({"t": s["t0"], "name": wh[k % 3], "gain": -12}); k += 1
+        for tp in [t for t in s.get("taps", []) if not t.get("rec")]:
+            tl["sfx"].append({"t": tp["t"] + 0.02, "name": "click1" if k % 2 else "click2", "gain": -8})
+        for sh in s.get("shots", []):   # taps recorded by capture.py (sidecar <shot>.json)
+            side = d / "assets" / "screens" / (pathlib.Path(sh["src"]).stem + ".json")
+            if sh["src"].endswith(".mp4") and side.exists():
+                for tp in json.loads(side.read_text()).get("taps", []):
+                    tl["sfx"].append({"t": round(sh["t"] + tp["t"] - sh.get("media_start", 0) + 0.18, 3), "name": "click1", "gain": -8})
+        for lb in s.get("labels", []):
+            tl["sfx"].append({"t": lb["t"] + 0.02, "name": "pop1" if k % 2 else "pop2", "gain": -12})
+    for e in spec.get("sfx", []):
+        e2 = dict(e); e2["t"] = Clock(W_, lead).at(e["at"], move=False) if "at" in e else e["t"]; tl["sfx"].append(e2)
+    (d / "timeline.json").write_text(json.dumps(tl, ensure_ascii=False, indent=1))
+    print(d.name, "total", total, "scenes", [(s["type"], s["t0"]) for s in scenes])
+
+
+# ---------------------------------------------------------------- scenes
+def hl_tweens(sel, t0):
+    return [f'tl.fromTo("{sel} .hl-line span", {{yPercent:110, opacity:0}}, '
+            f'{{yPercent:0, opacity:1, duration:0.5, ease:"power4.out", stagger:0.09}}, {t0 + 0.05});']
+
+
+def sc_illus(sid, s, t0, dur):
+    first = t0 == 0
+    inner = (f'<div id="{sid}-in" class="fill"><img class="bg" id="{sid}-img" src="assets/img/{s["img"]}.jpg">'
+             f'<div class="shade"></div>'
+             f'<div class="hl" id="{sid}-hl">{headline_html(s["headline"])}</div>'
+             + (f'<div class="sub" id="{sid}-sub">{s["sub"]}</div>' if s.get("sub") else "") + '</div>')
+    tw = [f'tl.fromTo("#{sid}-img", {{scale:1.0, yPercent:0}}, {{scale:1.12, yPercent:-2, duration:{dur}, ease:"none"}}, {t0});']
+    if first:   # frame 0 is the thumbnail: the hook is already readable
+        tw.append(f'tl.fromTo("#{sid}-hl .hl-line span", {{scale:1.0}}, {{scale:1.04, duration:0.5, yoyo:true, repeat:1, ease:"sine.inOut"}}, 0.2);')
+    else:
+        tw += hl_tweens(f"#{sid}-hl", t0)
+    if s.get("sub"):
+        tw.append(f'tl.fromTo("#{sid}-sub", {{opacity:0, y:30}}, {{opacity:1, y:0, duration:0.4, ease:"power3.out"}}, {t0 + 0.5});')
+    if s.get("counter"):
+        c = s["counter"]
+        tw.append(f'(function(){{const o={{v:{c["from"]}}}; const el=document.querySelector("#{sid}-hl em"); '
+                  f'tl.fromTo(o,{{v:{c["from"]}}},{{v:{c["to"]},duration:{c.get("dur", 1.4)},ease:"power2.out",'
+                  f'onUpdate:()=>{{el.textContent=Math.round(o.v).toLocaleString("uk-UA")+" kr"}}}},{t0 + 0.1});}})();')
+    return inner, tw
+
+
+def sc_wall(sid, s, t0, dur):
+    items = s["items"]
+    rows = []
+    for r in range(9):
+        seq = (items[r % len(items):] + items[:r % len(items)]) * 3
+        rows.append(f'<div class="wall-row" id="{sid}-r{r}">' + "".join(f'<span>{esc(x)}</span>' for x in seq) + '</div>')
+    inner = (f'<div id="{sid}-in" class="fill paper"><div class="wall" id="{sid}-wall" data-layout-ignore>{"".join(rows)}</div>'
+             f'<div class="hl dark" id="{sid}-hl">{headline_html(s["headline"])}</div></div>')
+    tw = []
+    for r in range(9):
+        a, b = (-200, -900) if r % 2 else (-900, -200)
+        tw.append(f'tl.fromTo("#{sid}-r{r}", {{x:{a}}}, {{x:{b}, duration:{dur}, ease:"none"}}, {t0});')
+    tw.append(f'tl.fromTo("#{sid}-wall", {{filter:"blur(0px)", opacity:1}}, {{filter:"blur(3px)", opacity:0.55, duration:{min(2.5, dur)}, ease:"power1.in"}}, {t0 + 0.8});')
+    tw += hl_tweens(f"#{sid}-hl", t0 + 0.4)
+    return inner, tw
+
+
+def sc_chats(sid, s, t0, dur):
+    pos = [(70, 640, -4), (420, 760, 3), (120, 900, 2), (470, 1020, -3), (60, 1180, -2), (380, 1300, 4), (150, 1430, -3), (500, 1540, 2)]
+    bub = []
+    for i, txt in enumerate(s["items"]):
+        x, y, r = pos[i % len(pos)]
+        cls = "bub poster" if txt.startswith("📌") else "bub"
+        bub.append(f'<div class="{cls}" id="{sid}-b{i}" style="left:{x}px;top:{y}px;--r:{r}deg">{esc(txt)}</div>')
+    inner = (f'<div id="{sid}-in" class="fill navy">{"".join(bub)}'
+             f'<div class="stamp" id="{sid}-st">{esc(s["stamp"])}</div>'
+             f'<div class="hl" id="{sid}-hl">{headline_html(s["headline"])}</div></div>')
+    tw = hl_tweens(f"#{sid}-hl", t0)
+    step = min(0.32, (dur - 1.4) / max(1, len(s["items"])))
+    for i in range(len(s["items"])):
+        tw.append(f'tl.fromTo("#{sid}-b{i}", {{scale:0.3, opacity:0, rotation:0}}, {{scale:1, opacity:1, rotation:"var(--r)", duration:0.35, ease:"back.out(2)"}}, {t0 + 0.2 + i * step});')
+    tw.append(f'tl.fromTo("#{sid}-st", {{scale:2.2, opacity:0, rotation:-14}}, {{scale:1, opacity:1, rotation:-10, duration:0.3, ease:"power4.in"}}, {t0 + dur - 1.1});')
+    return inner, tw
+
+
+def sc_tabs(sid, s, t0, dur):
+    tabs = s["tabs"]
+    th = "".join(f'<div class="tab" id="{sid}-t{i}">{esc(t)}</div>' for i, t in enumerate(tabs))
+    prices = ["1 240 kr", "889 kr", "2 115 kr", "730 kr", "1 560 kr", "649 kr", "1 980 kr", "945 kr"]
+    pr = "".join(f'<div class="price" id="{sid}-p{i}" style="left:{90 + (i % 2) * 470}px;top:{900 + (i // 2) * 150}px">{p}</div>'
+                 for i, p in enumerate(prices))
+    inner = (f'<div id="{sid}-in" class="fill paper"><div class="browser"><div class="tabs">{th}</div>'
+             f'<div class="page" data-layout-allow-overflow>{pr}</div></div>'
+             f'<div class="hl dark" id="{sid}-hl">{headline_html(s["headline"])}</div></div>')
+    tw = hl_tweens(f"#{sid}-hl", t0)
+    step = min(0.28, (dur - 1.0) / len(tabs))
+    for i in range(len(tabs)):
+        tw.append(f'tl.fromTo("#{sid}-t{i}", {{width:0, opacity:0}}, {{width:"var(--tw)", opacity:1, duration:0.18, ease:"power2.out"}}, {t0 + 0.15 + i * step});')
+    for i in range(len(prices)):
+        tw.append(f'tl.fromTo("#{sid}-p{i}", {{opacity:0, scale:0.6}}, {{opacity:1, scale:1, duration:0.2, ease:"back.out(2)"}}, {t0 + 0.4 + i * 0.22});')
+        tw.append(f'tl.to("#{sid}-p{i}", {{opacity:0.25, duration:0.15}}, {t0 + 0.9 + i * 0.22});')
+    return inner, tw
+
+
+def sc_chips(sid, s, t0, dur):
+    chips = "".join(f'<div class="chip" id="{sid}-c{i}">{esc(c)}</div>' for i, c in enumerate(s["chips"]))
+    inner = (f'<div id="{sid}-in" class="fill"><img class="bg" id="{sid}-img" src="assets/img/{s["img"]}.jpg"><div class="shade"></div>'
+             f'<div class="hl" id="{sid}-hl">{headline_html(s["headline"])}</div><div class="chips">{chips}</div></div>')
+    tw = [f'tl.fromTo("#{sid}-img", {{scale:1.0}}, {{scale:1.1, duration:{dur}, ease:"none"}}, {t0});'] + hl_tweens(f"#{sid}-hl", t0)
+    for i in range(len(s["chips"])):
+        tw.append(f'tl.fromTo("#{sid}-c{i}", {{y:40, opacity:0}}, {{y:0, opacity:1, duration:0.35, ease:"back.out(1.8)"}}, {t0 + 0.35 + i * 0.22});')
+    return inner, tw
+
+
+def sc_phone(sid, s, t0, dur):
+    shots = s["shots"]
+    media = []
+    for i, sh in enumerate(shots):
+        st = sh["t"]; en = shots[i + 1]["t"] if i + 1 < len(shots) else t0 + dur
+        src = sh["src"]
+        if src.endswith((".mp4", ".webm", ".mov")):
+            media.append(f'<video id="{sid}-v{i}" class="clip scr" src="assets/screens/{src}" muted playsinline '
+                         f'data-start="{st}" data-duration="{round(en - st, 3)}" data-media-start="{sh.get("media_start", 0)}" '
+                         f'data-track-index="2"></video>')
+        else:
+            media.append(f'<div id="{sid}-v{i}" class="clip scrimg" data-start="{st}" data-duration="{round(en - st, 3)}" '
+                         f'data-track-index="2"><img id="{sid}-i{i}" src="assets/screens/{src}"></div>')
+    taps = "".join(f'<div class="tap" id="{sid}-tap{i}" style="left:{tp["x"] * PHONE_SCALE - 60}px;top:{tp["y"] * PHONE_SCALE - 60}px"></div>'
+                   for i, tp in enumerate(s.get("taps", [])))
+    labels = "".join(f'<div class="label" id="{sid}-lb{i}"><span>{lb["text"]}</span></div>' for i, lb in enumerate(s.get("labels", [])))
+    inner = (f'<div class="fill navy grad"></div>'
+             f'<div class="phone-cam" id="{sid}-cam"><div class="phone" id="{sid}-ph" data-layout-allow-overflow><div class="screen">{"".join(media)}{taps}</div></div></div>'
+             f'<div class="labels">{labels}</div>')
+    tw = [f'tl.fromTo("#{sid}-ph", {{y:900, rotation:6}}, {{y:0, rotation:0, duration:0.6, ease:"power4.out"}}, {t0});']
+    for i, sh in enumerate(shots):
+        if not sh["src"].endswith((".mp4", ".webm", ".mov")) and sh.get("scroll"):
+            en = shots[i + 1]["t"] if i + 1 < len(shots) else t0 + dur
+            tw.append(f'tl.fromTo("#{sid}-i{i}", {{y:0}}, {{y:{-sh["scroll"] * PHONE_SCALE}, duration:{round(en - sh["t"] - 0.6, 2)}, ease:"power1.inOut"}}, {sh["t"] + 0.4});')
+    for i, tp in enumerate(s.get("taps", [])):
+        tw.append(f'tl.fromTo("#{sid}-tap{i}", {{scale:0.2, opacity:0.95}}, {{scale:1.4, opacity:0, duration:0.5, ease:"power2.out", immediateRender:false}}, {tp["t"]});')
+    for i, zm in enumerate(s.get("zooms", [])):
+        ox, oy = zm["x"] * PHONE_SCALE, zm["y"] * PHONE_SCALE
+        fx, fy = (W - PHONE_W) / 2 + ox, PHONE_TOP + oy
+        sc = zm["scale"]; tx, ty = (W / 2 - fx * sc, zm.get("ty", 880) - fy * sc) if sc != 1 else (0, 0)
+        tw.append(f'tl.to("#{sid}-cam", {{scale:{sc}, x:{round(tx)}, y:{round(ty)}, transformOrigin:"0px 0px", '
+                  f'duration:{zm.get("dur", 0.5)}, ease:"power3.inOut"}}, {zm["t"]});')
+    lbs = s.get("labels", [])
+    for i, lb in enumerate(lbs):
+        end = lbs[i + 1]["t"] if i + 1 < len(lbs) else t0 + dur
+        tw.append(f'tl.fromTo("#{sid}-lb{i}", {{y:-30, opacity:0, scale:0.9}}, {{y:0, opacity:1, scale:1, duration:0.35, ease:"back.out(2)"}}, {lb["t"]});')
+        tw.append(f'tl.to("#{sid}-lb{i}", {{opacity:0, duration:0.15}}, {round(end - 0.2, 3)});')
+    return inner, tw
+
+
+def sc_cta(sid, s, t0, dur):
+    inner = (f'<div id="{sid}-in" class="fill navy cta">'
+             f'<div class="cta-mark" id="{sid}-mk">Активні Українці <span class="flags">🇺🇦🇩🇰</span></div>'
+             f'<div class="cta-line" id="{sid}-l1">Відкрий застосунок у</div>'
+             f'<div class="cta-handle" id="{sid}-hd">@ActiveUkrainians_bot</div>'
+             f'<div class="cta-btn" id="{sid}-bt">Відкрити застосунок</div>'
+             f'<div class="tap" id="{sid}-tap" style="left:{W / 2 - 60}px;top:{860 - 60}px"></div>'
+             f'<div class="stripe"><i></i><b></b></div></div>')
+    tw = [f'tl.fromTo("#{sid}-mk", {{opacity:0, y:-20}}, {{opacity:1, y:0, duration:0.4}}, {t0 + 0.1});',
+          f'tl.fromTo("#{sid}-l1", {{opacity:0, y:30}}, {{opacity:1, y:0, duration:0.4, ease:"power3.out"}}, {t0 + 0.15});',
+          f'tl.fromTo("#{sid}-hd", {{opacity:0, scale:0.8}}, {{opacity:1, scale:1, duration:0.5, ease:"back.out(2)"}}, {t0 + 0.35});',
+          f'tl.fromTo("#{sid}-bt", {{opacity:0, y:40}}, {{opacity:1, y:0, duration:0.45, ease:"power3.out"}}, {t0 + 0.6});',
+          f'tl.fromTo("#{sid}-tap", {{scale:0.2, opacity:0.9}}, {{scale:1.5, opacity:0, duration:0.6}}, {t0 + 1.6});',
+          f'tl.fromTo("#{sid}-bt", {{scale:1}}, {{scale:0.95, duration:0.1, yoyo:true, repeat:1}}, {t0 + 1.6});',
+          f'tl.fromTo("#{sid}-in .stripe", {{scaleX:0}}, {{scaleX:1, duration:0.8, ease:"power3.out"}}, {t0});']
+    return inner, tw
+
+
+SCENES = {"illus": sc_illus, "wall": sc_wall, "chats": sc_chats, "tabs": sc_tabs, "chips": sc_chips, "phone": sc_phone, "cta": sc_cta}
+
+
+# ---------------------------------------------------------------- captions
+def captions(words, groups, lead, total, low=()):
+    """low: (t0, t1) windows (phone scenes) where captions sit low, off the app content."""
+    out, tw = [], []
+    for gi, g in enumerate(groups):
+        ws = [words[i] for i in g]
+        s = round(lead + ws[0]["s"] - 0.08, 3)
+        nxt = round(lead + words[groups[gi + 1][0]]["s"] - 0.08, 3) if gi + 1 < len(groups) else round(lead + ws[-1]["e"] + 0.6, 3)
+        e = min(nxt, total)
+        spans = " ".join(f'<span class="w" id="w{i}">{esc(words[i]["w"])}</span>' for i in g)
+        lo = " low" if any(t0 <= s + 0.1 < t1 for t0, t1 in low) else ""
+        out.append(f'<div class="cap clip{lo}" id="g{gi}" data-start="{max(0.05, s)}" data-duration="{round(e - max(0.05, s), 3)}" '
+                   f'data-track-index="3"><div class="cap-in" id="g{gi}-in">{spans}</div></div>')
+        tw.append(f'tl.fromTo("#g{gi}-in", {{y:24, scale:0.94}}, {{y:0, scale:1, duration:0.16, ease:"back.out(2)"}}, {max(0.05, s)});')
+        for i in g:
+            ws_, we_ = round(lead + words[i]["s"], 3), round(lead + words[i]["e"], 3)
+            tw.append(f'tl.fromTo("#w{i}", {{color:"#ffffff", opacity:0.62, scale:1}}, {{color:"{YELLOW}", opacity:1, scale:1.1, duration:0.06}}, {ws_});')
+            tw.append(f'tl.to("#w{i}", {{color:"#ffffff", opacity:1, scale:1, duration:0.08}}, {we_});')
+    return f'<div id="captions" class="captions" data-track-kind="captions">{"".join(out)}</div>', tw
+
+
+TEMPLATE = """<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=1080, height=1920">
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+<style>
+@font-face { font-family: "Manrope"; src: url("assets/fonts/Manrope-ExtraBold.ttf"); font-weight: 800; }
+@font-face { font-family: "Manrope"; src: url("assets/fonts/Manrope-SemiBold.ttf"); font-weight: 600; }
+* { margin:0; padding:0; box-sizing:border-box; }
+html, body { width:1080px; height:1920px; overflow:hidden; background:#0b1b3a; }
+#root { position:relative; width:1080px; height:1920px; overflow:hidden; font-family:"Manrope", sans-serif; color:#fff; }
+.scene { position:absolute; inset:0; overflow:hidden; }
+.fill { position:absolute; inset:0; }
+.navy { background:#0b1b3a; } .paper { background:#f6f1e7; }
+.grad { background: radial-gradient(120% 70% at 50% 30%, #17336b 0%, #0b1b3a 70%); }
+.bg { position:absolute; left:0; top:0; width:1080px; height:1920px; object-fit:cover; }
+.shade { position:absolute; inset:0; background: linear-gradient(180deg, rgba(11,27,58,0.0) 0%, rgba(11,27,58,0.0) 45%, rgba(11,27,58,0.55) 100%); }
+.hl { position:absolute; left:150px; right:150px; top:300px; text-align:center; }
+.hl-line { overflow:hidden; padding:6px 0; }
+.hl-line span { display:inline-block; font-weight:800; font-size:86px; line-height:1.05; letter-spacing:-0.02em; color:#0b1b3a; }
+.scene-illus .hl-line span, .scene-chips .hl-line span, .scene-chats .hl-line span { color:#0b1b3a; }
+.scene-chats .hl-line span { color:#fff; }
+.hl em { font-style:normal; color:#0057b7; }
+.scene-chats .hl em { color:#ffd500; }
+.sub { position:absolute; left:120px; right:120px; top:560px; text-align:center; font-weight:600; font-size:44px; color:#0b1b3a; }
+.wall { position:absolute; left:-200px; right:-200px; top:560px; transform:rotate(-8deg); }
+.wall-row { white-space:nowrap; margin:18px 0; }
+.wall-row span { display:inline-block; font-weight:800; font-size:58px; color:#0b1b3a; background:#fff; border:3px solid #0b1b3a;
+  border-radius:16px; padding:10px 26px; margin-right:22px; }
+.wall-row:nth-child(3n) span { background:#ffd500; } .wall-row:nth-child(3n+1) span { background:#e9eef8; }
+.bub { position:absolute; max-width:560px; font-weight:600; font-size:40px; line-height:1.2; color:#0b1b3a; background:#fff;
+  border-radius:34px 34px 34px 8px; padding:22px 30px; box-shadow:0 12px 30px rgba(0,0,0,.25); }
+.bub.poster { background:#ffd500; border-radius:18px; font-weight:800; }
+.stamp { position:absolute; left:250px; top:700px; font-weight:800; font-size:150px; color:#c8102e; border:12px solid #c8102e;
+  border-radius:24px; padding:6px 40px; letter-spacing:0.06em; background:rgba(246,241,231,0.85); }
+.browser { position:absolute; left:60px; right:60px; top:620px; height:1180px; background:#fff; border-radius:28px;
+  box-shadow:0 30px 60px rgba(11,27,58,.25); overflow:hidden; border:4px solid #0b1b3a; }
+.tabs { display:flex; background:#dfe5f0; padding:14px 10px 0; height:96px; overflow:hidden; }
+.tab { --tw:150px; flex:none; width:var(--tw); overflow:hidden; white-space:nowrap; font-weight:600; font-size:28px; color:#0b1b3a;
+  background:#fff; border-radius:16px 16px 0 0; margin-right:6px; padding:22px 14px; }
+.page { position:relative; height:100%; }
+.price { position:absolute; font-weight:800; font-size:64px; color:#0b1b3a; background:#ffd500; border-radius:20px; padding:12px 28px; }
+.chips { position:absolute; left:80px; right:80px; top:600px; display:flex; flex-wrap:wrap; gap:22px; justify-content:center; }
+.scene-chips .bg { top:140px; }
+.chip { font-weight:800; font-size:50px; color:#0b1b3a; background:#fff; border-radius:999px; padding:18px 38px; box-shadow:0 10px 24px rgba(0,0,0,.2); }
+.phone-cam { position:absolute; inset:0; }
+.phone { position:absolute; left:{{PHL}}px; top:{{PHT}}px; width:{{PHW}}px; height:{{PHH}}px; border-radius:76px; background:#05070d;
+  padding:18px; box-shadow:0 40px 90px rgba(0,0,0,.55), 0 0 0 3px #2a3550; }
+.screen { position:relative; width:100%; height:100%; border-radius:60px; overflow:hidden; background:#fff; }
+.scr { position:absolute; left:0; top:0; width:100%; height:auto; }
+.scrimg { position:absolute; inset:0; } .scrimg img { position:absolute; left:0; top:0; width:100%; height:auto; }
+.tap { position:absolute; width:120px; height:120px; border-radius:50%; background:rgba(255,213,0,.55); border:6px solid #ffd500; opacity:0; }
+.labels { position:absolute; left:0; right:0; top:330px; text-align:center; }
+.label { position:absolute; left:0; right:0; text-align:center; opacity:0; }
+.label span { display:inline-block; font-weight:800; font-size:70px; line-height:1.08; color:#fff; background:#0b1b3a; border-radius:26px; padding:16px 34px; box-shadow:0 14px 34px rgba(0,0,0,.45); max-width:780px; }
+.label em { font-style:normal; color:#ffd500; }
+.cta { display:flex; flex-direction:column; align-items:center; }
+.cta-mark { margin-top:300px; font-weight:800; font-size:52px; color:#ffd500; }
+.cta-line { margin-top:70px; font-weight:800; font-size:84px; color:#fff; }
+.cta-handle { margin-top:30px; font-weight:800; font-size:72px; color:#0b1b3a; background:#ffd500; border-radius:28px; padding:18px 40px; }
+.cta-btn { position:absolute; top:800px; font-weight:800; font-size:54px; color:#fff; background:#2aabee; border-radius:999px; padding:30px 70px; }
+.stripe { position:absolute; left:0; right:0; bottom:0; height:22px; display:flex; transform-origin:left; }
+.stripe i { flex:1; background:#0057b7; } .stripe b { flex:1; background:#ffd500; }
+.captions { position:absolute; left:0; right:0; top:0; height:1920px; z-index:50; pointer-events:none; }
+.cap { position:absolute; left:0; right:0; top:1030px; height:220px; display:flex; align-items:flex-end; justify-content:center; }
+.cap.low { top:1500px; }
+.cap-in { max-width:700px; text-align:center; font-weight:800; font-size:60px; line-height:1.18; padding:12px 24px;
+  background:rgba(11,27,58,0.88); border-radius:28px; box-shadow:0 10px 30px rgba(0,0,0,.35); }
+.w { display:inline-block; margin:0 0.13em; color:#fff; opacity:0.62; -webkit-text-stroke: 8px #0b1b3a; paint-order: stroke fill; }
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="{{TOTAL}}" data-width="1080" data-height="1920">
+{{BODY}}
+</div>
+<script>
+const tl = gsap.timeline({ paused: true });
+{{JS}}
+window.__timelines["main"] = tl;
+tl.seek(0);
+</script>
+</body>
+</html>
+"""
+PH_H = round(844 * PHONE_SCALE)
+TEMPLATE = (TEMPLATE.replace("{{PHL}}", str(round((W - PHONE_W) / 2 - 18))).replace("{{PHT}}", str(PHONE_TOP - 18))
+            .replace("{{PHW}}", str(PHONE_W + 36)).replace("{{PHH}}", str(PH_H + 36)))
+
+if __name__ == "__main__":
+    build(sys.argv[1])

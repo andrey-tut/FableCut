@@ -1,0 +1,15 @@
+{
+ "section": "flight_history",
+ "items": [
+  {
+   "id": 842,
+   "observed_on": "2026-12-21",
+   "price_dkk": 112.06,
+   "fares": 160
+  }
+ ],
+ "total": 1,
+ "updated_at": "2026-12-21T13:54:31Z",
+ "limit": 20,
+ "offset": 0
+}

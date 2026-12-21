@@ -27,3 +27,16 @@ project-kesarix-backup-rev197.json
 .cache/
 
 .env
+
+# AU promo pipeline
+promo/.venv/
+promo/build/
+promo/media/
+promo/pilots/*/hf/
+promo/pilots/*/out/audio.wav
+promo/pilots/*/out/video.mp4
+promo/pilots/*/assets/vo.t*.wav
+promo/pilots/*/assets/img/*.png
+promo/pilots/*/assets/screens/*.png
+promo/__pycache__/
+promo/pilots/*/snaps/

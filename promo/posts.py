@@ -1,0 +1,113 @@
+"""Telegram post texts paired with each promo video → docs/au-promo-video/posts.json + POSTS.uk.md.
+
+Telegram HTML (b, i, a). Live facts are marked in `facts` with the value seen on 2026-12-21 and where to re-read it:
+refresh them on the publish day (au-engagement publishes; nothing is posted from here).
+Limits: long ≤ 600 visible chars, stories ≤ 200. Money always with 2 decimals.
+"""
+import html, json, pathlib, re, urllib.parse
+
+ROOT = pathlib.Path(__file__).resolve().parents[1]
+OUT = ROOT / "docs" / "au-promo-video"
+BOT = "ActiveUkrainians_bot"
+
+
+def deep(section):
+    return f"https://t.me/{BOT}/app?startapp={section}"
+
+
+def share(section, text):
+    return "https://t.me/share/url?" + urllib.parse.urlencode({"url": deep(section), "text": text}, quote_via=urllib.parse.quote)
+
+
+POSTS = [
+    {"pilot": "01-jobs", "video": "au-01-jobs.mp4", "section": "jobs",
+     "share_text": "Робота в Данії, де вистачить англійської — назви українською",
+     "long": (
+         "💼 <b>Шукаєш роботу без данської?</b>\n\n"
+         "У застосунку є фільтр «🇬🇧 Без данської» — вакансії, де вистачить англійської.\n\n"
+         "• зараз там <b>{jobs_no_danish} вакансії</b>\n"
+         "• кожна назва перекладена українською, поруч — оригінал\n"
+         "• вкажи свою адресу — найближчі будуть зверху\n\n"
+         "Склад, прибирання та інші сфери — по всій Данії."),
+     "stories": "💼 {jobs_no_danish} вакансії в Данії, де вистачить англійської. Назви — українською, найближчі — зверху. "
+                "Відкрий застосунок у @ActiveUkrainians_bot",
+     "facts": {"jobs_no_danish": {"value": "83", "as_of": "2026-12-21",
+                                  "source": "mini app #/jobs, chip «🇬🇧 Без данської (N)» = GET /api/v1/jobs english_total",
+                                  "note": "Ukrainian plural: 2–4 → «вакансії», 5–20 → «вакансій», 21/31… → «вакансія»"}},
+     "placement": {"topic": "9 «Робота, пошук»",
+                   "when": "Tue or Wed 18:00 — not Monday, the scheduled «AU · post · jobs» already lands in this topic at 09:00",
+                   "channel": "yes, same text + video", "stories": "video + stories text"}},
+    {"pilot": "02-weekend", "video": "au-02-weekend.mp4", "section": "events",
+     "share_text": "Усі українські події в Данії в одній Афіші",
+     "long": (
+         "🎉 <b>Що робимо на вихідних?</b>\n\n"
+         "Усі українські події в Данії — в Афіші, в одному місці: свята, концерти, зустрічі, події для дітей.\n\n"
+         "• зараз в Афіші <b>{events_total} подій</b>, з них <b>{events_weekend}</b> — ці вихідні\n"
+         "• «Ці вихідні» чи «Безкоштовно» — і бачиш, що поруч\n"
+         "• нема з ким піти — відміть «🤝 Шукаю компанію»\n"
+         "• тиснеш «Йду» — нагадаємо напередодні"),
+     "stories": "🎉 Що робимо на вихідних? {events_total} українських подій у Данії в одній Афіші, {events_weekend} — ці вихідні. "
+                "Відкрий застосунок у @ActiveUkrainians_bot",
+     "facts": {"events_total": {"value": "88", "as_of": "2026-12-21", "source": "mini app #/events «Знайдено N» (no filters)",
+                                "note": "plural: 5–20/25–30… → «подій», 21/31 → «подія», 2–4/22–24 → «події»"},
+               "events_weekend": {"value": "11", "as_of": "2026-12-21", "source": "mini app #/events chip «Ці вихідні N»"}},
+     "placement": {"topic": "4 «Заходи, зустрічі (плани, обговорення, пропозиції)»", "when": "Thu or Fri 17:00 — before the weekend",
+                   "channel": "yes, same text + video", "stories": "video + stories text, Friday"}},
+    {"pilot": "03-travel", "video": "au-03-travel.mp4", "section": "travel",
+     "share_text": "Дешеві автобуси й рейси з Данії — ціни щодня",
+     "long": (
+         "🚌 <b>Копенгаген → Київ від {bus_cph_kyiv}</b>\n\n"
+         "У застосунку є «🚌 Дешево додому» — найдешевші автобуси "
+         "з Данії на найближчий місяць, і «✈️ Дешеві рейси» — Ryanair і Wizz Air з Данії, ціни перевіряємо щоранку.\n\n"
+         "• календар підкаже, в який день найдешевше\n"
+         "• квитки купуєш напряму в перевізника — без націнок\n\n"
+         "<i>Ціна орієнтовна ({bus_cph_kyiv_meta}) — перевірте на сайті перевізника.</i>"),
+     "stories": "🚌 Копенгаген → Київ від {bus_cph_kyiv}. Найдешевші автобуси й рейси з Данії — в одному місці. "
+                "Відкрий застосунок у @ActiveUkrainians_bot",
+     "facts": {"bus_cph_kyiv": {"value": "507,00 kr", "as_of": "2026-12-21",
+                                "source": "GET /api/v1/travel?country=UA → route København→Kyiv min_price (FlixBus)"},
+               "bus_cph_kyiv_meta": {"value": "FlixBus, 18.01, 1 пересадка", "as_of": "2026-12-21",
+                                     "source": "same route: carriers, cheapest_date, legs-1"}},
+     "placement": {"topic": "16367 «Туризм/подорожі»",
+                   "when": "Sun or Mon 18:00 — not Thursday, the scheduled «AU · post · travel» already lands in this topic at 18:00",
+                   "channel": "yes, same text + video", "stories": "video + stories text"}},
+]
+
+
+def visible(s):
+    return len(html.unescape(re.sub(r"<[^>]+>", "", s)))
+
+
+def fill(s, facts):
+    return s.format(**{k: v["value"] for k, v in facts.items()})
+
+
+def main():
+    out, md = [], ["# Пости до промо-відео «Активні Українці» (пара: відео + текст)\n",
+                   "Telegram HTML. Живі цифри — станом на 21.12.2026: у день публікації оновити (джерела в `posts.json` → `facts`). "
+                   "Кнопки: inline keyboard (url). Публікує au-engagement; звідси нічого не надсилається.\n"]
+    for p in POSTS:
+        long_, stories = fill(p["long"], p["facts"]), fill(p["stories"], p["facts"])
+        assert visible(long_) <= 600, (p["pilot"], visible(long_))
+        assert visible(stories) <= 200, (p["pilot"], visible(stories))
+        assert "датськ" not in long_ + stories and "підтвердити номер" not in long_ + stories
+        kb = {"inline_keyboard": [[{"text": "📱 Відкрити застосунок", "url": deep(p["section"])},
+                                   {"text": "📤 Поділитися", "url": share(p["section"], p["share_text"])}]]}
+        out.append({**{k: p[k] for k in ("pilot", "video", "section", "facts", "placement")},
+                    "parse_mode": "HTML", "long": long_, "long_template": p["long"], "long_chars": visible(long_),
+                    "stories": stories, "stories_template": p["stories"], "stories_chars": visible(stories), "reply_markup": kb})
+        md += [f"\n## {p['pilot']} — `{p['video']}`\n",
+               f"**Куди:** топік {p['placement']['topic']}; коли: {p['placement']['when']}. Канал: {p['placement']['channel']}. "
+               f"Сторіз: {p['placement']['stories']}.\n",
+               f"**Довгий ({visible(long_)} симв.)**\n", "```html", long_, "```",
+               f"**Кнопки:** [📱 Відкрити застосунок]({deep(p['section'])}) · [📤 Поділитися]({share(p['section'], p['share_text'])})\n",
+               f"**Сторіз ({visible(stories)} симв.)**\n", "```", stories, "```",
+               "**Живі факти:** " + "; ".join(f"`{k}` = {v['value']} ({v['source']})" for k, v in p["facts"].items()) + "\n"]
+    (OUT / "posts.json").write_text(json.dumps(out, ensure_ascii=False, indent=1))
+    (OUT / "POSTS.uk.md").write_text("\n".join(md))
+    for o in out:
+        print(o["pilot"], o["long_chars"], o["stories_chars"])
+
+
+if __name__ == "__main__":
+    main()
