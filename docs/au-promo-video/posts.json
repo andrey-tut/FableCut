@@ -1,0 +1,131 @@
+[
+ {
+  "pilot": "01-jobs",
+  "video": "au-01-jobs.mp4",
+  "section": "jobs",
+  "facts": {
+   "jobs_no_danish": {
+    "value": "83",
+    "as_of": "2026-12-21",
+    "source": "mini app #/jobs, chip «🇬🇧 Без данської (N)» = GET /api/v1/jobs english_total",
+    "note": "Ukrainian plural: 2–4 → «вакансії», 5–20 → «вакансій», 21/31… → «вакансія»"
+   }
+  },
+  "placement": {
+   "topic": "9 «Робота, пошук»",
+   "when": "Tue or Wed 18:00 — not Monday, the scheduled «AU · post · jobs» already lands in this topic at 09:00",
+   "channel": "yes, same text + video",
+   "stories": "video + stories text"
+  },
+  "parse_mode": "HTML",
+  "long": "💼 <b>Шукаєш роботу без данської?</b>\n\nУ застосунку є фільтр «🇬🇧 Без данської» — вакансії, де вистачить англійської.\n\n• зараз там <b>83 вакансії</b>\n• кожна назва перекладена українською, поруч — оригінал\n• вкажи свою адресу — найближчі будуть зверху\n\nСклад, прибирання та інші сфери — по всій Данії.",
+  "long_template": "💼 <b>Шукаєш роботу без данської?</b>\n\nУ застосунку є фільтр «🇬🇧 Без данської» — вакансії, де вистачить англійської.\n\n• зараз там <b>{jobs_no_danish} вакансії</b>\n• кожна назва перекладена українською, поруч — оригінал\n• вкажи свою адресу — найближчі будуть зверху\n\nСклад, прибирання та інші сфери — по всій Данії.",
+  "long_chars": 285,
+  "stories": "💼 83 вакансії в Данії, де вистачить англійської. Назви — українською, найближчі — зверху. Відкрий застосунок у @ActiveUkrainians_bot",
+  "stories_template": "💼 {jobs_no_danish} вакансії в Данії, де вистачить англійської. Назви — українською, найближчі — зверху. Відкрий застосунок у @ActiveUkrainians_bot",
+  "stories_chars": 132,
+  "reply_markup": {
+   "inline_keyboard": [
+    [
+     {
+      "text": "📱 Відкрити застосунок",
+      "url": "https://t.me/ActiveUkrainians_bot/app?startapp=jobs"
+     },
+     {
+      "text": "📤 Поділитися",
+      "url": "https://t.me/share/url?url=https%3A%2F%2Ft.me%2FActiveUkrainians_bot%2Fapp%3Fstartapp%3Djobs&text=%D0%A0%D0%BE%D0%B1%D0%BE%D1%82%D0%B0%20%D0%B2%20%D0%94%D0%B0%D0%BD%D1%96%D1%97%2C%20%D0%B4%D0%B5%20%D0%B2%D0%B8%D1%81%D1%82%D0%B0%D1%87%D0%B8%D1%82%D1%8C%20%D0%B0%D0%BD%D0%B3%D0%BB%D1%96%D0%B9%D1%81%D1%8C%D0%BA%D0%BE%D1%97%20%E2%80%94%20%D0%BD%D0%B0%D0%B7%D0%B2%D0%B8%20%D1%83%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%BE%D1%8E"
+     }
+    ]
+   ]
+  }
+ },
+ {
+  "pilot": "02-weekend",
+  "video": "au-02-weekend.mp4",
+  "section": "events",
+  "facts": {
+   "events_total": {
+    "value": "88",
+    "as_of": "2026-12-21",
+    "source": "mini app #/events «Знайдено N» (no filters)",
+    "note": "plural: 5–20/25–30… → «подій», 21/31 → «подія», 2–4/22–24 → «події»"
+   },
+   "events_weekend": {
+    "value": "11",
+    "as_of": "2026-12-21",
+    "source": "mini app #/events chip «Ці вихідні N»"
+   }
+  },
+  "placement": {
+   "topic": "4 «Заходи, зустрічі (плани, обговорення, пропозиції)»",
+   "when": "Thu or Fri 17:00 — before the weekend",
+   "channel": "yes, same text + video",
+   "stories": "video + stories text, Friday"
+  },
+  "parse_mode": "HTML",
+  "long": "🎉 <b>Що робимо на вихідних?</b>\n\nУсі українські події в Данії — в Афіші, в одному місці: свята, концерти, зустрічі, події для дітей.\n\n• зараз в Афіші <b>88 подій</b>, з них <b>11</b> — ці вихідні\n• «Ці вихідні» чи «Безкоштовно» — і бачиш, що поруч\n• нема з ким піти — відміть «🤝 Шукаю компанію»\n• тиснеш «Йду» — нагадаємо напередодні",
+  "long_template": "🎉 <b>Що робимо на вихідних?</b>\n\nУсі українські події в Данії — в Афіші, в одному місці: свята, концерти, зустрічі, події для дітей.\n\n• зараз в Афіші <b>{events_total} подій</b>, з них <b>{events_weekend}</b> — ці вихідні\n• «Ці вихідні» чи «Безкоштовно» — і бачиш, що поруч\n• нема з ким піти — відміть «🤝 Шукаю компанію»\n• тиснеш «Йду» — нагадаємо напередодні",
+  "long_chars": 312,
+  "stories": "🎉 Що робимо на вихідних? 88 українських подій у Данії в одній Афіші, 11 — ці вихідні. Відкрий застосунок у @ActiveUkrainians_bot",
+  "stories_template": "🎉 Що робимо на вихідних? {events_total} українських подій у Данії в одній Афіші, {events_weekend} — ці вихідні. Відкрий застосунок у @ActiveUkrainians_bot",
+  "stories_chars": 128,
+  "reply_markup": {
+   "inline_keyboard": [
+    [
+     {
+      "text": "📱 Відкрити застосунок",
+      "url": "https://t.me/ActiveUkrainians_bot/app?startapp=events"
+     },
+     {
+      "text": "📤 Поділитися",
+      "url": "https://t.me/share/url?url=https%3A%2F%2Ft.me%2FActiveUkrainians_bot%2Fapp%3Fstartapp%3Devents&text=%D0%A3%D1%81%D1%96%20%D1%83%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D1%96%20%D0%BF%D0%BE%D0%B4%D1%96%D1%97%20%D0%B2%20%D0%94%D0%B0%D0%BD%D1%96%D1%97%20%D0%B2%20%D0%BE%D0%B4%D0%BD%D1%96%D0%B9%20%D0%90%D1%84%D1%96%D1%88%D1%96"
+     }
+    ]
+   ]
+  }
+ },
+ {
+  "pilot": "03-travel",
+  "video": "au-03-travel.mp4",
+  "section": "travel",
+  "facts": {
+   "bus_cph_kyiv": {
+    "value": "507,00 kr",
+    "as_of": "2026-12-21",
+    "source": "GET /api/v1/travel?country=UA → route København→Kyiv min_price (FlixBus)"
+   },
+   "bus_cph_kyiv_meta": {
+    "value": "FlixBus, 18.01, 1 пересадка",
+    "as_of": "2026-12-21",
+    "source": "same route: carriers, cheapest_date, legs-1"
+   }
+  },
+  "placement": {
+   "topic": "16367 «Туризм/подорожі»",
+   "when": "Sun or Mon 18:00 — not Thursday, the scheduled «AU · post · travel» already lands in this topic at 18:00",
+   "channel": "yes, same text + video",
+   "stories": "video + stories text"
+  },
+  "parse_mode": "HTML",
+  "long": "🚌 <b>Копенгаген → Київ від 507,00 kr</b>\n\nУ застосунку є «🚌 Дешево додому» — найдешевші автобуси з Данії на найближчий місяць, і «✈️ Дешеві рейси» — Ryanair і Wizz Air з Данії, ціни перевіряємо щоранку.\n\n• календар підкаже, в який день найдешевше\n• квитки купуєш напряму в перевізника — без націнок\n\n<i>Ціна орієнтовна (FlixBus, 18.01, 1 пересадка) — перевірте на сайті перевізника.</i>",
+  "long_template": "🚌 <b>Копенгаген → Київ від {bus_cph_kyiv}</b>\n\nУ застосунку є «🚌 Дешево додому» — найдешевші автобуси з Данії на найближчий місяць, і «✈️ Дешеві рейси» — Ryanair і Wizz Air з Данії, ціни перевіряємо щоранку.\n\n• календар підкаже, в який день найдешевше\n• квитки купуєш напряму в перевізника — без націнок\n\n<i>Ціна орієнтовна ({bus_cph_kyiv_meta}) — перевірте на сайті перевізника.</i>",
+  "long_chars": 372,
+  "stories": "🚌 Копенгаген → Київ від 507,00 kr. Найдешевші автобуси й рейси з Данії — в одному місці. Відкрий застосунок у @ActiveUkrainians_bot",
+  "stories_template": "🚌 Копенгаген → Київ від {bus_cph_kyiv}. Найдешевші автобуси й рейси з Данії — в одному місці. Відкрий застосунок у @ActiveUkrainians_bot",
+  "stories_chars": 131,
+  "reply_markup": {
+   "inline_keyboard": [
+    [
+     {
+      "text": "📱 Відкрити застосунок",
+      "url": "https://t.me/ActiveUkrainians_bot/app?startapp=travel"
+     },
+     {
+      "text": "📤 Поділитися",
+      "url": "https://t.me/share/url?url=https%3A%2F%2Ft.me%2FActiveUkrainians_bot%2Fapp%3Fstartapp%3Dtravel&text=%D0%94%D0%B5%D1%88%D0%B5%D0%B2%D1%96%20%D0%B0%D0%B2%D1%82%D0%BE%D0%B1%D1%83%D1%81%D0%B8%20%D0%B9%20%D1%80%D0%B5%D0%B9%D1%81%D0%B8%20%D0%B7%20%D0%94%D0%B0%D0%BD%D1%96%D1%97%20%E2%80%94%20%D1%86%D1%96%D0%BD%D0%B8%20%D1%89%D0%BE%D0%B4%D0%BD%D1%8F"
+     }
+    ]
+   ]
+  }
+ }
+]

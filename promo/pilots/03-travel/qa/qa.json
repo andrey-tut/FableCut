@@ -1,0 +1,52 @@
+{
+ "file": "au-03-travel.mp4",
+ "size_mb": 4.61,
+ "duration": 24.94,
+ "asr_final_4o": "Як дешевше поїхати додому? Дешево додому: автобус з Копенгагена до Києва за 507 крон. Дешеві рейси Ryanair і WizzAir з Данії перевіряємо щоранку. Календар покаже найдешевший день. Квитки напряму в перевізника. Відкрий застосунок у active Ukrainians Bot.",
+ "asr_ratio": 0.935,
+ "vo_silences_over_0.6s": 0,
+ "loudness_lufs": -14.33,
+ "true_peak_db": -1.36,
+ "sync_check": [
+  {
+   "word": "поїхати",
+   "t": 2.01,
+   "frame": "sync-w2-2.01.png",
+   "audio_window": "1.11-2.71",
+   "heard": "Шевше поїхати додому.",
+   "word_heard_in_window": true
+  },
+  {
+   "word": "додому?",
+   "t": 2.57,
+   "frame": "sync-w3-2.57.png",
+   "audio_window": "1.67-3.27",
+   "heard": "Πηγαίνατε το δρόμο.",
+   "word_heard_in_window": false
+  },
+  {
+   "word": "додому»:",
+   "t": 4.16,
+   "frame": "sync-w5-4.16.png",
+   "audio_window": "3.26-4.86",
+   "heard": "Devo vado a domo?",
+   "word_heard_in_window": false
+  },
+  {
+   "word": "Ryanair",
+   "t": 10.44,
+   "frame": "sync-w15-10.44.png",
+   "audio_window": "9.54-11.14",
+   "heard": "Ryanair iv.",
+   "word_heard_in_window": false
+  },
+  {
+   "word": "перевіряємо",
+   "t": 13.26,
+   "frame": "sync-w20-13.26.png",
+   "audio_window": "12.36-13.96",
+   "heard": "Perevirjajemo šoranu.",
+   "word_heard_in_window": true
+  }
+ ]
+}

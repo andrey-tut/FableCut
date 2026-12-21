@@ -1,0 +1,164 @@
+{
+ "matched": 26,
+ "of": 31,
+ "median_abs_lag": 0.0,
+ "max_abs_lag": 0.3,
+ "words": [
+  {
+   "word": "Шукаєш",
+   "caption_t": 0.3,
+   "audio_t": 0.0,
+   "lag": -0.3
+  },
+  {
+   "word": "роботу",
+   "caption_t": 1.22,
+   "audio_t": 1.22,
+   "lag": 0.0
+  },
+  {
+   "word": "У",
+   "caption_t": 3.44,
+   "audio_t": 3.44,
+   "lag": 0.0
+  },
+  {
+   "word": "застосунку",
+   "caption_t": 3.44,
+   "audio_t": 3.46,
+   "lag": 0.02
+  },
+  {
+   "word": "є",
+   "caption_t": 4.2,
+   "audio_t": 4.2,
+   "lag": -0.0
+  },
+  {
+   "word": "фільтр",
+   "caption_t": 4.48,
+   "audio_t": 4.48,
+   "lag": 0.0
+  },
+  {
+   "word": "десятки",
+   "caption_t": 6.48,
+   "audio_t": 6.48,
+   "lag": 0.0
+  },
+  {
+   "word": "вакансій,",
+   "caption_t": 6.86,
+   "audio_t": 6.86,
+   "lag": 0.0
+  },
+  {
+   "word": "де",
+   "caption_t": 7.96,
+   "audio_t": 7.92,
+   "lag": -0.04
+  },
+  {
+   "word": "вистачить",
+   "caption_t": 7.96,
+   "audio_t": 7.94,
+   "lag": -0.02
+  },
+  {
+   "word": "англійської.",
+   "caption_t": 8.5,
+   "audio_t": 8.5,
+   "lag": 0.0
+  },
+  {
+   "word": "Кожна",
+   "caption_t": 9.92,
+   "audio_t": 9.98,
+   "lag": 0.06
+  },
+  {
+   "word": "назва —",
+   "caption_t": 10.08,
+   "audio_t": 10.08,
+   "lag": -0.0
+  },
+  {
+   "word": "українською,",
+   "caption_t": 10.44,
+   "audio_t": 10.44,
+   "lag": -0.0
+  },
+  {
+   "word": "поруч",
+   "caption_t": 11.46,
+   "audio_t": 11.42,
+   "lag": -0.04
+  },
+  {
+   "word": "оригінал.",
+   "caption_t": 12.12,
+   "audio_t": 12.12,
+   "lag": -0.0
+  },
+  {
+   "word": "Вкажи",
+   "caption_t": 13.46,
+   "audio_t": 13.46,
+   "lag": 0.0
+  },
+  {
+   "word": "свою",
+   "caption_t": 13.58,
+   "audio_t": 13.6,
+   "lag": 0.02
+  },
+  {
+   "word": "адресу —",
+   "caption_t": 14.0,
+   "audio_t": 14.02,
+   "lag": 0.02
+  },
+  {
+   "word": "і",
+   "caption_t": 14.8,
+   "audio_t": 14.56,
+   "lag": -0.24
+  },
+  {
+   "word": "найближчі",
+   "caption_t": 15.0,
+   "audio_t": 14.92,
+   "lag": -0.08
+  },
+  {
+   "word": "будуть",
+   "caption_t": 15.56,
+   "audio_t": 15.54,
+   "lag": -0.02
+  },
+  {
+   "word": "зверху.",
+   "caption_t": 15.9,
+   "audio_t": 15.9,
+   "lag": -0.0
+  },
+  {
+   "word": "Відкрий",
+   "caption_t": 17.0,
+   "audio_t": 17.04,
+   "lag": 0.04
+  },
+  {
+   "word": "застосунок",
+   "caption_t": 17.28,
+   "audio_t": 17.28,
+   "lag": 0.0
+  },
+  {
+   "word": "у",
+   "caption_t": 18.24,
+   "audio_t": 18.24,
+   "lag": -0.0
+  }
+ ]
+}

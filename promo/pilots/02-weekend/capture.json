@@ -1,0 +1,5 @@
+{"note": "Real au-miniapp event page; the event is a real афіша item of 2026-12-21, counts are only the demo user's own taps.",
+ "shots": {
+ "event": {"route": "/event/1", "still": true, "css": ".ai-assist__bubble{display:none!important}",
+   "actions": [{"wait": 0.75}, {"tap": "[data-rsvp='going']"}, {"wait": 0.55}, {"tap": "[data-company]"}, {"wait": 5.6}]}
+}}

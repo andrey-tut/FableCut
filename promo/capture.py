@@ -203,7 +203,7 @@ def record(page, cdp, shot, out_mp4):
             j += 1
         (tmp / f"{i:05d}.jpg").write_bytes(frames[j][1])
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-framerate", str(FPS), "-i", str(tmp / "%05d.jpg"),
-                    "-vf", f"scale={VW * DPR}:{VH * DPR}:flags=lanczos,format=yuv420p", "-c:v", "libx264", "-crf", "16",
+                    "-vf", f"scale={VW * DPR}:{VH * DPR}:flags=lanczos,format=yuv420p", "-c:v", "libx264", "-crf", "16", "-g", "30", "-keyint_min", "30",
                     "-preset", "slow", "-movflags", "+faststart", str(out_mp4)], check=True)
     out_mp4.with_suffix(".json").write_text(json.dumps({"taps": taps, "duration": round(n / FPS, 3)}))
     print(f"{out_mp4.name}: {n / FPS:.1f}s, {len(frames)} captured frames, taps {taps}")

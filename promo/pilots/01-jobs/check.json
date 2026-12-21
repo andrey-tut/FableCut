@@ -1,0 +1,3984 @@
+[hyperframes] check: the report is saved to /Users/mac/Developer/FableCut/promo/pilots/01-jobs/hf/.hyperframes/artifacts/checks/15568dfb-53ef-418c-9465-6f871cb94792.json when the check ends, unless a warning says it could not be saved
+[HyperFrames] Not inlining "assets/img/hook.png" (2.8 MB exceeds the 2 MB inline limit). The bundle may not be self-contained.
+[HyperFrames] Not inlining "assets/img/win.png" (2.7 MB exceeds the 2 MB inline limit). The bundle may not be self-contained.
+[HyperFrames] Not inlining "assets/img/hook.png" (2.8 MB exceeds the 2 MB inline limit). The bundle may not be self-contained.
+[HyperFrames] Not inlining "assets/img/win.png" (2.7 MB exceeds the 2 MB inline limit). The bundle may not be self-contained.
+[hyperframes] check: starting Chrome
+[hyperframes] check: loading the page
+[hyperframes] check: waiting for the page to be ready
+[hyperframes] check: checking samples
+[hyperframes] check: samples 3/10
+[hyperframes] check: samples 6/10
+[hyperframes] check: samples 9/10
+[hyperframes] check: samples 10/10
+[hyperframes] check: running the overlap pass
+[hyperframes] check: craft 70/280
+[hyperframes] check: craft 140/280
+[hyperframes] check: craft 210/280
+[hyperframes] check: craft 280/280
+[hyperframes] check: overlap 6/23
+[hyperframes] check: overlap 12/23
+[hyperframes] check: overlap 18/23
+[hyperframes] check: overlap 23/23
+[hyperframes] check: checking samples
+[hyperframes] check: analyze 0/3
+[hyperframes] check: analyzing the samples
+[hyperframes] check: analyze 1/3
+[hyperframes] check: analyze 2/3
+{
+  "ok": false,
+  "strict": false,
+  "browserSkipped": false,
+  "lint": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 33,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "overlapping_gsap_tweens",
+        "severity": "warning",
+        "message": "GSAP tweens overlap on \"#w19\" for color, opacity, scale between 10.18s and 10.24s.",
+        "selector": "#w19",
+        "dataAttributes": {},
+        "sourceFile": "/Users/mac/Developer/FableCut/promo/pilots/01-jobs/hf/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Shorten the earlier tween, move the later tween, or add `overwrite: \"auto\"`."
+      },
+      {
+        "code": "overlapping_gsap_tweens",
+        "severity": "warning",
+        "message": "GSAP tweens overlap on \"#w29\" for color, opacity, scale between 16.34s and 16.40s.",
+        "selector": "#w29",
+        "dataAttributes": {},
+        "sourceFile": "/Users/mac/Developer/FableCut/promo/pilots/01-jobs/hf/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Shorten the earlier tween, move the later tween, or add `overwrite: \"auto\"`."
+      },
+      {
+        "code": "overlapping_gsap_tweens",
+        "severity": "warning",
+        "message": "GSAP tweens overlap on \"#w45\" for color, opacity, scale between 26.36s and 26.38s.",
+        "selector": "#w45",
+        "dataAttributes": {},
+        "sourceFile": "/Users/mac/Developer/FableCut/promo/pilots/01-jobs/hf/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Shorten the earlier tween, move the later tween, or add `overwrite: \"auto\"`."
+      },
+      {
+        "code": "gsap_tween_exceeds_duration",
+        "severity": "warning",
+        "message": "GSAP fromTo on \"#g14-in\" runs from 21.08s to 21.24s, past its enclosing clip's window (21.08s to 21.18s), so it is still animating when the beat ends.",
+        "selector": "#g14-in",
+        "dataAttributes": {},
+        "sourceFile": "/Users/mac/Developer/FableCut/promo/pilots/01-jobs/hf/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Finish the tween at or before 21.18s, or extend the enclosing clip's data-duration to cover 21.24s."
+      },
+      {
+        "code": "timeline_track_too_dense",
+        "severity": "warning",
+        "message": "This HTML file has 29 timed elements. Smaller sub-compositions keep timelines easier to read, iterate on, and diff.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "/Users/mac/Developer/FableCut/promo/pilots/01-jobs/hf/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move coherent scene groups into separate .html files under compositions/ and mount them from the parent with data-composition-src so the timeline stays easier to inspect, revise, and validate."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"s0\"> is a timeline element that contains nested <div id=\"s0-in\">. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#s0",
+        "dataAttributes": {},
+        "sourceFile": "/Users/mac/Developer/FableCut/promo/pilots/01-jobs/hf/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"s0\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"s1\"> is a timeline element that contains nested <div id=\"s1-in\">. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#s1",
+        "dataAttributes": {},
+        "sourceFile": "/Users/mac/Developer/FableCut/promo/pilots/01-jobs/hf/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"s1\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"s2\"> is a timeline element that contains nested <div>. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#s2",
+        "dataAttributes": {},
+        "sourceFile": "/Users/mac/Developer/FableCut/promo/pilots/01-jobs/hf/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"s2\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"s3\"> is a timeline element that contains nested <div id=\"s3-in\">. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#s3",
+        "dataAttributes": {},
+        "sourceFile": "/Users/mac/Developer/FableCut/promo/pilots/01-jobs/hf/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"s3\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"s4\"> is a timeline element that contains nested <div id=\"s4-in\">. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#s4",
+        "dataAttributes": {},
+        "sourceFile": "/Users/mac/Developer/FableCut/promo/pilots/01-jobs/hf/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"s4\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"g0\"> is a timeline element that contains nested <div id=\"g0-in\">. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#g0",
+        "dataAttributes": {},
+        "sourceFile": "/Users/mac/Developer/FableCut/promo/pilots/01-jobs/hf/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"g0\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"g1\"> is a timeline element that contains nested <div id=\"g1-in\">. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#g1",
+        "dataAttributes": {},
+        "sourceFile": "/Users/mac/Developer/FableCut/promo/pilots/01-jobs/hf/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"g1\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"g2\"> is a timeline element that contains nested <div id=\"g2-in\">. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#g2",
+        "dataAttributes": {},
+        "sourceFile": "/Users/mac/Developer/FableCut/promo/pilots/01-jobs/hf/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"g2\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"g3\"> is a timeline element that contains nested <div id=\"g3-in\">. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#g3",
+        "dataAttributes": {},
+        "sourceFile": "/Users/mac/Developer/FableCut/promo/pilots/01-jobs/hf/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"g3\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"g4\"> is a timeline element that contains nested <div id=\"g4-in\">. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#g4",
+        "dataAttributes": {},
+        "sourceFile": "/Users/mac/Developer/FableCut/promo/pilots/01-jobs/hf/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"g4\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"g5\"> is a timeline element that contains nested <div id=\"g5-in\">. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#g5",
+        "dataAttributes": {},
+        "sourceFile": "/Users/mac/Developer/FableCut/promo/pilots/01-jobs/hf/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"g5\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"g6\"> is a timeline element that contains nested <div id=\"g6-in\">. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#g6",
+        "dataAttributes": {},
+        "sourceFile": "/Users/mac/Developer/FableCut/promo/pilots/01-jobs/hf/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"g6\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"g7\"> is a timeline element that contains nested <div id=\"g7-in\">. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#g7",
+        "dataAttributes": {},
+        "sourceFile": "/Users/mac/Developer/FableCut/promo/pilots/01-jobs/hf/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"g7\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"g8\"> is a timeline element that contains nested <div id=\"g8-in\">. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#g8",
+        "dataAttributes": {},
+        "sourceFile": "/Users/mac/Developer/FableCut/promo/pilots/01-jobs/hf/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"g8\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"g9\"> is a timeline element that contains nested <div id=\"g9-in\">. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#g9",
+        "dataAttributes": {},
+        "sourceFile": "/Users/mac/Developer/FableCut/promo/pilots/01-jobs/hf/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"g9\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"g10\"> is a timeline element that contains nested <div id=\"g10-in\">. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#g10",
+        "dataAttributes": {},
+        "sourceFile": "/Users/mac/Developer/FableCut/promo/pilots/01-jobs/hf/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"g10\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"g11\"> is a timeline element that contains nested <div id=\"g11-in\">. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#g11",
+        "dataAttributes": {},
+        "sourceFile": "/Users/mac/Developer/FableCut/promo/pilots/01-jobs/hf/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"g11\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"g12\"> is a timeline element that contains nested <div id=\"g12-in\">. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#g12",
+        "dataAttributes": {},
+        "sourceFile": "/Users/mac/Developer/FableCut/promo/pilots/01-jobs/hf/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"g12\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"g13\"> is a timeline element that contains nested <div id=\"g13-in\">. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#g13",
+        "dataAttributes": {},
+        "sourceFile": "/Users/mac/Developer/FableCut/promo/pilots/01-jobs/hf/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"g13\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"g14\"> is a timeline element that contains nested <div id=\"g14-in\">. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#g14",
+        "dataAttributes": {},
+        "sourceFile": "/Users/mac/Developer/FableCut/promo/pilots/01-jobs/hf/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"g14\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"g15\"> is a timeline element that contains nested <div id=\"g15-in\">. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#g15",
+        "dataAttributes": {},
+        "sourceFile": "/Users/mac/Developer/FableCut/promo/pilots/01-jobs/hf/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"g15\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"g16\"> is a timeline element that contains nested <div id=\"g16-in\">. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#g16",
+        "dataAttributes": {},
+        "sourceFile": "/Users/mac/Developer/FableCut/promo/pilots/01-jobs/hf/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"g16\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"g17\"> is a timeline element that contains nested <div id=\"g17-in\">. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#g17",
+        "dataAttributes": {},
+        "sourceFile": "/Users/mac/Developer/FableCut/promo/pilots/01-jobs/hf/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"g17\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"g18\"> is a timeline element that contains nested <div id=\"g18-in\">. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#g18",
+        "dataAttributes": {},
+        "sourceFile": "/Users/mac/Developer/FableCut/promo/pilots/01-jobs/hf/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"g18\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"g19\"> is a timeline element that contains nested <div id=\"g19-in\">. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#g19",
+        "dataAttributes": {},
+        "sourceFile": "/Users/mac/Developer/FableCut/promo/pilots/01-jobs/hf/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"g19\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"g20\"> is a timeline element that contains nested <div id=\"g20-in\">. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#g20",
+        "dataAttributes": {},
+        "sourceFile": "/Users/mac/Developer/FableCut/promo/pilots/01-jobs/hf/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"g20\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"g21\"> is a timeline element that contains nested <div id=\"g21-in\">. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#g21",
+        "dataAttributes": {},
+        "sourceFile": "/Users/mac/Developer/FableCut/promo/pilots/01-jobs/hf/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"g21\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"g22\"> is a timeline element that contains nested <div id=\"g22-in\">. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#g22",
+        "dataAttributes": {},
+        "sourceFile": "/Users/mac/Developer/FableCut/promo/pilots/01-jobs/hf/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"g22\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      }
+    ],
+    "filesScanned": 1
+  },
+  "runtime": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "layout": {
+    "ok": false,
+    "errorCount": 7,
+    "warningCount": 28,
+    "infoCount": 45,
+    "findings": [
+      {
+        "code": "content_overlap",
+        "severity": "error",
+        "time": 4.682,
+        "selector": "#s1-r4 > span:nth-of-type(4)",
+        "message": "Two text blocks overlap and may render unreadable.",
+        "rect": {
+          "left": 257.63,
+          "top": 1041.47,
+          "right": 846.23,
+          "bottom": 1201.09,
+          "width": 588.6,
+          "height": 159.62
+        },
+        "containerSelector": "#w9",
+        "text": "Servicemedarbejder",
+        "fixHint": "Give each block its own zone, or put data-layout-allow-overlap on the text or on a container inside the scene. A marker on the scene root does not apply. Decoration nobody needs to read can take data-layout-ignore.",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 257.63,
+          "y": 1041.47,
+          "width": 588.6,
+          "height": 159.62
+        },
+        "firstSeen": 4.682,
+        "lastSeen": 7.413,
+        "occurrences": 6,
+        "heldMs": 585,
+        "times": [
+          4.682,
+          4.877,
+          5.072,
+          5.267,
+          7.218,
+          7.413
+        ]
+      },
+      {
+        "code": "content_overlap",
+        "severity": "error",
+        "time": 5.072,
+        "selector": "#s1-r1 > span:nth-of-type(1)",
+        "message": "Two text blocks overlap and may render unreadable.",
+        "rect": {
+          "left": 0,
+          "top": 772.09,
+          "right": 109.11,
+          "bottom": 933.24,
+          "width": 109.11,
+          "height": 161.15
+        },
+        "containerSelector": "#s1-r2 > span:nth-of-type(3)",
+        "text": "Rengøringsassistent",
+        "fixHint": "Give each block its own zone, or put data-layout-allow-overlap on the text or on a container inside the scene. A marker on the scene root does not apply. Decoration nobody needs to read can take data-layout-ignore.",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 772.09,
+          "width": 109.11,
+          "height": 161.15
+        },
+        "firstSeen": 5.072,
+        "lastSeen": 5.657,
+        "occurrences": 4,
+        "heldMs": 585,
+        "times": [
+          5.072,
+          5.267,
+          5.462,
+          5.657
+        ]
+      },
+      {
+        "code": "content_overlap",
+        "severity": "error",
+        "time": 5.82,
+        "selector": "#s1-r4 > span:nth-of-type(3)",
+        "message": "Two text blocks overlap and may render unreadable.",
+        "rect": {
+          "left": 0,
+          "top": 1113.53,
+          "right": 330.98,
+          "bottom": 1253.99,
+          "width": 330.98,
+          "height": 140.46
+        },
+        "containerSelector": "#w8",
+        "text": "Butiksassistent",
+        "fixHint": "Give each block its own zone, or put data-layout-allow-overlap on the text or on a container inside the scene. A marker on the scene root does not apply. Decoration nobody needs to read can take data-layout-ignore.",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 1113.53,
+          "width": 330.98,
+          "height": 140.46
+        },
+        "firstSeen": 5.462,
+        "lastSeen": 8.194,
+        "occurrences": 16,
+        "heldMs": 2732.000000000001,
+        "times": [
+          5.462,
+          5.657,
+          5.82,
+          5.853,
+          6.048,
+          6.243,
+          6.438,
+          6.633,
+          6.828,
+          7.023,
+          7.218,
+          7.413,
+          7.608,
+          7.803,
+          7.998,
+          8.194
+        ]
+      },
+      {
+        "code": "content_overlap",
+        "severity": "error",
+        "time": 5.82,
+        "selector": "#s1-r5 > span:nth-of-type(3)",
+        "message": "Two text blocks overlap and may render unreadable.",
+        "rect": {
+          "left": 336.69,
+          "top": 1154.45,
+          "right": 923.65,
+          "bottom": 1313.63,
+          "width": 586.96,
+          "height": 159.18
+        },
+        "containerSelector": "#w8",
+        "text": "Servicemedarbejder",
+        "fixHint": "Give each block its own zone, or put data-layout-allow-overlap on the text or on a container inside the scene. A marker on the scene root does not apply. Decoration nobody needs to read can take data-layout-ignore.",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 336.69,
+          "y": 1154.45,
+          "width": 586.96,
+          "height": 159.18
+        },
+        "firstSeen": 4.682,
+        "lastSeen": 7.608,
+        "occurrences": 17,
+        "heldMs": 2925.999999999999,
+        "times": [
+          4.682,
+          4.877,
+          5.072,
+          5.267,
+          5.462,
+          5.657,
+          5.82,
+          5.853,
+          6.048,
+          6.243,
+          6.438,
+          6.633,
+          6.828,
+          7.023,
+          7.218,
+          7.413,
+          7.608
+        ]
+      },
+      {
+        "code": "content_overlap",
+        "severity": "error",
+        "time": 9.7,
+        "selector": "#s1-r0 > span:nth-of-type(1)",
+        "message": "Two text blocks overlap and may render unreadable.",
+        "rect": {
+          "left": 0,
+          "top": 655.95,
+          "right": 51.68,
+          "bottom": 807.48,
+          "width": 51.68,
+          "height": 151.53
+        },
+        "containerSelector": "#s1-r1 > span:nth-of-type(3)",
+        "text": "Lagermedarbejder",
+        "fixHint": "Give each block its own zone, or put data-layout-allow-overlap on the text or on a container inside the scene. A marker on the scene root does not apply. Decoration nobody needs to read can take data-layout-ignore.",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 655.95,
+          "width": 51.68,
+          "height": 151.53
+        },
+        "firstSeen": 9.364,
+        "lastSeen": 9.949,
+        "occurrences": 5,
+        "heldMs": 584.9999999999991,
+        "times": [
+          9.364,
+          9.559,
+          9.7,
+          9.754,
+          9.949
+        ]
+      },
+      {
+        "code": "content_overlap",
+        "severity": "error",
+        "time": 9.7,
+        "selector": "#s1-r5 > span:nth-of-type(4)",
+        "message": "Two text blocks overlap and may render unreadable.",
+        "rect": {
+          "left": 507.39,
+          "top": 1185.98,
+          "right": 699.31,
+          "bottom": 1289.64,
+          "width": 191.92,
+          "height": 103.66
+        },
+        "containerSelector": "#w18",
+        "text": "Tjener",
+        "fixHint": "Give each block its own zone, or put data-layout-allow-overlap on the text or on a container inside the scene. A marker on the scene root does not apply. Decoration nobody needs to read can take data-layout-ignore.",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 507.39,
+          "y": 1185.98,
+          "width": 191.92,
+          "height": 103.66
+        },
+        "firstSeen": 7.218,
+        "lastSeen": 9.754,
+        "occurrences": 14,
+        "heldMs": 2535.9999999999995,
+        "times": [
+          7.218,
+          7.413,
+          7.608,
+          7.998,
+          8.194,
+          8.389,
+          8.584,
+          8.779,
+          8.974,
+          9.169,
+          9.364,
+          9.559,
+          9.7,
+          9.754
+        ]
+      },
+      {
+        "code": "content_overlap",
+        "severity": "error",
+        "time": 9.7,
+        "selector": "#s1-r5 > span:nth-of-type(5)",
+        "message": "Two text blocks overlap and may render unreadable.",
+        "rect": {
+          "left": 767.54,
+          "top": 1145.98,
+          "right": 983.93,
+          "bottom": 1253.07,
+          "width": 216.39,
+          "height": 107.09
+        },
+        "containerSelector": "#w18",
+        "text": "Montør",
+        "fixHint": "Give each block its own zone, or put data-layout-allow-overlap on the text or on a container inside the scene. A marker on the scene root does not apply. Decoration nobody needs to read can take data-layout-ignore.",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 767.54,
+          "y": 1145.98,
+          "width": 216.39,
+          "height": 107.09
+        },
+        "firstSeen": 9.364,
+        "lastSeen": 9.949,
+        "occurrences": 5,
+        "heldMs": 584.9999999999991,
+        "times": [
+          9.364,
+          9.559,
+          9.7,
+          9.754,
+          9.949
+        ]
+      },
+      {
+        "code": "content_overlap",
+        "severity": "warning",
+        "time": 5.462,
+        "selector": "#s1-r3 > span:nth-of-type(1)",
+        "message": "Two text blocks overlap and may render unreadable.",
+        "rect": {
+          "left": 0,
+          "top": 1030.57,
+          "right": 37.5,
+          "bottom": 1183.24,
+          "width": 37.5,
+          "height": 152.67
+        },
+        "containerSelector": "#s1-r4 > span:nth-of-type(3)",
+        "text": "Pakkemedarbejder",
+        "fixHint": "Give each block its own zone, or put data-layout-allow-overlap on the text or on a container inside the scene. A marker on the scene root does not apply. Decoration nobody needs to read can take data-layout-ignore.",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 1030.57,
+          "width": 37.5,
+          "height": 152.67
+        },
+        "firstSeen": 5.462,
+        "lastSeen": 5.657,
+        "occurrences": 2,
+        "heldMs": 195.00000000000028,
+        "times": [
+          5.462,
+          5.657
+        ]
+      },
+      {
+        "code": "content_overlap",
+        "severity": "warning",
+        "time": 5.82,
+        "selector": "#s1-r0 > span:nth-of-type(4)",
+        "message": "Two text blocks overlap and may render unreadable.",
+        "rect": {
+          "left": 647.6,
+          "top": 496.21,
+          "right": 1080,
+          "bottom": 648.89,
+          "width": 432.4,
+          "height": 152.68
+        },
+        "containerSelector": "#s1-r1 > span:nth-of-type(4)",
+        "text": "Pakkemedarbejder",
+        "fixHint": "Give each block its own zone, or put data-layout-allow-overlap on the text or on a container inside the scene. A marker on the scene root does not apply. Decoration nobody needs to read can take data-layout-ignore.",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 647.6,
+          "y": 496.21,
+          "width": 432.4,
+          "height": 152.68
+        },
+        "firstSeen": 5.657,
+        "lastSeen": 5.853,
+        "occurrences": 3,
+        "heldMs": 195.99999999999972,
+        "times": [
+          5.657,
+          5.82,
+          5.853
+        ]
+      },
+      {
+        "code": "content_overlap",
+        "severity": "warning",
+        "time": 5.82,
+        "selector": "#s1-r1 > span:nth-of-type(3)",
+        "message": "Two text blocks overlap and may render unreadable.",
+        "rect": {
+          "left": 429.21,
+          "top": 651.11,
+          "right": 969.89,
+          "bottom": 803.79,
+          "width": 540.68,
+          "height": 152.68
+        },
+        "containerSelector": "#s1-r2 > span:nth-of-type(5)",
+        "text": "Pakkemedarbejder",
+        "fixHint": "Give each block its own zone, or put data-layout-allow-overlap on the text or on a container inside the scene. A marker on the scene root does not apply. Decoration nobody needs to read can take data-layout-ignore.",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 429.21,
+          "y": 651.11,
+          "width": 540.68,
+          "height": 152.68
+        },
+        "firstSeen": 5.82,
+        "lastSeen": 6.048,
+        "occurrences": 3,
+        "heldMs": 227.99999999999977,
+        "times": [
+          5.82,
+          5.853,
+          6.048
+        ]
+      },
+      {
+        "code": "content_overlap",
+        "severity": "warning",
+        "time": 6.243,
+        "selector": "#s1-r7 > span:nth-of-type(1)",
+        "message": "Two text blocks overlap and may render unreadable.",
+        "rect": {
+          "left": 0,
+          "top": 1525.24,
+          "right": 52.87,
+          "bottom": 1684.42,
+          "width": 52.87,
+          "height": 159.18
+        },
+        "containerSelector": "#s1-r8 > span:nth-of-type(3)",
+        "text": "Servicemedarbejder",
+        "fixHint": "Give each block its own zone, or put data-layout-allow-overlap on the text or on a container inside the scene. A marker on the scene root does not apply. Decoration nobody needs to read can take data-layout-ignore.",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 1525.24,
+          "width": 52.87,
+          "height": 159.18
+        },
+        "firstSeen": 6.243,
+        "lastSeen": 6.633,
+        "occurrences": 3,
+        "heldMs": 389.99999999999966,
+        "times": [
+          6.243,
+          6.438,
+          6.633
+        ]
+      },
+      {
+        "code": "content_overlap",
+        "severity": "warning",
+        "time": 6.438,
+        "selector": "#s1-r2 > span:nth-of-type(2)",
+        "message": "Two text blocks overlap and may render unreadable.",
+        "rect": {
+          "left": 0,
+          "top": 907.24,
+          "right": 31.25,
+          "bottom": 1059.91,
+          "width": 31.25,
+          "height": 152.67
+        },
+        "containerSelector": "#s1-r3 > span:nth-of-type(2)",
+        "text": "Pakkemedarbejder",
+        "fixHint": "Give each block its own zone, or put data-layout-allow-overlap on the text or on a container inside the scene. A marker on the scene root does not apply. Decoration nobody needs to read can take data-layout-ignore.",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 907.24,
+          "width": 31.25,
+          "height": 152.67
+        },
+        "firstSeen": 6.438,
+        "lastSeen": 6.828,
+        "occurrences": 3,
+        "heldMs": 390.00000000000057,
+        "times": [
+          6.438,
+          6.633,
+          6.828
+        ]
+      },
+      {
+        "code": "content_overlap",
+        "severity": "warning",
+        "time": 9.7,
+        "selector": "#s1-r4 > span:nth-of-type(2)",
+        "message": "Two text blocks overlap and may render unreadable.",
+        "rect": {
+          "left": 32.51,
+          "top": 1118.8,
+          "right": 293.47,
+          "bottom": 1232.17,
+          "width": 260.96,
+          "height": 113.37
+        },
+        "containerSelector": "#w16",
+        "text": "Chauffør",
+        "fixHint": "Give each block its own zone, or put data-layout-allow-overlap on the text or on a container inside the scene. A marker on the scene root does not apply. Decoration nobody needs to read can take data-layout-ignore.",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 32.51,
+          "y": 1118.8,
+          "width": 260.96,
+          "height": 113.37
+        },
+        "firstSeen": 9.7,
+        "lastSeen": 9.949,
+        "occurrences": 3,
+        "heldMs": 249.00000000000057,
+        "times": [
+          9.7,
+          9.754,
+          9.949
+        ]
+      },
+      {
+        "code": "panel_out_of_canvas",
+        "severity": "warning",
+        "time": 13.58,
+        "selector": "#s2-ph",
+        "message": "Painted panel extends outside the composition canvas.",
+        "rect": {
+          "left": 172,
+          "top": 542,
+          "right": 908,
+          "bottom": 2093,
+          "width": 736,
+          "height": 1551
+        },
+        "containerSelector": "#root",
+        "text": "",
+        "fixHint": "Move the panel inward, or mark intentional off-canvas animation with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "bottom": 173
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 172,
+          "y": 542,
+          "width": 736,
+          "height": 1551
+        },
+        "firstSeen": 13.58,
+        "lastSeen": 25.22,
+        "occurrences": 3,
+        "heldMs": 0,
+        "times": [
+          13.58,
+          17.46,
+          25.22
+        ]
+      },
+      {
+        "selector": "#g1-in",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 179.16,
+          "y": 1146.53,
+          "width": 721.68,
+          "height": 99
+        },
+        "time": 1.94,
+        "rect": {
+          "left": 179.16,
+          "top": 1146.53,
+          "right": 900.84,
+          "bottom": 1245.53,
+          "width": 721.68,
+          "height": 99
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "без данської роботу в",
+        "message": "<div> \"без данської роботу в\" is outside the safe area: TikTok (right edge), YouTube Shorts (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 1.94,
+        "lastSeen": 1.94,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          1.94
+        ]
+      },
+      {
+        "selector": "#s1-r0",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 496.21,
+          "width": 1080,
+          "height": 294.93
+        },
+        "time": 5.82,
+        "rect": {
+          "left": 0,
+          "top": 496.21,
+          "right": 1080,
+          "bottom": 791.14,
+          "width": 1080,
+          "height": 294.93
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Rengøringsassistent Opvasker Pakkemedarbejder",
+        "message": "<div> \"Rengøringsassistent Opvasker Pakkemedarbejder\" is outside the safe area: TikTok (left and right edges), Instagram Reels (left and right edges), YouTube Shorts (left and right edges).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 5.82,
+        "lastSeen": 9.7,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          5.82,
+          9.7
+        ]
+      },
+      {
+        "selector": "#s1-r1",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 588.59,
+          "width": 1080,
+          "height": 357.45
+        },
+        "time": 5.82,
+        "rect": {
+          "left": 0,
+          "top": 588.59,
+          "right": 1080,
+          "bottom": 946.04,
+          "width": 1080,
+          "height": 357.45
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Rengøringsassistent Opvasker Pakkemedarbejder Kø",
+        "message": "<div> \"Rengøringsassistent Opvasker Pakkemedarbejder Kø\" is outside the safe area: TikTok (left and right edges), Instagram Reels (left and right edges), YouTube Shorts (left and right edges).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 5.82,
+        "lastSeen": 9.7,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          5.82,
+          9.7
+        ]
+      },
+      {
+        "selector": "#s1-r2",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 20.8,
+          "y": 736.15,
+          "width": 1059.2,
+          "height": 249.24
+        },
+        "time": 5.82,
+        "rect": {
+          "left": 20.8,
+          "top": 736.15,
+          "right": 1080,
+          "bottom": 985.39,
+          "width": 1059.2,
+          "height": 249.24
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Køkkenhjælp Chauffør Butiksassistent",
+        "message": "<div> \"Køkkenhjælp Chauffør Butiksassistent\" is outside the safe area: TikTok (left and right edges), Instagram Reels (left and right edges), YouTube Shorts (left and right edges).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 5.82,
+        "lastSeen": 9.7,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          5.82,
+          9.7
+        ]
+      },
+      {
+        "selector": "#s1-r3",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 60.18,
+          "y": 854.82,
+          "width": 1019.82,
+          "height": 249.25
+        },
+        "time": 5.82,
+        "rect": {
+          "left": 60.18,
+          "top": 854.82,
+          "right": 1080,
+          "bottom": 1104.07,
+          "width": 1019.82,
+          "height": 249.25
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Køkkenhjælp Chauffør Butiksassistent",
+        "message": "<div> \"Køkkenhjælp Chauffør Butiksassistent\" is outside the safe area: TikTok (left and right edges), Instagram Reels (left and right edges), YouTube Shorts (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 5.82,
+        "lastSeen": 9.7,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          5.82,
+          9.7
+        ]
+      },
+      {
+        "selector": "#s1-r4",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 984.89,
+          "width": 1080,
+          "height": 269.1
+        },
+        "time": 5.82,
+        "rect": {
+          "left": 0,
+          "top": 984.89,
+          "right": 1080,
+          "bottom": 1253.99,
+          "width": 1080,
+          "height": 269.1
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Butiksassistent Servicemedarbejder Tjener",
+        "message": "<div> \"Butiksassistent Servicemedarbejder Tjener\" is outside the safe area: TikTok (left and right edges), Instagram Reels (left and right and bottom edges), YouTube Shorts (left and right and bottom edges).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 5.82,
+        "lastSeen": 9.7,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          5.82,
+          9.7
+        ]
+      },
+      {
+        "selector": "#s1-r5",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 1117.89,
+          "width": 1080,
+          "height": 269.1
+        },
+        "time": 5.82,
+        "rect": {
+          "left": 0,
+          "top": 1117.89,
+          "right": 1080,
+          "bottom": 1386.99,
+          "width": 1080,
+          "height": 269.1
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Butiksassistent Servicemedarbejder Tjener",
+        "message": "<div> \"Butiksassistent Servicemedarbejder Tjener\" is outside the safe area: TikTok (left and right and bottom edges), Instagram Reels (left and right and bottom edges), YouTube Shorts (left and right and bottom edges).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 5.82,
+        "lastSeen": 9.7,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          5.82,
+          9.7
+        ]
+      },
+      {
+        "selector": "#s1-r6",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 1212.85,
+          "width": 1080,
+          "height": 320.17
+        },
+        "time": 5.82,
+        "rect": {
+          "left": 0,
+          "top": 1212.85,
+          "right": 1080,
+          "bottom": 1533.02,
+          "width": 1080,
+          "height": 320.17
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Servicemedarbejder Tjener Montør Lagermedarbejde",
+        "message": "<div> \"Servicemedarbejder Tjener Montør Lagermedarbejde\" is outside the safe area: TikTok (left and right and bottom edges), Instagram Reels (left and right and bottom edges), YouTube Shorts (left and right and bottom edges).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 5.82,
+        "lastSeen": 9.7,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          5.82,
+          9.7
+        ]
+      },
+      {
+        "selector": "#s1-r7",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 1356.69,
+          "width": 1080,
+          "height": 320.17
+        },
+        "time": 5.82,
+        "rect": {
+          "left": 0,
+          "top": 1356.69,
+          "right": 1080,
+          "bottom": 1676.86,
+          "width": 1080,
+          "height": 320.17
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Servicemedarbejder Tjener Montør Lagermedarbejde",
+        "message": "<div> \"Servicemedarbejder Tjener Montør Lagermedarbejde\" is outside the safe area: TikTok (bottom edge), Instagram Reels (bottom edge), YouTube Shorts (bottom edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 5.82,
+        "lastSeen": 9.7,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          5.82,
+          9.7
+        ]
+      },
+      {
+        "selector": "#s1-r8",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 1479.65,
+          "width": 1080,
+          "height": 293.78
+        },
+        "time": 5.82,
+        "rect": {
+          "left": 0,
+          "top": 1479.65,
+          "right": 1080,
+          "bottom": 1773.43,
+          "width": 1080,
+          "height": 293.78
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Lagermedarbejder Rengøringsassistent Opvasker",
+        "message": "<div> \"Lagermedarbejder Rengøringsassistent Opvasker\" is outside the safe area: TikTok (bottom edge), Instagram Reels (bottom edge), YouTube Shorts (bottom edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 5.82,
+        "lastSeen": 9.7,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          5.82,
+          9.7
+        ]
+      },
+      {
+        "selector": "#s1-hl > div:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 167,
+          "y": 300,
+          "width": 746,
+          "height": 110.69
+        },
+        "time": 5.82,
+        "rect": {
+          "left": 167,
+          "top": 300,
+          "right": 913,
+          "bottom": 410.69,
+          "width": 746,
+          "height": 110.69
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Усе данською 🤯",
+        "message": "<div> \"Усе данською 🤯\" is outside the safe area: YouTube Shorts (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 5.82,
+        "lastSeen": 9.7,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          5.82,
+          9.7
+        ]
+      },
+      {
+        "selector": "#g3-in",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 192.44,
+          "y": 1151.13,
+          "width": 695.12,
+          "height": 90
+        },
+        "time": 5.82,
+        "rect": {
+          "left": 192.44,
+          "top": 1151.13,
+          "right": 887.56,
+          "bottom": 1241.13,
+          "width": 695.12,
+          "height": 90
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Відкриваєш Jobnet —",
+        "message": "<div> \"Відкриваєш Jobnet —\" is outside the safe area: TikTok (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 5.82,
+        "lastSeen": 5.82,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          5.82
+        ]
+      },
+      {
+        "selector": "#g6-in",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 215.25,
+          "y": 1148.54,
+          "width": 658.26,
+          "height": 95.07
+        },
+        "time": 9.7,
+        "rect": {
+          "left": 215.25,
+          "top": 1148.54,
+          "right": 873.51,
+          "bottom": 1243.61,
+          "width": 658.26,
+          "height": 95.07
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "куди тебе візьмуть.",
+        "message": "<div> \"куди тебе візьмуть.\" is outside the safe area: TikTok (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 9.7,
+        "lastSeen": 9.7,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          9.7
+        ]
+      },
+      {
+        "selector": "#g9-in",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 349.27,
+          "y": 1172.63,
+          "width": 381.45,
+          "height": 85.66
+        },
+        "time": 13.58,
+        "rect": {
+          "left": 349.27,
+          "top": 1172.63,
+          "right": 730.72,
+          "bottom": 1258.29,
+          "width": 381.45,
+          "height": 85.66
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "данської» —",
+        "message": "<div> \"данської» —\" is outside the safe area: Instagram Reels (bottom edge), YouTube Shorts (bottom edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 13.58,
+        "lastSeen": 13.58,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          13.58
+        ]
+      },
+      {
+        "selector": "#g11-in",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 109.83,
+          "y": 1146.53,
+          "width": 880.71,
+          "height": 99
+        },
+        "time": 17.46,
+        "rect": {
+          "left": 109.83,
+          "top": 1146.53,
+          "right": 990.54,
+          "bottom": 1245.53,
+          "width": 880.71,
+          "height": 99
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "де вистачить англійської.",
+        "message": "<div> \"де вистачить англійської.\" is outside the safe area: TikTok (left and right edges), YouTube Shorts (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 17.46,
+        "lastSeen": 17.46,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          17.46
+        ]
+      },
+      {
+        "selector": "#s2-lb2",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 157.53,
+          "y": 317,
+          "width": 764.92,
+          "height": 104
+        },
+        "time": 25.22,
+        "rect": {
+          "left": 157.53,
+          "top": 317,
+          "right": 922.45,
+          "bottom": 421,
+          "width": 764.92,
+          "height": 104
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Найближчі — зверху",
+        "message": "<div> \"Найближчі — зверху\" is outside the safe area: YouTube Shorts (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 25.22,
+        "lastSeen": 25.22,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          25.22
+        ]
+      },
+      {
+        "selector": "#g17-in",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 98.17,
+          "y": 1146.53,
+          "width": 895.78,
+          "height": 99
+        },
+        "time": 25.22,
+        "rect": {
+          "left": 98.17,
+          "top": 1146.53,
+          "right": 993.95,
+          "bottom": 1245.53,
+          "width": 895.78,
+          "height": 99
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "і найближчі будуть зверху.",
+        "message": "<div> \"і найближчі будуть зверху.\" is outside the safe area: TikTok (left and right edges), YouTube Shorts (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 25.22,
+        "lastSeen": 25.22,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          25.22
+        ]
+      },
+      {
+        "selector": "#s4-l1",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 88.11,
+          "y": 521,
+          "width": 903.77,
+          "height": 115
+        },
+        "time": 32.98,
+        "rect": {
+          "left": 88.11,
+          "top": 521,
+          "right": 991.88,
+          "bottom": 636,
+          "width": 903.77,
+          "height": 115
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Відкрий застосунок у",
+        "message": "<div> \"Відкрий застосунок у\" is outside the safe area: TikTok (left and right edges), YouTube Shorts (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 32.98,
+        "lastSeen": 34.887,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          32.98,
+          34.887
+        ]
+      },
+      {
+        "selector": "#s4-hd",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 119.11,
+          "y": 684,
+          "width": 841.77,
+          "height": 99
+        },
+        "time": 32.98,
+        "rect": {
+          "left": 119.11,
+          "top": 684,
+          "right": 960.88,
+          "bottom": 783,
+          "width": 841.77,
+          "height": 99
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "@ActiveUkrainians_bot",
+        "message": "<div> \"@ActiveUkrainians_bot\" is outside the safe area: TikTok (left and right edges), YouTube Shorts (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 32.98,
+        "lastSeen": 34.887,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          32.98,
+          34.887
+        ]
+      },
+      {
+        "selector": "#s4-bt",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 255.7,
+          "y": 1060,
+          "width": 568.58,
+          "height": 74
+        },
+        "time": 32.98,
+        "rect": {
+          "left": 255.7,
+          "top": 1060,
+          "right": 824.28,
+          "bottom": 1134,
+          "width": 568.58,
+          "height": 74
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Відкрити застосунок",
+        "message": "<div> \"Відкрити застосунок\" is outside the safe area: TikTok (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 32.98,
+        "lastSeen": 34.887,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          32.98,
+          34.887
+        ]
+      },
+      {
+        "selector": "#g22-in",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 143.63,
+          "y": 1151.13,
+          "width": 792.73,
+          "height": 90
+        },
+        "time": 32.98,
+        "rect": {
+          "left": 143.63,
+          "top": 1151.13,
+          "right": 936.36,
+          "bottom": 1241.13,
+          "width": 792.73,
+          "height": 90
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "@ActiveUkrainians_bot.",
+        "message": "<div> \"@ActiveUkrainians_bot.\" is outside the safe area: TikTok (right edge), YouTube Shorts (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 32.98,
+        "lastSeen": 32.98,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          32.98
+        ]
+      },
+      {
+        "code": "canvas_overflow",
+        "severity": "info",
+        "time": 5.82,
+        "selector": "#s1-r0 > span:nth-of-type(1)",
+        "message": "Text extends outside the composition canvas.",
+        "rect": {
+          "left": -965.31,
+          "top": 724.04,
+          "right": -432.8,
+          "bottom": 875.57,
+          "width": 532.51,
+          "height": 151.53
+        },
+        "containerSelector": "#root",
+        "text": "Lagermedarbejder",
+        "fixHint": "Move the text inward, reduce its size, or mark intentional off-canvas animation with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "left": 965.31
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": -965.31,
+          "y": 724.04,
+          "width": 532.51,
+          "height": 151.53
+        },
+        "firstSeen": 5.82,
+        "lastSeen": 9.7,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          5.82,
+          9.7
+        ]
+      },
+      {
+        "code": "canvas_overflow",
+        "severity": "info",
+        "time": 5.82,
+        "selector": "#s1-r0 > span:nth-of-type(2)",
+        "message": "Text extends outside the composition canvas.",
+        "rect": {
+          "left": -364.58,
+          "top": 629.99,
+          "right": 236.4,
+          "bottom": 791.14,
+          "width": 600.98,
+          "height": 161.15
+        },
+        "containerSelector": "#root",
+        "text": "Rengøringsassistent",
+        "fixHint": "Move the text inward, reduce its size, or mark intentional off-canvas animation with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "left": 364.58
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": -364.58,
+          "y": 629.99,
+          "width": 600.98,
+          "height": 161.15
+        },
+        "firstSeen": 5.82,
+        "lastSeen": 5.82,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          5.82
+        ]
+      },
+      {
+        "code": "text_occluded",
+        "severity": "info",
+        "time": 5.82,
+        "selector": "#s1-r0 > span:nth-of-type(2)",
+        "message": "Text is hidden beneath an opaque element.",
+        "rect": {
+          "left": 0,
+          "top": 629.99,
+          "right": 236.4,
+          "bottom": 791.14,
+          "width": 236.4,
+          "height": 161.15
+        },
+        "containerSelector": "#s1-r1 > span:nth-of-type(2)",
+        "text": "Rengøringsassistent",
+        "fixHint": "Give the text its own zone, raise its stacking order above the covering element, or mark intentional layering with data-layout-allow-occlusion.",
+        "coveredFraction": 0.15,
+        "lifetime": {
+          "start": 4.48,
+          "end": 10.06
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 629.99,
+          "width": 236.4,
+          "height": 161.15
+        },
+        "firstSeen": 5.82,
+        "lastSeen": 5.82,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          5.82
+        ]
+      },
+      {
+        "code": "canvas_overflow",
+        "severity": "info",
+        "time": 5.82,
+        "selector": "#s1-r0 > span:nth-of-type(4)",
+        "message": "Text extends outside the composition canvas.",
+        "rect": {
+          "left": 647.6,
+          "top": 496.21,
+          "right": 1188.28,
+          "bottom": 648.89,
+          "width": 540.68,
+          "height": 152.68
+        },
+        "containerSelector": "#root",
+        "text": "Pakkemedarbejder",
+        "fixHint": "Move the text inward, reduce its size, or mark intentional off-canvas animation with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "right": 108.28
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 647.6,
+          "y": 496.21,
+          "width": 540.68,
+          "height": 152.68
+        },
+        "firstSeen": 5.82,
+        "lastSeen": 9.7,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          5.82,
+          9.7
+        ]
+      },
+      {
+        "code": "canvas_overflow",
+        "severity": "info",
+        "time": 5.82,
+        "selector": "#s1-r0 > span:nth-of-type(5)",
+        "message": "Text extends outside the composition canvas.",
+        "rect": {
+          "left": 1256.51,
+          "top": 433.69,
+          "right": 1633.14,
+          "bottom": 563.31,
+          "width": 376.63,
+          "height": 129.62
+        },
+        "containerSelector": "#root",
+        "text": "Køkkenhjælp",
+        "fixHint": "Move the text inward, reduce its size, or mark intentional off-canvas animation with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "right": 553.14
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 1256.51,
+          "y": 433.69,
+          "width": 376.63,
+          "height": 129.62
+        },
+        "firstSeen": 5.82,
+        "lastSeen": 9.7,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          5.82,
+          9.7
+        ]
+      },
+      {
+        "code": "canvas_overflow",
+        "severity": "info",
+        "time": 5.82,
+        "selector": "#s1-r0 > span:nth-of-type(6)",
+        "message": "Text extends outside the composition canvas.",
+        "rect": {
+          "left": 1701.37,
+          "top": 387.43,
+          "right": 1962.33,
+          "bottom": 500.79,
+          "width": 260.96,
+          "height": 113.36
+        },
+        "containerSelector": "#root",
+        "text": "Chauffør",
+        "fixHint": "Move the text inward, reduce its size, or mark intentional off-canvas animation with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "right": 882.33
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 1701.37,
+          "y": 387.43,
+          "width": 260.96,
+          "height": 113.36
+        },
+        "firstSeen": 5.82,
+        "lastSeen": 9.7,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          5.82,
+          9.7
+        ]
+      },
+      {
+        "code": "canvas_overflow",
+        "severity": "info",
+        "time": 5.82,
+        "selector": "#s1-r0 > span:nth-of-type(7)",
+        "message": "Text extends outside the composition canvas.",
+        "rect": {
+          "left": 2030.56,
+          "top": 314.06,
+          "right": 2484.33,
+          "bottom": 454.52,
+          "width": 453.77,
+          "height": 140.46
+        },
+        "containerSelector": "#root",
+        "text": "Butiksassistent",
+        "fixHint": "Move the text inward, reduce its size, or mark intentional off-canvas animation with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "right": 1404.33
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 2030.56,
+          "y": 314.06,
+          "width": 453.77,
+          "height": 140.46
+        },
+        "firstSeen": 5.82,
+        "lastSeen": 9.7,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          5.82,
+          9.7
+        ]
+      },
+      {
+        "code": "canvas_overflow",
+        "severity": "info",
+        "time": 5.82,
+        "selector": "#s1-r0 > span:nth-of-type(8)",
+        "message": "Text extends outside the composition canvas.",
+        "rect": {
+          "left": 2552.55,
+          "top": 221.98,
+          "right": 3139.51,
+          "bottom": 381.16,
+          "width": 586.96,
+          "height": 159.18
+        },
+        "containerSelector": "#root",
+        "text": "Servicemedarbejder",
+        "fixHint": "Move the text inward, reduce its size, or mark intentional off-canvas animation with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "right": 2059.51
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 2552.55,
+          "y": 221.98,
+          "width": 586.96,
+          "height": 159.18
+        },
+        "firstSeen": 5.82,
+        "lastSeen": 9.7,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          5.82,
+          9.7
+        ]
+      },
+      {
+        "code": "canvas_overflow",
+        "severity": "info",
+        "time": 5.82,
+        "selector": "#s1-r0 > span:nth-of-type(9)",
+        "message": "Text extends outside the composition canvas.",
+        "rect": {
+          "left": 3207.74,
+          "top": 185.42,
+          "right": 3399.66,
+          "bottom": 289.08,
+          "width": 191.92,
+          "height": 103.66
+        },
+        "containerSelector": "#root",
+        "text": "Tjener",
+        "fixHint": "Move the text inward, reduce its size, or mark intentional off-canvas animation with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "right": 2319.66
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 3207.74,
+          "y": 185.42,
+          "width": 191.92,
+          "height": 103.66
+        },
+        "firstSeen": 5.82,
+        "lastSeen": 9.7,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          5.82,
+          9.7
+        ]
+      },
+      {
+        "code": "canvas_overflow",
+        "severity": "info",
+        "time": 5.82,
+        "selector": "#s1-r0 > span:nth-of-type(10)",
+        "message": "Text extends outside the composition canvas.",
+        "rect": {
+          "left": 3467.89,
+          "top": 145.42,
+          "right": 3684.28,
+          "bottom": 252.52,
+          "width": 216.39,
+          "height": 107.1
+        },
+        "containerSelector": "#root",
+        "text": "Montør",
+        "fixHint": "Move the text inward, reduce its size, or mark intentional off-canvas animation with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "right": 2604.28
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 3467.89,
+          "y": 145.42,
+          "width": 216.39,
+          "height": 107.1
+        },
+        "firstSeen": 5.82,
+        "lastSeen": 9.7,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          5.82,
+          9.7
+        ]
+      },
+      {
+        "code": "canvas_overflow",
+        "severity": "info",
+        "time": 5.82,
+        "selector": "#s1-r0 > span:nth-of-type(11)",
+        "message": "Text extends outside the composition canvas.",
+        "rect": {
+          "left": 3752.51,
+          "top": 60.99,
+          "right": 4285.02,
+          "bottom": 212.52,
+          "width": 532.51,
+          "height": 151.53
+        },
+        "containerSelector": "#root",
+        "text": "Lagermedarbejder",
+        "fixHint": "Move the text inward, reduce its size, or mark intentional off-canvas animation with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "right": 3205.02
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 3752.51,
+          "y": 60.99,
+          "width": 532.51,
+          "height": 151.53
+        },
+        "firstSeen": 5.82,
+        "lastSeen": 9.7,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          5.82,
+          9.7
+        ]
+      },
+      {
+        "code": "canvas_overflow",
+        "severity": "info",
+        "time": 5.82,
+        "selector": "#s1-r0 > span:nth-of-type(12)",
+        "message": "Text extends outside the composition canvas.",
+        "rect": {
+          "left": 4353.25,
+          "top": -33.06,
+          "right": 4954.22,
+          "bottom": 128.09,
+          "width": 600.97,
+          "height": 161.15
+        },
+        "containerSelector": "#root",
+        "text": "Rengøringsassistent",
+        "fixHint": "Move the text inward, reduce its size, or mark intentional off-canvas animation with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "right": 3874.22,
+          "top": 33.06
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 4353.25,
+          "y": -33.06,
+          "width": 600.97,
+          "height": 161.15
+        },
+        "firstSeen": 5.82,
+        "lastSeen": 9.7,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          5.82,
+          9.7
+        ]
+      },
+      {
+        "code": "canvas_overflow",
+        "severity": "info",
+        "time": 5.82,
+        "selector": "#s1-r0 > span:nth-of-type(13)",
+        "message": "Text extends outside the composition canvas.",
+        "rect": {
+          "left": 5022.45,
+          "top": -81.26,
+          "right": 5297.2,
+          "bottom": 34.04,
+          "width": 274.75,
+          "height": 115.3
+        },
+        "containerSelector": "#root",
+        "text": "Opvasker",
+        "fixHint": "Move the text inward, reduce its size, or mark intentional off-canvas animation with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "right": 4217.2,
+          "top": 81.26
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 5022.45,
+          "y": -81.26,
+          "width": 274.75,
+          "height": 115.3
+        },
+        "firstSeen": 5.82,
+        "lastSeen": 9.7,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          5.82,
+          9.7
+        ]
+      },
+      {
+        "code": "canvas_overflow",
+        "severity": "info",
+        "time": 5.82,
+        "selector": "#s1-r0 > span:nth-of-type(14)",
+        "message": "Text extends outside the composition canvas.",
+        "rect": {
+          "left": 5365.42,
+          "top": -166.83,
+          "right": 5906.1,
+          "bottom": -14.16,
+          "width": 540.68,
+          "height": 152.67
+        },
+        "containerSelector": "#root",
+        "text": "Pakkemedarbejder",
+        "fixHint": "Move the text inward, reduce its size, or mark intentional off-canvas animation with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "right": 4826.1,
+          "top": 166.83
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 5365.42,
+          "y": -166.83,
+          "width": 540.68,
+          "height": 152.67
+        },
+        "firstSeen": 5.82,
+        "lastSeen": 9.7,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          5.82,
+          9.7
+        ]
+      },
+      {
+        "code": "canvas_overflow",
+        "severity": "info",
+        "time": 5.82,
+        "selector": "#s1-r0 > span:nth-of-type(15)",
+        "message": "Text extends outside the composition canvas.",
+        "rect": {
+          "left": 5974.33,
+          "top": -229.36,
+          "right": 6350.97,
+          "bottom": -99.74,
+          "width": 376.64,
+          "height": 129.62
+        },
+        "containerSelector": "#root",
+        "text": "Køkkenhjælp",
+        "fixHint": "Move the text inward, reduce its size, or mark intentional off-canvas animation with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "right": 5270.97,
+          "top": 229.36
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 5974.33,
+          "y": -229.36,
+          "width": 376.64,
+          "height": 129.62
+        },
+        "firstSeen": 5.82,
+        "lastSeen": 9.7,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          5.82,
+          9.7
+        ]
+      },
+      {
+        "code": "canvas_overflow",
+        "severity": "info",
+        "time": 5.82,
+        "selector": "#s1-r0 > span:nth-of-type(16)",
+        "message": "Text extends outside the composition canvas.",
+        "rect": {
+          "left": 6419.19,
+          "top": -275.62,
+          "right": 6680.15,
+          "bottom": -162.26,
+          "width": 260.96,
+          "height": 113.36
+        },
+        "containerSelector": "#root",
+        "text": "Chauffør",
+        "fixHint": "Move the text inward, reduce its size, or mark intentional off-canvas animation with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "right": 5600.15,
+          "top": 275.62
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 6419.19,
+          "y": -275.62,
+          "width": 260.96,
+          "height": 113.36
+        },
+        "firstSeen": 5.82,
+        "lastSeen": 9.7,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          5.82,
+          9.7
+        ]
+      },
+      {
+        "code": "canvas_overflow",
+        "severity": "info",
+        "time": 5.82,
+        "selector": "#s1-r0 > span:nth-of-type(17)",
+        "message": "Text extends outside the composition canvas.",
+        "rect": {
+          "left": 6748.38,
+          "top": -348.98,
+          "right": 7202.15,
+          "bottom": -208.52,
+          "width": 453.77,
+          "height": 140.46
+        },
+        "containerSelector": "#root",
+        "text": "Butiksassistent",
+        "fixHint": "Move the text inward, reduce its size, or mark intentional off-canvas animation with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "right": 6122.15,
+          "top": 348.98
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 6748.38,
+          "y": -348.98,
+          "width": 453.77,
+          "height": 140.46
+        },
+        "firstSeen": 5.82,
+        "lastSeen": 9.7,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          5.82,
+          9.7
+        ]
+      },
+      {
+        "code": "canvas_overflow",
+        "severity": "info",
+        "time": 5.82,
+        "selector": "#s1-r0 > span:nth-of-type(18)",
+        "message": "Text extends outside the composition canvas.",
+        "rect": {
+          "left": 7270.38,
+          "top": -441.06,
+          "right": 7857.34,
+          "bottom": -281.88,
+          "width": 586.96,
+          "height": 159.18
+        },
+        "containerSelector": "#root",
+        "text": "Servicemedarbejder",
+        "fixHint": "Move the text inward, reduce its size, or mark intentional off-canvas animation with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "right": 6777.34,
+          "top": 441.06
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 7270.38,
+          "y": -441.06,
+          "width": 586.96,
+          "height": 159.18
+        },
+        "firstSeen": 5.82,
+        "lastSeen": 9.7,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          5.82,
+          9.7
+        ]
+      },
+      {
+        "code": "canvas_overflow",
+        "severity": "info",
+        "time": 5.82,
+        "selector": "#s1-r0 > span:nth-of-type(19)",
+        "message": "Text extends outside the composition canvas.",
+        "rect": {
+          "left": 7925.56,
+          "top": -477.62,
+          "right": 8117.48,
+          "bottom": -373.97,
+          "width": 191.92,
+          "height": 103.65
+        },
+        "containerSelector": "#root",
+        "text": "Tjener",
+        "fixHint": "Move the text inward, reduce its size, or mark intentional off-canvas animation with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "right": 7037.48,
+          "top": 477.62
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 7925.56,
+          "y": -477.62,
+          "width": 191.92,
+          "height": 103.65
+        },
+        "firstSeen": 5.82,
+        "lastSeen": 9.7,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          5.82,
+          9.7
+        ]
+      },
+      {
+        "code": "canvas_overflow",
+        "severity": "info",
+        "time": 5.82,
+        "selector": "#s1-r0 > span:nth-of-type(20)",
+        "message": "Text extends outside the composition canvas.",
+        "rect": {
+          "left": 8185.71,
+          "top": -517.63,
+          "right": 8402.11,
+          "bottom": -410.53,
+          "width": 216.4,
+          "height": 107.1
+        },
+        "containerSelector": "#root",
+        "text": "Montør",
+        "fixHint": "Move the text inward, reduce its size, or mark intentional off-canvas animation with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "right": 7322.11,
+          "top": 517.63
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 8185.71,
+          "y": -517.63,
+          "width": 216.4,
+          "height": 107.1
+        },
+        "firstSeen": 5.82,
+        "lastSeen": 9.7,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          5.82,
+          9.7
+        ]
+      },
+      {
+        "code": "canvas_overflow",
+        "severity": "info",
+        "time": 5.82,
+        "selector": "#s1-r0 > span:nth-of-type(21)",
+        "message": "Text extends outside the composition canvas.",
+        "rect": {
+          "left": 8470.33,
+          "top": -602.05,
+          "right": 9002.84,
+          "bottom": -450.53,
+          "width": 532.51,
+          "height": 151.52
+        },
+        "containerSelector": "#root",
+        "text": "Lagermedarbejder",
+        "fixHint": "Move the text inward, reduce its size, or mark intentional off-canvas animation with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "right": 7922.84,
+          "top": 602.05
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 8470.33,
+          "y": -602.05,
+          "width": 532.51,
+          "height": 151.52
+        },
+        "firstSeen": 5.82,
+        "lastSeen": 9.7,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          5.82,
+          9.7
+        ]
+      },
+      {
+        "code": "canvas_overflow",
+        "severity": "info",
+        "time": 5.82,
+        "selector": "#s1-r0 > span:nth-of-type(22)",
+        "message": "Text extends outside the composition canvas.",
+        "rect": {
+          "left": 9071.07,
+          "top": -696.1,
+          "right": 9672.05,
+          "bottom": -534.96,
+          "width": 600.98,
+          "height": 161.14
+        },
+        "containerSelector": "#root",
+        "text": "Rengøringsassistent",
+        "fixHint": "Move the text inward, reduce its size, or mark intentional off-canvas animation with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "right": 8592.05,
+          "top": 696.1
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 9071.07,
+          "y": -696.1,
+          "width": 600.98,
+          "height": 161.14
+        },
+        "firstSeen": 5.82,
+        "lastSeen": 9.7,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          5.82,
+          9.7
+        ]
+      },
+      {
+        "code": "canvas_overflow",
+        "severity": "info",
+        "time": 5.82,
+        "selector": "#s1-r0 > span:nth-of-type(23)",
+        "message": "Text extends outside the composition canvas.",
+        "rect": {
+          "left": 9740.27,
+          "top": -744.31,
+          "right": 10015.02,
+          "bottom": -629.01,
+          "width": 274.75,
+          "height": 115.3
+        },
+        "containerSelector": "#root",
+        "text": "Opvasker",
+        "fixHint": "Move the text inward, reduce its size, or mark intentional off-canvas animation with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "right": 8935.02,
+          "top": 744.31
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 9740.27,
+          "y": -744.31,
+          "width": 274.75,
+          "height": 115.3
+        },
+        "firstSeen": 5.82,
+        "lastSeen": 9.7,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          5.82,
+          9.7
+        ]
+      },
+      {
+        "code": "canvas_overflow",
+        "severity": "info",
+        "time": 5.82,
+        "selector": "#s1-r0 > span:nth-of-type(24)",
+        "message": "Text extends outside the composition canvas.",
+        "rect": {
+          "left": 10083.25,
+          "top": -829.88,
+          "right": 10623.93,
+          "bottom": -677.21,
+          "width": 540.68,
+          "height": 152.67
+        },
+        "containerSelector": "#root",
+        "text": "Pakkemedarbejder",
+        "fixHint": "Move the text inward, reduce its size, or mark intentional off-canvas animation with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "right": 9543.93,
+          "top": 829.88
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 10083.25,
+          "y": -829.88,
+          "width": 540.68,
+          "height": 152.67
+        },
+        "firstSeen": 5.82,
+        "lastSeen": 9.7,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          5.82,
+          9.7
+        ]
+      },
+      {
+        "code": "canvas_overflow",
+        "severity": "info",
+        "time": 5.82,
+        "selector": "#s1-r0 > span:nth-of-type(25)",
+        "message": "Text extends outside the composition canvas.",
+        "rect": {
+          "left": 10692.15,
+          "top": -892.4,
+          "right": 11068.79,
+          "bottom": -762.78,
+          "width": 376.64,
+          "height": 129.62
+        },
+        "containerSelector": "#root",
+        "text": "Køkkenhjælp",
+        "fixHint": "Move the text inward, reduce its size, or mark intentional off-canvas animation with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "right": 9988.79,
+          "top": 892.4
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 10692.15,
+          "y": -892.4,
+          "width": 376.64,
+          "height": 129.62
+        },
+        "firstSeen": 5.82,
+        "lastSeen": 9.7,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          5.82,
+          9.7
+        ]
+      },
+      {
+        "code": "canvas_overflow",
+        "severity": "info",
+        "time": 5.82,
+        "selector": "#s1-r0 > span:nth-of-type(26)",
+        "message": "Text extends outside the composition canvas.",
+        "rect": {
+          "left": 11137.02,
+          "top": -938.67,
+          "right": 11397.98,
+          "bottom": -825.31,
+          "width": 260.96,
+          "height": 113.36
+        },
+        "containerSelector": "#root",
+        "text": "Chauffør",
+        "fixHint": "Move the text inward, reduce its size, or mark intentional off-canvas animation with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "right": 10317.98,
+          "top": 938.67
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 11137.02,
+          "y": -938.67,
+          "width": 260.96,
+          "height": 113.36
+        },
+        "firstSeen": 5.82,
+        "lastSeen": 9.7,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          5.82,
+          9.7
+        ]
+      },
+      {
+        "code": "canvas_overflow",
+        "severity": "info",
+        "time": 5.82,
+        "selector": "#s1-r0 > span:nth-of-type(27)",
+        "message": "Text extends outside the composition canvas.",
+        "rect": {
+          "left": 11466.2,
+          "top": -1012.03,
+          "right": 11919.97,
+          "bottom": -871.57,
+          "width": 453.77,
+          "height": 140.46
+        },
+        "containerSelector": "#root",
+        "text": "Butiksassistent",
+        "fixHint": "Move the text inward, reduce its size, or mark intentional off-canvas animation with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "right": 10839.97,
+          "top": 1012.03
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 11466.2,
+          "y": -1012.03,
+          "width": 453.77,
+          "height": 140.46
+        },
+        "firstSeen": 5.82,
+        "lastSeen": 9.7,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          5.82,
+          9.7
+        ]
+      },
+      {
+        "code": "canvas_overflow",
+        "severity": "info",
+        "time": 5.82,
+        "selector": "#s1-r0 > span:nth-of-type(28)",
+        "message": "Text extends outside the composition canvas.",
+        "rect": {
+          "left": 11988.2,
+          "top": -1104.11,
+          "right": 12575.16,
+          "bottom": -944.93,
+          "width": 586.96,
+          "height": 159.18
+        },
+        "containerSelector": "#root",
+        "text": "Servicemedarbejder",
+        "fixHint": "Move the text inward, reduce its size, or mark intentional off-canvas animation with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "right": 11495.16,
+          "top": 1104.11
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 11988.2,
+          "y": -1104.11,
+          "width": 586.96,
+          "height": 159.18
+        },
+        "firstSeen": 5.82,
+        "lastSeen": 9.7,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          5.82,
+          9.7
+        ]
+      },
+      {
+        "code": "canvas_overflow",
+        "severity": "info",
+        "time": 5.82,
+        "selector": "#s1-r0 > span:nth-of-type(29)",
+        "message": "Text extends outside the composition canvas.",
+        "rect": {
+          "left": 12643.38,
+          "top": -1140.67,
+          "right": 12835.3,
+          "bottom": -1037.01,
+          "width": 191.92,
+          "height": 103.66
+        },
+        "containerSelector": "#root",
+        "text": "Tjener",
+        "fixHint": "Move the text inward, reduce its size, or mark intentional off-canvas animation with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "right": 11755.3,
+          "top": 1140.67
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 12643.38,
+          "y": -1140.67,
+          "width": 191.92,
+          "height": 103.66
+        },
+        "firstSeen": 5.82,
+        "lastSeen": 9.7,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          5.82,
+          9.7
+        ]
+      },
+      {
+        "code": "canvas_overflow",
+        "severity": "info",
+        "time": 5.82,
+        "selector": "#s1-r0 > span:nth-of-type(30)",
+        "message": "Text extends outside the composition canvas.",
+        "rect": {
+          "left": 12903.53,
+          "top": -1180.67,
+          "right": 13119.93,
+          "bottom": -1073.57,
+          "width": 216.4,
+          "height": 107.1
+        },
+        "containerSelector": "#root",
+        "text": "Montør",
+        "fixHint": "Move the text inward, reduce its size, or mark intentional off-canvas animation with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "right": 12039.93,
+          "top": 1180.67
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 12903.53,
+          "y": -1180.67,
+          "width": 216.4,
+          "height": 107.1
+        },
+        "firstSeen": 5.82,
+        "lastSeen": 9.7,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          5.82,
+          9.7
+        ]
+      },
+      {
+        "code": "canvas_overflow",
+        "severity": "info",
+        "time": 5.82,
+        "selector": "#s1-r1 > span:nth-of-type(1)",
+        "message": "Text extends outside the composition canvas.",
+        "rect": {
+          "left": -582.97,
+          "top": 784.89,
+          "right": 18.01,
+          "bottom": 946.04,
+          "width": 600.98,
+          "height": 161.15
+        },
+        "containerSelector": "#root",
+        "text": "Rengøringsassistent",
+        "fixHint": "Move the text inward, reduce its size, or mark intentional off-canvas animation with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "left": 582.97
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": -582.97,
+          "y": 784.89,
+          "width": 600.98,
+          "height": 161.15
+        },
+        "firstSeen": 5.82,
+        "lastSeen": 9.7,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          5.82,
+          9.7
+        ]
+      },
+      {
+        "code": "text_occluded",
+        "severity": "info",
+        "time": 5.82,
+        "selector": "#s1-r1 > span:nth-of-type(1)",
+        "message": "Text is hidden beneath an opaque element.",
+        "rect": {
+          "left": 0,
+          "top": 784.89,
+          "right": 18.01,
+          "bottom": 946.04,
+          "width": 18.01,
+          "height": 161.15
+        },
+        "containerSelector": "#s1-r2 > span:nth-of-type(3)",
+        "text": "Rengøringsassistent",
+        "fixHint": "Give the text its own zone, raise its stacking order above the covering element, or mark intentional layering with data-layout-allow-occlusion.",
+        "coveredFraction": 0.33,
+        "lifetime": {
+          "start": 4.48,
+          "end": 10.06
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 784.89,
+          "width": 18.01,
+          "height": 161.15
+        },
+        "firstSeen": 5.82,
+        "lastSeen": 5.82,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          5.82
+        ]
+      },
+      {
+        "code": "text_occluded",
+        "severity": "info",
+        "time": 5.82,
+        "selector": "#s1-r1 > span:nth-of-type(3)",
+        "message": "Text is hidden beneath an opaque element.",
+        "rect": {
+          "left": 429.21,
+          "top": 651.11,
+          "right": 969.89,
+          "bottom": 803.79,
+          "width": 540.68,
+          "height": 152.68
+        },
+        "containerSelector": "#s1-r0 > span:nth-of-type(3)",
+        "text": "Pakkemedarbejder",
+        "fixHint": "Give the text its own zone, raise its stacking order above the covering element, or mark intentional layering with data-layout-allow-occlusion.",
+        "coveredFraction": 0.07,
+        "lifetime": {
+          "start": 4.48,
+          "end": 10.06
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 429.21,
+          "y": 651.11,
+          "width": 540.68,
+          "height": 152.68
+        },
+        "firstSeen": 5.82,
+        "lastSeen": 5.82,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          5.82
+        ]
+      },
+      {
+        "code": "canvas_overflow",
+        "severity": "info",
+        "time": 5.82,
+        "selector": "#s1-r1 > span:nth-of-type(4)",
+        "message": "Text extends outside the composition canvas.",
+        "rect": {
+          "left": 1038.12,
+          "top": 588.59,
+          "right": 1414.75,
+          "bottom": 718.21,
+          "width": 376.63,
+          "height": 129.62
+        },
+        "containerSelector": "#root",
+        "text": "Køkkenhjælp",
+        "fixHint": "Move the text inward, reduce its size, or mark intentional off-canvas animation with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "right": 334.75
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 1038.12,
+          "y": 588.59,
+          "width": 376.63,
+          "height": 129.62
+        },
+        "firstSeen": 5.82,
+        "lastSeen": 5.82,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          5.82
+        ]
+      },
+      {
+        "code": "canvas_overflow",
+        "severity": "info",
+        "time": 5.82,
+        "selector": "#s1-r1 > span:nth-of-type(5)",
+        "message": "Text extends outside the composition canvas.",
+        "rect": {
+          "left": 1482.98,
+          "top": 542.33,
+          "right": 1743.94,
+          "bottom": 655.69,
+          "width": 260.96,
+          "height": 113.36
+        },
+        "containerSelector": "#root",
+        "text": "Chauffør",
+        "fixHint": "Move the text inward, reduce its size, or mark intentional off-canvas animation with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "right": 663.94
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 1482.98,
+          "y": 542.33,
+          "width": 260.96,
+          "height": 113.36
+        },
+        "firstSeen": 5.82,
+        "lastSeen": 9.7,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          5.82,
+          9.7
+        ]
+      },
+      {
+        "code": "canvas_overflow",
+        "severity": "info",
+        "time": 5.82,
+        "selector": "#s1-r1 > span:nth-of-type(6)",
+        "message": "Text extends outside the composition canvas.",
+        "rect": {
+          "left": 1812.17,
+          "top": 468.97,
+          "right": 2265.94,
+          "bottom": 609.43,
+          "width": 453.77,
+          "height": 140.46
+        },
+        "containerSelector": "#root",
+        "text": "Butiksassistent",
+        "fixHint": "Move the text inward, reduce its size, or mark intentional off-canvas animation with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "right": 1185.94
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 1812.17,
+          "y": 468.97,
+          "width": 453.77,
+          "height": 140.46
+        },
+        "firstSeen": 5.82,
+        "lastSeen": 9.7,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          5.82,
+          9.7
+        ]
+      },
+      {
+        "code": "canvas_overflow",
+        "severity": "info",
+        "time": 5.82,
+        "selector": "#s1-r1 > span:nth-of-type(7)",
+        "message": "Text extends outside the composition canvas.",
+        "rect": {
+          "left": 2334.16,
+          "top": 376.89,
+          "right": 2921.12,
+          "bottom": 536.06,
+          "width": 586.96,
+          "height": 159.17
+        },
+        "containerSelector": "#root",
+        "text": "Servicemedarbejder",
+        "fixHint": "Move the text inward, reduce its size, or mark intentional off-canvas animation with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "right": 1841.12
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 2334.16,
+          "y": 376.89,
+          "width": 586.96,
+          "height": 159.17
+        },
+        "firstSeen": 5.82,
+        "lastSeen": 9.7,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          5.82,
+          9.7
+        ]
+      },
+      {
+        "code": "canvas_overflow",
+        "severity": "info",
+        "time": 5.82,
+        "selector": "#s1-r1 > span:nth-of-type(8)",
+        "message": "Text extends outside the composition canvas.",
+        "rect": {
+          "left": 2989.35,
+          "top": 340.32,
+          "right": 3181.27,
+          "bottom": 443.98,
+          "width": 191.92,
+          "height": 103.66
+        },
+        "containerSelector": "#root",
+        "text": "Tjener",
+        "fixHint": "Move the text inward, reduce its size, or mark intentional off-canvas animation with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "right": 2101.27
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 2989.35,
+          "y": 340.32,
+          "width": 191.92,
+          "height": 103.66
+        },
+        "firstSeen": 5.82,
+        "lastSeen": 9.7,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          5.82,
+          9.7
+        ]
+      },
+      {
+        "code": "canvas_overflow",
+        "severity": "info",
+        "time": 5.82,
+        "selector": "#s1-r1 > span:nth-of-type(9)",
+        "message": "Text extends outside the composition canvas.",
+        "rect": {
+          "left": 3249.5,
+          "top": 300.32,
+          "right": 3465.89,
+          "bottom": 407.42,
+          "width": 216.39,
+          "height": 107.1
+        },
+        "containerSelector": "#root",
+        "text": "Montør",
+        "fixHint": "Move the text inward, reduce its size, or mark intentional off-canvas animation with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "right": 2385.89
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 3249.5,
+          "y": 300.32,
+          "width": 216.39,
+          "height": 107.1
+        },
+        "firstSeen": 5.82,
+        "lastSeen": 9.7,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          5.82,
+          9.7
+        ]
+      },
+      {
+        "code": "canvas_overflow",
+        "severity": "info",
+        "time": 5.82,
+        "selector": "#s1-r1 > span:nth-of-type(10)",
+        "message": "Text extends outside the composition canvas.",
+        "rect": {
+          "left": 3534.12,
+          "top": 215.9,
+          "right": 4066.63,
+          "bottom": 367.42,
+          "width": 532.51,
+          "height": 151.52
+        },
+        "containerSelector": "#root",
+        "text": "Lagermedarbejder",
+        "fixHint": "Move the text inward, reduce its size, or mark intentional off-canvas animation with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "right": 2986.63
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 3534.12,
+          "y": 215.9,
+          "width": 532.51,
+          "height": 151.52
+        },
+        "firstSeen": 5.82,
+        "lastSeen": 9.7,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          5.82,
+          9.7
+        ]
+      },
+      {
+        "code": "canvas_overflow",
+        "severity": "info",
+        "time": 5.82,
+        "selector": "#s1-r1 > span:nth-of-type(11)",
+        "message": "Text extends outside the composition canvas.",
+        "rect": {
+          "left": 4134.86,
+          "top": 121.84,
+          "right": 4735.83,
+          "bottom": 282.99,
+          "width": 600.97,
+          "height": 161.15
+        },
+        "containerSelector": "#root",
+        "text": "Rengøringsassistent",
+        "fixHint": "Move the text inward, reduce its size, or mark intentional off-canvas animation with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "right": 3655.83
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 4134.86,
+          "y": 121.84,
+          "width": 600.97,
+          "height": 161.15
+        },
+        "firstSeen": 5.82,
+        "lastSeen": 9.7,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          5.82,
+          9.7
+        ]
+      },
+      {
+        "code": "canvas_overflow",
+        "severity": "info",
+        "time": 5.82,
+        "selector": "#s1-r1 > span:nth-of-type(12)",
+        "message": "Text extends outside the composition canvas.",
+        "rect": {
+          "left": 4804.06,
+          "top": 73.64,
+          "right": 5078.81,
+          "bottom": 188.94,
+          "width": 274.75,
+          "height": 115.3
+        },
+        "containerSelector": "#root",
+        "text": "Opvasker",
+        "fixHint": "Move the text inward, reduce its size, or mark intentional off-canvas animation with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "right": 3998.81
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 4804.06,
+          "y": 73.64,
+          "width": 274.75,
+          "height": 115.3
+        },
+        "firstSeen": 5.82,
+        "lastSeen": 9.7,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          5.82,
+          9.7
+        ]
+      },
+      {
+        "code": "canvas_overflow",
+        "severity": "info",
+        "time": 5.82,
+        "selector": "#s1-r1 > span:nth-of-type(13)",
+        "message": "Text extends outside the composition canvas.",
+        "rect": {
+          "left": 5147.03,
+          "top": -11.93,
+          "right": 5687.71,
+          "bottom": 140.74,
+          "width": 540.68,
+          "height": 152.67
+        },
+        "containerSelector": "#root",
+        "text": "Pakkemedarbejder",
+        "fixHint": "Move the text inward, reduce its size, or mark intentional off-canvas animation with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "right": 4607.71,
+          "top": 11.93
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 5147.03,
+          "y": -11.93,
+          "width": 540.68,
+          "height": 152.67
+        },
+        "firstSeen": 5.82,
+        "lastSeen": 9.7,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          5.82,
+          9.7
+        ]
+      },
+      {
+        "code": "canvas_overflow",
+        "severity": "info",
+        "time": 5.82,
+        "selector": "#s1-r1 > span:nth-of-type(14)",
+        "message": "Text extends outside the composition canvas.",
+        "rect": {
+          "left": 5755.94,
+          "top": -74.45,
+          "right": 6132.58,
+          "bottom": 55.16,
+          "width": 376.64,
+          "height": 129.61
+        },
+        "containerSelector": "#root",
+        "text": "Køkkenhjælp",
+        "fixHint": "Move the text inward, reduce its size, or mark intentional off-canvas animation with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "right": 5052.58,
+          "top": 74.45
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 5755.94,
+          "y": -74.45,
+          "width": 376.64,
+          "height": 129.61
+        },
+        "firstSeen": 5.82,
+        "lastSeen": 9.7,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          5.82,
+          9.7
+        ]
+      },
+      {
+        "code": "canvas_overflow",
+        "severity": "info",
+        "time": 5.82,
+        "selector": "#s1-r1 > span:nth-of-type(15)",
+        "message": "Text extends outside the composition canvas.",
+        "rect": {
+          "left": 6200.8,
+          "top": -120.72,
+          "right": 6461.76,
+          "bottom": -7.36,
+          "width": 260.96,
+          "height": 113.36
+        },
+        "containerSelector": "#root",
+        "text": "Chauffør",
+        "fixHint": "Move the text inward, reduce its size, or mark intentional off-canvas animation with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "right": 5381.76,
+          "top": 120.72
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 6200.8,
+          "y": -120.72,
+          "width": 260.96,
+          "height": 113.36
+        },
+        "firstSeen": 5.82,
+        "lastSeen": 9.7,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          5.82,
+          9.7
+        ]
+      }
+    ],
+    "duration": 34.92,
+    "samples": [
+      1.94,
+      5.82,
+      9.7,
+      13.58,
+      17.46,
+      21.34,
+      25.22,
+      29.1,
+      32.98,
+      34.887
+    ],
+    "transitionSamples": [],
+    "transitionSamplesDropped": 0,
+    "tolerance": 2,
+    "totalIssueCount": 320,
+    "truncated": true,
+    "faceCheck": {
+      "ran": true,
+      "candidates": 0,
+      "faces": 0
+    }
+  },
+  "motion": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": false,
+    "samples": 0
+  },
+  "contrast": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 1,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "contrast_aa_failure",
+        "severity": "warning",
+        "message": "Contrast is 2.57:1; WCAG AA requires 3:1.",
+        "text": "Відкрити застосунок",
+        "fg": "rgb(255,255,255)",
+        "bg": "rgb(42,171,238)",
+        "ratio": 2.57,
+        "requiredRatio": 3,
+        "suggestedColor": "rgb(82,82,82)",
+        "large": true,
+        "selector": "#s4-bt",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 255.703125,
+          "y": 1060,
+          "width": 568.578125,
+          "height": 74
+        },
+        "time": 32.98,
+        "times": [
+          32.98
+        ]
+      }
+    ],
+    "enabled": true,
+    "samples": [
+      1.94,
+      9.7,
+      17.46,
+      25.22,
+      32.98
+    ],
+    "checked": 57,
+    "passed": 56
+  },
+  "craft": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 1,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "film_silent",
+        "severity": "warning",
+        "message": "This 35 s film has no sound source (no <audio>, no <video> with sound): add a music bed and sounds on the visible actions unless the person asked for silence; see references/sound.md.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0
+      }
+    ],
+    "enabled": true,
+    "step": 0.125,
+    "samples": 280
+  },
+  "audio": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 1,
+    "findings": [
+      {
+        "code": "audio_none",
+        "severity": "info",
+        "message": "The film has no sound: no clip in it plays audio.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0
+      }
+    ]
+  },
+  "hdr": {
+    "autoPromotion": null,
+    "inspection": "available"
+  },
+  "snapshots": {
+    "enabled": false,
+    "files": [],
+    "times": [],
+    "findingFiles": []
+  },
+  "saved": {
+    "id": "15568dfb-53ef-418c-9465-6f871cb94792",
+    "revision": "fbae65a7-b799-4d0e-b1fd-bd8c8fb53fa9",
+    "report": "/Users/mac/Developer/FableCut/promo/pilots/01-jobs/hf/.hyperframes/artifacts/checks/15568dfb-53ef-418c-9465-6f871cb94792.json",
+    "attribution": "recorded-revision"
+  },
+  "_meta": {
+    "version": "0.10.58",
+    "updateAvailable": false
+  }
+}
+[hyperframes] check: report saved to /Users/mac/Developer/FableCut/promo/pilots/01-jobs/hf/.hyperframes/artifacts/checks/15568dfb-53ef-418c-9465-6f871cb94792.json

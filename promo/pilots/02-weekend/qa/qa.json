@@ -1,0 +1,52 @@
+{
+ "file": "au-02-weekend.mp4",
+ "size_mb": 2.97,
+ "duration": 25.0,
+ "asr_final_4o": "Що робимо на вихідних? Усі українські події в Данії в афіші в одному місці. Тиснеш «ці вихідні» або «безкоштовно» і бачиш, що поруч. Нема з ким піти? Відміть «шукаю компанію». Тиснеш «йду» — нагадаємо напередодні. Відкрий застосунок у Active Ukrainians bot.",
+ "asr_ratio": 1.0,
+ "vo_silences_over_0.6s": 0,
+ "loudness_lufs": -14.41,
+ "true_peak_db": -1.44,
+ "sync_check": [
+  {
+   "word": "вихідних?",
+   "t": 2.23,
+   "frame": "sync-w3-2.23.png",
+   "audio_window": "1.33-2.93",
+   "heard": "На вихідних.",
+   "word_heard_in_window": true
+  },
+  {
+   "word": "українські",
+   "t": 3.55,
+   "frame": "sync-w5-3.55.png",
+   "audio_window": "2.65-4.25",
+   "heard": "Усі українські події",
+   "word_heard_in_window": true
+  },
+  {
+   "word": "Данії —",
+   "t": 4.61,
+   "frame": "sync-w8-4.61.png",
+   "audio_window": "3.71-5.31",
+   "heard": "Події в Данії, в Афі.",
+   "word_heard_in_window": true
+  },
+  {
+   "word": "«Безкоштовно» —",
+   "t": 9.91,
+   "frame": "sync-w18-9.91.png",
+   "audio_window": "9.01-10.61",
+   "heard": "А бо бесплатно?",
+   "word_heard_in_window": false
+  },
+  {
+   "word": "поруч.",
+   "t": 11.95,
+   "frame": "sync-w22-11.95.png",
+   "audio_window": "11.05-12.65",
+   "heard": "Możeś się poróć?",
+   "word_heard_in_window": false
+  }
+ ]
+}

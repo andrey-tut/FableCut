@@ -1,0 +1,8 @@
+{"note": "Real au-miniapp frontend, API answered from the 2026-12-21 price dumps (promo/capture_data). Shot lengths follow the VO: travel 11.84→17.80 s, flights+calendar 17.80→25.86 s.",
+ "shots": {
+ "travel": {"route": "/travel", "css": ".ai-assist__bubble{display:none!important}",
+   "actions": [{"wait": 1.6}, {"tap": ".ax-chips#ct-from button:nth-child(2)"}, {"wait": 1.2}, {"scroll": 320, "dur": 1.6}, {"wait": 1.8}]},
+ "flights": {"route": "/flights", "css": ".ai-assist__bubble{display:none!important}",
+   "actions": [{"wait": 1.3}, {"scroll": 160, "dur": 1.0}, {"wait": 1.2}, {"tap": ".ct-card[data-route='CPH/BGY']"}, {"wait": 1.5},
+               {"tap": "[data-d='2027-01-20']"}, {"wait": 2.2}]}
+}}

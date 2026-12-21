@@ -1,0 +1,52 @@
+{
+ "file": "au-01-jobs.mp4",
+ "size_mb": 3.43,
+ "duration": 22.22,
+ "asr_final_4o": "Шукаєш роботу без данської? У застосунку є фільтр без данської. Десятки вакансій, де вистачить англійської. Кожна назва українською, поруч оригінал. Вкажи свою адресу і найближчі будуть зверху. Відкрий застосунок у Active Ukrainians Bot.",
+ "asr_ratio": 1.0,
+ "vo_silences_over_0.6s": 0,
+ "loudness_lufs": -14.34,
+ "true_peak_db": -1.41,
+ "sync_check": [
+  {
+   "word": "роботу",
+   "t": 1.51,
+   "frame": "sync-w1-1.51.png",
+   "audio_window": "0.61-2.21",
+   "heard": "Kājas robotu bez.",
+   "word_heard_in_window": true
+  },
+  {
+   "word": "застосунку",
+   "t": 3.82,
+   "frame": "sync-w5-3.82.png",
+   "audio_window": "2.92-4.52",
+   "heard": "Уза стосунку є.",
+   "word_heard_in_window": true
+  },
+  {
+   "word": "вистачить",
+   "t": 8.23,
+   "frame": "sync-w13-8.23.png",
+   "audio_window": "7.33-8.93",
+   "heard": "Deve stačiť angličtina.",
+   "word_heard_in_window": false
+  },
+  {
+   "word": "назва —",
+   "t": 10.26,
+   "frame": "sync-w16-10.26.png",
+   "audio_window": "9.36-10.96",
+   "heard": "Košna nazva Ukraina?",
+   "word_heard_in_window": true
+  },
+  {
+   "word": "зверху.",
+   "t": 16.28,
+   "frame": "sync-w26-16.28.png",
+   "audio_window": "15.38-16.98",
+   "heard": "Що буде зверху?",
+   "word_heard_in_window": true
+  }
+ ]
+}
