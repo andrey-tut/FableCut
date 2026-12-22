@@ -139,7 +139,7 @@ POSTS = [
      "placement": {"topic": "general chat — coordinator picks", "when": "Thu 18:00",
                    "channel": "yes, same text + video", "stories": "video + stories text"}},
     {"pilot": "08-padel", "video": "au-08-padel.mp4", "section": "sport",
-     "url": "https://t.me/ActiveUkrainians_bot?start=rz_sport_padel", "button": "🎾 Знайти партнера",
+     "url": "https://t.me/ActiveUkrainians_bot?start=rz_sport_padel", "button": "🎾 Знайти партнера для падела",
      "share_text": "Партнер для падела, тенісу чи бігу поруч — знайомство лише за згодою обох",
      "long": (
          "🎾 <b>Шукаєте, з ким пограти в падел?</b>\n\n"

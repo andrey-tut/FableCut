@@ -207,7 +207,7 @@ Telegram HTML. Живі цифри — станом на 21–22.12.2026 (11–1
 
 <i>Вас ніхто не бачить, поки ви самі не погодитесь познайомитися.</i>
 ```
-**Кнопки:** [🎾 Знайти партнера](https://t.me/ActiveUkrainians_bot?start=rz_sport_padel) · [📤 Поділитися](https://t.me/share/url?url=https%3A%2F%2Ft.me%2FActiveUkrainians_bot%3Fstart%3Drz_sport_padel&text=%D0%9F%D0%B0%D1%80%D1%82%D0%BD%D0%B5%D1%80%20%D0%B4%D0%BB%D1%8F%20%D0%BF%D0%B0%D0%B4%D0%B5%D0%BB%D0%B0%2C%20%D1%82%D0%B5%D0%BD%D1%96%D1%81%D1%83%20%D1%87%D0%B8%20%D0%B1%D1%96%D0%B3%D1%83%20%D0%BF%D0%BE%D1%80%D1%83%D1%87%20%E2%80%94%20%D0%B7%D0%BD%D0%B0%D0%B9%D0%BE%D0%BC%D1%81%D1%82%D0%B2%D0%BE%20%D0%BB%D0%B8%D1%88%D0%B5%20%D0%B7%D0%B0%20%D0%B7%D0%B3%D0%BE%D0%B4%D0%BE%D1%8E%20%D0%BE%D0%B1%D0%BE%D1%85)
+**Кнопки:** [🎾 Знайти партнера для падела](https://t.me/ActiveUkrainians_bot?start=rz_sport_padel) · [📤 Поділитися](https://t.me/share/url?url=https%3A%2F%2Ft.me%2FActiveUkrainians_bot%3Fstart%3Drz_sport_padel&text=%D0%9F%D0%B0%D1%80%D1%82%D0%BD%D0%B5%D1%80%20%D0%B4%D0%BB%D1%8F%20%D0%BF%D0%B0%D0%B4%D0%B5%D0%BB%D0%B0%2C%20%D1%82%D0%B5%D0%BD%D1%96%D1%81%D1%83%20%D1%87%D0%B8%20%D0%B1%D1%96%D0%B3%D1%83%20%D0%BF%D0%BE%D1%80%D1%83%D1%87%20%E2%80%94%20%D0%B7%D0%BD%D0%B0%D0%B9%D0%BE%D0%BC%D1%81%D1%82%D0%B2%D0%BE%20%D0%BB%D0%B8%D1%88%D0%B5%20%D0%B7%D0%B0%20%D0%B7%D0%B3%D0%BE%D0%B4%D0%BE%D1%8E%20%D0%BE%D0%B1%D0%BE%D1%85)
 
 **Сторіз (118 симв.)**
 

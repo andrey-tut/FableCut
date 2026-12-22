@@ -176,6 +176,8 @@ Rema 1000, Bilka чи Nemlig: де молоко дешевше? 🛒
 
 ## 08. Партнер для спорту — `au-08-padel.mp4`
 
+⏸ **Не публікувати**, поки au-together не підтвердить, що мітка `rz_sport_padel_fb` працює в боті.
+
 **Заголовок**
 ```
 З ким пограти в падел у Данії?
@@ -194,7 +196,7 @@ Rema 1000, Bilka чи Nemlig: де молоко дешевше? 🛒
 ```
 **Перший коментар**
 ```
-Знайти партнера через бота в Telegram 👉 https://t.me/ActiveUkrainians_bot?start=rz_sport_padel
+Знайти партнера через бота в Telegram 👉 https://t.me/ActiveUkrainians_bot?start=rz_sport_padel_fb
 ```
 
 ## 09. Ігри ввечері — `au-09-evening.mp4`
