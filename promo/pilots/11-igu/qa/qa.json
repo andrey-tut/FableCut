@@ -1,27 +1,27 @@
 {
  "file": "au-11-igu.mp4",
- "size_mb": 3.18,
+ "size_mb": 3.2,
  "duration": 32.58,
- "asr_final_4o": "Без данської не беруть на роботу? Є ІГУ. Два роки працюйте в данській компанії, а мову й курси оплачує держава. 25-29 годин роботи на тиждень і 23 тижні навчання. Вік від 18 до 49, данську знати не обов'язково. Але це не віза. Дозвіл на проживання вже має бути. Як потрапити на ІГУ? Відкрийте застосунок у Active Ukrainians Bot.",
+ "asr_final_4o": "Без данської не беруть на роботу? Є ІГУ. Два роки працюйте в данській компанії, а мову й курси оплачує держава. 25-29 годин роботи на тиждень і 23 тижні навчання. Вік від 18 до 49? Данську знати не обов'язково. Але це не віза: дозвіл на проживання вже має бути. Як потрапити на ІГУ? Відкрийте застосунок у Active Ukrainians Bot.",
  "asr_ratio": 0.877,
  "vo_silences_over_0.6s": 0,
  "loudness_lufs": -14.4,
- "true_peak_db": -1.46,
+ "true_peak_db": -1.47,
  "sync_check": [
   {
    "word": "данської",
    "t": 1.11,
    "frame": "sync-w1-1.11.png",
    "audio_window": "0.21-1.81",
-   "heard": "Без данської",
-   "word_heard_in_window": true
+   "heard": "Bez danskeje.",
+   "word_heard_in_window": false
   },
   {
    "word": "IGU.",
    "t": 4.0,
    "frame": "sync-w7-4.00.png",
    "audio_window": "3.10-4.70",
-   "heard": "Je ich eú.",
+   "heard": "Je icheł.",
    "word_heard_in_window": false
   },
   {
@@ -29,7 +29,7 @@
    "t": 8.86,
    "frame": "sync-w18-8.86.png",
    "audio_window": "7.96-9.56",
-   "heard": "Kurse oplaćuje država.",
+   "heard": "Kurse plaćuje država.",
    "word_heard_in_window": false
   },
   {
@@ -37,7 +37,7 @@
    "t": 12.34,
    "frame": "sync-w21-12.34.png",
    "audio_window": "11.44-13.04",
-   "heard": "21 годин роботи",
+   "heard": "21 годин роботи.",
    "word_heard_in_window": true
   },
   {
@@ -45,7 +45,7 @@
    "t": 22.04,
    "frame": "sync-w41-22.04.png",
    "audio_window": "21.14-22.74",
-   "heard": "Aletsen e vizat.",
+   "heard": "Aletsen ne vizat.",
    "word_heard_in_window": true
   }
  ]

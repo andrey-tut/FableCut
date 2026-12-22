@@ -273,16 +273,16 @@ Telegram HTML. Живі цифри — станом на 21–22.12.2026 (11–1
 
 ## 11-igu — `au-11-igu.mp4`
 
-**Куди:** топік «Робота»; коли: after au-miniapp ships guide_igu (planned 23.12 15:00) — the button opens it. Канал: yes, same text + video. Сторіз: video + stories text.
+**Куди:** топік «Робота»; коли: HOLD until the coordinator says go: the button opens guide_igu, not on prod yet (planned 23.12 15:00). Канал: yes, same text + video. Сторіз: video + stories text.
 
-**Довгий (478 симв.)**
+**Довгий (525 симв.)**
 
 ```html
 <b>Два роки роботи в данській компанії, а данську й курси оплачує держава.</b> Це IGU, і українці зі спецдозволом можуть на нього піти.
 
-• 25–29 годин роботи на тиждень і ще 23 тижні навчання за два роки
+• у середньому 25–29 годин роботи на тиждень і ще 23 тижні навчання за два роки
 • вік 18–49, данську знати не обов'язково
-• за роботу платить компанія за ставкою учня, за навчання — комуна
+• за роботу платить компанія за ставкою учня (вона нижча за звичайну зарплату), за навчання — комуна
 • приватний роботодавець отримує від держави до 40 000 kr.
 
 Важливо: це не віза, дозвіл на проживання вже має бути. Почати можна до 31.12.2027.
@@ -301,7 +301,7 @@ Telegram HTML. Живі цифри — станом на 21–22.12.2026 (11–1
 
 ## 12-workpermit — `au-12-workpermit.mp4`
 
-**Куди:** топік «Робота»; коли: after au-miniapp ships guide_workpermit; never with «подавайте зараз» — SIRI had not opened the application pages (18.12). Канал: yes, same text + video. Сторіз: video + stories text.
+**Куди:** топік «Робота»; коли: HOLD until the coordinator says go: guide_workpermit not on prod yet, and the coordinator rechecks the SIRI pages and the 2027 amount first; never with «подавайте зараз» — SIRI had not opened the application pages (18.12). Канал: yes, same text + video. Сторіз: video + stories text.
 
 **Довгий (565 симв.)**
 
@@ -319,9 +319,9 @@ Telegram HTML. Живі цифри — станом на 21–22.12.2026 (11–1
 ```
 **Кнопки:** [📄 Умови і порівняння](https://t.me/ActiveUkrainians_bot/app?startapp=guide_workpermit) · [📤 Поділитися](https://t.me/share/url?url=https%3A%2F%2Ft.me%2FActiveUkrainians_bot%2Fapp%3Fstartapp%3Dguide_workpermit&text=%D0%97%201%20%D1%81%D1%96%D1%87%D0%BD%D1%8F%20%D1%80%D0%BE%D0%B1%D0%BE%D1%87%D0%B0%20%D0%B2%D1%96%D0%B7%D0%B0%20%D0%B4%D0%BB%D1%8F%20%D1%83%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D1%86%D1%96%D0%B2%20%E2%80%94%20%D0%B2%D1%96%D0%B4%20322%20000%20kr%20%D0%BD%D0%B0%20%D1%80%D1%96%D0%BA%3A%20%D1%83%D0%BC%D0%BE%D0%B2%D0%B8%20%D0%B9%20%D0%BF%D0%BE%D1%80%D1%96%D0%B2%D0%BD%D1%8F%D0%BD%D0%BD%D1%8F)
 
-**Сторіз (163 симв.)**
+**Сторіз (168 симв.)**
 
 ```
-Робоча віза з меншою зарплатою: з 1.1 — від 322 000 kr на рік (рівень 2026), з колективною угодою й сертифікатом SIRI. Відкрийте застосунок у @ActiveUkrainians_bot
+Робоча віза: поріг зарплати знизили. З 1.1 — від 322 000 kr на рік (рівень 2026), з колективною угодою й сертифікатом SIRI. Відкрийте застосунок у @ActiveUkrainians_bot
 ```
 **Живі факти:** 

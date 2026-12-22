@@ -190,9 +190,9 @@ POSTS = [
      "long": (
          "<b>Два роки роботи в данській компанії, а данську й курси оплачує держава.</b> "
          "Це IGU, і українці зі спецдозволом можуть на нього піти.\n\n"
-         "• 25–29 годин роботи на тиждень і ще 23 тижні навчання за два роки\n"
+         "• у середньому 25–29 годин роботи на тиждень і ще 23 тижні навчання за два роки\n"
          "• вік 18–49, данську знати не обов'язково\n"
-         "• за роботу платить компанія за ставкою учня, за навчання — комуна\n"
+         "• за роботу платить компанія за ставкою учня (вона нижча за звичайну зарплату), за навчання — комуна\n"
          "• приватний роботодавець отримує від держави до 40 000 kr.\n\n"
          "Важливо: це не віза, дозвіл на проживання вже має бути. Почати можна до 31.12.2027.\n\n"
          "Хто вже був на IGU? Як вам?"),
@@ -200,7 +200,7 @@ POSTS = [
                 "Це не віза. Відкрийте застосунок у @ActiveUkrainians_bot",
      "facts": {},
      "placement": {"topic": "«Робота»",
-                   "when": "after au-miniapp ships guide_igu (planned 23.12 15:00) — the button opens it",
+                   "when": "HOLD until the coordinator says go: the button opens guide_igu, not on prod yet (planned 23.12 15:00)",
                    "channel": "yes, same text + video", "stories": "video + stories text"},
      "source": "n8n-ops 4c70fb1 docs/au/laws/IGU-AND-WORK-PERMIT.uk.md (Пост 1)"},
     {"pilot": "12-workpermit", "video": "au-12-workpermit.mp4", "section": "guide_workpermit", "button": "📄 Умови і порівняння",
@@ -215,11 +215,11 @@ POSTS = [
          "Маєте спецдозвіл? Переходити не обов'язково, його продовжують до 17.03.2028. "
          "Але роки за спецзаконом не рахуються для постійного проживання, а за робочим дозволом рахуються.\n\n"
          "Чи є у вашій компанії overenskomst?"),
-     "stories": "Робоча віза з меншою зарплатою: з 1.1 — від 322 000 kr на рік (рівень 2026), "
+     "stories": "Робоча віза: поріг зарплати знизили. З 1.1 — від 322 000 kr на рік (рівень 2026), "
                 "з колективною угодою й сертифікатом SIRI. Відкрийте застосунок у @ActiveUkrainians_bot",
      "facts": {},
      "placement": {"topic": "«Робота»",
-                   "when": "after au-miniapp ships guide_workpermit; never with «подавайте зараз» — SIRI had not opened the application pages (18.12)",
+                   "when": "HOLD until the coordinator says go: guide_workpermit not on prod yet, and the coordinator rechecks the SIRI pages and the 2027 amount first; never with «подавайте зараз» — SIRI had not opened the application pages (18.12)",
                    "channel": "yes, same text + video", "stories": "video + stories text"},
      "source": "n8n-ops 4c70fb1 docs/au/laws/IGU-AND-WORK-PERMIT.uk.md (Пост 2)"},
 ]

@@ -1,52 +1,52 @@
 {
  "file": "au-12-workpermit.mp4",
- "size_mb": 3.23,
- "duration": 32.86,
- "asr_final_4o": "Робоча віза з меншою зарплатою. З 1 січня українцям вистачить 322 тисяч крон на рік, а не 552. Але не в кожній компанії. Повний робочий день, колективна угода, а в компанії окремий сертифікат CIRY. Маєте спецдозвіл? Переходити не обов'язково. Умови порівняння? Відкритий застосунок у Active Ukrainians Bot.",
- "asr_ratio": 0.816,
+ "size_mb": 3.02,
+ "duration": 30.64,
+ "asr_final_4o": "Робоча віза: поріг зарплати знизили. З 1 січня українцям вистачить 322 тисяч крон на рік, а не 552. Але не в кожній компанії: повний робочий день, колективна угода, а в компанії - окремий сертифікат Ciri. Маєте спецдозвіл - переходити не обов'язково. Умови і порівняння - відкрите за стосунок у @active_ukrainians_bot.",
+ "asr_ratio": 0.738,
  "vo_silences_over_0.6s": 0,
- "loudness_lufs": -14.31,
- "true_peak_db": -1.25,
+ "loudness_lufs": -14.2,
+ "true_peak_db": -1.29,
  "sync_check": [
   {
-   "word": "віза —",
-   "t": 1.31,
-   "frame": "sync-w1-1.31.png",
-   "audio_window": "0.41-2.01",
-   "heard": "Робоча віза?",
+   "word": "віза:",
+   "t": 1.22,
+   "frame": "sync-w1-1.22.png",
+   "audio_window": "0.32-1.92",
+   "heard": "Робоча віза.",
    "word_heard_in_window": true
   },
   {
    "word": "першого",
-   "t": 4.04,
-   "frame": "sync-w6-4.04.png",
-   "audio_window": "3.14-4.74",
-   "heard": "З першого січня",
-   "word_heard_in_window": true
+   "t": 4.1,
+   "frame": "sync-w6-4.10.png",
+   "audio_window": "3.20-4.80",
+   "heard": "1 січня",
+   "word_heard_in_window": false
   },
   {
    "word": "552 000.",
-   "t": 11.19,
-   "frame": "sync-w16-11.19.png",
-   "audio_window": "10.29-11.89",
-   "heard": "Diatessotpiadesatedva",
+   "t": 10.3,
+   "frame": "sync-w16-10.30.png",
+   "audio_window": "9.40-11.00",
+   "heard": "Piat esolt piat desatet vo.",
    "word_heard_in_window": false
   },
   {
    "word": "кожній",
-   "t": 13.62,
-   "frame": "sync-w20-13.62.png",
-   "audio_window": "12.72-14.32",
-   "heard": "Ален е в кожни компании.",
+   "t": 12.57,
+   "frame": "sync-w20-12.57.png",
+   "audio_window": "11.67-13.27",
+   "heard": "Але не в кожній компанії.",
    "word_heard_in_window": true
   },
   {
    "word": "сертифікат",
-   "t": 20.04,
-   "frame": "sync-w31-20.04.png",
-   "audio_window": "19.14-20.74",
-   "heard": "Crea mu i certificat",
-   "word_heard_in_window": true
+   "t": 18.39,
+   "frame": "sync-w31-18.39.png",
+   "audio_window": "17.49-19.09",
+   "heard": "Okrémy certifikát Siri.",
+   "word_heard_in_window": false
   }
  ]
 }

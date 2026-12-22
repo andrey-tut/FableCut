@@ -13,6 +13,7 @@ scenes.json: {"lead": 0.3, "tail": 2.2, "scenes": [ {type, from, ...}, ... ], "s
          chips {img, headline, chips:[...]}, cta {line?, line_size?, button?},
          card {headline, items:[{at,icon,text}], big?:{at,value,unit,tag,old?,old_at?}, stamp?:{at,text}, items_top?}
            — animated fact cards (stand-in for, or companion to, real screen recordings)
+  scenes.json "nocap_before": N — no captions for groups entirely before word N (hook headline = same words).
   headline: HTML, <em>…</em> = yellow accent.
 """
 import html, json, os, pathlib, re, shutil, sys
@@ -121,7 +122,8 @@ def build(d):
         z += 1
 
     # captions
-    cap_html, cap_js = captions(W_, words["groups"], lead, total, [(x["t0"], x["t1"]) for x in scenes if x["type"] in ("phone", "card")])
+    cap_html, cap_js = captions(W_, words["groups"], lead, total, [(x["t0"], x["t1"]) for x in scenes if x["type"] in ("phone", "card")],
+                               spec.get("nocap_before", 0))
     body.append(cap_html); js += cap_js
 
     page = TEMPLATE.replace("{{TOTAL}}", str(total)).replace("{{BODY}}", "\n".join(body)).replace("{{JS}}", "\n".join(js))
@@ -296,7 +298,7 @@ def sc_card(sid, s, t0, dur):
     if st:
         parts.append(f'<div class="stamp card-stamp" id="{sid}-st">{st["text"]}</div>')
     for i, it in enumerate(s.get("items", [])):
-        parts.append(f'<div class="fact" id="{sid}-f{i}" style="top:{top + i * 158}px"><b>{it.get("icon", "")}</b><span>{it["text"]}</span></div>')
+        parts.append(f'<div class="fact" id="{sid}-f{i}" style="top:{top + i * s.get("items_gap", 158)}px"><b>{it.get("icon", "")}</b><span>{it["text"]}</span></div>')
     inner = f'<div id="{sid}-in" class="fill navy grad">{"".join(parts)}</div>'
     tw = hl_tweens(f"#{sid}-hl", t0)
     if big:
@@ -336,10 +338,13 @@ SCENES = {"card": sc_card, "illus": sc_illus, "wall": sc_wall, "chats": sc_chats
 
 
 # ---------------------------------------------------------------- captions
-def captions(words, groups, lead, total, low=()):
-    """low: (t0, t1) windows (phone scenes) where captions sit low, off the app content."""
+def captions(words, groups, lead, total, low=(), nocap_before=0):
+    """low: (t0, t1) windows (phone scenes) where captions sit low, off the app content.
+    nocap_before: word index — caption groups made only of earlier words are left out (the hook headline already says them)."""
     out, tw = [], []
     for gi, g in enumerate(groups):
+        if max(g) < nocap_before:
+            continue
         ws = [words[i] for i in g]
         s = round(lead + ws[0]["s"] - 0.08, 3)
         nxt = round(lead + words[groups[gi + 1][0]]["s"] - 0.08, 3) if gi + 1 < len(groups) else round(lead + ws[-1]["e"] + 0.6, 3)
