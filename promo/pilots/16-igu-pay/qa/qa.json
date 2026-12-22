@@ -1,0 +1,52 @@
+{
+ "file": "au-16-igu-pay.mp4",
+ "size_mb": 4.38,
+ "duration": 30.54,
+ "asr_final_4o": "Навчаєтесь і отримуєте гроші. Так працює ІГЕО. За години роботи платить компанія за ставкою учня, за години навчання — комуна. Через два роки у вас свідоцтво і досвід. А якщо одразу вступити в АКАСУ — і підтримка, поки шукаєте роботу. Але це не віза — дозвіл на проживання вже має бути. Як почати — відкрийте застосунок у Active Ukrainians Bot.",
+ "asr_ratio": 0.939,
+ "vo_silences_over_0.6s": 0,
+ "loudness_lufs": -14.35,
+ "true_peak_db": -1.41,
+ "sync_check": [
+  {
+   "word": "Так",
+   "t": 3.42,
+   "frame": "sync-w4-3.42.png",
+   "audio_window": "2.52-4.12",
+   "heard": "Так працуе.",
+   "word_heard_in_window": true
+  },
+  {
+   "word": "працює",
+   "t": 3.77,
+   "frame": "sync-w5-3.77.png",
+   "audio_window": "2.88-4.47",
+   "heard": "Так працює і гел.",
+   "word_heard_in_window": true
+  },
+  {
+   "word": "компанія,",
+   "t": 7.05,
+   "frame": "sync-w11-7.05.png",
+   "audio_window": "6.15-7.75",
+   "heard": "Platiš kompanija.",
+   "word_heard_in_window": true
+  },
+  {
+   "word": "якщо",
+   "t": 15.0,
+   "frame": "sync-w28-15.00.png",
+   "audio_window": "14.10-15.70",
+   "heard": "А якщо одразу",
+   "word_heard_in_window": true
+  },
+  {
+   "word": "поки",
+   "t": 18.53,
+   "frame": "sync-w35-18.53.png",
+   "audio_window": "17.63-19.23",
+   "heard": "Тремка, покашу кајтер.",
+   "word_heard_in_window": false
+  }
+ ]
+}

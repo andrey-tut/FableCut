@@ -203,6 +203,23 @@ POSTS = [
                    "when": "coordinator go 22.12; guide_igu live on prod (au-miniapp c326775)",
                    "channel": "yes, same text + video", "stories": "video + stories text"},
      "source": "n8n-ops 4c70fb1 docs/au/laws/IGU-AND-WORK-PERMIT.uk.md (Пост 1)"},
+    {"pilot": "16-igu-pay", "video": "au-16-igu-pay.mp4", "section": "guide_igu", "button": "🎓 Як потрапити на IGU",
+     "share_text": "IGU: за роботу платить компанія, за навчання — комуна",
+     "long": (
+         "<b>Навчаєтесь — і отримуєте гроші? Так працює IGU.</b>\n\n"
+         "• за години роботи платить компанія, за ставкою учня (вона нижча за звичайну зарплату)\n"
+         "• за години навчання платить комуна, виплату просять у своїй комуні\n"
+         "• данська й курси безкоштовні\n"
+         "• через два роки — свідоцтво й досвід; заявку в a-kasse треба подати до 2 тижнів після завершення\n\n"
+         "Важливо: це не віза, дозвіл на проживання вже має бути. Почати можна до 31.12.2027, місць до 1 500 на рік.\n\n"
+         "Хто вже був на IGU? Як вам?"),
+     "stories": "Навчаєтесь — і отримуєте гроші? IGU: роботу оплачує компанія, навчання — комуна. "
+                "Це не віза. Відкрийте застосунок у @ActiveUkrainians_bot",
+     "facts": {},
+     "placement": {"topic": "«Робота»",
+                   "when": "HOLD until the coordinator's go; not the same day as reel 11",
+                   "channel": "yes, same text + video", "stories": "video + stories text"},
+     "source": "coordinator-checked IGU material 22.12 (LBK 466/2026, integrationogjob.dk/igu, cabiweb a-kasse 2 weeks)"},
     {"pilot": "12-workpermit", "video": "au-12-workpermit.mp4", "section": "guide_workpermit", "button": "📄 Умови й порівняння",
      "share_text": "З 1 січня робоча віза для українців — від 322 000 kr на рік: умови й порівняння",
      "long": (

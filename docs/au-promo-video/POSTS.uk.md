@@ -299,6 +299,34 @@ Telegram HTML. Живі цифри — станом на 21–22.12.2026 (11–1
 **Живі факти:** 
 
 
+## 16-igu-pay — `au-16-igu-pay.mp4`
+
+**Куди:** топік «Робота»; коли: HOLD until the coordinator's go; not the same day as reel 11. Канал: yes, same text + video. Сторіз: video + stories text.
+
+**Довгий (468 симв.)**
+
+```html
+<b>Навчаєтесь — і отримуєте гроші? Так працює IGU.</b>
+
+• за години роботи платить компанія, за ставкою учня (вона нижча за звичайну зарплату)
+• за години навчання платить комуна, виплату просять у своїй комуні
+• данська й курси безкоштовні
+• через два роки — свідоцтво й досвід; заявку в a-kasse треба подати до 2 тижнів після завершення
+
+Важливо: це не віза, дозвіл на проживання вже має бути. Почати можна до 31.12.2027, місць до 1 500 на рік.
+
+Хто вже був на IGU? Як вам?
+```
+**Кнопки:** [🎓 Як потрапити на IGU](https://t.me/ActiveUkrainians_bot/app?startapp=guide_igu) · [📤 Поділитися](https://t.me/share/url?url=https%3A%2F%2Ft.me%2FActiveUkrainians_bot%2Fapp%3Fstartapp%3Dguide_igu&text=IGU%3A%20%D0%B7%D0%B0%20%D1%80%D0%BE%D0%B1%D0%BE%D1%82%D1%83%20%D0%BF%D0%BB%D0%B0%D1%82%D0%B8%D1%82%D1%8C%20%D0%BA%D0%BE%D0%BC%D0%BF%D0%B0%D0%BD%D1%96%D1%8F%2C%20%D0%B7%D0%B0%20%D0%BD%D0%B0%D0%B2%D1%87%D0%B0%D0%BD%D0%BD%D1%8F%20%E2%80%94%20%D0%BA%D0%BE%D0%BC%D1%83%D0%BD%D0%B0)
+
+**Сторіз (137 симв.)**
+
+```
+Навчаєтесь — і отримуєте гроші? IGU: роботу оплачує компанія, навчання — комуна. Це не віза. Відкрийте застосунок у @ActiveUkrainians_bot
+```
+**Живі факти:** 
+
+
 ## 12-workpermit — `au-12-workpermit.mp4`
 
 **Куди:** топік «Робота»; коли: coordinator go 22.12 (SIRI rechecked 22.12 16:50: still 322 000 at 2026 level, no application pages); never with «подавайте зараз». If SIRI publishes the 2027 amount or opens applications, only the text changes. Канал: yes, same text + video. Сторіз: video + stories text.

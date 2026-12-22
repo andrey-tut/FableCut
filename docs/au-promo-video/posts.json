@@ -450,6 +450,39 @@
   }
  },
  {
+  "pilot": "16-igu-pay",
+  "video": "au-16-igu-pay.mp4",
+  "section": "guide_igu",
+  "facts": {},
+  "placement": {
+   "topic": "«Робота»",
+   "when": "HOLD until the coordinator's go; not the same day as reel 11",
+   "channel": "yes, same text + video",
+   "stories": "video + stories text"
+  },
+  "parse_mode": "HTML",
+  "long": "<b>Навчаєтесь — і отримуєте гроші? Так працює IGU.</b>\n\n• за години роботи платить компанія, за ставкою учня (вона нижча за звичайну зарплату)\n• за години навчання платить комуна, виплату просять у своїй комуні\n• данська й курси безкоштовні\n• через два роки — свідоцтво й досвід; заявку в a-kasse треба подати до 2 тижнів після завершення\n\nВажливо: це не віза, дозвіл на проживання вже має бути. Почати можна до 31.12.2027, місць до 1 500 на рік.\n\nХто вже був на IGU? Як вам?",
+  "long_template": "<b>Навчаєтесь — і отримуєте гроші? Так працює IGU.</b>\n\n• за години роботи платить компанія, за ставкою учня (вона нижча за звичайну зарплату)\n• за години навчання платить комуна, виплату просять у своїй комуні\n• данська й курси безкоштовні\n• через два роки — свідоцтво й досвід; заявку в a-kasse треба подати до 2 тижнів після завершення\n\nВажливо: це не віза, дозвіл на проживання вже має бути. Почати можна до 31.12.2027, місць до 1 500 на рік.\n\nХто вже був на IGU? Як вам?",
+  "long_chars": 468,
+  "stories": "Навчаєтесь — і отримуєте гроші? IGU: роботу оплачує компанія, навчання — комуна. Це не віза. Відкрийте застосунок у @ActiveUkrainians_bot",
+  "stories_template": "Навчаєтесь — і отримуєте гроші? IGU: роботу оплачує компанія, навчання — комуна. Це не віза. Відкрийте застосунок у @ActiveUkrainians_bot",
+  "stories_chars": 137,
+  "reply_markup": {
+   "inline_keyboard": [
+    [
+     {
+      "text": "🎓 Як потрапити на IGU",
+      "url": "https://t.me/ActiveUkrainians_bot/app?startapp=guide_igu"
+     },
+     {
+      "text": "📤 Поділитися",
+      "url": "https://t.me/share/url?url=https%3A%2F%2Ft.me%2FActiveUkrainians_bot%2Fapp%3Fstartapp%3Dguide_igu&text=IGU%3A%20%D0%B7%D0%B0%20%D1%80%D0%BE%D0%B1%D0%BE%D1%82%D1%83%20%D0%BF%D0%BB%D0%B0%D1%82%D0%B8%D1%82%D1%8C%20%D0%BA%D0%BE%D0%BC%D0%BF%D0%B0%D0%BD%D1%96%D1%8F%2C%20%D0%B7%D0%B0%20%D0%BD%D0%B0%D0%B2%D1%87%D0%B0%D0%BD%D0%BD%D1%8F%20%E2%80%94%20%D0%BA%D0%BE%D0%BC%D1%83%D0%BD%D0%B0"
+     }
+    ]
+   ]
+  }
+ },
+ {
   "pilot": "12-workpermit",
   "video": "au-12-workpermit.mp4",
   "section": "guide_workpermit",
