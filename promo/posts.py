@@ -253,7 +253,7 @@ POSTS = [
                 "Відкрийте застосунок у @ActiveUkrainians_bot",
      "facts": {},
      "placement": {"topic": "«Діти, школа, садок, університет»",
-                   "when": "HOLD: after guide_kids is live on prod and the coordinator says go; button = the guide title on prod (re-check); limits are 2027 (BEK 1354 of 16.12.2026; kk.dk, gladsaxe.dk), the 2026 limits are named for December",
+                   "when": "coordinator go 22.12 (guide_kids with 2027 limits live on prod, checked against BEK 1354); limits are 2027 (BEK 1354 of 16.12.2026; kk.dk, gladsaxe.dk), the 2026 limits are named for December",
                    "channel": "yes, same text + video", "stories": "video + stories text"},
      "source": "n8n-ops au/product dff9e5c docs/au/guides/KIDS.uk.md (friplads 2026); coordinator fact check 22.12; FB text also: parents pay at most 21.3 % from 1.1.2027 (LOV 1286 of 15.12.2026, read by the coordinator)"},
 ]

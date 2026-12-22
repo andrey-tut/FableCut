@@ -357,7 +357,7 @@ Telegram HTML. Живі цифри — станом на 21–22.12.2026 (11–1
 
 ## 14-kids — `au-14-kids.mp4`
 
-**Куди:** топік «Діти, школа, садок, університет»; коли: HOLD: after guide_kids is live on prod and the coordinator says go; button = the guide title on prod (re-check); limits are 2027 (BEK 1354 of 16.12.2026; kk.dk, gladsaxe.dk), the 2026 limits are named for December. Канал: yes, same text + video. Сторіз: video + stories text.
+**Куди:** топік «Діти, школа, садок, університет»; коли: coordinator go 22.12 (guide_kids with 2027 limits live on prod, checked against BEK 1354); limits are 2027 (BEK 1354 of 16.12.2026; kk.dk, gladsaxe.dk), the 2026 limits are named for December. Канал: yes, same text + video. Сторіз: video + stories text.
 
 **Довгий (410 симв.)**
 
