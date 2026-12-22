@@ -200,7 +200,7 @@ POSTS = [
                 "Це не віза. Відкрийте застосунок у @ActiveUkrainians_bot",
      "facts": {},
      "placement": {"topic": "«Робота»",
-                   "when": "HOLD until the coordinator says go: the button opens guide_igu, not on prod yet (planned 23.12 15:00)",
+                   "when": "coordinator go 22.12; guide_igu live on prod (au-miniapp c326775)",
                    "channel": "yes, same text + video", "stories": "video + stories text"},
      "source": "n8n-ops 4c70fb1 docs/au/laws/IGU-AND-WORK-PERMIT.uk.md (Пост 1)"},
     {"pilot": "12-workpermit", "video": "au-12-workpermit.mp4", "section": "guide_workpermit", "button": "📄 Умови й порівняння",
@@ -219,7 +219,7 @@ POSTS = [
                 "з колективною угодою й сертифікатом SIRI. Відкрийте застосунок у @ActiveUkrainians_bot",
      "facts": {},
      "placement": {"topic": "«Робота»",
-                   "when": "HOLD until the coordinator says go: guide_workpermit not on prod yet, and the coordinator rechecks the SIRI pages and the 2027 amount first; never with «подавайте зараз» — SIRI had not opened the application pages (18.12)",
+                   "when": "coordinator go 22.12 (SIRI rechecked 22.12 16:50: still 322 000 at 2026 level, no application pages); never with «подавайте зараз». If SIRI publishes the 2027 amount or opens applications, only the text changes",
                    "channel": "yes, same text + video", "stories": "video + stories text"},
      "source": "n8n-ops 4c70fb1 docs/au/laws/IGU-AND-WORK-PERMIT.uk.md (Пост 2)"},
 ]

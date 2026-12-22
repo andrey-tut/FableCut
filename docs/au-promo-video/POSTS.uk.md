@@ -273,7 +273,7 @@ Telegram HTML. Живі цифри — станом на 21–22.12.2026 (11–1
 
 ## 11-igu — `au-11-igu.mp4`
 
-**Куди:** топік «Робота»; коли: HOLD until the coordinator says go: the button opens guide_igu, not on prod yet (planned 23.12 15:00). Канал: yes, same text + video. Сторіз: video + stories text.
+**Куди:** топік «Робота»; коли: coordinator go 22.12; guide_igu live on prod (au-miniapp c326775). Канал: yes, same text + video. Сторіз: video + stories text.
 
 **Довгий (525 симв.)**
 
@@ -301,7 +301,7 @@ Telegram HTML. Живі цифри — станом на 21–22.12.2026 (11–1
 
 ## 12-workpermit — `au-12-workpermit.mp4`
 
-**Куди:** топік «Робота»; коли: HOLD until the coordinator says go: guide_workpermit not on prod yet, and the coordinator rechecks the SIRI pages and the 2027 amount first; never with «подавайте зараз» — SIRI had not opened the application pages (18.12). Канал: yes, same text + video. Сторіз: video + stories text.
+**Куди:** топік «Робота»; коли: coordinator go 22.12 (SIRI rechecked 22.12 16:50: still 322 000 at 2026 level, no application pages); never with «подавайте зараз». If SIRI publishes the 2027 amount or opens applications, only the text changes. Канал: yes, same text + video. Сторіз: video + stories text.
 
 **Довгий (565 симв.)**
 
