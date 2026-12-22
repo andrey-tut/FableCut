@@ -1,0 +1,21 @@
+{
+ "host": "prod",
+ "qa_id": 9000000061,
+ "shots": {
+  "guide": {
+   "route": "/guide/bank",
+   "settle": 3000,
+   "actions": [
+    {
+     "wait": 3.0
+    },
+    {
+     "eval": "(()=>{const el=[...document.querySelectorAll('summary,h2')].find(e=>e.textContent.trim().startsWith('Базовий рахунок'));window.scrollTo({top:el.getBoundingClientRect().top+scrollY-90,behavior:'smooth'})})()"
+    },
+    {
+     "wait": 9.5
+    }
+   ]
+  }
+ }
+}

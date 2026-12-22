@@ -9,15 +9,9 @@
    "t1": 5.16
   },
   {
-   "type": "card",
+   "type": "phone",
    "from": "w:7",
    "t0": 5.16,
-   "t1": 11.4
-  },
-  {
-   "type": "card",
-   "from": "w:19",
-   "t0": 11.4,
    "t1": 16.26
   },
   {
@@ -41,37 +35,42 @@
   },
   {
    "t": 5.3,
-   "name": "pop2",
-   "gain": -14
+   "name": "pop1",
+   "gain": -12
   },
   {
    "t": 8.58,
-   "name": "pop2",
-   "gain": -14
+   "name": "pop1",
+   "gain": -12
   },
   {
-   "t": 11.4,
-   "name": "whoosh2",
+   "t": 11.54,
+   "name": "pop1",
+   "gain": -12
+  },
+  {
+   "t": 14.34,
+   "name": "pop1",
    "gain": -12
   },
   {
    "t": 16.26,
-   "name": "whoosh3",
+   "name": "whoosh2",
    "gain": -12
   },
   {
    "t": 17.18,
-   "name": "pop2",
+   "name": "pop1",
    "gain": -14
   },
   {
    "t": 21.82,
-   "name": "pop2",
+   "name": "pop1",
    "gain": -14
   },
   {
    "t": 23.36,
-   "name": "pop2",
+   "name": "pop1",
    "gain": -14
   },
   {

@@ -2,7 +2,7 @@
  "matched": 47,
  "of": 50,
  "median_abs_lag": 0.0,
- "max_abs_lag": 0.3,
+ "max_abs_lag": 0.35,
  "words": [
   {
    "word": "Банк",
@@ -67,8 +67,8 @@
   {
    "word": "перебуваєте",
    "caption_t": 6.44,
-   "audio_t": 6.46,
-   "lag": 0.02
+   "audio_t": 6.44,
+   "lag": 0.0
   },
   {
    "word": "в",
@@ -121,14 +121,14 @@
   {
    "word": "Відповідь —",
    "caption_t": 11.52,
-   "audio_t": 11.62,
-   "lag": 0.1
+   "audio_t": 11.52,
+   "lag": 0.0
   },
   {
    "word": "протягом",
-   "caption_t": 12.4,
+   "caption_t": 12.23,
    "audio_t": 12.58,
-   "lag": 0.18
+   "lag": 0.35
   },
   {
    "word": "10",
@@ -169,8 +169,8 @@
   {
    "word": "Відмовити",
    "caption_t": 16.38,
-   "audio_t": 16.4,
-   "lag": 0.02
+   "audio_t": 16.38,
+   "lag": -0.0
   },
   {
    "word": "можуть",
@@ -223,8 +223,8 @@
   {
    "word": "У",
    "caption_t": 20.38,
-   "audio_t": 20.4,
-   "lag": 0.02
+   "audio_t": 20.38,
+   "lag": -0.0
   },
   {
    "word": "листі",
@@ -283,8 +283,8 @@
   {
    "word": "у",
    "caption_t": 27.28,
-   "audio_t": 27.32,
-   "lag": 0.04
+   "audio_t": 27.3,
+   "lag": 0.02
   }
  ]
 }

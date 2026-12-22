@@ -58,6 +58,9 @@ def headline_html(h, cls="hl"):
     return "".join(f'<div class="{cls}-line"><span>{ln}</span></div>' for ln in lines)
 
 
+TOTAL_CAP = [1e9]
+
+
 def build(d):
     d = pathlib.Path(d)
     words = json.loads((d / "words.json").read_text())
@@ -103,15 +106,18 @@ def build(d):
             shutil.copytree(src, out / "assets" / sub, dirs_exist_ok=True)
 
     body, js = [], []
+    TOTAL_CAP[0] = total
     z = 1
     for n, s in enumerate(scenes):
         sid = f"s{n}"; t0, t1 = s["t0"], s["t1"]; dur = round(t1 - t0, 3)
         typ = s["type"]
+        s["_hold"] = 0.4 if n + 1 < len(scenes) and scenes[n + 1]["type"] != "phone" else 0
         inner, tw = SCENES[typ](sid, s, t0, dur)
         if typ == "phone" and any(sh["src"].endswith((".mp4", ".webm", ".mov")) for sh in s.get("shots", [])):
             # a <video> takes no timing from a timed wrapper: this scene's wrapper stays untimed, GSAP shows/hides it
             body.append(f'<div id="{sid}" class="scene scene-{typ} untimed" style="z-index:{z};opacity:0">{inner}</div>')
-            js.append(f'tl.set("#{sid}", {{opacity:1}}, {t0}); tl.set("#{sid}", {{opacity:0}}, {t1});')
+            off = round(min(t1 + s["_hold"], total), 3)
+            js.append(f'tl.set("#{sid}", {{opacity:1}}, {t0}); tl.set("#{sid}", {{opacity:0}}, {off});')
         else:
             # hold this scene under the next one while it fades in (no dark frame between scenes)
             hold = 0.4 if n + 1 < len(scenes) and scenes[n + 1]["type"] != "phone" else 0
@@ -253,7 +259,7 @@ def sc_phone(sid, s, t0, dur):
     shots = s["shots"]
     media = []
     for i, sh in enumerate(shots):
-        st = sh["t"]; en = shots[i + 1]["t"] if i + 1 < len(shots) else t0 + dur
+        st = sh["t"]; en = shots[i + 1]["t"] if i + 1 < len(shots) else min(t0 + dur + s.get("_hold", 0), TOTAL_CAP[0])
         src = sh["src"]
         if src.endswith((".mp4", ".webm", ".mov")):
             media.append(f'<video id="{sid}-v{i}" class="clip scr" src="assets/screens/{src}" muted playsinline '
@@ -325,7 +331,7 @@ def sc_cta(sid, s, t0, dur):
              f'<div class="cta-mark" id="{sid}-mk">Активні Українці <span class="flags">🇺🇦🇩🇰</span></div>'
              f'<div class="cta-line" id="{sid}-l1"' + (f' style="font-size:{s["line_size"]}px"' if s.get("line_size") else "") + f'>{s.get("line", "Відкрий застосунок у")}</div>'
              f'<div class="cta-handle" id="{sid}-hd">@ActiveUkrainians_bot</div>'
-             f'<div class="cta-btn" id="{sid}-bt">{s.get("button", "Відкрити застосунок")}</div>'
+             f'<div class="cta-btn{" long" if len(s.get("button", "")) > 24 else ""}" id="{sid}-bt">{s.get("button", "Відкрити застосунок")}</div>'
              f'<div class="tap" id="{sid}-tap" style="left:{W / 2 - 60}px;top:{860 - 60}px"></div>'
              f'<div class="stripe"><i></i><b></b></div></div>')
     tw = [f'tl.fromTo("#{sid}-mk", {{opacity:0, y:-20}}, {{opacity:1, y:0, duration:0.4}}, {t0 + 0.1});',
@@ -440,6 +446,7 @@ html, body { width:1080px; height:1920px; overflow:hidden; background:#0b1b3a; }
 .cta-line { margin-top:70px; font-weight:800; font-size:84px; color:#fff; }
 .cta-handle { margin-top:30px; font-weight:800; font-size:72px; color:#0b1b3a; background:#ffd500; border-radius:28px; padding:18px 40px; }
 .cta-btn { position:absolute; top:800px; font-weight:800; font-size:54px; color:#fff; background:#2aabee; border-radius:999px; padding:30px 70px; }
+.cta-btn.long { max-width:820px; font-size:48px; line-height:1.15; text-align:center; border-radius:60px; padding:26px 56px; }
 .stripe { position:absolute; left:0; right:0; bottom:0; height:22px; display:flex; transform-origin:left; }
 .stripe i { flex:1; background:#0057b7; } .stripe b { flex:1; background:#ffd500; }
 .captions { position:absolute; left:0; right:0; top:0; height:1920px; z-index:50; pointer-events:none; }
