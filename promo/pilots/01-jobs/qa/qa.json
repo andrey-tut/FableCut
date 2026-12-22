@@ -1,51 +1,51 @@
 {
  "file": "au-01-jobs.mp4",
- "size_mb": 3.43,
- "duration": 22.22,
- "asr_final_4o": "Шукаєш роботу без данської? У застосунку є фільтр без данської. Десятки вакансій, де вистачить англійської. Кожна назва українською, поруч оригінал. Вкажи свою адресу і найближчі будуть зверху. Відкрий застосунок у Active Ukrainians Bot.",
+ "size_mb": 3.38,
+ "duration": 22.16,
+ "asr_final_4o": "Шукаєте роботу без данської? У застосунку є фільтр без данської. Десятки вакансій, де вистачить англійської. Кожна назва українською, поруч оригінал. Вкажіть свою адресу, і найближчі будуть зверху. Відкрийте застосунок у Active Ukrainians Bot.",
  "asr_ratio": 1.0,
  "vo_silences_over_0.6s": 0,
- "loudness_lufs": -14.34,
- "true_peak_db": -1.41,
+ "loudness_lufs": -14.36,
+ "true_peak_db": -1.48,
  "sync_check": [
   {
    "word": "роботу",
-   "t": 1.51,
-   "frame": "sync-w1-1.51.png",
-   "audio_window": "0.61-2.21",
-   "heard": "Kājas robotu bez.",
+   "t": 1.36,
+   "frame": "sync-w1-1.36.png",
+   "audio_window": "0.46-2.06",
+   "heard": "Тукај ете роботу без",
    "word_heard_in_window": true
   },
   {
    "word": "застосунку",
-   "t": 3.82,
-   "frame": "sync-w5-3.82.png",
-   "audio_window": "2.92-4.52",
-   "heard": "Уза стосунку є.",
+   "t": 3.66,
+   "frame": "sync-w5-3.66.png",
+   "audio_window": "2.76-4.36",
+   "heard": "U zastosunku je.",
    "word_heard_in_window": true
   },
   {
-   "word": "вистачить",
-   "t": 8.23,
-   "frame": "sync-w13-8.23.png",
-   "audio_window": "7.33-8.93",
-   "heard": "Deve stačiť angličtina.",
+   "word": "англійської.",
+   "t": 8.71,
+   "frame": "sync-w14-8.71.png",
+   "audio_window": "7.81-9.41",
+   "heard": "Wystarczy ten wiskoje.",
    "word_heard_in_window": false
   },
   {
-   "word": "назва —",
-   "t": 10.26,
-   "frame": "sync-w16-10.26.png",
-   "audio_window": "9.36-10.96",
-   "heard": "Košna nazva Ukraina?",
+   "word": "українською,",
+   "t": 10.72,
+   "frame": "sync-w17-10.72.png",
+   "audio_window": "9.82-11.42",
+   "heard": "Назва українською?",
    "word_heard_in_window": true
   },
   {
    "word": "зверху.",
-   "t": 16.28,
-   "frame": "sync-w26-16.28.png",
-   "audio_window": "15.38-16.98",
-   "heard": "Що буде зверху?",
+   "t": 16.08,
+   "frame": "sync-w26-16.08.png",
+   "audio_window": "15.18-16.78",
+   "heard": "Будуть зверху.",
    "word_heard_in_window": true
   }
  ]

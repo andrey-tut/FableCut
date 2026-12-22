@@ -2,7 +2,7 @@
  "matched": 30,
  "of": 34,
  "median_abs_lag": 0.0,
- "max_abs_lag": 0.4,
+ "max_abs_lag": 0.38,
  "words": [
   {
    "word": "Як",
@@ -12,177 +12,177 @@
   },
   {
    "word": "дешевше",
-   "caption_t": 0.8,
-   "audio_t": 0.8,
-   "lag": 0.0
+   "caption_t": 0.78,
+   "audio_t": 0.76,
+   "lag": -0.02
   },
   {
    "word": "поїхати",
-   "caption_t": 1.72,
-   "audio_t": 1.72,
-   "lag": 0.0
+   "caption_t": 1.56,
+   "audio_t": 1.58,
+   "lag": 0.02
   },
   {
    "word": "додому?",
-   "caption_t": 2.3,
-   "audio_t": 2.3,
-   "lag": -0.0
+   "caption_t": 2.18,
+   "audio_t": 2.18,
+   "lag": 0.0
   },
   {
    "word": "«Дешево",
-   "caption_t": 3.64,
-   "audio_t": 3.64,
+   "caption_t": 3.5,
+   "audio_t": 3.5,
    "lag": 0.0
   },
   {
    "word": "додому»:",
-   "caption_t": 3.94,
-   "audio_t": 3.96,
-   "lag": 0.02
-  },
-  {
-   "word": "автобус",
-   "caption_t": 5.22,
-   "audio_t": 5.22,
+   "caption_t": 3.8,
+   "audio_t": 3.8,
    "lag": -0.0
   },
   {
+   "word": "автобус",
+   "caption_t": 5.1,
+   "audio_t": 4.92,
+   "lag": -0.18
+  },
+  {
    "word": "з",
-   "caption_t": 5.34,
-   "audio_t": 5.34,
-   "lag": 0.0
+   "caption_t": 5.24,
+   "audio_t": 5.24,
+   "lag": -0.0
+  },
+  {
+   "word": "Копенгагена",
+   "caption_t": 5.48,
+   "audio_t": 5.52,
+   "lag": 0.04
   },
   {
    "word": "до",
-   "caption_t": 6.22,
-   "audio_t": 6.2,
-   "lag": -0.02
+   "caption_t": 5.94,
+   "audio_t": 5.94,
+   "lag": 0.0
   },
   {
    "word": "Києва —",
-   "caption_t": 6.5,
-   "audio_t": 6.5,
+   "caption_t": 6.28,
+   "audio_t": 6.28,
    "lag": 0.0
   },
   {
    "word": "за",
-   "caption_t": 6.88,
-   "audio_t": 6.88,
-   "lag": 0.0
+   "caption_t": 6.64,
+   "audio_t": 6.64,
+   "lag": -0.0
   },
   {
    "word": "«Дешеві",
-   "caption_t": 9.32,
-   "audio_t": 9.32,
-   "lag": -0.0
-  },
-  {
-   "word": "рейси»:",
-   "caption_t": 9.58,
-   "audio_t": 9.58,
-   "lag": -0.0
-  },
-  {
-   "word": "Ryanair",
-   "caption_t": 10.02,
-   "audio_t": 10.42,
-   "lag": 0.4
-  },
-  {
-   "word": "і",
-   "caption_t": 10.86,
-   "audio_t": 10.88,
-   "lag": 0.02
-  },
-  {
-   "word": "з",
-   "caption_t": 11.72,
-   "audio_t": 11.72,
-   "lag": 0.0
-  },
-  {
-   "word": "Данії,",
-   "caption_t": 12.26,
-   "audio_t": 12.3,
+   "caption_t": 9.06,
+   "audio_t": 9.1,
    "lag": 0.04
   },
   {
+   "word": "рейси»:",
+   "caption_t": 9.42,
+   "audio_t": 9.42,
+   "lag": 0.0
+  },
+  {
+   "word": "і",
+   "caption_t": 10.92,
+   "audio_t": 11.04,
+   "lag": 0.12
+  },
+  {
+   "word": "з",
+   "caption_t": 11.76,
+   "audio_t": 11.82,
+   "lag": 0.06
+  },
+  {
+   "word": "Данії,",
+   "caption_t": 12.3,
+   "audio_t": 12.3,
+   "lag": 0.0
+  },
+  {
    "word": "перевіряємо",
-   "caption_t": 13.0,
-   "audio_t": 13.02,
+   "caption_t": 12.92,
+   "audio_t": 12.94,
    "lag": 0.02
   },
   {
    "word": "щоранку.",
-   "caption_t": 13.52,
-   "audio_t": 13.52,
-   "lag": 0.0
-  },
-  {
-   "word": "Календар",
-   "caption_t": 14.74,
-   "audio_t": 14.76,
-   "lag": 0.02
-  },
-  {
-   "word": "покаже",
-   "caption_t": 15.2,
-   "audio_t": 15.2,
+   "caption_t": 13.4,
+   "audio_t": 13.4,
    "lag": -0.0
   },
   {
+   "word": "Календар",
+   "caption_t": 14.64,
+   "audio_t": 14.64,
+   "lag": 0.0
+  },
+  {
+   "word": "покаже",
+   "caption_t": 15.06,
+   "audio_t": 15.08,
+   "lag": 0.02
+  },
+  {
    "word": "найдешевший",
-   "caption_t": 15.7,
-   "audio_t": 15.72,
+   "caption_t": 15.52,
+   "audio_t": 15.54,
    "lag": 0.02
   },
   {
    "word": "день.",
-   "caption_t": 16.46,
-   "audio_t": 16.46,
+   "caption_t": 16.32,
+   "audio_t": 16.32,
    "lag": -0.0
   },
   {
    "word": "Квитки —",
-   "caption_t": 17.44,
-   "audio_t": 17.46,
-   "lag": 0.02
+   "caption_t": 17.14,
+   "audio_t": 17.36,
+   "lag": 0.22
   },
   {
    "word": "напряму",
-   "caption_t": 18.12,
-   "audio_t": 18.14,
-   "lag": 0.02
+   "caption_t": 17.56,
+   "audio_t": 17.56,
+   "lag": -0.0
   },
   {
    "word": "в",
-   "caption_t": 18.48,
-   "audio_t": 18.48,
-   "lag": -0.0
+   "caption_t": 18.12,
+   "audio_t": 18.12,
+   "lag": 0.0
   },
   {
    "word": "перевізника.",
-   "caption_t": 18.62,
-   "audio_t": 18.62,
+   "caption_t": 18.28,
+   "audio_t": 18.28,
    "lag": 0.0
   },
   {
-   "word": "Відкрий",
-   "caption_t": 19.88,
-   "audio_t": 19.88,
-   "lag": -0.0
+   "word": "Відкрийте",
+   "caption_t": 19.16,
+   "audio_t": 19.54,
+   "lag": 0.38
   },
   {
    "word": "застосунок",
-   "caption_t": 20.12,
-   "audio_t": 20.12,
-   "lag": 0.0
+   "caption_t": 20.04,
+   "audio_t": 20.0,
+   "lag": -0.04
   },
   {
    "word": "у",
-   "caption_t": 20.94,
-   "audio_t": 20.96,
-   "lag": 0.02
+   "caption_t": 20.76,
+   "audio_t": 20.76,
+   "lag": 0.0
   }
  ]
 }

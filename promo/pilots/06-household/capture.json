@@ -1,0 +1,29 @@
+{
+ "host": "prod",
+ "qa_id": 9000000062,
+ "shots": {
+  "home": {
+   "route": "/household",
+   "settle": 3000,
+   "actions": [
+    {
+     "wait": 6.3
+    },
+    {
+     "scroll": 560,
+     "dur": 1.2
+    },
+    {
+     "wait": 3.0
+    },
+    {
+     "scroll": 260,
+     "dur": 1.2
+    },
+    {
+     "wait": 3.2
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,52 @@
+{
+ "file": "au-06-household.mp4",
+ "size_mb": 3.14,
+ "duration": 21.38,
+ "asr_final_4o": "Коли вмикати пралку? Застосунок показує ціну електрики по годинах і найдешевші години сьогодні. А нижче пальне - бензин чи дизель. Найдешевші заправки поруч уже зверху. Відкрийте застосунок у Active Ukrainians Bot.",
+ "asr_ratio": 1.0,
+ "vo_silences_over_0.6s": 0,
+ "loudness_lufs": -14.37,
+ "true_peak_db": -1.34,
+ "sync_check": [
+  {
+   "word": "вмикати",
+   "t": 1.24,
+   "frame": "sync-w1-1.24.png",
+   "audio_window": "0.34-1.94",
+   "heard": "Могли вмикати, правда?",
+   "word_heard_in_window": true
+  },
+  {
+   "word": "показує",
+   "t": 3.82,
+   "frame": "sync-w4-3.82.png",
+   "audio_window": "2.92-4.52",
+   "heard": "Rysunek pokazuje cyno",
+   "word_heard_in_window": true
+  },
+  {
+   "word": "сьогодні.",
+   "t": 8.32,
+   "frame": "sync-w12-8.32.png",
+   "audio_window": "7.42-9.02",
+   "heard": "Подивись сьогодні.",
+   "word_heard_in_window": true
+  },
+  {
+   "word": "пальне:",
+   "t": 10.23,
+   "frame": "sync-w15-10.23.png",
+   "audio_window": "9.33-10.93",
+   "heard": "Ameistia balné.",
+   "word_heard_in_window": false
+  },
+  {
+   "word": "Відкрийте",
+   "t": 16.29,
+   "frame": "sync-w24-16.29.png",
+   "audio_window": "15.39-16.99",
+   "heard": "Відкрийте застосунок",
+   "word_heard_in_window": true
+  }
+ ]
+}

@@ -1,0 +1,158 @@
+{
+ "matched": 25,
+ "of": 28,
+ "median_abs_lag": 0.0,
+ "max_abs_lag": 0.3,
+ "words": [
+  {
+   "word": "Коли",
+   "caption_t": 0.3,
+   "audio_t": 0.0,
+   "lag": -0.3
+  },
+  {
+   "word": "вмикати",
+   "caption_t": 0.88,
+   "audio_t": 0.88,
+   "lag": -0.0
+  },
+  {
+   "word": "пралку?",
+   "caption_t": 1.6,
+   "audio_t": 1.6,
+   "lag": 0.0
+  },
+  {
+   "word": "Застосунок",
+   "caption_t": 2.86,
+   "audio_t": 2.86,
+   "lag": -0.0
+  },
+  {
+   "word": "показує",
+   "caption_t": 3.46,
+   "audio_t": 3.46,
+   "lag": 0.0
+  },
+  {
+   "word": "ціну",
+   "caption_t": 4.18,
+   "audio_t": 4.16,
+   "lag": -0.02
+  },
+  {
+   "word": "електрики",
+   "caption_t": 4.6,
+   "audio_t": 4.62,
+   "lag": 0.02
+  },
+  {
+   "word": "по",
+   "caption_t": 5.28,
+   "audio_t": 5.3,
+   "lag": 0.02
+  },
+  {
+   "word": "годинах —",
+   "caption_t": 5.48,
+   "audio_t": 5.5,
+   "lag": 0.02
+  },
+  {
+   "word": "і",
+   "caption_t": 6.3,
+   "audio_t": 6.3,
+   "lag": 0.0
+  },
+  {
+   "word": "найдешевші",
+   "caption_t": 6.48,
+   "audio_t": 6.48,
+   "lag": 0.0
+  },
+  {
+   "word": "години",
+   "caption_t": 7.36,
+   "audio_t": 7.36,
+   "lag": 0.0
+  },
+  {
+   "word": "сьогодні.",
+   "caption_t": 7.8,
+   "audio_t": 7.8,
+   "lag": 0.0
+  },
+  {
+   "word": "А",
+   "caption_t": 9.38,
+   "audio_t": 9.42,
+   "lag": 0.04
+  },
+  {
+   "word": "пальне:",
+   "caption_t": 10.02,
+   "audio_t": 10.1,
+   "lag": 0.08
+  },
+  {
+   "word": "бензин",
+   "caption_t": 11.1,
+   "audio_t": 11.1,
+   "lag": 0.0
+  },
+  {
+   "word": "чи",
+   "caption_t": 11.36,
+   "audio_t": 11.38,
+   "lag": 0.02
+  },
+  {
+   "word": "дизель,",
+   "caption_t": 11.68,
+   "audio_t": 11.68,
+   "lag": 0.0
+  },
+  {
+   "word": "найдешевші",
+   "caption_t": 12.7,
+   "audio_t": 12.72,
+   "lag": 0.02
+  },
+  {
+   "word": "заправки",
+   "caption_t": 13.36,
+   "audio_t": 13.36,
+   "lag": -0.0
+  },
+  {
+   "word": "поруч",
+   "caption_t": 14.0,
+   "audio_t": 14.0,
+   "lag": 0.0
+  },
+  {
+   "word": "уже",
+   "caption_t": 14.58,
+   "audio_t": 14.58,
+   "lag": -0.0
+  },
+  {
+   "word": "зверху.",
+   "caption_t": 14.98,
+   "audio_t": 14.98,
+   "lag": -0.0
+  },
+  {
+   "word": "застосунок",
+   "caption_t": 16.52,
+   "audio_t": 16.5,
+   "lag": -0.02
+  },
+  {
+   "word": "у",
+   "caption_t": 17.26,
+   "audio_t": 17.24,
+   "lag": -0.02
+  }
+ ]
+}

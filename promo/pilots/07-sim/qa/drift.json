@@ -1,0 +1,188 @@
+{
+ "matched": 30,
+ "of": 33,
+ "median_abs_lag": 0.0,
+ "max_abs_lag": 0.44,
+ "words": [
+  {
+   "word": "Переплачуєте",
+   "caption_t": 0.3,
+   "audio_t": 0.0,
+   "lag": -0.3
+  },
+  {
+   "word": "за",
+   "caption_t": 1.44,
+   "audio_t": 1.44,
+   "lag": 0.0
+  },
+  {
+   "word": "мобільний?",
+   "caption_t": 1.88,
+   "audio_t": 1.86,
+   "lag": -0.02
+  },
+  {
+   "word": "Тут",
+   "caption_t": 2.94,
+   "audio_t": 2.94,
+   "lag": 0.0
+  },
+  {
+   "word": "данські",
+   "caption_t": 2.94,
+   "audio_t": 2.94,
+   "lag": 0.0
+  },
+  {
+   "word": "тарифи",
+   "caption_t": 3.46,
+   "audio_t": 3.46,
+   "lag": 0.0
+  },
+  {
+   "word": "від",
+   "caption_t": 4.14,
+   "audio_t": 4.14,
+   "lag": -0.0
+  },
+  {
+   "word": "дешевших —",
+   "caption_t": 4.36,
+   "audio_t": 4.36,
+   "lag": 0.0
+  },
+  {
+   "word": "ціна,",
+   "caption_t": 4.92,
+   "audio_t": 4.92,
+   "lag": 0.0
+  },
+  {
+   "word": "інтернет",
+   "caption_t": 5.88,
+   "audio_t": 5.88,
+   "lag": 0.0
+  },
+  {
+   "word": "і",
+   "caption_t": 6.22,
+   "audio_t": 6.22,
+   "lag": -0.0
+  },
+  {
+   "word": "дзвінки.",
+   "caption_t": 6.48,
+   "audio_t": 6.48,
+   "lag": 0.0
+  },
+  {
+   "word": "Оберіть",
+   "caption_t": 7.54,
+   "audio_t": 7.62,
+   "lag": 0.08
+  },
+  {
+   "word": "«до",
+   "caption_t": 7.72,
+   "audio_t": 7.7,
+   "lag": -0.02
+  },
+  {
+   "word": "чи",
+   "caption_t": 8.54,
+   "audio_t": 8.54,
+   "lag": -0.0
+  },
+  {
+   "word": "«Дзвінки",
+   "caption_t": 8.98,
+   "audio_t": 8.98,
+   "lag": -0.0
+  },
+  {
+   "word": "в",
+   "caption_t": 9.42,
+   "audio_t": 9.42,
+   "lag": 0.0
+  },
+  {
+   "word": "Україну» —",
+   "caption_t": 9.56,
+   "audio_t": 9.56,
+   "lag": 0.0
+  },
+  {
+   "word": "і",
+   "caption_t": 10.04,
+   "audio_t": 10.42,
+   "lag": 0.38
+  },
+  {
+   "word": "бачите",
+   "caption_t": 10.58,
+   "audio_t": 10.62,
+   "lag": 0.04
+  },
+  {
+   "word": "лише",
+   "caption_t": 11.02,
+   "audio_t": 11.02,
+   "lag": 0.0
+  },
+  {
+   "word": "своє.",
+   "caption_t": 11.46,
+   "audio_t": 11.48,
+   "lag": 0.02
+  },
+  {
+   "word": "Номер",
+   "caption_t": 12.64,
+   "audio_t": 12.64,
+   "lag": 0.0
+  },
+  {
+   "word": "можна",
+   "caption_t": 12.74,
+   "audio_t": 12.74,
+   "lag": -0.0
+  },
+  {
+   "word": "взяти",
+   "caption_t": 13.06,
+   "audio_t": 13.06,
+   "lag": 0.0
+  },
+  {
+   "word": "за",
+   "caption_t": 13.34,
+   "audio_t": 13.34,
+   "lag": 0.0
+  },
+  {
+   "word": "день,",
+   "caption_t": 13.68,
+   "audio_t": 13.84,
+   "lag": 0.16
+  },
+  {
+   "word": "онлайн.",
+   "caption_t": 13.86,
+   "audio_t": 14.3,
+   "lag": 0.44
+  },
+  {
+   "word": "застосунок",
+   "caption_t": 15.66,
+   "audio_t": 15.66,
+   "lag": -0.0
+  },
+  {
+   "word": "у",
+   "caption_t": 16.34,
+   "audio_t": 16.34,
+   "lag": 0.0
+  }
+ ]
+}
