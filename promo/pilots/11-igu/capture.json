@@ -1,0 +1,39 @@
+{
+ "host": "prod",
+ "qa_id": 9000000061,
+ "shots": {
+  "guide": {
+   "route": "/guide/igu",
+   "settle": 3000,
+   "actions": [
+    {
+     "wait": 2.9
+    },
+    {
+     "eval": "(()=>{const el=[...document.querySelectorAll('summary,h2')].find(e=>e.textContent.trim().startsWith('Гроші'));window.scrollTo({top:el.getBoundingClientRect().top+scrollY-90,behavior:'smooth'})})()"
+    },
+    {
+     "wait": 0.9
+    },
+    {
+     "tap": "summary:has-text('Гроші')"
+    },
+    {
+     "wait": 1.9
+    },
+    {
+     "eval": "(()=>{const el=[...document.querySelectorAll('summary,h2')].find(e=>e.textContent.trim().startsWith('Скільки годин'));window.scrollTo({top:el.getBoundingClientRect().top+scrollY-90,behavior:'smooth'})})()"
+    },
+    {
+     "wait": 5.6
+    },
+    {
+     "eval": "window.scrollTo({top:0,behavior:'smooth'})"
+    },
+    {
+     "wait": 5.4
+    }
+   ]
+  }
+ }
+}

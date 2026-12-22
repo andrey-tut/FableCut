@@ -1,19 +1,19 @@
 {
  "file": "au-12-workpermit.mp4",
- "size_mb": 3.02,
+ "size_mb": 3.81,
  "duration": 30.64,
- "asr_final_4o": "Робоча віза: поріг зарплати знизили. З 1 січня українцям вистачить 322 тисяч крон на рік, а не 552. Але не в кожній компанії: повний робочий день, колективна угода, а в компанії - окремий сертифікат Ciri. Маєте спецдозвіл - переходити не обов'язково. Умови і порівняння - відкрите за стосунок у @active_ukrainians_bot.",
- "asr_ratio": 0.738,
+ "asr_final_4o": "Робоча віза: поріг зарплати знизили. З першого січня українцям вистачить 322 тисяч крон на рік, а не 552. Але не в кожній компанії. Повний робочий день, колективна угода, а в компанії окремий сертифікат CIRI. Маєте спецдозвіл – переходити не обов'язково. Умови й порівняння – відкритте за стосунок у Active Ukrainians Bot.",
+ "asr_ratio": 0.819,
  "vo_silences_over_0.6s": 0,
- "loudness_lufs": -14.2,
- "true_peak_db": -1.29,
+ "loudness_lufs": -14.22,
+ "true_peak_db": -1.4,
  "sync_check": [
   {
    "word": "віза:",
    "t": 1.22,
    "frame": "sync-w1-1.22.png",
    "audio_window": "0.32-1.92",
-   "heard": "Робоча віза.",
+   "heard": "Робоча віза",
    "word_heard_in_window": true
   },
   {
@@ -29,7 +29,7 @@
    "t": 10.3,
    "frame": "sync-w16-10.30.png",
    "audio_window": "9.40-11.00",
-   "heard": "Piat esolt piat desatet vo.",
+   "heard": "Ne piatësolt piatësatë dvo.",
    "word_heard_in_window": false
   },
   {
@@ -45,8 +45,8 @@
    "t": 18.39,
    "frame": "sync-w31-18.39.png",
    "audio_window": "17.49-19.09",
-   "heard": "Okrémy certifikát Siri.",
-   "word_heard_in_window": false
+   "heard": "Okrami certifikat siri.",
+   "word_heard_in_window": true
   }
  ]
 }

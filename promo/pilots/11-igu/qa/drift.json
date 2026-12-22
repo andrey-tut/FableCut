@@ -2,7 +2,7 @@
  "matched": 49,
  "of": 56,
  "median_abs_lag": 0.0,
- "max_abs_lag": 0.34,
+ "max_abs_lag": 0.3,
  "words": [
   {
    "word": "Без",
@@ -13,14 +13,14 @@
   {
    "word": "данської",
    "caption_t": 0.74,
-   "audio_t": 0.76,
-   "lag": 0.02
+   "audio_t": 0.74,
+   "lag": 0.0
   },
   {
    "word": "не",
    "caption_t": 1.48,
-   "audio_t": 1.5,
-   "lag": 0.02
+   "audio_t": 1.48,
+   "lag": 0.0
   },
   {
    "word": "беруть",
@@ -55,8 +55,8 @@
   {
    "word": "роки",
    "caption_t": 4.92,
-   "audio_t": 4.92,
-   "lag": 0.0
+   "audio_t": 4.94,
+   "lag": 0.02
   },
   {
    "word": "працюєте",
@@ -79,14 +79,14 @@
   {
    "word": "компанії,",
    "caption_t": 6.36,
-   "audio_t": 6.4,
-   "lag": 0.04
+   "audio_t": 6.36,
+   "lag": 0.0
   },
   {
    "word": "а",
    "caption_t": 7.18,
-   "audio_t": 7.18,
-   "lag": -0.0
+   "audio_t": 7.14,
+   "lag": -0.04
   },
   {
    "word": "мову",
@@ -133,14 +133,14 @@
   {
    "word": "тиждень",
    "caption_t": 13.22,
-   "audio_t": 13.22,
-   "lag": 0.0
+   "audio_t": 13.26,
+   "lag": 0.04
   },
   {
    "word": "і",
    "caption_t": 13.5,
-   "audio_t": 13.52,
-   "lag": 0.02
+   "audio_t": 13.5,
+   "lag": 0.0
   },
   {
    "word": "23",
@@ -151,20 +151,20 @@
   {
    "word": "тижні",
    "caption_t": 14.76,
-   "audio_t": 14.78,
-   "lag": 0.02
+   "audio_t": 14.76,
+   "lag": 0.0
   },
   {
    "word": "навчання.",
    "caption_t": 15.2,
-   "audio_t": 15.22,
-   "lag": 0.02
+   "audio_t": 15.2,
+   "lag": -0.0
   },
   {
    "word": "Вік",
    "caption_t": 16.44,
-   "audio_t": 16.4,
-   "lag": -0.04
+   "audio_t": 16.34,
+   "lag": -0.1
   },
   {
    "word": "від",
@@ -181,20 +181,20 @@
   {
    "word": "до",
    "caption_t": 17.62,
-   "audio_t": 17.44,
-   "lag": -0.18
+   "audio_t": 17.6,
+   "lag": -0.02
   },
   {
    "word": "49,",
    "caption_t": 17.7,
-   "audio_t": 17.68,
-   "lag": -0.02
+   "audio_t": 17.7,
+   "lag": 0.0
   },
   {
    "word": "данську",
    "caption_t": 18.96,
-   "audio_t": 18.62,
-   "lag": -0.34
+   "audio_t": 18.98,
+   "lag": 0.02
   },
   {
    "word": "знати",
@@ -211,20 +211,20 @@
   {
    "word": "Але",
    "caption_t": 21.24,
-   "audio_t": 21.24,
-   "lag": -0.0
+   "audio_t": 21.22,
+   "lag": -0.02
   },
   {
    "word": "це",
    "caption_t": 21.36,
-   "audio_t": 21.34,
-   "lag": -0.02
+   "audio_t": 21.36,
+   "lag": 0.0
   },
   {
    "word": "не",
    "caption_t": 21.64,
-   "audio_t": 21.66,
-   "lag": 0.02
+   "audio_t": 21.64,
+   "lag": -0.0
   },
   {
    "word": "віза:",
