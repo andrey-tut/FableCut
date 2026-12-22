@@ -1,0 +1,78 @@
+{
+ "lead": 0.3,
+ "tail": 2.2,
+ "pre": 0.12,
+ "cover": 1.2,
+ "scenes": [
+  {
+   "type": "illus",
+   "from": "0",
+   "img": "hook",
+   "headline": "Нудно\n<em>ввечері</em>?"
+  },
+  {
+   "type": "phone",
+   "from": "w:2",
+   "shots": [
+    {
+     "src": "catalog.mp4",
+     "at": "w:2"
+    },
+    {
+     "src": "chess.mp4",
+     "at": "w:8"
+    },
+    {
+     "src": "klondike.mp4",
+     "at": "w:10"
+    },
+    {
+     "src": "anagrams.mp4",
+     "at": "w:11",
+     "media_start": 1.3
+    },
+    {
+     "src": "puzzles.mp4",
+     "at": "w:14",
+     "media_start": 0.3
+    },
+    {
+     "src": "record.mp4",
+     "at": "w:18",
+     "media_start": 10.86
+    },
+    {
+     "src": "top.mp4",
+     "at": "w:24"
+    }
+   ],
+   "labels": [
+    {
+     "at": "w:4",
+     "text": "🎮 94 гри — <em>просто в Telegram</em>"
+    },
+    {
+     "at": "w:9",
+     "text": "Шахи · пасьянси · <em>слова</em>"
+    },
+    {
+     "at": "w:14",
+     "text": "🧩 35 головоломок — <em>одна збірка</em>"
+    },
+    {
+     "at": "w:18",
+     "text": "🏆 Рекорд — <em>конфеті</em>"
+    },
+    {
+     "at": "w:24",
+     "text": "Рейтинг <em>тижня</em>"
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "from": "w:32",
+   "line": "Відкрийте застосунок у"
+  }
+ ]
+}

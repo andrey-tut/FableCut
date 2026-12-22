@@ -1,0 +1,52 @@
+{
+ "file": "au-09-evening.mp4",
+ "size_mb": 3.57,
+ "duration": 24.1,
+ "asr_final_4o": "Нудно ввечері? У «Застосунку» 94 гри просто в Телеграм. Шахи, пасьянси, слова і 35 головоломок в одній збірці. Побили рекорд, конфеті і можна поділитися. А в рейтингу видно, хто найсильніший цього тижня. Відкрийте «Застосунок» у @ActiveUkrainiansBot.",
+ "asr_ratio": 0.923,
+ "vo_silences_over_0.6s": 0,
+ "loudness_lufs": -14.26,
+ "true_peak_db": -1.41,
+ "sync_check": [
+  {
+   "word": "ввечері?",
+   "t": 1.43,
+   "frame": "sync-w1-1.43.png",
+   "audio_window": "0.53-2.13",
+   "heard": "Одно ввечері.",
+   "word_heard_in_window": true
+  },
+  {
+   "word": "застосунку —",
+   "t": 2.53,
+   "frame": "sync-w3-2.53.png",
+   "audio_window": "1.63-3.23",
+   "heard": "Uzasto sunko.",
+   "word_heard_in_window": false
+  },
+  {
+   "word": "Telegram.",
+   "t": 5.73,
+   "frame": "sync-w8-5.73.png",
+   "audio_window": "4.83-6.43",
+   "heard": "Prosto v telegram.",
+   "word_heard_in_window": false
+  },
+  {
+   "word": "рекорд —",
+   "t": 12.15,
+   "frame": "sync-w19-12.15.png",
+   "audio_window": "11.25-12.85",
+   "heard": "Побила рекорд",
+   "word_heard_in_window": true
+  },
+  {
+   "word": "можна",
+   "t": 13.96,
+   "frame": "sync-w22-13.96.png",
+   "audio_window": "13.06-14.66",
+   "heard": "Ці і можна поділитися",
+   "word_heard_in_window": true
+  }
+ ]
+}

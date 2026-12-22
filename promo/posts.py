@@ -15,8 +15,13 @@ def deep(section):
     return f"https://t.me/{BOT}/app?startapp={section}"
 
 
-def share(section, text):
-    return "https://t.me/share/url?" + urllib.parse.urlencode({"url": deep(section), "text": text}, quote_via=urllib.parse.quote)
+def share(section, text, url=None):
+    return "https://t.me/share/url?" + urllib.parse.urlencode({"url": url or deep(section), "text": text}, quote_via=urllib.parse.quote)
+
+
+def link(p):
+    """Main button: the app section, or a bot deep link (p["url"]) for bot flows such as «Разом» (?start=rz_sport)."""
+    return p.get("url") or deep(p["section"])
 
 
 POSTS = [
@@ -133,6 +138,53 @@ POSTS = [
                            "source": "mini app #/sim first card (Lycamobile, 49 kr/міс, перші 3 міс — 19 kr)"}},
      "placement": {"topic": "general chat — coordinator picks", "when": "Thu 18:00",
                    "channel": "yes, same text + video", "stories": "video + stories text"}},
+    {"pilot": "08-padel", "video": "au-08-padel.mp4", "section": "sport",
+     "url": "https://t.me/ActiveUkrainians_bot?start=rz_sport", "button": "🎾 Знайти партнера",
+     "share_text": "Партнер для падела, тенісу чи бігу поруч — знайомство лише за згодою обох",
+     "long": (
+         "🎾 <b>Шукаєте, з ким пограти в падел?</b>\n\n"
+         "Скажіть боту, що, коли й де — падел, теніс, футбол, біг, зал: усього {sport_kinds} видів спорту.\n\n"
+         "• щойно поруч хтось шукає те саме — бот спитає обох\n"
+         "• імена й контакти — лише коли погодились обоє\n"
+         "• у застосунку: «Разом» → «🎾 Шукаю партнера», без дати\n\n"
+         "<i>Вас ніхто не бачить, поки ви самі не погодитесь познайомитися.</i>"),
+     "stories": "🎾 Шукаєте, з ким пограти в падел? Скажіть боту, що, коли й де — познайомимо лише за згодою обох. "
+                "@ActiveUkrainians_bot",
+     "facts": {"sport_kinds": {"value": "48", "as_of": "2026-12-22", "source": "au-together sport catalog (bot ?start=rz_sport)"}},
+     "placement": {"topic": "«Спорт…» or main topic — coordinator picks", "when": "Wed 18:00",
+                   "channel": "yes, same text + video", "stories": "video + stories text"}},
+    {"pilot": "09-evening", "video": "au-09-evening.mp4", "section": "games",
+     "share_text": "94 гри просто в Telegram — шахи, пасьянси, слова й рейтинг тижня",
+     "long": (
+         "🎮 <b>Нудно ввечері?</b>\n\n"
+         "У застосунку — <b>{games_total}</b>, просто в Telegram: нічого не треба завантажувати.\n\n"
+         "• шахи, шашки, пасьянси, слова, аркади\n"
+         "• {puzzles} класичних головоломок в одній збірці «🧩 Головоломки»\n"
+         "• новий рекорд — конфеті й «Поділитися»\n"
+         "• рейтинг тижня: хто з наших найсильніший\n\n"
+         "<i>У рейтингу ви — «Гравець #…»; ім’я — лише якщо самі ввімкнете.</i>"),
+     "stories": "🎮 Нудно ввечері? {games_total} просто в Telegram — шахи, пасьянси, слова й рейтинг тижня. "
+                "Відкрийте застосунок у @ActiveUkrainians_bot",
+     "facts": {"games_total": {"value": "94 гри", "as_of": "2026-12-22", "source": "mini app #/games: 59 tiles + «Головоломки (35)»"},
+               "puzzles": {"value": "35", "as_of": "2026-12-22", "source": "mini app #/games collection tile"}},
+     "placement": {"topic": "general chat — coordinator picks", "when": "Fri or Sat 20:00 — evening",
+                   "channel": "yes, same text + video", "stories": "video + stories text"}},
+    {"pilot": "10-stores", "video": "au-10-stores.mp4", "section": "stores",
+     "share_text": "Коли працюють Netto, føtex і Bilka поруч на свята — відкриті зверху",
+     "long": (
+         "🕯 <b>Як працюють магазини на свята?</b>\n\n"
+         "«Магазини на свята» показує години Netto, føtex і Bilka поруч з вами — на сьогодні, завтра й святкові дні. "
+         "Відкриті — зверху.\n\n"
+         "• обираєте день і мережу\n"
+         "• адреса, відстань і «Мапа» для кожного магазину\n"
+         "• інше місто — одним тапом\n\n"
+         "<i>Години від мереж Salling Group; Rema 1000, Lidl і Meny поки не показуємо.</i>"),
+     "stories": "🕯 Як працюють магазини на свята? Години Netto, føtex і Bilka поруч з вами — відкриті зверху. "
+                "Відкрийте застосунок у @ActiveUkrainians_bot",
+     "facts": {},
+     "placement": {"topic": "general chat — coordinator picks",
+                   "when": "23.12 before noon (time-sensitive); HOLD until au-miniapp confirms the 25.12 hours and the 31.12/1.1 empty state",
+                   "channel": "yes, same text + video", "stories": "video + stories text"}},
 ]
 
 
@@ -146,15 +198,16 @@ def fill(s, facts):
 
 def main():
     out, md = [], ["# Пости до промо-відео «Активні Українці» (пара: відео + текст)\n",
-                   "Telegram HTML. Живі цифри — станом на 21.12.2026: у день публікації оновити (джерела в `posts.json` → `facts`). "
+                   "Telegram HTML. Живі цифри — станом на 21–22.12.2026: у день публікації оновити (джерела в `posts.json` → `facts`). "
                    "Кнопки: inline keyboard (url). Публікує au-engagement; звідси нічого не надсилається.\n"]
     for p in POSTS:
         long_, stories = fill(p["long"], p["facts"]), fill(p["stories"], p["facts"])
         assert visible(long_) <= 600, (p["pilot"], visible(long_))
         assert visible(stories) <= 200, (p["pilot"], visible(stories))
         assert "датськ" not in long_ + stories and "підтвердити номер" not in long_ + stories
-        kb = {"inline_keyboard": [[{"text": "📱 Відкрити застосунок", "url": deep(p["section"])},
-                                   {"text": "📤 Поділитися", "url": share(p["section"], p["share_text"])}]]}
+        btn = p.get("button", "📱 Відкрити застосунок")
+        kb = {"inline_keyboard": [[{"text": btn, "url": link(p)},
+                                   {"text": "📤 Поділитися", "url": share(p["section"], p["share_text"], p.get("url"))}]]}
         out.append({**{k: p[k] for k in ("pilot", "video", "section", "facts", "placement")},
                     "parse_mode": "HTML", "long": long_, "long_template": p["long"], "long_chars": visible(long_),
                     "stories": stories, "stories_template": p["stories"], "stories_chars": visible(stories), "reply_markup": kb})
@@ -162,7 +215,7 @@ def main():
                f"**Куди:** топік {p['placement']['topic']}; коли: {p['placement']['when']}. Канал: {p['placement']['channel']}. "
                f"Сторіз: {p['placement']['stories']}.\n",
                f"**Довгий ({visible(long_)} симв.)**\n", "```html", long_, "```",
-               f"**Кнопки:** [📱 Відкрити застосунок]({deep(p['section'])}) · [📤 Поділитися]({share(p['section'], p['share_text'])})\n",
+               f"**Кнопки:** [{btn}]({link(p)}) · [📤 Поділитися]({share(p['section'], p['share_text'], p.get('url'))})\n",
                f"**Сторіз ({visible(stories)} симв.)**\n", "```", stories, "```",
                "**Живі факти:** " + "; ".join(f"`{k}` = {v['value']} ({v['source']})" for k, v in p["facts"].items()) + "\n"]
     (OUT / "posts.json").write_text(json.dumps(out, ensure_ascii=False, indent=1))

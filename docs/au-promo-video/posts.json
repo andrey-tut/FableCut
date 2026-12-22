@@ -288,5 +288,121 @@
     ]
    ]
   }
+ },
+ {
+  "pilot": "08-padel",
+  "video": "au-08-padel.mp4",
+  "section": "sport",
+  "facts": {
+   "sport_kinds": {
+    "value": "48",
+    "as_of": "2026-12-22",
+    "source": "au-together sport catalog (bot ?start=rz_sport)"
+   }
+  },
+  "placement": {
+   "topic": "«Спорт…» or main topic — coordinator picks",
+   "when": "Wed 18:00",
+   "channel": "yes, same text + video",
+   "stories": "video + stories text"
+  },
+  "parse_mode": "HTML",
+  "long": "🎾 <b>Шукаєте, з ким пограти в падел?</b>\n\nСкажіть боту, що, коли й де — падел, теніс, футбол, біг, зал: усього 48 видів спорту.\n\n• щойно поруч хтось шукає те саме — бот спитає обох\n• імена й контакти — лише коли погодились обоє\n• у застосунку: «Разом» → «🎾 Шукаю партнера», без дати\n\n<i>Вас ніхто не бачить, поки ви самі не погодитесь познайомитися.</i>",
+  "long_template": "🎾 <b>Шукаєте, з ким пограти в падел?</b>\n\nСкажіть боту, що, коли й де — падел, теніс, футбол, біг, зал: усього {sport_kinds} видів спорту.\n\n• щойно поруч хтось шукає те саме — бот спитає обох\n• імена й контакти — лише коли погодились обоє\n• у застосунку: «Разом» → «🎾 Шукаю партнера», без дати\n\n<i>Вас ніхто не бачить, поки ви самі не погодитесь познайомитися.</i>",
+  "long_chars": 339,
+  "stories": "🎾 Шукаєте, з ким пограти в падел? Скажіть боту, що, коли й де — познайомимо лише за згодою обох. @ActiveUkrainians_bot",
+  "stories_template": "🎾 Шукаєте, з ким пограти в падел? Скажіть боту, що, коли й де — познайомимо лише за згодою обох. @ActiveUkrainians_bot",
+  "stories_chars": 118,
+  "reply_markup": {
+   "inline_keyboard": [
+    [
+     {
+      "text": "🎾 Знайти партнера",
+      "url": "https://t.me/ActiveUkrainians_bot?start=rz_sport"
+     },
+     {
+      "text": "📤 Поділитися",
+      "url": "https://t.me/share/url?url=https%3A%2F%2Ft.me%2FActiveUkrainians_bot%3Fstart%3Drz_sport&text=%D0%9F%D0%B0%D1%80%D1%82%D0%BD%D0%B5%D1%80%20%D0%B4%D0%BB%D1%8F%20%D0%BF%D0%B0%D0%B4%D0%B5%D0%BB%D0%B0%2C%20%D1%82%D0%B5%D0%BD%D1%96%D1%81%D1%83%20%D1%87%D0%B8%20%D0%B1%D1%96%D0%B3%D1%83%20%D0%BF%D0%BE%D1%80%D1%83%D1%87%20%E2%80%94%20%D0%B7%D0%BD%D0%B0%D0%B9%D0%BE%D0%BC%D1%81%D1%82%D0%B2%D0%BE%20%D0%BB%D0%B8%D1%88%D0%B5%20%D0%B7%D0%B0%20%D0%B7%D0%B3%D0%BE%D0%B4%D0%BE%D1%8E%20%D0%BE%D0%B1%D0%BE%D1%85"
+     }
+    ]
+   ]
+  }
+ },
+ {
+  "pilot": "09-evening",
+  "video": "au-09-evening.mp4",
+  "section": "games",
+  "facts": {
+   "games_total": {
+    "value": "94 гри",
+    "as_of": "2026-12-22",
+    "source": "mini app #/games: 59 tiles + «Головоломки (35)»"
+   },
+   "puzzles": {
+    "value": "35",
+    "as_of": "2026-12-22",
+    "source": "mini app #/games collection tile"
+   }
+  },
+  "placement": {
+   "topic": "general chat — coordinator picks",
+   "when": "Fri or Sat 20:00 — evening",
+   "channel": "yes, same text + video",
+   "stories": "video + stories text"
+  },
+  "parse_mode": "HTML",
+  "long": "🎮 <b>Нудно ввечері?</b>\n\nУ застосунку — <b>94 гри</b>, просто в Telegram: нічого не треба завантажувати.\n\n• шахи, шашки, пасьянси, слова, аркади\n• 35 класичних головоломок в одній збірці «🧩 Головоломки»\n• новий рекорд — конфеті й «Поділитися»\n• рейтинг тижня: хто з наших найсильніший\n\n<i>У рейтингу ви — «Гравець #…»; ім’я — лише якщо самі ввімкнете.</i>",
+  "long_template": "🎮 <b>Нудно ввечері?</b>\n\nУ застосунку — <b>{games_total}</b>, просто в Telegram: нічого не треба завантажувати.\n\n• шахи, шашки, пасьянси, слова, аркади\n• {puzzles} класичних головоломок в одній збірці «🧩 Головоломки»\n• новий рекорд — конфеті й «Поділитися»\n• рейтинг тижня: хто з наших найсильніший\n\n<i>У рейтингу ви — «Гравець #…»; ім’я — лише якщо самі ввімкнете.</i>",
+  "long_chars": 334,
+  "stories": "🎮 Нудно ввечері? 94 гри просто в Telegram — шахи, пасьянси, слова й рейтинг тижня. Відкрийте застосунок у @ActiveUkrainians_bot",
+  "stories_template": "🎮 Нудно ввечері? {games_total} просто в Telegram — шахи, пасьянси, слова й рейтинг тижня. Відкрийте застосунок у @ActiveUkrainians_bot",
+  "stories_chars": 127,
+  "reply_markup": {
+   "inline_keyboard": [
+    [
+     {
+      "text": "📱 Відкрити застосунок",
+      "url": "https://t.me/ActiveUkrainians_bot/app?startapp=games"
+     },
+     {
+      "text": "📤 Поділитися",
+      "url": "https://t.me/share/url?url=https%3A%2F%2Ft.me%2FActiveUkrainians_bot%2Fapp%3Fstartapp%3Dgames&text=94%20%D0%B3%D1%80%D0%B8%20%D0%BF%D1%80%D0%BE%D1%81%D1%82%D0%BE%20%D0%B2%20Telegram%20%E2%80%94%20%D1%88%D0%B0%D1%85%D0%B8%2C%20%D0%BF%D0%B0%D1%81%D1%8C%D1%8F%D0%BD%D1%81%D0%B8%2C%20%D1%81%D0%BB%D0%BE%D0%B2%D0%B0%20%D0%B9%20%D1%80%D0%B5%D0%B9%D1%82%D0%B8%D0%BD%D0%B3%20%D1%82%D0%B8%D0%B6%D0%BD%D1%8F"
+     }
+    ]
+   ]
+  }
+ },
+ {
+  "pilot": "10-stores",
+  "video": "au-10-stores.mp4",
+  "section": "stores",
+  "facts": {},
+  "placement": {
+   "topic": "general chat — coordinator picks",
+   "when": "23.12 before noon (time-sensitive); HOLD until au-miniapp confirms the 25.12 hours and the 31.12/1.1 empty state",
+   "channel": "yes, same text + video",
+   "stories": "video + stories text"
+  },
+  "parse_mode": "HTML",
+  "long": "🕯 <b>Як працюють магазини на свята?</b>\n\n«Магазини на свята» показує години Netto, føtex і Bilka поруч з вами — на сьогодні, завтра й святкові дні. Відкриті — зверху.\n\n• обираєте день і мережу\n• адреса, відстань і «Мапа» для кожного магазину\n• інше місто — одним тапом\n\n<i>Години від мереж Salling Group; Rema 1000, Lidl і Meny поки не показуємо.</i>",
+  "long_template": "🕯 <b>Як працюють магазини на свята?</b>\n\n«Магазини на свята» показує години Netto, føtex і Bilka поруч з вами — на сьогодні, завтра й святкові дні. Відкриті — зверху.\n\n• обираєте день і мережу\n• адреса, відстань і «Мапа» для кожного магазину\n• інше місто — одним тапом\n\n<i>Години від мереж Salling Group; Rema 1000, Lidl і Meny поки не показуємо.</i>",
+  "long_chars": 336,
+  "stories": "🕯 Як працюють магазини на свята? Години Netto, føtex і Bilka поруч з вами — відкриті зверху. Відкрийте застосунок у @ActiveUkrainians_bot",
+  "stories_template": "🕯 Як працюють магазини на свята? Години Netto, føtex і Bilka поруч з вами — відкриті зверху. Відкрийте застосунок у @ActiveUkrainians_bot",
+  "stories_chars": 137,
+  "reply_markup": {
+   "inline_keyboard": [
+    [
+     {
+      "text": "📱 Відкрити застосунок",
+      "url": "https://t.me/ActiveUkrainians_bot/app?startapp=stores"
+     },
+     {
+      "text": "📤 Поділитися",
+      "url": "https://t.me/share/url?url=https%3A%2F%2Ft.me%2FActiveUkrainians_bot%2Fapp%3Fstartapp%3Dstores&text=%D0%9A%D0%BE%D0%BB%D0%B8%20%D0%BF%D1%80%D0%B0%D1%86%D1%8E%D1%8E%D1%82%D1%8C%20Netto%2C%20f%C3%B8tex%20%D1%96%20Bilka%20%D0%BF%D0%BE%D1%80%D1%83%D1%87%20%D0%BD%D0%B0%20%D1%81%D0%B2%D1%8F%D1%82%D0%B0%20%E2%80%94%20%D0%B2%D1%96%D0%B4%D0%BA%D1%80%D0%B8%D1%82%D1%96%20%D0%B7%D0%B2%D0%B5%D1%80%D1%85%D1%83"
+     }
+    ]
+   ]
+  }
  }
 ]

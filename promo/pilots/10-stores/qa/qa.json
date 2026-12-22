@@ -1,0 +1,52 @@
+{
+ "file": "au-10-stores.mp4",
+ "size_mb": 2.94,
+ "duration": 21.28,
+ "asr_final_4o": "Як працюють магазини на свята? У застосунку – години Netto, Фетекс і Білка поруч з вами. Оберіть день, завтра чи Святвечір, і відкриті вже зверху. Можна лишити тільки свою мережу. Відкрити застосунок у Aktive Ukrainian spot.",
+ "asr_ratio": 0.857,
+ "vo_silences_over_0.6s": 0,
+ "loudness_lufs": -14.44,
+ "true_peak_db": -1.46,
+ "sync_check": [
+  {
+   "word": "магазини",
+   "t": 1.82,
+   "frame": "sync-w2-1.82.png",
+   "audio_window": "0.92-2.52",
+   "heard": "Цююць магазины",
+   "word_heard_in_window": true
+  },
+  {
+   "word": "свята?",
+   "t": 3.07,
+   "frame": "sync-w4-3.07.png",
+   "audio_window": "2.17-3.77",
+   "heard": "Na święta.",
+   "word_heard_in_window": false
+  },
+  {
+   "word": "години",
+   "t": 4.82,
+   "frame": "sync-w7-4.82.png",
+   "audio_window": "3.92-5.52",
+   "heard": "Sonku godinenne.",
+   "word_heard_in_window": false
+  },
+  {
+   "word": "завтра",
+   "t": 9.89,
+   "frame": "sync-w17-9.89.png",
+   "audio_window": "8.99-10.59",
+   "heard": "Денг, зафтра ќе си отвај.",
+   "word_heard_in_window": true
+  },
+  {
+   "word": "відкриті",
+   "t": 11.61,
+   "frame": "sync-w21-11.61.png",
+   "audio_window": "10.71-12.31",
+   "heard": "И відкриті вже",
+   "word_heard_in_window": true
+  }
+ ]
+}

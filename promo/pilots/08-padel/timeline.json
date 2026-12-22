@@ -1,0 +1,101 @@
+{
+ "total": 25.26,
+ "lead": 0.3,
+ "scenes": [
+  {
+   "type": "illus",
+   "from": "0",
+   "t0": 0.0,
+   "t1": 3.1
+  },
+  {
+   "type": "phone",
+   "from": "w:6",
+   "t0": 3.1,
+   "t1": 20.52
+  },
+  {
+   "type": "cta",
+   "from": "w:40",
+   "t0": 20.52,
+   "t1": 25.26
+  }
+ ],
+ "sfx": [
+  {
+   "t": 3.1,
+   "name": "whoosh1",
+   "gain": -12
+  },
+  {
+   "t": 4.265,
+   "name": "click1",
+   "gain": -8
+  },
+  {
+   "t": 4.815,
+   "name": "click1",
+   "gain": -8
+  },
+  {
+   "t": 5.297,
+   "name": "click1",
+   "gain": -8
+  },
+  {
+   "t": 5.797,
+   "name": "click1",
+   "gain": -8
+  },
+  {
+   "t": 6.413,
+   "name": "click1",
+   "gain": -8
+  },
+  {
+   "t": 14.93,
+   "name": "click1",
+   "gain": -8
+  },
+  {
+   "t": 17.739,
+   "name": "click1",
+   "gain": -8
+  },
+  {
+   "t": 19.456,
+   "name": "click1",
+   "gain": -8
+  },
+  {
+   "t": 20.175,
+   "name": "click1",
+   "gain": -8
+  },
+  {
+   "t": 3.24,
+   "name": "pop1",
+   "gain": -12
+  },
+  {
+   "t": 10.42,
+   "name": "pop1",
+   "gain": -12
+  },
+  {
+   "t": 12.28,
+   "name": "pop1",
+   "gain": -12
+  },
+  {
+   "t": 17.06,
+   "name": "pop1",
+   "gain": -12
+  },
+  {
+   "t": 20.52,
+   "name": "whoosh2",
+   "gain": -10
+  }
+ ]
+}

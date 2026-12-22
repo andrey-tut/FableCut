@@ -9,7 +9,9 @@ and records it with the CDP screencast → constant-30-fps MP4 (780×1688, i.e. 
   promo/.venv/bin/python promo/capture.py promo/pilots/03-travel travel   # one shot
 
 <pilot>/capture.json: {"shots": {"travel": {"route": "/travel", "actions": [...]}, ...}}
-actions: {"wait": s} · {"scroll": px, "dur": s} · {"tap": "css selector" | [x, y], "nth": 0} · {"type": "text", "sel": css}
+actions: {"wait": s} · {"scroll": px, "dur": s} · {"tap": "css selector" | [x, y], "nth": 0, "frame": iframe css, "silent": bool}
+         · {"type": "text", "sel": css} · {"select": [css, value]} · {"eval": js} · {"key": k} · {"focus": [x, y]}
+shot keys (prod): route, settle, css, pre, still, block (URL globs answered {"ok":true}), file (local page instead)
 Writes <pilot>/assets/screens/<shot>.mp4 and <shot>.json ({"taps": [{t, x, y}]}: seconds from clip start, css px of the 390-wide
 viewport). compose.py draws the tap ring and the click SFX from it (headless screencast misses CSS-only animation frames).
 """
@@ -175,13 +177,22 @@ def record(page, cdp, shot, out_mp4):
             if isinstance(a["tap"], list):
                 x, y = a["tap"]
             else:
-                el = page.locator(a["tap"]).nth(a.get("nth", 0))
+                root = page.frame_locator(a["frame"]) if a.get("frame") else page   # a game inside the app's iframe
+                el = root.locator(a["tap"]).nth(a.get("nth", 0))
                 el.scroll_into_view_if_needed()
                 b = el.bounding_box()
                 x, y = b["x"] + b["width"] / 2, b["y"] + b["height"] / 2
+            if a.get("silent"):                  # fast play: no tap ring / click sound in compose
+                page.mouse.click(x, y)
+                page.wait_for_timeout(a.get("pause", 0.1) * 1000)
+                continue
             taps.append({"t": round(time.monotonic() - t0, 3), "x": round(x), "y": round(y)})
             page.wait_for_timeout(180)
             page.mouse.click(x, y)
+        elif "select" in a:                  # [css, value]: set a <select> (native list is not drawn anyway)
+            page.locator(a["select"][0]).first.select_option(a["select"][1])
+        elif "eval" in a:
+            page.evaluate(a["eval"])
         elif "key" in a:                     # keyboard into the focused element/iframe (e.g. 2048 moves)
             page.keyboard.press(a["key"])
         elif "focus" in a:                   # silent click to focus an iframe; not drawn as a tap
@@ -230,13 +241,19 @@ def main_prod(pilot, spec, only):
             ctx = br.new_context(viewport={"width": VW, "height": VH}, device_scale_factor=DPR, locale="uk-UA",
                                  timezone_id="Europe/Copenhagen", color_scheme=shot.get("scheme", "light"),
                                  is_mobile=True, has_touch=False)
+            for pat in shot.get("block", []):       # keep the QA user's play out of prod data (e.g. scores)
+                ctx.route(pat, lambda r: r.fulfill(status=200, content_type="application/json", body='{"ok":true}'))
             page = ctx.new_page()
-            page.goto(base + "/robots.txt")
-            page.goto(url)
-            page.wait_for_timeout(3000)
-            page.add_style_tag(content=".ai-assist__bubble{display:none!important}" + shot.get("css", ""))
-            page.evaluate(f"location.hash = {json.dumps('#' + shot['route'])}")
-            page.wait_for_timeout(shot.get("settle", 2500))
+            if shot.get("file"):                     # a local page (e.g. the bot chat built from the bot's own texts)
+                page.goto(pathlib.Path(shot["file"]).resolve().as_uri() + shot.get("query", ""))
+                page.wait_for_timeout(shot.get("settle", 1200))
+            else:
+                page.goto(base + "/robots.txt")
+                page.goto(url)
+                page.wait_for_timeout(3000)
+                page.add_style_tag(content=".ai-assist__bubble{display:none!important}" + shot.get("css", ""))
+                page.evaluate(f"location.hash = {json.dumps('#' + shot['route'])}")
+                page.wait_for_timeout(shot.get("settle", 2500))
             for sel in shot.get("pre", []):          # untimed setup clicks before filming
                 page.locator(sel).first.click()
                 page.wait_for_timeout(1200)

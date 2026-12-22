@@ -1,0 +1,33 @@
+{
+ "host": "prod",
+ "qa_id": 9000000062,
+ "shots": {
+  "stores": {
+   "route": "/stores",
+   "settle": 4500,
+   "actions": [
+    {
+     "wait": 5.9
+    },
+    {
+     "tap": "button.chip[data-k='2026-12-23']"
+    },
+    {
+     "wait": 0.5
+    },
+    {
+     "tap": "button.chip[data-k='2026-12-24']"
+    },
+    {
+     "wait": 4.3
+    },
+    {
+     "tap": "button.chip[data-k='netto']"
+    },
+    {
+     "wait": 1.9
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,170 @@
+{
+ "matched": 27,
+ "of": 33,
+ "median_abs_lag": 0.0,
+ "max_abs_lag": 0.34,
+ "words": [
+  {
+   "word": "Як",
+   "caption_t": 0.3,
+   "audio_t": 0.0,
+   "lag": -0.3
+  },
+  {
+   "word": "працюють",
+   "caption_t": 0.7,
+   "audio_t": 0.72,
+   "lag": 0.02
+  },
+  {
+   "word": "магазини",
+   "caption_t": 1.46,
+   "audio_t": 1.46,
+   "lag": 0.0
+  },
+  {
+   "word": "на",
+   "caption_t": 2.18,
+   "audio_t": 2.18,
+   "lag": 0.0
+  },
+  {
+   "word": "свята?",
+   "caption_t": 2.76,
+   "audio_t": 2.78,
+   "lag": 0.02
+  },
+  {
+   "word": "У",
+   "caption_t": 3.66,
+   "audio_t": 3.66,
+   "lag": 0.0
+  },
+  {
+   "word": "застосунку —",
+   "caption_t": 3.66,
+   "audio_t": 3.66,
+   "lag": 0.0
+  },
+  {
+   "word": "години",
+   "caption_t": 4.42,
+   "audio_t": 4.42,
+   "lag": 0.0
+  },
+  {
+   "word": "і",
+   "caption_t": 6.52,
+   "audio_t": 6.5,
+   "lag": -0.02
+  },
+  {
+   "word": "поруч",
+   "caption_t": 7.6,
+   "audio_t": 7.52,
+   "lag": -0.08
+  },
+  {
+   "word": "з",
+   "caption_t": 7.68,
+   "audio_t": 7.72,
+   "lag": 0.04
+  },
+  {
+   "word": "вами.",
+   "caption_t": 8.04,
+   "audio_t": 8.06,
+   "lag": 0.02
+  },
+  {
+   "word": "Оберіть",
+   "caption_t": 8.76,
+   "audio_t": 8.76,
+   "lag": 0.0
+  },
+  {
+   "word": "день —",
+   "caption_t": 8.94,
+   "audio_t": 8.94,
+   "lag": -0.0
+  },
+  {
+   "word": "завтра",
+   "caption_t": 9.74,
+   "audio_t": 9.74,
+   "lag": -0.0
+  },
+  {
+   "word": "чи",
+   "caption_t": 10.04,
+   "audio_t": 10.06,
+   "lag": 0.02
+  },
+  {
+   "word": "Святвечір, —",
+   "caption_t": 10.22,
+   "audio_t": 10.22,
+   "lag": 0.0
+  },
+  {
+   "word": "і",
+   "caption_t": 10.88,
+   "audio_t": 11.22,
+   "lag": 0.34
+  },
+  {
+   "word": "відкриті",
+   "caption_t": 11.32,
+   "audio_t": 11.36,
+   "lag": 0.04
+  },
+  {
+   "word": "зверху.",
+   "caption_t": 12.4,
+   "audio_t": 12.4,
+   "lag": -0.0
+  },
+  {
+   "word": "Можна",
+   "caption_t": 13.6,
+   "audio_t": 13.62,
+   "lag": 0.02
+  },
+  {
+   "word": "лишити",
+   "caption_t": 13.7,
+   "audio_t": 13.7,
+   "lag": -0.0
+  },
+  {
+   "word": "тільки",
+   "caption_t": 14.22,
+   "audio_t": 14.2,
+   "lag": -0.02
+  },
+  {
+   "word": "свою",
+   "caption_t": 14.88,
+   "audio_t": 14.9,
+   "lag": 0.02
+  },
+  {
+   "word": "мережу.",
+   "caption_t": 15.28,
+   "audio_t": 15.28,
+   "lag": -0.0
+  },
+  {
+   "word": "застосунок",
+   "caption_t": 16.6,
+   "audio_t": 16.6,
+   "lag": 0.0
+  },
+  {
+   "word": "у",
+   "caption_t": 17.36,
+   "audio_t": 17.36,
+   "lag": 0.0
+  }
+ ]
+}

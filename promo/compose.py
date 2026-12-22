@@ -278,7 +278,7 @@ def sc_cta(sid, s, t0, dur):
              f'<div class="cta-mark" id="{sid}-mk">Активні Українці <span class="flags">🇺🇦🇩🇰</span></div>'
              f'<div class="cta-line" id="{sid}-l1">{s.get("line", "Відкрий застосунок у")}</div>'
              f'<div class="cta-handle" id="{sid}-hd">@ActiveUkrainians_bot</div>'
-             f'<div class="cta-btn" id="{sid}-bt">Відкрити застосунок</div>'
+             f'<div class="cta-btn" id="{sid}-bt">{s.get("button", "Відкрити застосунок")}</div>'
              f'<div class="tap" id="{sid}-tap" style="left:{W / 2 - 60}px;top:{860 - 60}px"></div>'
              f'<div class="stripe"><i></i><b></b></div></div>')
     tw = [f'tl.fromTo("#{sid}-mk", {{opacity:0, y:-20}}, {{opacity:1, y:0, duration:0.4}}, {t0 + 0.1});',

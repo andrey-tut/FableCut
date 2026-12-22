@@ -1,0 +1,242 @@
+{
+ "matched": 39,
+ "of": 43,
+ "median_abs_lag": 0.0,
+ "max_abs_lag": 0.3,
+ "words": [
+  {
+   "word": "Шукаєте,",
+   "caption_t": 0.3,
+   "audio_t": 0.0,
+   "lag": -0.3
+  },
+  {
+   "word": "з",
+   "caption_t": 1.56,
+   "audio_t": 1.56,
+   "lag": -0.0
+  },
+  {
+   "word": "ким",
+   "caption_t": 1.66,
+   "audio_t": 1.66,
+   "lag": -0.0
+  },
+  {
+   "word": "пограти",
+   "caption_t": 1.74,
+   "audio_t": 1.76,
+   "lag": 0.02
+  },
+  {
+   "word": "в",
+   "caption_t": 2.26,
+   "audio_t": 2.28,
+   "lag": 0.02
+  },
+  {
+   "word": "падел?",
+   "caption_t": 2.48,
+   "audio_t": 2.48,
+   "lag": 0.0
+  },
+  {
+   "word": "Оберіть",
+   "caption_t": 3.22,
+   "audio_t": 3.2,
+   "lag": -0.02
+  },
+  {
+   "word": "у",
+   "caption_t": 3.64,
+   "audio_t": 3.64,
+   "lag": 0.0
+  },
+  {
+   "word": "боті:",
+   "caption_t": 3.98,
+   "audio_t": 3.98,
+   "lag": 0.0
+  },
+  {
+   "word": "що,",
+   "caption_t": 4.38,
+   "audio_t": 4.18,
+   "lag": -0.2
+  },
+  {
+   "word": "коли",
+   "caption_t": 5.34,
+   "audio_t": 5.34,
+   "lag": 0.0
+  },
+  {
+   "word": "Щойно",
+   "caption_t": 7.68,
+   "audio_t": 7.64,
+   "lag": -0.04
+  },
+  {
+   "word": "поруч",
+   "caption_t": 8.06,
+   "audio_t": 8.06,
+   "lag": 0.0
+  },
+  {
+   "word": "хтось",
+   "caption_t": 8.42,
+   "audio_t": 8.42,
+   "lag": 0.0
+  },
+  {
+   "word": "шукає",
+   "caption_t": 8.9,
+   "audio_t": 8.9,
+   "lag": -0.0
+  },
+  {
+   "word": "те",
+   "caption_t": 9.22,
+   "audio_t": 9.22,
+   "lag": 0.0
+  },
+  {
+   "word": "саме,",
+   "caption_t": 9.78,
+   "audio_t": 9.8,
+   "lag": 0.02
+  },
+  {
+   "word": "бот",
+   "caption_t": 10.4,
+   "audio_t": 10.42,
+   "lag": 0.02
+  },
+  {
+   "word": "спитає",
+   "caption_t": 10.44,
+   "audio_t": 10.42,
+   "lag": -0.02
+  },
+  {
+   "word": "обох.",
+   "caption_t": 10.92,
+   "audio_t": 10.94,
+   "lag": 0.02
+  },
+  {
+   "word": "Імен",
+   "caption_t": 12.26,
+   "audio_t": 12.26,
+   "lag": 0.0
+  },
+  {
+   "word": "ніхто",
+   "caption_t": 12.54,
+   "audio_t": 12.54,
+   "lag": -0.0
+  },
+  {
+   "word": "не",
+   "caption_t": 13.1,
+   "audio_t": 13.1,
+   "lag": 0.0
+  },
+  {
+   "word": "бачить,",
+   "caption_t": 13.4,
+   "audio_t": 13.4,
+   "lag": -0.0
+  },
+  {
+   "word": "поки",
+   "caption_t": 14.0,
+   "audio_t": 14.0,
+   "lag": 0.0
+  },
+  {
+   "word": "обоє",
+   "caption_t": 14.12,
+   "audio_t": 14.12,
+   "lag": -0.0
+  },
+  {
+   "word": "не",
+   "caption_t": 14.46,
+   "audio_t": 14.46,
+   "lag": 0.0
+  },
+  {
+   "word": "скажуть",
+   "caption_t": 14.7,
+   "audio_t": 14.7,
+   "lag": -0.0
+  },
+  {
+   "word": "«Так».",
+   "caption_t": 14.98,
+   "audio_t": 14.98,
+   "lag": -0.0
+  },
+  {
+   "word": "А",
+   "caption_t": 15.8,
+   "audio_t": 15.96,
+   "lag": 0.16
+  },
+  {
+   "word": "в",
+   "caption_t": 16.34,
+   "audio_t": 16.34,
+   "lag": 0.0
+  },
+  {
+   "word": "застосунку —",
+   "caption_t": 16.42,
+   "audio_t": 16.42,
+   "lag": 0.0
+  },
+  {
+   "word": "кнопка",
+   "caption_t": 17.04,
+   "audio_t": 17.04,
+   "lag": 0.0
+  },
+  {
+   "word": "«Шукаю",
+   "caption_t": 17.8,
+   "audio_t": 17.82,
+   "lag": 0.02
+  },
+  {
+   "word": "партнера»,",
+   "caption_t": 18.5,
+   "audio_t": 18.5,
+   "lag": 0.0
+  },
+  {
+   "word": "без",
+   "caption_t": 19.26,
+   "audio_t": 19.28,
+   "lag": 0.02
+  },
+  {
+   "word": "дати.",
+   "caption_t": 19.6,
+   "audio_t": 19.6,
+   "lag": 0.0
+  },
+  {
+   "word": "Напишіть",
+   "caption_t": 20.64,
+   "audio_t": 20.66,
+   "lag": 0.02
+  },
+  {
+   "word": "боту",
+   "caption_t": 20.92,
+   "audio_t": 20.92,
+   "lag": 0.0
+  }
+ ]
+}

@@ -1,0 +1,52 @@
+{
+ "file": "au-08-padel.mp4",
+ "size_mb": 4.52,
+ "duration": 25.26,
+ "asr_final_4o": "Шукаєте, з ким пограти в падел? Оберіть у боті: що, коли, й де. П'ять кроків. Щойно поруч хтось шукає те саме, бот спитає обох. Імен ніхто не бачить, поки обоє не скажуть \"так\". А в застосунку - кнопка \"Шукаю партнера\". Без дати. Напишіть боту ActiveUkrainiansBot.",
+ "asr_ratio": 0.956,
+ "vo_silences_over_0.6s": 0,
+ "loudness_lufs": -14.64,
+ "true_peak_db": -1.47,
+ "sync_check": [
+  {
+   "word": "пограти",
+   "t": 2.0,
+   "frame": "sync-w3-2.00.png",
+   "audio_window": "1.10-2.70",
+   "heard": "S kým pohrát ve Fpade?",
+   "word_heard_in_window": true
+  },
+  {
+   "word": "боті:",
+   "t": 4.18,
+   "frame": "sync-w8-4.18.png",
+   "audio_window": "3.28-4.88",
+   "heard": "Беріть оботи. Що?",
+   "word_heard_in_window": false
+  },
+  {
+   "word": "шукає",
+   "t": 9.06,
+   "frame": "sync-w17-9.06.png",
+   "audio_window": "8.16-9.76",
+   "heard": "Отже, хто ж шукає те саме?",
+   "word_heard_in_window": true
+  },
+  {
+   "word": "обох.",
+   "t": 11.18,
+   "frame": "sync-w22-11.18.png",
+   "audio_window": "10.28-11.88",
+   "heard": "Odspytaje oboch.",
+   "word_heard_in_window": true
+  },
+  {
+   "word": "«Шукаю",
+   "t": 18.15,
+   "frame": "sync-w36-18.15.png",
+   "audio_window": "17.25-18.85",
+   "heard": "Кнопка «Шукаю партнера».",
+   "word_heard_in_window": true
+  }
+ ]
+}

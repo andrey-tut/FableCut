@@ -1,0 +1,99 @@
+{
+ "host": "prod",
+ "qa_id": 9000000062,
+ "shots": {
+  "chat": {
+   "file": "promo/pilots/08-padel/chat/index.html",
+   "settle": 1200,
+   "actions": [
+    {
+     "wait": 0.8
+    },
+    {
+     "tap": "button[data-b='Падел']"
+    },
+    {
+     "wait": 0.3
+    },
+    {
+     "tap": "button[data-b='👤 Партнера']"
+    },
+    {
+     "wait": 0.25
+    },
+    {
+     "tap": "button[data-b='Середній']"
+    },
+    {
+     "wait": 0.2
+    },
+    {
+     "tap": "button[data-b='Вихідні']"
+    },
+    {
+     "wait": 0.4
+    },
+    {
+     "tap": "button[data-b='Копенгаген']"
+    },
+    {
+     "wait": 3.45
+    },
+    {
+     "eval": "window.offer()"
+    },
+    {
+     "wait": 4.85
+    },
+    {
+     "tap": "button[data-b='✅ Так, познайомте']"
+    },
+    {
+     "wait": 0.3
+    },
+    {
+     "eval": "window.match()"
+    },
+    {
+     "wait": 1.4
+    }
+   ]
+  },
+  "seek": {
+   "route": "/requests",
+   "settle": 3500,
+   "actions": [
+    {
+     "wait": 0.5
+    },
+    {
+     "tap": "button[data-seek]"
+    },
+    {
+     "wait": 0.8
+    },
+    {
+     "select": [
+      ".sk-other",
+      "padel"
+     ]
+    },
+    {
+     "wait": 0.7
+    },
+    {
+     "tap": "button.chip[data-k='level'][data-v='middle']"
+    },
+    {
+     "wait": 0.5
+    },
+    {
+     "tap": "button.chip[data-k='when'][data-v='weekend']"
+    },
+    {
+     "wait": 1.6
+    }
+   ]
+  }
+ }
+}

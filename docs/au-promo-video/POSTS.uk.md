@@ -1,6 +1,6 @@
 # Пости до промо-відео «Активні Українці» (пара: відео + текст)
 
-Telegram HTML. Живі цифри — станом на 21.12.2026: у день публікації оновити (джерела в `posts.json` → `facts`). Кнопки: inline keyboard (url). Публікує au-engagement; звідси нічого не надсилається.
+Telegram HTML. Живі цифри — станом на 21–22.12.2026: у день публікації оновити (джерела в `posts.json` → `facts`). Кнопки: inline keyboard (url). Публікує au-engagement; звідси нічого не надсилається.
 
 
 ## 01-jobs — `au-01-jobs.mp4`
@@ -188,3 +188,85 @@ Telegram HTML. Живі цифри — станом на 21.12.2026: у день
 📱 Переплачуєте за мобільний? Данські тарифи від дешевших, з дзвінками в Україну. Відкрийте застосунок у @ActiveUkrainians_bot
 ```
 **Живі факти:** `sim_min` = 49,00 kr (mini app #/sim first card (Lycamobile, 49 kr/міс, перші 3 міс — 19 kr))
+
+
+## 08-padel — `au-08-padel.mp4`
+
+**Куди:** топік «Спорт…» or main topic — coordinator picks; коли: Wed 18:00. Канал: yes, same text + video. Сторіз: video + stories text.
+
+**Довгий (339 симв.)**
+
+```html
+🎾 <b>Шукаєте, з ким пограти в падел?</b>
+
+Скажіть боту, що, коли й де — падел, теніс, футбол, біг, зал: усього 48 видів спорту.
+
+• щойно поруч хтось шукає те саме — бот спитає обох
+• імена й контакти — лише коли погодились обоє
+• у застосунку: «Разом» → «🎾 Шукаю партнера», без дати
+
+<i>Вас ніхто не бачить, поки ви самі не погодитесь познайомитися.</i>
+```
+**Кнопки:** [🎾 Знайти партнера](https://t.me/ActiveUkrainians_bot?start=rz_sport) · [📤 Поділитися](https://t.me/share/url?url=https%3A%2F%2Ft.me%2FActiveUkrainians_bot%3Fstart%3Drz_sport&text=%D0%9F%D0%B0%D1%80%D1%82%D0%BD%D0%B5%D1%80%20%D0%B4%D0%BB%D1%8F%20%D0%BF%D0%B0%D0%B4%D0%B5%D0%BB%D0%B0%2C%20%D1%82%D0%B5%D0%BD%D1%96%D1%81%D1%83%20%D1%87%D0%B8%20%D0%B1%D1%96%D0%B3%D1%83%20%D0%BF%D0%BE%D1%80%D1%83%D1%87%20%E2%80%94%20%D0%B7%D0%BD%D0%B0%D0%B9%D0%BE%D0%BC%D1%81%D1%82%D0%B2%D0%BE%20%D0%BB%D0%B8%D1%88%D0%B5%20%D0%B7%D0%B0%20%D0%B7%D0%B3%D0%BE%D0%B4%D0%BE%D1%8E%20%D0%BE%D0%B1%D0%BE%D1%85)
+
+**Сторіз (118 симв.)**
+
+```
+🎾 Шукаєте, з ким пограти в падел? Скажіть боту, що, коли й де — познайомимо лише за згодою обох. @ActiveUkrainians_bot
+```
+**Живі факти:** `sport_kinds` = 48 (au-together sport catalog (bot ?start=rz_sport))
+
+
+## 09-evening — `au-09-evening.mp4`
+
+**Куди:** топік general chat — coordinator picks; коли: Fri or Sat 20:00 — evening. Канал: yes, same text + video. Сторіз: video + stories text.
+
+**Довгий (334 симв.)**
+
+```html
+🎮 <b>Нудно ввечері?</b>
+
+У застосунку — <b>94 гри</b>, просто в Telegram: нічого не треба завантажувати.
+
+• шахи, шашки, пасьянси, слова, аркади
+• 35 класичних головоломок в одній збірці «🧩 Головоломки»
+• новий рекорд — конфеті й «Поділитися»
+• рейтинг тижня: хто з наших найсильніший
+
+<i>У рейтингу ви — «Гравець #…»; ім’я — лише якщо самі ввімкнете.</i>
+```
+**Кнопки:** [📱 Відкрити застосунок](https://t.me/ActiveUkrainians_bot/app?startapp=games) · [📤 Поділитися](https://t.me/share/url?url=https%3A%2F%2Ft.me%2FActiveUkrainians_bot%2Fapp%3Fstartapp%3Dgames&text=94%20%D0%B3%D1%80%D0%B8%20%D0%BF%D1%80%D0%BE%D1%81%D1%82%D0%BE%20%D0%B2%20Telegram%20%E2%80%94%20%D1%88%D0%B0%D1%85%D0%B8%2C%20%D0%BF%D0%B0%D1%81%D1%8C%D1%8F%D0%BD%D1%81%D0%B8%2C%20%D1%81%D0%BB%D0%BE%D0%B2%D0%B0%20%D0%B9%20%D1%80%D0%B5%D0%B9%D1%82%D0%B8%D0%BD%D0%B3%20%D1%82%D0%B8%D0%B6%D0%BD%D1%8F)
+
+**Сторіз (127 симв.)**
+
+```
+🎮 Нудно ввечері? 94 гри просто в Telegram — шахи, пасьянси, слова й рейтинг тижня. Відкрийте застосунок у @ActiveUkrainians_bot
+```
+**Живі факти:** `games_total` = 94 гри (mini app #/games: 59 tiles + «Головоломки (35)»); `puzzles` = 35 (mini app #/games collection tile)
+
+
+## 10-stores — `au-10-stores.mp4`
+
+**Куди:** топік general chat — coordinator picks; коли: 23.12 before noon (time-sensitive); HOLD until au-miniapp confirms the 25.12 hours and the 31.12/1.1 empty state. Канал: yes, same text + video. Сторіз: video + stories text.
+
+**Довгий (336 симв.)**
+
+```html
+🕯 <b>Як працюють магазини на свята?</b>
+
+«Магазини на свята» показує години Netto, føtex і Bilka поруч з вами — на сьогодні, завтра й святкові дні. Відкриті — зверху.
+
+• обираєте день і мережу
+• адреса, відстань і «Мапа» для кожного магазину
+• інше місто — одним тапом
+
+<i>Години від мереж Salling Group; Rema 1000, Lidl і Meny поки не показуємо.</i>
+```
+**Кнопки:** [📱 Відкрити застосунок](https://t.me/ActiveUkrainians_bot/app?startapp=stores) · [📤 Поділитися](https://t.me/share/url?url=https%3A%2F%2Ft.me%2FActiveUkrainians_bot%2Fapp%3Fstartapp%3Dstores&text=%D0%9A%D0%BE%D0%BB%D0%B8%20%D0%BF%D1%80%D0%B0%D1%86%D1%8E%D1%8E%D1%82%D1%8C%20Netto%2C%20f%C3%B8tex%20%D1%96%20Bilka%20%D0%BF%D0%BE%D1%80%D1%83%D1%87%20%D0%BD%D0%B0%20%D1%81%D0%B2%D1%8F%D1%82%D0%B0%20%E2%80%94%20%D0%B2%D1%96%D0%B4%D0%BA%D1%80%D0%B8%D1%82%D1%96%20%D0%B7%D0%B2%D0%B5%D1%80%D1%85%D1%83)
+
+**Сторіз (137 симв.)**
+
+```
+🕯 Як працюють магазини на свята? Години Netto, føtex і Bilka поруч з вами — відкриті зверху. Відкрийте застосунок у @ActiveUkrainians_bot
+```
+**Живі факти:** 

@@ -1,0 +1,47 @@
+{
+ "lead": 0.3,
+ "tail": 2.2,
+ "pre": 0.12,
+ "cover": 1.2,
+ "scenes": [
+  {
+   "type": "illus",
+   "from": "0",
+   "img": "hook",
+   "headline": "Як працюють\nмагазини на <em>свята</em>?"
+  },
+  {
+   "type": "phone",
+   "from": "w:5",
+   "shots": [
+    {
+     "src": "stores.mp4",
+     "at": "w:5"
+    }
+   ],
+   "labels": [
+    {
+     "at": "w:7",
+     "text": "🕯 Netto · føtex · Bilka — <em>поруч</em>"
+    },
+    {
+     "at": "w:15",
+     "text": "Завтра · <em>Святвечір</em>"
+    },
+    {
+     "at": "w:20",
+     "text": "Відкриті — <em>зверху</em>"
+    },
+    {
+     "at": "w:24",
+     "text": "Лише <em>своя мережа</em>"
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "from": "w:29",
+   "line": "Відкрийте застосунок у"
+  }
+ ]
+}

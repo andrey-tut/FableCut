@@ -1,0 +1,289 @@
+{
+ "host": "prod",
+ "qa_id": 9000000062,
+ "shots": {
+  "catalog": {
+   "route": "/games",
+   "settle": 4500,
+   "block": [
+    "**/api/v1/games/score",
+    "**/api/v1/games/*/play"
+   ],
+   "actions": [
+    {
+     "wait": 1.0
+    },
+    {
+     "scroll": 760,
+     "dur": 2.4
+    },
+    {
+     "wait": 1.6
+    }
+   ]
+  },
+  "chess": {
+   "route": "/games/chess",
+   "settle": 5000,
+   "block": [
+    "**/api/v1/games/score",
+    "**/api/v1/games/*/play"
+   ],
+   "actions": [
+    {
+     "wait": 2.0
+    }
+   ]
+  },
+  "klondike": {
+   "route": "/games/klondike",
+   "settle": 5000,
+   "block": [
+    "**/api/v1/games/score",
+    "**/api/v1/games/*/play"
+   ],
+   "actions": [
+    {
+     "wait": 1.8
+    }
+   ]
+  },
+  "anagrams": {
+   "route": "/games/anagrams",
+   "settle": 5000,
+   "block": [
+    "**/api/v1/games/score",
+    "**/api/v1/games/*/play"
+   ],
+   "actions": [
+    {
+     "wait": 0.5
+    },
+    {
+     "tap": "button:has-text('Почати')",
+     "frame": "iframe.gm-play__frame"
+    },
+    {
+     "wait": 1.8
+    }
+   ]
+  },
+  "puzzles": {
+   "route": "/games",
+   "settle": 4500,
+   "block": [
+    "**/api/v1/games/score",
+    "**/api/v1/games/*/play"
+   ],
+   "actions": [
+    {
+     "eval": "document.querySelector('[data-set]').scrollIntoView({block:'center'})"
+    },
+    {
+     "wait": 0.5
+    },
+    {
+     "tap": "[data-set]"
+    },
+    {
+     "wait": 1.0
+    },
+    {
+     "scroll": 420,
+     "dur": 1.4
+    },
+    {
+     "wait": 0.8
+    }
+   ]
+  },
+  "record": {
+   "route": "/games/schulte",
+   "settle": 5000,
+   "block": [
+    "**/api/v1/games/score",
+    "**/api/v1/games/*/play"
+   ],
+   "actions": [
+    {
+     "tap": "button:has-text('Почати')",
+     "frame": "iframe.gm-play__frame",
+     "silent": true,
+     "pause": 0.5
+    },
+    {
+     "tap": "[data-v='1']",
+     "frame": "iframe.gm-play__frame",
+     "silent": true,
+     "pause": 0.42
+    },
+    {
+     "tap": "[data-v='2']",
+     "frame": "iframe.gm-play__frame",
+     "silent": true,
+     "pause": 0.42
+    },
+    {
+     "tap": "[data-v='3']",
+     "frame": "iframe.gm-play__frame",
+     "silent": true,
+     "pause": 0.42
+    },
+    {
+     "tap": "[data-v='4']",
+     "frame": "iframe.gm-play__frame",
+     "silent": true,
+     "pause": 0.42
+    },
+    {
+     "tap": "[data-v='5']",
+     "frame": "iframe.gm-play__frame",
+     "silent": true,
+     "pause": 0.42
+    },
+    {
+     "tap": "[data-v='6']",
+     "frame": "iframe.gm-play__frame",
+     "silent": true,
+     "pause": 0.42
+    },
+    {
+     "tap": "[data-v='7']",
+     "frame": "iframe.gm-play__frame",
+     "silent": true,
+     "pause": 0.42
+    },
+    {
+     "tap": "[data-v='8']",
+     "frame": "iframe.gm-play__frame",
+     "silent": true,
+     "pause": 0.42
+    },
+    {
+     "tap": "[data-v='9']",
+     "frame": "iframe.gm-play__frame",
+     "silent": true,
+     "pause": 0.42
+    },
+    {
+     "tap": "[data-v='10']",
+     "frame": "iframe.gm-play__frame",
+     "silent": true,
+     "pause": 0.42
+    },
+    {
+     "tap": "[data-v='11']",
+     "frame": "iframe.gm-play__frame",
+     "silent": true,
+     "pause": 0.42
+    },
+    {
+     "tap": "[data-v='12']",
+     "frame": "iframe.gm-play__frame",
+     "silent": true,
+     "pause": 0.42
+    },
+    {
+     "tap": "[data-v='13']",
+     "frame": "iframe.gm-play__frame",
+     "silent": true,
+     "pause": 0.42
+    },
+    {
+     "tap": "[data-v='14']",
+     "frame": "iframe.gm-play__frame",
+     "silent": true,
+     "pause": 0.42
+    },
+    {
+     "tap": "[data-v='15']",
+     "frame": "iframe.gm-play__frame",
+     "silent": true,
+     "pause": 0.42
+    },
+    {
+     "tap": "[data-v='16']",
+     "frame": "iframe.gm-play__frame",
+     "silent": true,
+     "pause": 0.42
+    },
+    {
+     "tap": "[data-v='17']",
+     "frame": "iframe.gm-play__frame",
+     "silent": true,
+     "pause": 0.42
+    },
+    {
+     "tap": "[data-v='18']",
+     "frame": "iframe.gm-play__frame",
+     "silent": true,
+     "pause": 0.42
+    },
+    {
+     "tap": "[data-v='19']",
+     "frame": "iframe.gm-play__frame",
+     "silent": true,
+     "pause": 0.42
+    },
+    {
+     "tap": "[data-v='20']",
+     "frame": "iframe.gm-play__frame",
+     "silent": true,
+     "pause": 0.42
+    },
+    {
+     "tap": "[data-v='21']",
+     "frame": "iframe.gm-play__frame",
+     "silent": true,
+     "pause": 0.42
+    },
+    {
+     "tap": "[data-v='22']",
+     "frame": "iframe.gm-play__frame",
+     "silent": true,
+     "pause": 0.42
+    },
+    {
+     "tap": "[data-v='23']",
+     "frame": "iframe.gm-play__frame",
+     "silent": true,
+     "pause": 0.42
+    },
+    {
+     "tap": "[data-v='24']",
+     "frame": "iframe.gm-play__frame",
+     "silent": true,
+     "pause": 0.42
+    },
+    {
+     "tap": "[data-v='25']",
+     "frame": "iframe.gm-play__frame",
+     "silent": true,
+     "pause": 0.42
+    },
+    {
+     "wait": 3.2
+    }
+   ]
+  },
+  "top": {
+   "route": "/games/top",
+   "settle": 4000,
+   "block": [
+    "**/api/v1/games/score",
+    "**/api/v1/games/*/play"
+   ],
+   "actions": [
+    {
+     "wait": 1.5
+    },
+    {
+     "tap": "button:has-text('Увесь час')"
+    },
+    {
+     "wait": 2.6
+    }
+   ]
+  }
+ }
+}
