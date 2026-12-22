@@ -203,7 +203,7 @@ POSTS = [
                    "when": "HOLD until the coordinator says go: the button opens guide_igu, not on prod yet (planned 23.12 15:00)",
                    "channel": "yes, same text + video", "stories": "video + stories text"},
      "source": "n8n-ops 4c70fb1 docs/au/laws/IGU-AND-WORK-PERMIT.uk.md (Пост 1)"},
-    {"pilot": "12-workpermit", "video": "au-12-workpermit.mp4", "section": "guide_workpermit", "button": "📄 Умови і порівняння",
+    {"pilot": "12-workpermit", "video": "au-12-workpermit.mp4", "section": "guide_workpermit", "button": "📄 Умови й порівняння",
      "share_text": "З 1 січня робоча віза для українців — від 322 000 kr на рік: умови й порівняння",
      "long": (
          "<b>З 1 січня для робочої візи українцям вистачить зарплати 322 000 kr. на рік замість 552 000.</b> "

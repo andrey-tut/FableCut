@@ -298,5 +298,5 @@ IGU: робота в Данії, а данську оплачує держава
 ```
 **Перший коментар**
 ```
-Умови і порівняння зі спецдозволом, відкривається в Telegram 👉 https://t.me/ActiveUkrainians_bot?startapp=guide_workpermit__sfb
+Умови й порівняння зі спецдозволом, відкривається в Telegram 👉 https://t.me/ActiveUkrainians_bot?startapp=guide_workpermit__sfb
 ```

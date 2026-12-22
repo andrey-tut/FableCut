@@ -317,7 +317,7 @@ Telegram HTML. Живі цифри — станом на 21–22.12.2026 (11–1
 
 Чи є у вашій компанії overenskomst?
 ```
-**Кнопки:** [📄 Умови і порівняння](https://t.me/ActiveUkrainians_bot/app?startapp=guide_workpermit) · [📤 Поділитися](https://t.me/share/url?url=https%3A%2F%2Ft.me%2FActiveUkrainians_bot%2Fapp%3Fstartapp%3Dguide_workpermit&text=%D0%97%201%20%D1%81%D1%96%D1%87%D0%BD%D1%8F%20%D1%80%D0%BE%D0%B1%D0%BE%D1%87%D0%B0%20%D0%B2%D1%96%D0%B7%D0%B0%20%D0%B4%D0%BB%D1%8F%20%D1%83%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D1%86%D1%96%D0%B2%20%E2%80%94%20%D0%B2%D1%96%D0%B4%20322%20000%20kr%20%D0%BD%D0%B0%20%D1%80%D1%96%D0%BA%3A%20%D1%83%D0%BC%D0%BE%D0%B2%D0%B8%20%D0%B9%20%D0%BF%D0%BE%D1%80%D1%96%D0%B2%D0%BD%D1%8F%D0%BD%D0%BD%D1%8F)
+**Кнопки:** [📄 Умови й порівняння](https://t.me/ActiveUkrainians_bot/app?startapp=guide_workpermit) · [📤 Поділитися](https://t.me/share/url?url=https%3A%2F%2Ft.me%2FActiveUkrainians_bot%2Fapp%3Fstartapp%3Dguide_workpermit&text=%D0%97%201%20%D1%81%D1%96%D1%87%D0%BD%D1%8F%20%D1%80%D0%BE%D0%B1%D0%BE%D1%87%D0%B0%20%D0%B2%D1%96%D0%B7%D0%B0%20%D0%B4%D0%BB%D1%8F%20%D1%83%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D1%86%D1%96%D0%B2%20%E2%80%94%20%D0%B2%D1%96%D0%B4%20322%20000%20kr%20%D0%BD%D0%B0%20%D1%80%D1%96%D0%BA%3A%20%D1%83%D0%BC%D0%BE%D0%B2%D0%B8%20%D0%B9%20%D0%BF%D0%BE%D1%80%D1%96%D0%B2%D0%BD%D1%8F%D0%BD%D0%BD%D1%8F)
 
 **Сторіз (168 симв.)**
 
