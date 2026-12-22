@@ -113,7 +113,10 @@ def build(d):
             body.append(f'<div id="{sid}" class="scene scene-{typ} untimed" style="z-index:{z};opacity:0">{inner}</div>')
             js.append(f'tl.set("#{sid}", {{opacity:1}}, {t0}); tl.set("#{sid}", {{opacity:0}}, {t1});')
         else:
-            body.append(f'<div id="{sid}" class="clip scene scene-{typ}" data-start="{t0}" data-duration="{dur}" '
+            # hold this scene under the next one while it fades in (no dark frame between scenes)
+            hold = 0.4 if n + 1 < len(scenes) and scenes[n + 1]["type"] != "phone" else 0
+            vis = round(min(dur + hold, total - t0), 3)
+            body.append(f'<div id="{sid}" class="clip scene scene-{typ}" data-start="{t0}" data-duration="{vis}" '
                         f'data-track-index="1" style="z-index:{z}">{inner}</div>')
         js += tw
         # scene entrance: a quick push (except the first)
@@ -291,14 +294,15 @@ def sc_card(sid, s, t0, dur):
     top = s.get("items_top", 640)
     parts = [f'<div class="hl" id="{sid}-hl">{headline_html(s["headline"])}</div>']
     if big:
-        parts.append(f'<div class="big" id="{sid}-big">'
+        parts.append(f'<div class="big" id="{sid}-big"' + (f' style="top:{s["big_top"]}px"' if s.get("big_top") else "") + '>'
                      + (f'<div class="big-old" id="{sid}-old"><span>{big["old"]}</span><i id="{sid}-strike"></i></div>' if big.get("old") else "")
                      + f'<div class="big-v" id="{sid}-bv">{big["value"]}<small>{big.get("unit", "")}</small></div>'
                      + (f'<div class="big-tag" id="{sid}-tag">{big["tag"]}</div>' if big.get("tag") else "") + '</div>')
     if st:
-        parts.append(f'<div class="stamp card-stamp" id="{sid}-st">{st["text"]}</div>')
+        parts.append(f'<div class="stamp card-stamp" id="{sid}-st"' + (f' style="top:{st["top"]}px"' if st.get("top") else "") + f'>{st["text"]}</div>')
+    fcls = "fact lg" if s.get("large") else "fact"
     for i, it in enumerate(s.get("items", [])):
-        parts.append(f'<div class="fact" id="{sid}-f{i}" style="top:{top + i * s.get("items_gap", 158)}px"><b>{it.get("icon", "")}</b><span>{it["text"]}</span></div>')
+        parts.append(f'<div class="{fcls}" id="{sid}-f{i}" style="top:{top + i * s.get("items_gap", 158)}px"><b>{it.get("icon", "")}</b><span>{it["text"]}</span></div>')
     inner = f'<div id="{sid}-in" class="fill navy grad">{"".join(parts)}</div>'
     tw = hl_tweens(f"#{sid}-hl", t0)
     if big:
@@ -310,7 +314,7 @@ def sc_card(sid, s, t0, dur):
             tw.append(f'tl.fromTo("#{sid}-old", {{y:-30, opacity:0}}, {{y:0, opacity:1, duration:0.3, ease:"power3.out"}}, {to});')
             tw.append(f'tl.fromTo("#{sid}-strike", {{scaleX:0}}, {{scaleX:1, duration:0.35, ease:"power2.inOut"}}, {to + 0.45});')
     if st:
-        tw.append(f'tl.fromTo("#{sid}-st", {{scale:2.4, opacity:0, rotation:-16}}, {{scale:1, opacity:1, rotation:-8, duration:0.28, ease:"power4.in"}}, {st["t"]});')
+        tw.append(f'tl.fromTo("#{sid}-st", {{scale:2.4, opacity:0, rotation:-16}}, {{scale:{st.get("scale", 1)}, opacity:1, rotation:-8, duration:0.28, ease:"power4.in"}}, {st["t"]});')
     for i, it in enumerate(s.get("items", [])):
         tw.append(f'tl.fromTo("#{sid}-f{i}", {{x:-80, opacity:0}}, {{x:0, opacity:1, duration:0.4, ease:"back.out(1.8)"}}, {it["t"]});')
     return inner, tw
@@ -422,6 +426,8 @@ html, body { width:1080px; height:1920px; overflow:hidden; background:#0b1b3a; }
   padding:0 36px; box-shadow:0 14px 34px rgba(0,0,0,.35); }
 .fact b { font-size:58px; line-height:1; } .fact span { font-weight:800; font-size:46px; line-height:1.1; color:#0b1b3a; }
 .fact em { font-style:normal; color:#0057b7; }
+.fact.lg { left:60px; right:60px; height:180px; border-radius:36px; gap:30px; padding:0 40px; }
+.fact.lg b { font-size:76px; } .fact.lg span { font-size:60px; line-height:1.08; }
 .big { position:absolute; left:0; right:0; top:560px; text-align:center; }
 .big-old { position:relative; display:inline-block; font-weight:800; font-size:84px; color:rgba(255,255,255,.55); margin-bottom:10px; }
 .big-old i { position:absolute; left:-12px; right:-12px; top:52%; height:12px; background:#c8102e; border-radius:6px; transform-origin:left; }

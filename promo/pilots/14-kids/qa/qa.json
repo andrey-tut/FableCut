@@ -1,8 +1,8 @@
 {
  "file": "au-14-kids.mp4",
- "size_mb": 3.42,
+ "size_mb": 3.78,
  "duration": 29.82,
- "asr_final_4o": "Садок у Данії може бути безкоштовним. Якщо дохід родини приблизно до 218 тисяч крон на рік, за місце не платите. До 677 тисяч часткова знижка. Комуна зазвичай має дати місце протягом трьох місяців після заяви. Заяву на знижку подають онлайн у комуні. Як саме – відкрийте застосунок у Actived Ukrainians Bot.",
+ "asr_final_4o": "Садок у Данії може бути безкоштовним. Якщо дохід родини приблизно до 218 тисяч крон на рік - за місце не платите. До 677 тисяч – часткова знижка. Комуна зазвичай має дати місце протягом трьох місяців після заяви. Заяву на знижку подають онлайн у комуні. Як саме, відкрийте застосунок у Acted Ukrainians Bot.",
  "asr_ratio": 0.887,
  "vo_silences_over_0.6s": 0,
  "loudness_lufs": -14.3,
@@ -13,15 +13,15 @@
    "t": 2.63,
    "frame": "sync-w4-2.63.png",
    "audio_window": "1.73-3.33",
-   "heard": "може бити безкошта.",
-   "word_heard_in_window": true
+   "heard": "Može biti beskoštna.",
+   "word_heard_in_window": false
   },
   {
    "word": "безкоштовним.",
    "t": 3.36,
    "frame": "sync-w5-3.36.png",
    "audio_window": "2.46-4.06",
-   "heard": "Biti brezplačnem.",
+   "heard": "Boti brezkoštnem.",
    "word_heard_in_window": false
   },
   {
@@ -29,7 +29,7 @@
    "t": 6.96,
    "frame": "sync-w11-6.96.png",
    "audio_window": "6.06-7.66",
-   "heard": "До двохсот вісімнадцяти.",
+   "heard": "до двохсот вісімнадцяти мың",
    "word_heard_in_window": false
   },
   {
@@ -37,7 +37,7 @@
    "t": 16.65,
    "frame": "sync-w27-16.65.png",
    "audio_window": "15.75-17.35",
-   "heard": "E maja dati nisja.",
+   "heard": "E maja datën isse.",
    "word_heard_in_window": false
   },
   {
@@ -45,8 +45,8 @@
    "t": 19.06,
    "frame": "sync-w32-19.06.png",
    "audio_window": "18.16-19.76",
-   "heard": "Písľa zajavy.",
-   "word_heard_in_window": true
+   "heard": "...izpislja za jave.",
+   "word_heard_in_window": false
   }
  ]
 }

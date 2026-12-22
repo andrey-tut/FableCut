@@ -2,7 +2,7 @@
  "matched": 47,
  "of": 50,
  "median_abs_lag": 0.0,
- "max_abs_lag": 0.66,
+ "max_abs_lag": 0.3,
  "words": [
   {
    "word": "Банк",
@@ -19,14 +19,14 @@
   {
    "word": "у",
    "caption_t": 1.46,
-   "audio_t": 1.48,
-   "lag": 0.02
+   "audio_t": 1.46,
+   "lag": 0.0
   },
   {
    "word": "рахунку?",
    "caption_t": 1.78,
-   "audio_t": 1.78,
-   "lag": -0.0
+   "audio_t": 1.76,
+   "lag": -0.02
   },
   {
    "word": "Вимагайте",
@@ -49,8 +49,8 @@
   {
    "word": "Якщо",
    "caption_t": 5.28,
-   "audio_t": 5.26,
-   "lag": -0.02
+   "audio_t": 5.24,
+   "lag": -0.04
   },
   {
    "word": "ви",
@@ -79,8 +79,8 @@
   {
    "word": "Данії,",
    "caption_t": 7.34,
-   "audio_t": 7.34,
-   "lag": 0.0
+   "audio_t": 7.32,
+   "lag": -0.02
   },
   {
    "word": "банк",
@@ -126,21 +126,21 @@
   },
   {
    "word": "протягом",
-   "caption_t": 11.96,
-   "audio_t": 11.92,
-   "lag": -0.04
+   "caption_t": 12.4,
+   "audio_t": 12.58,
+   "lag": 0.18
   },
   {
    "word": "10",
    "caption_t": 12.86,
-   "audio_t": 12.86,
-   "lag": -0.0
+   "audio_t": 12.88,
+   "lag": 0.02
   },
   {
    "word": "робочих",
    "caption_t": 13.38,
-   "audio_t": 13.38,
-   "lag": 0.0
+   "audio_t": 13.4,
+   "lag": 0.02
   },
   {
    "word": "днів",
@@ -175,8 +175,8 @@
   {
    "word": "можуть",
    "caption_t": 16.78,
-   "audio_t": 16.8,
-   "lag": 0.02
+   "audio_t": 16.78,
+   "lag": 0.0
   },
   {
    "word": "лише",
@@ -199,8 +199,8 @@
   {
    "word": "причин,",
    "caption_t": 18.08,
-   "audio_t": 18.1,
-   "lag": 0.02
+   "audio_t": 18.08,
+   "lag": -0.0
   },
   {
    "word": "і",
@@ -223,8 +223,8 @@
   {
    "word": "У",
    "caption_t": 20.38,
-   "audio_t": 20.46,
-   "lag": 0.08
+   "audio_t": 20.4,
+   "lag": 0.02
   },
   {
    "word": "листі",
@@ -271,20 +271,20 @@
   {
    "word": "причина.",
    "caption_t": 23.84,
-   "audio_t": 23.86,
-   "lag": 0.02
+   "audio_t": 23.84,
+   "lag": 0.0
   },
   {
    "word": "Деталі —",
-   "caption_t": 25.1,
-   "audio_t": 24.44,
-   "lag": -0.66
+   "caption_t": 24.5,
+   "audio_t": 24.42,
+   "lag": -0.08
   },
   {
    "word": "у",
    "caption_t": 27.28,
-   "audio_t": 27.3,
-   "lag": 0.02
+   "audio_t": 27.32,
+   "lag": 0.04
   }
  ]
 }

@@ -255,7 +255,7 @@ POSTS = [
      "placement": {"topic": "«Діти, школа, садок, університет»",
                    "when": "HOLD: after guide_kids is live on prod and the coordinator says go; button = the guide title on prod (re-check); limits are 2026 — re-check in January",
                    "channel": "yes, same text + video", "stories": "video + stories text"},
-     "source": "n8n-ops au/product dff9e5c docs/au/guides/KIDS.uk.md (friplads 2026); coordinator fact check 22.12"},
+     "source": "n8n-ops au/product dff9e5c docs/au/guides/KIDS.uk.md (friplads 2026); coordinator fact check 22.12; FB text also: parents pay at most 21.3 % from 1.1.2027 (LOV 1286 of 15.12.2026, read by the coordinator)"},
 ]
 
 

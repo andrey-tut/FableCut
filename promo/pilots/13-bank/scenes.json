@@ -15,7 +15,7 @@
    "type": "card",
    "from": "w:7",
    "headline": "Живете в Данії\n<em>законно</em>?",
-   "items_top": 700,
+   "items_top": 760,
    "items": [
     {
      "at": "w:7",
@@ -25,9 +25,11 @@
     {
      "at": "w:13",
      "icon": "📜",
-     "text": "Закон про платіжні рахунки, <em>§ 11</em>"
+     "text": "Закон про платіжні рахунки, <em>§ 11</em>"
     }
-   ]
+   ],
+   "large": true,
+   "items_gap": 210
   },
   {
    "type": "card",
@@ -38,16 +40,19 @@
     "value": "10",
     "unit": "робочих днів",
     "tag": "після повної заяви"
-   }
+   },
+   "big_top": 700
   },
   {
    "type": "card",
    "from": "w:27",
    "headline": "Відмова —\nлише <em>письмово</em>",
-   "items_top": 900,
+   "items_top": 820,
    "stamp": {
     "at": "w:34",
-    "text": "ПИСЬМОВО"
+    "text": "ПИСЬМОВО",
+    "scale": 0.7,
+    "top": 520
    },
    "items": [
     {
@@ -65,7 +70,9 @@
      "icon": "❓",
      "text": "Зазвичай — <em>причина</em>"
     }
-   ]
+   ],
+   "large": true,
+   "items_gap": 205
   },
   {
    "type": "cta",
