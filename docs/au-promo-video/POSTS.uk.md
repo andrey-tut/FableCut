@@ -247,18 +247,17 @@ Telegram HTML. Живі цифри — станом на 21–22.12.2026: у д�
 
 ## 10-stores — `au-10-stores.mp4`
 
-**Куди:** топік general chat — coordinator picks; коли: 23.12 before noon (time-sensitive); HOLD until au-miniapp confirms the 25.12 hours and the 31.12/1.1 empty state. Канал: yes, same text + video. Сторіз: video + stories text.
+**Куди:** топік general chat — coordinator picks; коли: 23.12 09:00 (time-sensitive); refresh the numbers that day. Note: 31.12 / 1.1 show «не знайшли» (outside the data window). Канал: yes, same text + video. Сторіз: video + stories text.
 
-**Довгий (336 симв.)**
+**Довгий (384 симв.)**
 
 ```html
 🕯 <b>Як працюють магазини на свята?</b>
 
 «Магазини на свята» показує години Netto, føtex і Bilka поруч з вами — на сьогодні, завтра й святкові дні. Відкриті — зверху.
 
-• обираєте день і мережу
-• адреса, відстань і «Мапа» для кожного магазину
-• інше місто — одним тапом
+• на Святвечір відкрито <b>348 з 584</b> Netto, føtex — 22 з 120, Bilka зачинені
+• обираєте день і мережу; для кожного магазину — адреса, відстань і «Мапа»
 
 <i>Години від мереж Salling Group; Rema 1000, Lidl і Meny поки не показуємо.</i>
 ```
@@ -269,4 +268,4 @@ Telegram HTML. Живі цифри — станом на 21–22.12.2026: у д�
 ```
 🕯 Як працюють магазини на свята? Години Netto, føtex і Bilka поруч з вами — відкриті зверху. Відкрийте застосунок у @ActiveUkrainians_bot
 ```
-**Живі факти:** 
+**Живі факти:** `netto_24` = 348 з 584 (au-ingest Salling store_hours 24.12 (mostly 07:00–15:00)); `foetex_24` = 22 з 120 (au-ingest Salling store_hours 24.12)

@@ -175,15 +175,15 @@ POSTS = [
          "🕯 <b>Як працюють магазини на свята?</b>\n\n"
          "«Магазини на свята» показує години Netto, føtex і Bilka поруч з вами — на сьогодні, завтра й святкові дні. "
          "Відкриті — зверху.\n\n"
-         "• обираєте день і мережу\n"
-         "• адреса, відстань і «Мапа» для кожного магазину\n"
-         "• інше місто — одним тапом\n\n"
+         "• на Святвечір відкрито <b>{netto_24}</b> Netto, føtex — {foetex_24}, Bilka зачинені\n"
+         "• обираєте день і мережу; для кожного магазину — адреса, відстань і «Мапа»\n\n"
          "<i>Години від мереж Salling Group; Rema 1000, Lidl і Meny поки не показуємо.</i>"),
      "stories": "🕯 Як працюють магазини на свята? Години Netto, føtex і Bilka поруч з вами — відкриті зверху. "
                 "Відкрийте застосунок у @ActiveUkrainians_bot",
-     "facts": {},
+     "facts": {"netto_24": {"value": "348 з 584", "as_of": "2026-12-22", "source": "au-ingest Salling store_hours 24.12 (mostly 07:00–15:00)"},
+               "foetex_24": {"value": "22 з 120", "as_of": "2026-12-22", "source": "au-ingest Salling store_hours 24.12"}},
      "placement": {"topic": "general chat — coordinator picks",
-                   "when": "23.12 before noon (time-sensitive); HOLD until au-miniapp confirms the 25.12 hours and the 31.12/1.1 empty state",
+                   "when": "23.12 09:00 (time-sensitive); refresh the numbers that day. Note: 31.12 / 1.1 show «не знайшли» (outside the data window)",
                    "channel": "yes, same text + video", "stories": "video + stories text"}},
 ]
 
