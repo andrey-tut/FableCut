@@ -9,7 +9,7 @@ scenes.json: {"lead": 0.3, "tail": 2.2, "scenes": [ {type, from, ...}, ... ], "s
   from: an anchor — "0" (start), a caption word ("Відкриваєш"), or "w:12" (word index); searched forward from the
         previous scene's anchor. A scene lasts until the next scene starts (the last one until the end).
   types: illus {img, headline, sub?}, wall {headline, items}, chats {headline, items, stamp}, tabs {headline, tabs},
-         phone {shots:[{src, at, poster?}], taps:[{at,x,y}], zooms:[{at,scale,x,y,dur?}], labels:[{at,text}], fade_below?},
+         phone {shots:[{src, at, poster?}], taps:[{at,x,y}], zooms:[{at,scale,x,y,dur?}], labels:[{at,text}], fade_below?, badge?},
          chips {img, headline, chips:[...]}, cta {line?, line_size?, button?},
          card {headline, items:[{at,icon,text}], big?:{at,value,unit,tag,old?,old_at?}, stamp?:{at,text}, items_top?}
            — animated fact cards (stand-in for, or companion to, real screen recordings)
@@ -275,8 +275,12 @@ def sc_phone(sid, s, t0, dur):
     fade = (f'<div class="phfade" style="top:{round(18 + s["fade_below"] * PHONE_SCALE)}px"></div>' if s.get("fade_below") else "")
     inner = (f'<div class="fill navy grad"></div>'
              f'<div class="phone-cam" id="{sid}-cam"><div class="phone" id="{sid}-ph" data-layout-allow-overflow><div class="screen">{"".join(media)}{taps}</div>{fade}</div></div>'
-             f'<div class="labels">{labels}</div>')
+             f'<div class="labels">{labels}</div>'
+             + (f'<div class="phbadge" id="{sid}-bd"><span>{s["badge"]}</span></div>' if s.get("badge") else ""))
     tw = [f'tl.fromTo("#{sid}-ph", {{y:900, rotation:6}}, {{y:0, rotation:0, duration:0.6, ease:"power4.out"}}, {t0});']
+    # badge: a small dated pill above the labels for the whole phone scene (e.g. «Ціни станом на 23.12.2026»)
+    if s.get("badge"):
+        tw.append(f'tl.fromTo("#{sid}-bd", {{opacity:0, y:-12}}, {{opacity:1, y:0, duration:0.35, ease:"power2.out"}}, {round(t0 + 0.3, 3)});')
     for i, sh in enumerate(shots):
         if not sh["src"].endswith((".mp4", ".webm", ".mov")) and sh.get("scroll"):
             en = shots[i + 1]["t"] if i + 1 < len(shots) else t0 + dur
@@ -427,6 +431,8 @@ html, body { width:1080px; height:1920px; overflow:hidden; background:#0b1b3a; }
 .scrimg { position:absolute; inset:0; } .scrimg img { position:absolute; left:0; top:0; width:100%; height:auto; }
 .tap { position:absolute; width:120px; height:120px; border-radius:50%; background:rgba(255,213,0,.55); border:6px solid #ffd500; opacity:0; }
 .labels { position:absolute; left:0; right:0; top:330px; text-align:center; }
+.phbadge { position:absolute; left:0; right:0; top:215px; text-align:center; }
+.phbadge span { display:inline-block; padding:12px 30px; border-radius:40px; background:rgba(255,255,255,0.14); color:#fff; font-size:38px; font-weight:600; letter-spacing:0.5px; }
 .label { position:absolute; left:0; right:0; text-align:center; opacity:0; }
 .label span { display:inline-block; font-weight:800; font-size:70px; line-height:1.08; color:#fff; background:#0b1b3a; border-radius:26px; padding:16px 34px; box-shadow:0 14px 34px rgba(0,0,0,.45); max-width:780px; }
 .label em { font-style:normal; color:#ffd500; }

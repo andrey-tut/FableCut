@@ -256,6 +256,23 @@ POSTS = [
                    "when": "coordinator go 22.12 (guide_kids with 2027 limits live on prod, checked against BEK 1354); limits are 2027 (BEK 1354 of 16.12.2026; kk.dk, gladsaxe.dk), the 2026 limits are named for December",
                    "channel": "yes, same text + video", "stories": "video + stories text"},
      "source": "n8n-ops au/product dff9e5c docs/au/guides/KIDS.uk.md (friplads 2026); coordinator fact check 22.12; FB text also: parents pay at most 21.3 % from 1.1.2027 (LOV 1286 of 15.12.2026, read by the coordinator)"},
+    {"pilot": "15-deals", "video": "au-15-deals.mp4", "section": "deals", "button": "🛒 Знижки",
+     "share_text": "Знижки тижня в супермаркетах Данії: акції понад десяти мереж в одному списку",
+     "long": (
+         "☕ <b>Де цього тижня дешевша кава?</b>\n\n"
+         "У «Знижках» — акції понад десяти мереж (Netto, Lidl, REMA 1000, føtex, Bilka та інших), зараз <b>{deals_count} пропозицій</b>.\n\n"
+         "• пишете «кава» чи «масло» — усі акції на товар поруч\n"
+         "• ціна за кілограм чи літр показує, що вигідніше\n"
+         "• ліміт на кшталт «до 3 шт на людину» видно ще до каси\n\n"
+         "Акції оновлюються щотижня, з новими буклетами мереж.\n\n"
+         "Що ви купуєте лише зі знижкою?"),
+     "stories": "☕ Де цього тижня дешевша кава? Акції понад десяти мереж в одному списку, ціна за кілограм поруч. "
+                "Відкрийте застосунок у @ActiveUkrainians_bot",
+     "facts": {"deals_count": {"value": "1 591", "as_of": "2026-12-22", "source": "mini app #/deals «Знайдено» with all chains (re-check on the day of posting)"}},
+     "placement": {"topic": "general chat — coordinator picks",
+                   "when": "HOLD: after the prod re-record on 23.12 (18:00–21:30, merged cards live) and the coordinator says go",
+                   "channel": "yes, same text + video", "stories": "video + stories text"},
+     "source": "mini app #/deals on prod (QA 061), 22.12: 13 chains, 1 591 offers; script approved by the coordinator 22.12"},
 ]
 
 

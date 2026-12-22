@@ -381,3 +381,32 @@ Telegram HTML. Живі цифри — станом на 21–22.12.2026 (11–1
 Садок у Данії може бути безкоштовним: дохід родини до 224 400 kr на рік (межа 2027). Відкрийте застосунок у @ActiveUkrainians_bot
 ```
 **Живі факти:** 
+
+
+## 15-deals — `au-15-deals.mp4`
+
+**Куди:** топік general chat — coordinator picks; коли: HOLD: after the prod re-record on 23.12 (18:00–21:30, merged cards live) and the coordinator says go. Канал: yes, same text + video. Сторіз: video + stories text.
+
+**Довгий (388 симв.)**
+
+```html
+☕ <b>Де цього тижня дешевша кава?</b>
+
+У «Знижках» — акції понад десяти мереж (Netto, Lidl, REMA 1000, føtex, Bilka та інших), зараз <b>1 591 пропозицій</b>.
+
+• пишете «кава» чи «масло» — усі акції на товар поруч
+• ціна за кілограм чи літр показує, що вигідніше
+• ліміт на кшталт «до 3 шт на людину» видно ще до каси
+
+Акції оновлюються щотижня, з новими буклетами мереж.
+
+Що ви купуєте лише зі знижкою?
+```
+**Кнопки:** [🛒 Знижки](https://t.me/ActiveUkrainians_bot/app?startapp=deals) · [📤 Поділитися](https://t.me/share/url?url=https%3A%2F%2Ft.me%2FActiveUkrainians_bot%2Fapp%3Fstartapp%3Ddeals&text=%D0%97%D0%BD%D0%B8%D0%B6%D0%BA%D0%B8%20%D1%82%D0%B8%D0%B6%D0%BD%D1%8F%20%D0%B2%20%D1%81%D1%83%D0%BF%D0%B5%D1%80%D0%BC%D0%B0%D1%80%D0%BA%D0%B5%D1%82%D0%B0%D1%85%20%D0%94%D0%B0%D0%BD%D1%96%D1%97%3A%20%D0%B0%D0%BA%D1%86%D1%96%D1%97%20%D0%BF%D0%BE%D0%BD%D0%B0%D0%B4%20%D0%B4%D0%B5%D1%81%D1%8F%D1%82%D0%B8%20%D0%BC%D0%B5%D1%80%D0%B5%D0%B6%20%D0%B2%20%D0%BE%D0%B4%D0%BD%D0%BE%D0%BC%D1%83%20%D1%81%D0%BF%D0%B8%D1%81%D0%BA%D1%83)
+
+**Сторіз (141 симв.)**
+
+```
+☕ Де цього тижня дешевша кава? Акції понад десяти мереж в одному списку, ціна за кілограм поруч. Відкрийте застосунок у @ActiveUkrainians_bot
+```
+**Живі факти:** `deals_count` = 1 591 (mini app #/deals «Знайдено» with all chains (re-check on the day of posting))
