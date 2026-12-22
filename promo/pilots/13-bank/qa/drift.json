@@ -1,0 +1,290 @@
+{
+ "matched": 47,
+ "of": 50,
+ "median_abs_lag": 0.0,
+ "max_abs_lag": 0.66,
+ "words": [
+  {
+   "word": "Банк",
+   "caption_t": 0.3,
+   "audio_t": 0.0,
+   "lag": -0.3
+  },
+  {
+   "word": "відмовив",
+   "caption_t": 0.78,
+   "audio_t": 0.78,
+   "lag": -0.0
+  },
+  {
+   "word": "у",
+   "caption_t": 1.46,
+   "audio_t": 1.48,
+   "lag": 0.02
+  },
+  {
+   "word": "рахунку?",
+   "caption_t": 1.78,
+   "audio_t": 1.78,
+   "lag": -0.0
+  },
+  {
+   "word": "Вимагайте",
+   "caption_t": 2.94,
+   "audio_t": 2.94,
+   "lag": 0.0
+  },
+  {
+   "word": "письмову",
+   "caption_t": 3.44,
+   "audio_t": 3.44,
+   "lag": 0.0
+  },
+  {
+   "word": "відповідь.",
+   "caption_t": 4.12,
+   "audio_t": 4.14,
+   "lag": 0.02
+  },
+  {
+   "word": "Якщо",
+   "caption_t": 5.28,
+   "audio_t": 5.26,
+   "lag": -0.02
+  },
+  {
+   "word": "ви",
+   "caption_t": 5.62,
+   "audio_t": 5.62,
+   "lag": -0.0
+  },
+  {
+   "word": "законно",
+   "caption_t": 5.82,
+   "audio_t": 5.82,
+   "lag": 0.0
+  },
+  {
+   "word": "перебуваєте",
+   "caption_t": 6.44,
+   "audio_t": 6.46,
+   "lag": 0.02
+  },
+  {
+   "word": "в",
+   "caption_t": 7.12,
+   "audio_t": 7.12,
+   "lag": -0.0
+  },
+  {
+   "word": "Данії,",
+   "caption_t": 7.34,
+   "audio_t": 7.34,
+   "lag": 0.0
+  },
+  {
+   "word": "банк",
+   "caption_t": 8.56,
+   "audio_t": 8.56,
+   "lag": 0.0
+  },
+  {
+   "word": "має",
+   "caption_t": 8.68,
+   "audio_t": 8.68,
+   "lag": 0.0
+  },
+  {
+   "word": "відкрити",
+   "caption_t": 8.94,
+   "audio_t": 8.94,
+   "lag": -0.0
+  },
+  {
+   "word": "вам",
+   "caption_t": 9.44,
+   "audio_t": 9.44,
+   "lag": -0.0
+  },
+  {
+   "word": "базовий",
+   "caption_t": 9.82,
+   "audio_t": 9.84,
+   "lag": 0.02
+  },
+  {
+   "word": "рахунок.",
+   "caption_t": 10.3,
+   "audio_t": 10.3,
+   "lag": 0.0
+  },
+  {
+   "word": "Відповідь —",
+   "caption_t": 11.52,
+   "audio_t": 11.62,
+   "lag": 0.1
+  },
+  {
+   "word": "протягом",
+   "caption_t": 11.96,
+   "audio_t": 11.92,
+   "lag": -0.04
+  },
+  {
+   "word": "10",
+   "caption_t": 12.86,
+   "audio_t": 12.86,
+   "lag": -0.0
+  },
+  {
+   "word": "робочих",
+   "caption_t": 13.38,
+   "audio_t": 13.38,
+   "lag": 0.0
+  },
+  {
+   "word": "днів",
+   "caption_t": 13.96,
+   "audio_t": 13.98,
+   "lag": 0.02
+  },
+  {
+   "word": "після",
+   "caption_t": 14.32,
+   "audio_t": 14.32,
+   "lag": -0.0
+  },
+  {
+   "word": "повної",
+   "caption_t": 14.76,
+   "audio_t": 14.76,
+   "lag": 0.0
+  },
+  {
+   "word": "заяви.",
+   "caption_t": 15.32,
+   "audio_t": 15.32,
+   "lag": -0.0
+  },
+  {
+   "word": "Відмовити",
+   "caption_t": 16.38,
+   "audio_t": 16.4,
+   "lag": 0.02
+  },
+  {
+   "word": "можуть",
+   "caption_t": 16.78,
+   "audio_t": 16.8,
+   "lag": 0.02
+  },
+  {
+   "word": "лише",
+   "caption_t": 17.16,
+   "audio_t": 17.16,
+   "lag": -0.0
+  },
+  {
+   "word": "з",
+   "caption_t": 17.56,
+   "audio_t": 17.56,
+   "lag": -0.0
+  },
+  {
+   "word": "кількох",
+   "caption_t": 17.7,
+   "audio_t": 17.72,
+   "lag": 0.02
+  },
+  {
+   "word": "причин,",
+   "caption_t": 18.08,
+   "audio_t": 18.1,
+   "lag": 0.02
+  },
+  {
+   "word": "і",
+   "caption_t": 18.6,
+   "audio_t": 18.6,
+   "lag": 0.0
+  },
+  {
+   "word": "тільки",
+   "caption_t": 19.08,
+   "audio_t": 19.08,
+   "lag": -0.0
+  },
+  {
+   "word": "письмово.",
+   "caption_t": 19.44,
+   "audio_t": 19.44,
+   "lag": 0.0
+  },
+  {
+   "word": "У",
+   "caption_t": 20.38,
+   "audio_t": 20.46,
+   "lag": 0.08
+  },
+  {
+   "word": "листі",
+   "caption_t": 20.46,
+   "audio_t": 20.46,
+   "lag": -0.0
+  },
+  {
+   "word": "має",
+   "caption_t": 20.94,
+   "audio_t": 20.94,
+   "lag": 0.0
+  },
+  {
+   "word": "бути,",
+   "caption_t": 21.2,
+   "audio_t": 21.2,
+   "lag": 0.0
+  },
+  {
+   "word": "куди",
+   "caption_t": 21.8,
+   "audio_t": 21.84,
+   "lag": 0.04
+  },
+  {
+   "word": "скаржитися,",
+   "caption_t": 21.9,
+   "audio_t": 21.9,
+   "lag": -0.0
+  },
+  {
+   "word": "і",
+   "caption_t": 23.14,
+   "audio_t": 23.14,
+   "lag": -0.0
+  },
+  {
+   "word": "зазвичай",
+   "caption_t": 23.34,
+   "audio_t": 23.36,
+   "lag": 0.02
+  },
+  {
+   "word": "причина.",
+   "caption_t": 23.84,
+   "audio_t": 23.86,
+   "lag": 0.02
+  },
+  {
+   "word": "Деталі —",
+   "caption_t": 25.1,
+   "audio_t": 24.44,
+   "lag": -0.66
+  },
+  {
+   "word": "у",
+   "caption_t": 27.28,
+   "audio_t": 27.3,
+   "lag": 0.02
+  }
+ ]
+}

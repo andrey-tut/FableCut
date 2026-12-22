@@ -1,0 +1,260 @@
+{
+ "matched": 42,
+ "of": 46,
+ "median_abs_lag": 0.0,
+ "max_abs_lag": 0.3,
+ "words": [
+  {
+   "word": "Садок",
+   "caption_t": 0.3,
+   "audio_t": 0.0,
+   "lag": -0.3
+  },
+  {
+   "word": "у",
+   "caption_t": 0.98,
+   "audio_t": 0.96,
+   "lag": -0.02
+  },
+  {
+   "word": "Данії",
+   "caption_t": 1.26,
+   "audio_t": 1.3,
+   "lag": 0.04
+  },
+  {
+   "word": "може",
+   "caption_t": 1.68,
+   "audio_t": 1.68,
+   "lag": -0.0
+  },
+  {
+   "word": "бути",
+   "caption_t": 2.46,
+   "audio_t": 2.46,
+   "lag": 0.0
+  },
+  {
+   "word": "безкоштовним.",
+   "caption_t": 2.8,
+   "audio_t": 2.8,
+   "lag": -0.0
+  },
+  {
+   "word": "Якщо",
+   "caption_t": 4.28,
+   "audio_t": 4.3,
+   "lag": 0.02
+  },
+  {
+   "word": "дохід",
+   "caption_t": 4.6,
+   "audio_t": 4.6,
+   "lag": -0.0
+  },
+  {
+   "word": "родини",
+   "caption_t": 4.94,
+   "audio_t": 4.94,
+   "lag": 0.0
+  },
+  {
+   "word": "приблизно",
+   "caption_t": 5.36,
+   "audio_t": 5.36,
+   "lag": 0.0
+  },
+  {
+   "word": "до",
+   "caption_t": 5.96,
+   "audio_t": 5.96,
+   "lag": 0.0
+  },
+  {
+   "word": "крон",
+   "caption_t": 7.78,
+   "audio_t": 7.78,
+   "lag": 0.0
+  },
+  {
+   "word": "на",
+   "caption_t": 8.1,
+   "audio_t": 8.08,
+   "lag": -0.02
+  },
+  {
+   "word": "рік,",
+   "caption_t": 8.48,
+   "audio_t": 8.48,
+   "lag": -0.0
+  },
+  {
+   "word": "за",
+   "caption_t": 8.98,
+   "audio_t": 8.98,
+   "lag": -0.0
+  },
+  {
+   "word": "місце",
+   "caption_t": 9.2,
+   "audio_t": 9.24,
+   "lag": 0.04
+  },
+  {
+   "word": "не",
+   "caption_t": 9.54,
+   "audio_t": 9.54,
+   "lag": -0.0
+  },
+  {
+   "word": "платите.",
+   "caption_t": 9.82,
+   "audio_t": 9.82,
+   "lag": -0.0
+  },
+  {
+   "word": "До",
+   "caption_t": 10.84,
+   "audio_t": 10.82,
+   "lag": -0.02
+  },
+  {
+   "word": "часткова",
+   "caption_t": 13.52,
+   "audio_t": 13.52,
+   "lag": 0.0
+  },
+  {
+   "word": "знижка.",
+   "caption_t": 13.96,
+   "audio_t": 13.96,
+   "lag": 0.0
+  },
+  {
+   "word": "Комуна",
+   "caption_t": 14.94,
+   "audio_t": 14.92,
+   "lag": -0.02
+  },
+  {
+   "word": "зазвичай",
+   "caption_t": 15.22,
+   "audio_t": 15.24,
+   "lag": 0.02
+  },
+  {
+   "word": "має",
+   "caption_t": 15.78,
+   "audio_t": 15.78,
+   "lag": -0.0
+  },
+  {
+   "word": "дати",
+   "caption_t": 16.08,
+   "audio_t": 16.1,
+   "lag": 0.02
+  },
+  {
+   "word": "місце",
+   "caption_t": 16.44,
+   "audio_t": 16.44,
+   "lag": 0.0
+  },
+  {
+   "word": "протягом",
+   "caption_t": 16.86,
+   "audio_t": 16.86,
+   "lag": 0.0
+  },
+  {
+   "word": "трьох",
+   "caption_t": 17.46,
+   "audio_t": 17.46,
+   "lag": -0.0
+  },
+  {
+   "word": "місяців",
+   "caption_t": 17.88,
+   "audio_t": 17.88,
+   "lag": -0.0
+  },
+  {
+   "word": "після",
+   "caption_t": 18.3,
+   "audio_t": 18.3,
+   "lag": -0.0
+  },
+  {
+   "word": "заяви.",
+   "caption_t": 18.74,
+   "audio_t": 18.74,
+   "lag": -0.0
+  },
+  {
+   "word": "Заяву",
+   "caption_t": 19.84,
+   "audio_t": 19.84,
+   "lag": 0.0
+  },
+  {
+   "word": "на",
+   "caption_t": 20.18,
+   "audio_t": 20.18,
+   "lag": 0.0
+  },
+  {
+   "word": "знижку",
+   "caption_t": 20.34,
+   "audio_t": 20.34,
+   "lag": 0.0
+  },
+  {
+   "word": "подають",
+   "caption_t": 20.78,
+   "audio_t": 20.78,
+   "lag": 0.0
+  },
+  {
+   "word": "онлайн",
+   "caption_t": 21.46,
+   "audio_t": 21.46,
+   "lag": -0.0
+  },
+  {
+   "word": "у",
+   "caption_t": 22.06,
+   "audio_t": 22.06,
+   "lag": -0.0
+  },
+  {
+   "word": "комуні.",
+   "caption_t": 22.36,
+   "audio_t": 22.36,
+   "lag": 0.0
+  },
+  {
+   "word": "Як",
+   "caption_t": 23.14,
+   "audio_t": 23.14,
+   "lag": -0.0
+  },
+  {
+   "word": "саме —",
+   "caption_t": 23.44,
+   "audio_t": 23.44,
+   "lag": 0.0
+  },
+  {
+   "word": "застосунок",
+   "caption_t": 24.88,
+   "audio_t": 24.9,
+   "lag": 0.02
+  },
+  {
+   "word": "у",
+   "caption_t": 25.66,
+   "audio_t": 25.66,
+   "lag": -0.0
+  }
+ ]
+}

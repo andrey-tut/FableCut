@@ -222,6 +222,40 @@ POSTS = [
                    "when": "coordinator go 22.12 (SIRI rechecked 22.12 16:50: still 322 000 at 2026 level, no application pages); never with «подавайте зараз». If SIRI publishes the 2027 amount or opens applications, only the text changes",
                    "channel": "yes, same text + video", "stories": "video + stories text"},
      "source": "n8n-ops 4c70fb1 docs/au/laws/IGU-AND-WORK-PERMIT.uk.md (Пост 2)"},
+    {"pilot": "13-bank", "video": "au-13-bank.mp4", "section": "guide_bank", "button": "🏦 Банк у Данії",
+     "share_text": "Банк відмовив у рахунку? Базовий рахунок, строки й куди скаржитися",
+     "long": (
+         "<b>Банк відмовив у рахунку? Вимагайте письмову відповідь.</b>\n\n"
+         "• Якщо ви законно перебуваєте в Данії, банк має відкрити вам базовий рахунок\n"
+         "• Відповідь — щонайпізніше за 10 робочих днів після повної заяви\n"
+         "• Відмовити можуть лише з кількох причин і тільки письмово: у листі має бути, куди скаржитися, і зазвичай причина\n"
+         "• Причину можуть не назвати, якщо йдеться про відмивання грошей\n\n"
+         "Скаргу спершу подають у сам банк, а якщо не вирішили — у Det finansielle ankenævn.\n\n"
+         "Скільки ви чекали на рахунок у Данії?"),
+     "stories": "Банк відмовив у рахунку? Вимагайте письмову відповідь. Базовий рахунок — для всіх, хто законно в Данії. "
+                "Відкрийте застосунок у @ActiveUkrainians_bot",
+     "facts": {},
+     "placement": {"topic": "«Банк, NemKonto, перекази»",
+                   "when": "HOLD: after guide_bank is live on prod and the coordinator says go; button = the guide title on prod (re-check)",
+                   "channel": "yes, same text + video", "stories": "video + stories text"},
+     "source": "n8n-ops au/product dff9e5c docs/au/guides/BANK.uk.md (LBK 1462 § 11); coordinator fact check 22.12"},
+    {"pilot": "14-kids", "video": "au-14-kids.mp4", "section": "guide_kids", "button": "👧 Діти в Данії",
+     "share_text": "Садок у Данії може бути безкоштовним: межі доходу й заява на знижку",
+     "long": (
+         "<b>Садок у Данії може бути безкоштовним.</b> Якщо дохід родини до 218 101 kr на рік, за місце не платять.\n\n"
+         "• До 677 499 kr — часткова знижка\n"
+         "• Виховуєте дитину самі? Межа вища\n"
+         "• Місце дають з 26 тижнів, зазвичай протягом 3 місяців після заяви\n"
+         "• Заяву на знижку (friplads) подають онлайн у своїй комуні\n\n"
+         "Це межі на 2026 рік, на 2027-й їх ще не опублікували.\n\n"
+         "Скільки ви чекали на місце в садку?"),
+     "stories": "Садок у Данії може бути безкоштовним: дохід родини до 218 101 kr на рік (межа 2026). "
+                "Відкрийте застосунок у @ActiveUkrainians_bot",
+     "facts": {},
+     "placement": {"topic": "«Діти, школа, садок, університет»",
+                   "when": "HOLD: after guide_kids is live on prod and the coordinator says go; button = the guide title on prod (re-check); limits are 2026 — re-check in January",
+                   "channel": "yes, same text + video", "stories": "video + stories text"},
+     "source": "n8n-ops au/product dff9e5c docs/au/guides/KIDS.uk.md (friplads 2026); coordinator fact check 22.12"},
 ]
 
 
@@ -235,7 +269,7 @@ def fill(s, facts):
 
 def main():
     out, md = [], ["# Пости до промо-відео «Активні Українці» (пара: відео + текст)\n",
-                   "Telegram HTML. Живі цифри — станом на 21–22.12.2026 (11–12: правила на 22.12.2026, n8n-ops 4c70fb1): у день публікації оновити (джерела в `posts.json` → `facts`). "
+                   "Telegram HTML. Живі цифри — станом на 21–22.12.2026 (11–12: правила на 22.12.2026, n8n-ops 4c70fb1; 13–14: au/product dff9e5c): у день публікації оновити (джерела в `posts.json` → `facts`). "
                    "Кнопки: inline keyboard (url). Публікує au-engagement; звідси нічого не надсилається.\n"]
     for p in POSTS:
         long_, stories = fill(p["long"], p["facts"]), fill(p["stories"], p["facts"])
