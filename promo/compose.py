@@ -10,7 +10,9 @@ scenes.json: {"lead": 0.3, "tail": 2.2, "scenes": [ {type, from, ...}, ... ], "s
         previous scene's anchor. A scene lasts until the next scene starts (the last one until the end).
   types: illus {img, headline, sub?}, wall {headline, items}, chats {headline, items, stamp}, tabs {headline, tabs},
          phone {shots:[{src, at, poster?}], taps:[{at,x,y}], zooms:[{at,scale,x,y,dur?}], labels:[{at,text}]},
-         chips {img, headline, chips:[...]}, cta {}
+         chips {img, headline, chips:[...]}, cta {line?, line_size?, button?},
+         card {headline, items:[{at,icon,text}], big?:{at,value,unit,tag,old?,old_at?}, stamp?:{at,text}, items_top?}
+           — animated fact cards (stand-in for, or companion to, real screen recordings)
   headline: HTML, <em>…</em> = yellow accent.
 """
 import html, json, os, pathlib, re, shutil, sys
@@ -80,9 +82,14 @@ def build(d):
         c2 = Clock(W_, lead); c2.cur = clk.cur = 0
         if s["from"] not in (0, "0"):
             c2.at(s["from"])
-        for k in ("shots", "taps", "zooms", "labels", "chips_at"):
+        for k in ("shots", "taps", "zooms", "labels", "chips_at", "items"):
             for it in s.get(k, []):
                 it["t"] = c2.at(it["at"], move=False) if "at" in it else s["t0"]
+        for k in ("big", "stamp"):
+            if isinstance(s.get(k), dict):
+                s[k]["t"] = c2.at(s[k]["at"], move=False) if "at" in s[k] else s["t0"]
+                if "old_at" in s[k]:
+                    s[k]["t_old"] = c2.at(s[k]["old_at"], move=False)
         for sh in s.get("shots", []):
             for tp in sh.get("_rec", []):
                 s.setdefault("taps", []).append({"t": round(sh["t"] + tp["t"] - sh.get("media_start", 0) + 0.18, 3),
@@ -114,7 +121,7 @@ def build(d):
         z += 1
 
     # captions
-    cap_html, cap_js = captions(W_, words["groups"], lead, total, [(x["t0"], x["t1"]) for x in scenes if x["type"] == "phone"])
+    cap_html, cap_js = captions(W_, words["groups"], lead, total, [(x["t0"], x["t1"]) for x in scenes if x["type"] in ("phone", "card")])
     body.append(cap_html); js += cap_js
 
     page = TEMPLATE.replace("{{TOTAL}}", str(total)).replace("{{BODY}}", "\n".join(body)).replace("{{JS}}", "\n".join(js))
@@ -134,6 +141,10 @@ def build(d):
             if sh["src"].endswith(".mp4") and side.exists():
                 for tp in json.loads(side.read_text()).get("taps", []):
                     tl["sfx"].append({"t": round(sh["t"] + tp["t"] - sh.get("media_start", 0) + 0.18, 3), "name": "click1", "gain": -8})
+        for it in s.get("items", []):
+            tl["sfx"].append({"t": it["t"] + 0.02, "name": "pop2" if k % 2 else "pop1", "gain": -14})
+        if isinstance(s.get("stamp"), dict):
+            tl["sfx"].append({"t": s["stamp"]["t"] + 0.22, "name": "click2", "gain": -4})
         for lb in s.get("labels", []):
             tl["sfx"].append({"t": lb["t"] + 0.02, "name": "pop1" if k % 2 else "pop2", "gain": -12})
     for e in spec.get("sfx", []):
@@ -273,10 +284,40 @@ def sc_phone(sid, s, t0, dur):
     return inner, tw
 
 
+def sc_card(sid, s, t0, dur):
+    big, st = s.get("big"), s.get("stamp")
+    top = s.get("items_top", 640)
+    parts = [f'<div class="hl" id="{sid}-hl">{headline_html(s["headline"])}</div>']
+    if big:
+        parts.append(f'<div class="big" id="{sid}-big">'
+                     + (f'<div class="big-old" id="{sid}-old"><span>{big["old"]}</span><i id="{sid}-strike"></i></div>' if big.get("old") else "")
+                     + f'<div class="big-v" id="{sid}-bv">{big["value"]}<small>{big.get("unit", "")}</small></div>'
+                     + (f'<div class="big-tag" id="{sid}-tag">{big["tag"]}</div>' if big.get("tag") else "") + '</div>')
+    if st:
+        parts.append(f'<div class="stamp card-stamp" id="{sid}-st">{st["text"]}</div>')
+    for i, it in enumerate(s.get("items", [])):
+        parts.append(f'<div class="fact" id="{sid}-f{i}" style="top:{top + i * 158}px"><b>{it.get("icon", "")}</b><span>{it["text"]}</span></div>')
+    inner = f'<div id="{sid}-in" class="fill navy grad">{"".join(parts)}</div>'
+    tw = hl_tweens(f"#{sid}-hl", t0)
+    if big:
+        tw.append(f'tl.fromTo("#{sid}-bv", {{scale:0.4, opacity:0}}, {{scale:1, opacity:1, duration:0.45, ease:"back.out(2.2)"}}, {big["t"]});')
+        if big.get("tag"):
+            tw.append(f'tl.fromTo("#{sid}-tag", {{y:30, opacity:0}}, {{y:0, opacity:1, duration:0.35, ease:"power3.out"}}, {big["t"] + 0.35});')
+        if big.get("old"):
+            to = big.get("t_old", big["t"] + 1.0)
+            tw.append(f'tl.fromTo("#{sid}-old", {{y:-30, opacity:0}}, {{y:0, opacity:1, duration:0.3, ease:"power3.out"}}, {to});')
+            tw.append(f'tl.fromTo("#{sid}-strike", {{scaleX:0}}, {{scaleX:1, duration:0.35, ease:"power2.inOut"}}, {to + 0.45});')
+    if st:
+        tw.append(f'tl.fromTo("#{sid}-st", {{scale:2.4, opacity:0, rotation:-16}}, {{scale:1, opacity:1, rotation:-8, duration:0.28, ease:"power4.in"}}, {st["t"]});')
+    for i, it in enumerate(s.get("items", [])):
+        tw.append(f'tl.fromTo("#{sid}-f{i}", {{x:-80, opacity:0}}, {{x:0, opacity:1, duration:0.4, ease:"back.out(1.8)"}}, {it["t"]});')
+    return inner, tw
+
+
 def sc_cta(sid, s, t0, dur):
     inner = (f'<div id="{sid}-in" class="fill navy cta">'
              f'<div class="cta-mark" id="{sid}-mk">Активні Українці <span class="flags">🇺🇦🇩🇰</span></div>'
-             f'<div class="cta-line" id="{sid}-l1">{s.get("line", "Відкрий застосунок у")}</div>'
+             f'<div class="cta-line" id="{sid}-l1"' + (f' style="font-size:{s["line_size"]}px"' if s.get("line_size") else "") + f'>{s.get("line", "Відкрий застосунок у")}</div>'
              f'<div class="cta-handle" id="{sid}-hd">@ActiveUkrainians_bot</div>'
              f'<div class="cta-btn" id="{sid}-bt">{s.get("button", "Відкрити застосунок")}</div>'
              f'<div class="tap" id="{sid}-tap" style="left:{W / 2 - 60}px;top:{860 - 60}px"></div>'
@@ -291,7 +332,7 @@ def sc_cta(sid, s, t0, dur):
     return inner, tw
 
 
-SCENES = {"illus": sc_illus, "wall": sc_wall, "chats": sc_chats, "tabs": sc_tabs, "chips": sc_chips, "phone": sc_phone, "cta": sc_cta}
+SCENES = {"card": sc_card, "illus": sc_illus, "wall": sc_wall, "chats": sc_chats, "tabs": sc_tabs, "chips": sc_chips, "phone": sc_phone, "cta": sc_cta}
 
 
 # ---------------------------------------------------------------- captions
@@ -371,6 +412,18 @@ html, body { width:1080px; height:1920px; overflow:hidden; background:#0b1b3a; }
 .label { position:absolute; left:0; right:0; text-align:center; opacity:0; }
 .label span { display:inline-block; font-weight:800; font-size:70px; line-height:1.08; color:#fff; background:#0b1b3a; border-radius:26px; padding:16px 34px; box-shadow:0 14px 34px rgba(0,0,0,.45); max-width:780px; }
 .label em { font-style:normal; color:#ffd500; }
+.scene-card .hl { top:250px; } .scene-card .hl-line span { color:#fff; font-size:80px; } .scene-card .hl em { color:#ffd500; }
+.fact { position:absolute; left:90px; right:90px; height:134px; display:flex; align-items:center; gap:26px; background:#fff; border-radius:30px;
+  padding:0 36px; box-shadow:0 14px 34px rgba(0,0,0,.35); }
+.fact b { font-size:58px; line-height:1; } .fact span { font-weight:800; font-size:46px; line-height:1.1; color:#0b1b3a; }
+.fact em { font-style:normal; color:#0057b7; }
+.big { position:absolute; left:0; right:0; top:560px; text-align:center; }
+.big-old { position:relative; display:inline-block; font-weight:800; font-size:84px; color:rgba(255,255,255,.55); margin-bottom:10px; }
+.big-old i { position:absolute; left:-12px; right:-12px; top:52%; height:12px; background:#c8102e; border-radius:6px; transform-origin:left; }
+.big-v { font-weight:800; font-size:170px; line-height:1; color:#ffd500; letter-spacing:-0.03em; }
+.big-v small { font-size:70px; color:#fff; margin-left:16px; letter-spacing:0; }
+.big-tag { display:inline-block; margin-top:28px; font-weight:800; font-size:46px; color:#0b1b3a; background:#fff; border-radius:999px; padding:12px 34px; }
+.card-stamp { left:0; right:0; margin:0 auto; width:max-content; top:600px; }
 .cta { display:flex; flex-direction:column; align-items:center; }
 .cta-mark { margin-top:300px; font-weight:800; font-size:52px; color:#ffd500; }
 .cta-line { margin-top:70px; font-weight:800; font-size:84px; color:#fff; }

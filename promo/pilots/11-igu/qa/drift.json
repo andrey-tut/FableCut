@@ -1,0 +1,302 @@
+{
+ "matched": 49,
+ "of": 56,
+ "median_abs_lag": 0.0,
+ "max_abs_lag": 0.34,
+ "words": [
+  {
+   "word": "Без",
+   "caption_t": 0.3,
+   "audio_t": 0.0,
+   "lag": -0.3
+  },
+  {
+   "word": "данської",
+   "caption_t": 0.74,
+   "audio_t": 0.76,
+   "lag": 0.02
+  },
+  {
+   "word": "не",
+   "caption_t": 1.48,
+   "audio_t": 1.5,
+   "lag": 0.02
+  },
+  {
+   "word": "беруть",
+   "caption_t": 1.96,
+   "audio_t": 1.96,
+   "lag": 0.0
+  },
+  {
+   "word": "на",
+   "caption_t": 2.24,
+   "audio_t": 2.26,
+   "lag": 0.02
+  },
+  {
+   "word": "роботу?",
+   "caption_t": 2.5,
+   "audio_t": 2.52,
+   "lag": 0.02
+  },
+  {
+   "word": "Є",
+   "caption_t": 3.74,
+   "audio_t": 3.72,
+   "lag": -0.02
+  },
+  {
+   "word": "Два",
+   "caption_t": 4.84,
+   "audio_t": 4.84,
+   "lag": 0.0
+  },
+  {
+   "word": "роки",
+   "caption_t": 4.92,
+   "audio_t": 4.92,
+   "lag": 0.0
+  },
+  {
+   "word": "працюєте",
+   "caption_t": 5.34,
+   "audio_t": 5.34,
+   "lag": 0.0
+  },
+  {
+   "word": "в",
+   "caption_t": 5.88,
+   "audio_t": 5.88,
+   "lag": 0.0
+  },
+  {
+   "word": "данській",
+   "caption_t": 6.02,
+   "audio_t": 6.02,
+   "lag": -0.0
+  },
+  {
+   "word": "компанії,",
+   "caption_t": 6.36,
+   "audio_t": 6.4,
+   "lag": 0.04
+  },
+  {
+   "word": "а",
+   "caption_t": 7.18,
+   "audio_t": 7.18,
+   "lag": -0.0
+  },
+  {
+   "word": "мову",
+   "caption_t": 7.74,
+   "audio_t": 7.78,
+   "lag": 0.04
+  },
+  {
+   "word": "курси",
+   "caption_t": 8.1,
+   "audio_t": 8.1,
+   "lag": 0.0
+  },
+  {
+   "word": "оплачує",
+   "caption_t": 8.6,
+   "audio_t": 8.6,
+   "lag": 0.0
+  },
+  {
+   "word": "держава.",
+   "caption_t": 9.12,
+   "audio_t": 9.12,
+   "lag": -0.0
+  },
+  {
+   "word": "годин",
+   "caption_t": 12.18,
+   "audio_t": 12.2,
+   "lag": 0.02
+  },
+  {
+   "word": "роботи",
+   "caption_t": 12.5,
+   "audio_t": 12.5,
+   "lag": 0.0
+  },
+  {
+   "word": "на",
+   "caption_t": 12.94,
+   "audio_t": 12.94,
+   "lag": -0.0
+  },
+  {
+   "word": "тиждень",
+   "caption_t": 13.22,
+   "audio_t": 13.22,
+   "lag": 0.0
+  },
+  {
+   "word": "і",
+   "caption_t": 13.5,
+   "audio_t": 13.52,
+   "lag": 0.02
+  },
+  {
+   "word": "23",
+   "caption_t": 14.04,
+   "audio_t": 14.04,
+   "lag": -0.0
+  },
+  {
+   "word": "тижні",
+   "caption_t": 14.76,
+   "audio_t": 14.78,
+   "lag": 0.02
+  },
+  {
+   "word": "навчання.",
+   "caption_t": 15.2,
+   "audio_t": 15.22,
+   "lag": 0.02
+  },
+  {
+   "word": "Вік",
+   "caption_t": 16.44,
+   "audio_t": 16.4,
+   "lag": -0.04
+  },
+  {
+   "word": "від",
+   "caption_t": 16.54,
+   "audio_t": 16.54,
+   "lag": 0.0
+  },
+  {
+   "word": "18",
+   "caption_t": 16.78,
+   "audio_t": 16.78,
+   "lag": 0.0
+  },
+  {
+   "word": "до",
+   "caption_t": 17.62,
+   "audio_t": 17.44,
+   "lag": -0.18
+  },
+  {
+   "word": "49,",
+   "caption_t": 17.7,
+   "audio_t": 17.68,
+   "lag": -0.02
+  },
+  {
+   "word": "данську",
+   "caption_t": 18.96,
+   "audio_t": 18.62,
+   "lag": -0.34
+  },
+  {
+   "word": "знати",
+   "caption_t": 19.42,
+   "audio_t": 19.42,
+   "lag": 0.0
+  },
+  {
+   "word": "не",
+   "caption_t": 19.82,
+   "audio_t": 19.82,
+   "lag": -0.0
+  },
+  {
+   "word": "Але",
+   "caption_t": 21.24,
+   "audio_t": 21.24,
+   "lag": -0.0
+  },
+  {
+   "word": "це",
+   "caption_t": 21.36,
+   "audio_t": 21.34,
+   "lag": -0.02
+  },
+  {
+   "word": "не",
+   "caption_t": 21.64,
+   "audio_t": 21.66,
+   "lag": 0.02
+  },
+  {
+   "word": "віза:",
+   "caption_t": 21.84,
+   "audio_t": 21.84,
+   "lag": 0.0
+  },
+  {
+   "word": "дозвіл",
+   "caption_t": 22.8,
+   "audio_t": 22.82,
+   "lag": 0.02
+  },
+  {
+   "word": "на",
+   "caption_t": 22.94,
+   "audio_t": 22.96,
+   "lag": 0.02
+  },
+  {
+   "word": "проживання",
+   "caption_t": 23.14,
+   "audio_t": 23.14,
+   "lag": -0.0
+  },
+  {
+   "word": "вже",
+   "caption_t": 23.72,
+   "audio_t": 23.72,
+   "lag": -0.0
+  },
+  {
+   "word": "має",
+   "caption_t": 24.26,
+   "audio_t": 24.28,
+   "lag": 0.02
+  },
+  {
+   "word": "бути.",
+   "caption_t": 24.54,
+   "audio_t": 24.56,
+   "lag": 0.02
+  },
+  {
+   "word": "Як",
+   "caption_t": 25.36,
+   "audio_t": 25.34,
+   "lag": -0.02
+  },
+  {
+   "word": "потрапити",
+   "caption_t": 25.58,
+   "audio_t": 25.58,
+   "lag": -0.0
+  },
+  {
+   "word": "на",
+   "caption_t": 26.18,
+   "audio_t": 26.18,
+   "lag": 0.0
+  },
+  {
+   "word": "застосунок",
+   "caption_t": 27.94,
+   "audio_t": 27.98,
+   "lag": 0.04
+  },
+  {
+   "word": "у",
+   "caption_t": 28.64,
+   "audio_t": 28.64,
+   "lag": -0.0
+  }
+ ]
+}

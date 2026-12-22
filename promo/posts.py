@@ -185,6 +185,43 @@ POSTS = [
      "placement": {"topic": "general chat — coordinator picks",
                    "when": "23.12 09:00 (time-sensitive); refresh the numbers that day. Note: 31.12 / 1.1 show «не знайшли» (outside the data window)",
                    "channel": "yes, same text + video", "stories": "video + stories text"}},
+    {"pilot": "11-igu", "video": "au-11-igu.mp4", "section": "guide_igu", "button": "🎓 Як потрапити на IGU",
+     "share_text": "IGU: два роки роботи в данській компанії, а данську й курси оплачує держава",
+     "long": (
+         "<b>Два роки роботи в данській компанії, а данську й курси оплачує держава.</b> "
+         "Це IGU, і українці зі спецдозволом можуть на нього піти.\n\n"
+         "• 25–29 годин роботи на тиждень і ще 23 тижні навчання за два роки\n"
+         "• вік 18–49, данську знати не обов'язково\n"
+         "• за роботу платить компанія за ставкою учня, за навчання — комуна\n"
+         "• приватний роботодавець отримує від держави до 40 000 kr.\n\n"
+         "Важливо: це не віза, дозвіл на проживання вже має бути. Почати можна до 31.12.2027.\n\n"
+         "Хто вже був на IGU? Як вам?"),
+     "stories": "Без данської не беруть на роботу? Є IGU: 2 роки роботи, а мову й курси оплачує держава. "
+                "Це не віза. Відкрийте застосунок у @ActiveUkrainians_bot",
+     "facts": {},
+     "placement": {"topic": "«Робота»",
+                   "when": "after au-miniapp ships guide_igu (planned 23.12 15:00) — the button opens it",
+                   "channel": "yes, same text + video", "stories": "video + stories text"},
+     "source": "n8n-ops 4c70fb1 docs/au/laws/IGU-AND-WORK-PERMIT.uk.md (Пост 1)"},
+    {"pilot": "12-workpermit", "video": "au-12-workpermit.mp4", "section": "guide_workpermit", "button": "📄 Умови і порівняння",
+     "share_text": "З 1 січня робоча віза для українців — від 322 000 kr на рік: умови й порівняння",
+     "long": (
+         "<b>З 1 січня для робочої візи українцям вистачить зарплати 322 000 kr. на рік замість 552 000.</b> "
+         "Але не в кожній компанії.\n\n"
+         "• робота має бути на повний час і за колективною угодою\n"
+         "• компанія спершу отримує окремий сертифікат SIRI\n"
+         "• пенсійні внески в цю суму рахуються, житло й авто — ні\n"
+         "• сума за рівнем 2026 року, на 2027-й Dansk Erhverv називає 333 000 kr.\n\n"
+         "Маєте спецдозвіл? Переходити не обов'язково, його продовжують до 17.03.2028. "
+         "Але роки за спецзаконом не рахуються для постійного проживання, а за робочим дозволом рахуються.\n\n"
+         "Чи є у вашій компанії overenskomst?"),
+     "stories": "Робоча віза з меншою зарплатою: з 1.1 — від 322 000 kr на рік (рівень 2026), "
+                "з колективною угодою й сертифікатом SIRI. Відкрийте застосунок у @ActiveUkrainians_bot",
+     "facts": {},
+     "placement": {"topic": "«Робота»",
+                   "when": "after au-miniapp ships guide_workpermit; never with «подавайте зараз» — SIRI had not opened the application pages (18.12)",
+                   "channel": "yes, same text + video", "stories": "video + stories text"},
+     "source": "n8n-ops 4c70fb1 docs/au/laws/IGU-AND-WORK-PERMIT.uk.md (Пост 2)"},
 ]
 
 
@@ -198,7 +235,7 @@ def fill(s, facts):
 
 def main():
     out, md = [], ["# Пости до промо-відео «Активні Українці» (пара: відео + текст)\n",
-                   "Telegram HTML. Живі цифри — станом на 21–22.12.2026: у день публікації оновити (джерела в `posts.json` → `facts`). "
+                   "Telegram HTML. Живі цифри — станом на 21–22.12.2026 (11–12: правила на 22.12.2026, n8n-ops 4c70fb1): у день публікації оновити (джерела в `posts.json` → `facts`). "
                    "Кнопки: inline keyboard (url). Публікує au-engagement; звідси нічого не надсилається.\n"]
     for p in POSTS:
         long_, stories = fill(p["long"], p["facts"]), fill(p["stories"], p["facts"])
