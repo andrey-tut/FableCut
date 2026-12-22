@@ -301,7 +301,7 @@ Telegram HTML. Живі цифри — станом на 21–22.12.2026 (11–1
 
 ## 16-igu-pay — `au-16-igu-pay.mp4`
 
-**Куди:** топік «Робота»; коли: HOLD until the coordinator's go; not the same day as reel 11. Канал: yes, same text + video. Сторіз: video + stories text.
+**Куди:** топік «Робота»; коли: coordinator go 22.12; publish by 31.12.2026 (the guide screen shows 2026 allowance rates — re-record after 1.1 when 2027 rates are out); not the same day as reel 11. Канал: yes, same text + video. Сторіз: video + stories text.
 
 **Довгий (468 симв.)**
 

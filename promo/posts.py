@@ -217,7 +217,7 @@ POSTS = [
                 "Це не віза. Відкрийте застосунок у @ActiveUkrainians_bot",
      "facts": {},
      "placement": {"topic": "«Робота»",
-                   "when": "HOLD until the coordinator's go; not the same day as reel 11",
+                   "when": "coordinator go 22.12; publish by 31.12.2026 (the guide screen shows 2026 allowance rates — re-record after 1.1 when 2027 rates are out); not the same day as reel 11",
                    "channel": "yes, same text + video", "stories": "video + stories text"},
      "source": "coordinator-checked IGU material 22.12 (LBK 466/2026, integrationogjob.dk/igu, cabiweb a-kasse 2 weeks)"},
     {"pilot": "12-workpermit", "video": "au-12-workpermit.mp4", "section": "guide_workpermit", "button": "📄 Умови й порівняння",
