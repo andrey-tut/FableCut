@@ -329,7 +329,7 @@ Telegram HTML. Живі цифри — станом на 21–22.12.2026 (11–1
 
 ## 13-bank — `au-13-bank.mp4`
 
-**Куди:** топік «Банк, NemKonto, перекази»; коли: HOLD: after guide_bank is live on prod and the coordinator says go; button = the guide title on prod (re-check). Канал: yes, same text + video. Сторіз: video + stories text.
+**Куди:** топік «Банк, NemKonto, перекази»; коли: coordinator go 22.12 (guide_bank live on prod, walked by the coordinator). Канал: yes, same text + video. Сторіз: video + stories text.
 
 **Довгий (498 симв.)**
 

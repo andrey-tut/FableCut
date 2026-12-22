@@ -236,7 +236,7 @@ POSTS = [
                 "Відкрийте застосунок у @ActiveUkrainians_bot",
      "facts": {},
      "placement": {"topic": "«Банк, NemKonto, перекази»",
-                   "when": "HOLD: after guide_bank is live on prod and the coordinator says go; button = the guide title on prod (re-check)",
+                   "when": "coordinator go 22.12 (guide_bank live on prod, walked by the coordinator)",
                    "channel": "yes, same text + video", "stories": "video + stories text"},
      "source": "n8n-ops au/product dff9e5c docs/au/guides/BANK.uk.md (LBK 1462 § 11); coordinator fact check 22.12"},
     {"pilot": "14-kids", "video": "au-14-kids.mp4", "section": "guide_kids", "button": "👧 Діти в Данії",
