@@ -7,10 +7,10 @@
    "settle": 3000,
    "actions": [
     {
-     "wait": 4.4
+     "wait": 4.3
     },
     {
-     "eval": "(()=>{const el=[...document.querySelectorAll('h2')].find(e=>e.textContent.trim().startsWith('Знижка на садок'));window.scrollTo({top:el.getBoundingClientRect().top+scrollY-90,behavior:'instant'})})()"
+     "eval": "(()=>{const el=[...document.querySelectorAll('summary,h2')].find(e=>e.textContent.trim().startsWith('Знижка на садок'));window.scrollTo({top:el.getBoundingClientRect().top+scrollY-90,behavior:'smooth'})})()"
     },
     {
      "wait": 5.0

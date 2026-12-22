@@ -2,7 +2,7 @@
  "matched": 42,
  "of": 46,
  "median_abs_lag": 0.0,
- "max_abs_lag": 0.3,
+ "max_abs_lag": 0.36,
  "words": [
   {
    "word": "Садок",
@@ -12,39 +12,39 @@
   },
   {
    "word": "у",
-   "caption_t": 0.98,
+   "caption_t": 0.96,
    "audio_t": 0.96,
-   "lag": -0.02
+   "lag": -0.0
   },
   {
    "word": "Данії",
-   "caption_t": 1.26,
-   "audio_t": 1.3,
-   "lag": 0.04
+   "caption_t": 1.28,
+   "audio_t": 1.28,
+   "lag": -0.0
   },
   {
    "word": "може",
-   "caption_t": 1.68,
-   "audio_t": 1.68,
+   "caption_t": 1.64,
+   "audio_t": 1.64,
    "lag": -0.0
   },
   {
    "word": "бути",
-   "caption_t": 2.46,
-   "audio_t": 2.46,
-   "lag": 0.0
+   "caption_t": 2.36,
+   "audio_t": 2.36,
+   "lag": -0.0
   },
   {
    "word": "безкоштовним.",
-   "caption_t": 2.8,
-   "audio_t": 2.8,
-   "lag": -0.0
+   "caption_t": 2.7,
+   "audio_t": 2.68,
+   "lag": -0.02
   },
   {
    "word": "Якщо",
    "caption_t": 4.28,
-   "audio_t": 4.3,
-   "lag": 0.02
+   "audio_t": 4.28,
+   "lag": 0.0
   },
   {
    "word": "дохід",
@@ -54,207 +54,207 @@
   },
   {
    "word": "родини",
-   "caption_t": 4.94,
-   "audio_t": 4.94,
-   "lag": 0.0
+   "caption_t": 5.02,
+   "audio_t": 5.02,
+   "lag": -0.0
   },
   {
    "word": "приблизно",
-   "caption_t": 5.36,
-   "audio_t": 5.36,
-   "lag": 0.0
+   "caption_t": 5.48,
+   "audio_t": 5.5,
+   "lag": 0.02
   },
   {
    "word": "до",
-   "caption_t": 5.96,
-   "audio_t": 5.96,
-   "lag": 0.0
+   "caption_t": 6.16,
+   "audio_t": 6.16,
+   "lag": -0.0
   },
   {
    "word": "крон",
-   "caption_t": 7.78,
-   "audio_t": 7.78,
-   "lag": 0.0
-  },
-  {
-   "word": "на",
-   "caption_t": 8.1,
-   "audio_t": 8.08,
+   "caption_t": 8.38,
+   "audio_t": 8.36,
    "lag": -0.02
   },
   {
+   "word": "на",
+   "caption_t": 8.68,
+   "audio_t": 8.68,
+   "lag": 0.0
+  },
+  {
    "word": "рік,",
-   "caption_t": 8.48,
-   "audio_t": 8.48,
-   "lag": -0.0
+   "caption_t": 9.1,
+   "audio_t": 9.1,
+   "lag": 0.0
   },
   {
    "word": "за",
-   "caption_t": 8.98,
-   "audio_t": 8.98,
-   "lag": -0.0
-  },
-  {
-   "word": "місце",
-   "caption_t": 9.2,
-   "audio_t": 9.24,
-   "lag": 0.04
-  },
-  {
-   "word": "не",
    "caption_t": 9.54,
    "audio_t": 9.54,
    "lag": -0.0
   },
   {
+   "word": "місце",
+   "caption_t": 9.8,
+   "audio_t": 9.78,
+   "lag": -0.02
+  },
+  {
+   "word": "не",
+   "caption_t": 10.14,
+   "audio_t": 10.14,
+   "lag": 0.0
+  },
+  {
    "word": "платите.",
-   "caption_t": 9.82,
-   "audio_t": 9.82,
+   "caption_t": 10.58,
+   "audio_t": 10.58,
    "lag": -0.0
   },
   {
    "word": "До",
-   "caption_t": 10.84,
-   "audio_t": 10.82,
-   "lag": -0.02
+   "caption_t": 11.46,
+   "audio_t": 11.48,
+   "lag": 0.02
   },
   {
    "word": "часткова",
-   "caption_t": 13.52,
-   "audio_t": 13.52,
-   "lag": 0.0
+   "caption_t": 14.1,
+   "audio_t": 13.74,
+   "lag": -0.36
   },
   {
    "word": "знижка.",
-   "caption_t": 13.96,
-   "audio_t": 13.96,
-   "lag": 0.0
+   "caption_t": 14.98,
+   "audio_t": 14.98,
+   "lag": -0.0
   },
   {
    "word": "Комуна",
-   "caption_t": 14.94,
-   "audio_t": 14.92,
+   "caption_t": 16.2,
+   "audio_t": 16.18,
    "lag": -0.02
   },
   {
    "word": "зазвичай",
-   "caption_t": 15.22,
-   "audio_t": 15.24,
-   "lag": 0.02
+   "caption_t": 16.46,
+   "audio_t": 16.46,
+   "lag": -0.0
   },
   {
    "word": "має",
-   "caption_t": 15.78,
-   "audio_t": 15.78,
-   "lag": -0.0
+   "caption_t": 17.04,
+   "audio_t": 17.04,
+   "lag": 0.0
   },
   {
    "word": "дати",
-   "caption_t": 16.08,
-   "audio_t": 16.1,
-   "lag": 0.02
+   "caption_t": 17.36,
+   "audio_t": 17.36,
+   "lag": 0.0
   },
   {
    "word": "місце",
-   "caption_t": 16.44,
-   "audio_t": 16.44,
-   "lag": 0.0
+   "caption_t": 17.72,
+   "audio_t": 17.72,
+   "lag": -0.0
   },
   {
    "word": "протягом",
-   "caption_t": 16.86,
-   "audio_t": 16.86,
-   "lag": 0.0
+   "caption_t": 18.22,
+   "audio_t": 18.24,
+   "lag": 0.02
   },
   {
    "word": "трьох",
-   "caption_t": 17.46,
-   "audio_t": 17.44,
-   "lag": -0.02
+   "caption_t": 19.0,
+   "audio_t": 19.0,
+   "lag": 0.0
   },
   {
    "word": "місяців",
-   "caption_t": 17.88,
-   "audio_t": 17.88,
-   "lag": -0.0
+   "caption_t": 19.38,
+   "audio_t": 19.4,
+   "lag": 0.02
   },
   {
    "word": "після",
-   "caption_t": 18.3,
-   "audio_t": 18.3,
-   "lag": -0.0
+   "caption_t": 19.8,
+   "audio_t": 19.82,
+   "lag": 0.02
   },
   {
    "word": "заяви.",
-   "caption_t": 18.74,
-   "audio_t": 18.74,
+   "caption_t": 20.24,
+   "audio_t": 20.24,
    "lag": -0.0
   },
   {
    "word": "Заяву",
-   "caption_t": 19.84,
-   "audio_t": 19.84,
-   "lag": 0.0
+   "caption_t": 21.34,
+   "audio_t": 21.36,
+   "lag": 0.02
   },
   {
    "word": "на",
-   "caption_t": 20.18,
-   "audio_t": 20.18,
-   "lag": 0.0
+   "caption_t": 21.66,
+   "audio_t": 21.68,
+   "lag": 0.02
   },
   {
    "word": "знижку",
-   "caption_t": 20.34,
-   "audio_t": 20.34,
-   "lag": 0.0
+   "caption_t": 21.84,
+   "audio_t": 21.86,
+   "lag": 0.02
   },
   {
    "word": "подають",
-   "caption_t": 20.78,
-   "audio_t": 20.78,
+   "caption_t": 22.26,
+   "audio_t": 22.26,
    "lag": 0.0
   },
   {
    "word": "онлайн",
-   "caption_t": 21.46,
-   "audio_t": 21.48,
-   "lag": 0.02
+   "caption_t": 23.02,
+   "audio_t": 23.02,
+   "lag": 0.0
   },
   {
    "word": "у",
-   "caption_t": 22.06,
-   "audio_t": 22.06,
-   "lag": -0.0
+   "caption_t": 23.56,
+   "audio_t": 23.54,
+   "lag": -0.02
   },
   {
    "word": "комуні.",
-   "caption_t": 22.36,
-   "audio_t": 22.36,
+   "caption_t": 24.0,
+   "audio_t": 24.0,
    "lag": 0.0
   },
   {
    "word": "Як",
-   "caption_t": 23.14,
-   "audio_t": 23.14,
-   "lag": -0.0
+   "caption_t": 24.68,
+   "audio_t": 24.34,
+   "lag": -0.34
   },
   {
    "word": "саме —",
-   "caption_t": 23.44,
-   "audio_t": 23.44,
-   "lag": 0.0
+   "caption_t": 25.04,
+   "audio_t": 25.02,
+   "lag": -0.02
   },
   {
    "word": "застосунок",
-   "caption_t": 24.88,
-   "audio_t": 24.9,
+   "caption_t": 26.26,
+   "audio_t": 26.28,
    "lag": 0.02
   },
   {
    "word": "у",
-   "caption_t": 25.66,
-   "audio_t": 25.66,
-   "lag": -0.0
+   "caption_t": 27.12,
+   "audio_t": 27.14,
+   "lag": 0.02
   }
  ]
 }

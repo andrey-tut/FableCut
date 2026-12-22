@@ -242,18 +242,18 @@ POSTS = [
     {"pilot": "14-kids", "video": "au-14-kids.mp4", "section": "guide_kids", "button": "👧 Діти в Данії",
      "share_text": "Садок у Данії може бути безкоштовним: межі доходу й заява на знижку",
      "long": (
-         "<b>Садок у Данії може бути безкоштовним.</b> Якщо дохід родини до 218 101 kr на рік, за місце не платять.\n\n"
-         "• До 677 499 kr — часткова знижка\n"
+         "<b>Садок у Данії може бути безкоштовним.</b> Якщо дохід родини до 224 400 kr на рік, за місце не платять.\n\n"
+         "• До 697 099 kr — часткова знижка\n"
          "• Виховуєте дитину самі? Межа вища\n"
          "• Місце дають з 26 тижнів, зазвичай протягом 3 місяців після заяви\n"
          "• Заяву на знижку (friplads) подають онлайн у своїй комуні\n\n"
-         "Це межі на 2026 рік, на 2027-й їх ще не опублікували.\n\n"
+         "Це межі на 2027 рік. До 31 грудня діють межі 2026 року: 218 100 і 677 499 kr.\n\n"
          "Скільки ви чекали на місце в садку?"),
-     "stories": "Садок у Данії може бути безкоштовним: дохід родини до 218 101 kr на рік (межа 2026). "
+     "stories": "Садок у Данії може бути безкоштовним: дохід родини до 224 400 kr на рік (межа 2027). "
                 "Відкрийте застосунок у @ActiveUkrainians_bot",
      "facts": {},
      "placement": {"topic": "«Діти, школа, садок, університет»",
-                   "when": "HOLD: after guide_kids is live on prod and the coordinator says go; button = the guide title on prod (re-check); limits are 2026 — re-check in January",
+                   "when": "HOLD: after guide_kids is live on prod and the coordinator says go; button = the guide title on prod (re-check); limits are 2027 (BEK 1354 of 16.12.2026; kk.dk, gladsaxe.dk), the 2026 limits are named for December",
                    "channel": "yes, same text + video", "stories": "video + stories text"},
      "source": "n8n-ops au/product dff9e5c docs/au/guides/KIDS.uk.md (friplads 2026); coordinator fact check 22.12; FB text also: parents pay at most 21.3 % from 1.1.2027 (LOV 1286 of 15.12.2026, read by the coordinator)"},
 ]

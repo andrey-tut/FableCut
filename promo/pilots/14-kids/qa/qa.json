@@ -1,51 +1,51 @@
 {
  "file": "au-14-kids.mp4",
- "size_mb": 4.07,
- "duration": 29.82,
- "asr_final_4o": "Садок у Данії може бути безкоштовним. Якщо дохід родини приблизно до 218 тисяч крон на рік, за місце не платите. До 677 тисяч – часткова знижка. Комуна зазвичай має дати місце протягом трьох місяців після заяви. Заяву на знижку подають онлайн у комуні. Як саме – відкрийте застосунок у Actived Ukrainians Bot.",
- "asr_ratio": 0.887,
+ "size_mb": 4.73,
+ "duration": 31.38,
+ "asr_final_4o": "Садок у Данії може бути безкоштовним. Якщо дохід родини приблизно до 224 тисяч крон на рік, за місце не платите. До 697 тисяч — часткова знижка. Комуна зазвичай має дати місце протягом трьох місяців після заяви. Заяву на знижку подають онлайн у комуні. Як саме — відкрийте застосунок у Active Ukrainians Bot.",
+ "asr_ratio": 0.889,
  "vo_silences_over_0.6s": 0,
- "loudness_lufs": -14.29,
- "true_peak_db": -1.35,
+ "loudness_lufs": -14.24,
+ "true_peak_db": -1.39,
  "sync_check": [
   {
    "word": "бути",
-   "t": 2.63,
-   "frame": "sync-w4-2.63.png",
-   "audio_window": "1.73-3.33",
-   "heard": "Može biti beskošta.",
+   "t": 2.53,
+   "frame": "sync-w4-2.53.png",
+   "audio_window": "1.63-3.23",
+   "heard": "Može biti beskošna",
    "word_heard_in_window": false
   },
   {
    "word": "безкоштовним.",
-   "t": 3.36,
-   "frame": "sync-w5-3.36.png",
-   "audio_window": "2.46-4.06",
-   "heard": "biti brezplačen",
+   "t": 3.29,
+   "frame": "sync-w5-3.29.png",
+   "audio_window": "2.39-3.99",
+   "heard": "Bote brezplačnem.",
    "word_heard_in_window": false
   },
   {
-   "word": "218 тисяч",
-   "t": 6.96,
-   "frame": "sync-w11-6.96.png",
-   "audio_window": "6.06-7.66",
-   "heard": "218 тисяч.",
-   "word_heard_in_window": true
+   "word": "224 тисяч",
+   "t": 7.38,
+   "frame": "sync-w11-7.38.png",
+   "audio_window": "6.48-8.08",
+   "heard": "Повсо двадцяти четверьох.",
+   "word_heard_in_window": false
   },
   {
    "word": "місце",
-   "t": 16.65,
-   "frame": "sync-w27-16.65.png",
-   "audio_window": "15.75-17.35",
-   "heard": "E maja datë nisje.",
+   "t": 17.97,
+   "frame": "sync-w27-17.97.png",
+   "audio_window": "17.07-18.67",
+   "heard": "Maja datë e njëjtëce.",
    "word_heard_in_window": false
   },
   {
    "word": "заяви.",
-   "t": 19.06,
-   "frame": "sync-w32-19.06.png",
-   "audio_window": "18.16-19.76",
-   "heard": "Pislja zajavy",
+   "t": 20.56,
+   "frame": "sync-w32-20.56.png",
+   "audio_window": "19.66-21.26",
+   "heard": "після заяви.",
    "word_heard_in_window": true
   }
  ]
