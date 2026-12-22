@@ -1,0 +1,52 @@
+{
+ "file": "au-05-prices.mp4",
+ "size_mb": 2.82,
+ "duration": 23.92,
+ "asr_final_4o": "Де молоко дешевше? Де дешевше порівнює ціни Рема тисяча білкай немлі близько двадцяти двох тисяч товарів. Тиснете молоко, і найдешевше за літр уже зверху. Або залиште лише свій магазин. Відкрийте застосунок у @ActiveUkrainiansBot",
+ "asr_ratio": 0.812,
+ "vo_silences_over_0.6s": 0,
+ "loudness_lufs": -14.2,
+ "true_peak_db": -1.36,
+ "sync_check": [
+  {
+   "word": "дешевше?",
+   "t": 2.04,
+   "frame": "sync-w2-2.04.png",
+   "audio_window": "1.14-2.74",
+   "heard": "Блоко дешевше.",
+   "word_heard_in_window": true
+  },
+  {
+   "word": "ціни",
+   "t": 4.93,
+   "frame": "sync-w6-4.93.png",
+   "audio_window": "4.03-5.63",
+   "heard": "Poivnujetiine rema.",
+   "word_heard_in_window": false
+  },
+  {
+   "word": "товарів.",
+   "t": 9.45,
+   "frame": "sync-w13-9.45.png",
+   "audio_window": "8.55-10.15",
+   "heard": "Tisíc továriv.",
+   "word_heard_in_window": true
+  },
+  {
+   "word": "«Молоко» —",
+   "t": 11.07,
+   "frame": "sync-w15-11.07.png",
+   "audio_window": "10.17-11.77",
+   "heard": "Пийте мляко.",
+   "word_heard_in_window": true
+  },
+  {
+   "word": "Відкрийте",
+   "t": 18.3,
+   "frame": "sync-w27-18.30.png",
+   "audio_window": "17.40-19.00",
+   "heard": "Відкрийте застосу",
+   "word_heard_in_window": true
+  }
+ ]
+}

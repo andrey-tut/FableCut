@@ -1,0 +1,107 @@
+{
+ "host": "prod",
+ "qa_id": 9000000062,
+ "shots": {
+  "list": {
+   "route": "/games",
+   "settle": 3000,
+   "actions": [
+    {
+     "wait": 1.0
+    },
+    {
+     "scroll": 520,
+     "dur": 2.0
+    },
+    {
+     "wait": 0.8
+    },
+    {
+     "scroll": 520,
+     "dur": 2.0
+    },
+    {
+     "wait": 1.2
+    }
+   ]
+  },
+  "play": {
+   "route": "/games/2048",
+   "settle": 3500,
+   "actions": [
+    {
+     "wait": 0.6
+    },
+    {
+     "focus": [
+      195,
+      600
+     ]
+    },
+    {
+     "wait": 0.3
+    },
+    {
+     "key": "ArrowLeft"
+    },
+    {
+     "wait": 0.55
+    },
+    {
+     "key": "ArrowUp"
+    },
+    {
+     "wait": 0.55
+    },
+    {
+     "key": "ArrowLeft"
+    },
+    {
+     "wait": 0.55
+    },
+    {
+     "key": "ArrowDown"
+    },
+    {
+     "wait": 0.55
+    },
+    {
+     "key": "ArrowLeft"
+    },
+    {
+     "wait": 0.55
+    },
+    {
+     "key": "ArrowUp"
+    },
+    {
+     "wait": 0.55
+    },
+    {
+     "key": "ArrowRight"
+    },
+    {
+     "wait": 0.55
+    },
+    {
+     "key": "ArrowUp"
+    },
+    {
+     "wait": 0.55
+    },
+    {
+     "key": "ArrowLeft"
+    },
+    {
+     "wait": 0.55
+    },
+    {
+     "key": "ArrowUp"
+    },
+    {
+     "wait": 1.2
+    }
+   ]
+  }
+ }
+}

@@ -71,6 +71,38 @@ POSTS = [
      "placement": {"topic": "16367 «Туризм/подорожі»",
                    "when": "Sun or Mon 18:00 — not Thursday, the scheduled «AU · post · travel» already lands in this topic at 18:00",
                    "channel": "yes, same text + video", "stories": "video + stories text"}},
+    {"pilot": "04-games", "video": "au-04-games.mp4", "section": "games",
+     "share_text": "16 ігор українською просто в Telegram — без завантаження",
+     "long": (
+         "🎮 <b>Маєте пʼять вільних хвилин? Пограйте.</b>\n\n"
+         "У застосунку Активних Українців — <b>{games_count} ігор</b> просто в Telegram, нічого не треба завантажувати.\n\n"
+         "• 2048, сапер, анаграми, «Три в ряд»\n"
+         "• вікторина про Данію: документи, свята, міста\n"
+         "• у багатьох ігор є рейтинг тижня — позмагайтеся зі своїми\n\n"
+         "Зібралися компанією — є гра-шоу з ведучим українською."),
+     "stories": "🎮 {games_count} ігор просто в Telegram: 2048, сапер, вікторина про Данію. З рейтингом тижня. "
+                "Відкрийте застосунок у @ActiveUkrainians_bot",
+     "facts": {"games_count": {"value": "16", "as_of": "2026-12-22", "source": "mini app #/games, cards in «Усі» (prod)"}},
+     "placement": {"topic": "general chat (no games topic known) — coordinator picks",
+                   "when": "Sat or Sun 11:00 — leisure time",
+                   "channel": "yes, same text + video", "stories": "video + stories text"}},
+    {"pilot": "05-prices", "video": "au-05-prices.mp4", "section": "prices",
+     "share_text": "Де дешевше: ціни Rema 1000, Bilka й Nemlig за кілограм чи літр",
+     "long": (
+         "🛒 <b>Де молоко дешевше?</b>\n\n"
+         "«Де дешевше» порівнює ціни Rema 1000, Bilka й Nemlig — близько <b>{price_items} товарів</b>, за кілограм чи літр.\n\n"
+         "• тиснете «Молоко», «Хліб» чи «Яйця» — найдешевше вже зверху\n"
+         "• сьогодні найдешевше молоко — <b>{milk_min}</b> за літр\n"
+         "• можна залишити лише свій магазин\n\n"
+         "<i>Ціни з онлайн-магазинів мереж; у вашому магазині можуть трохи відрізнятися.</i>"),
+     "stories": "🛒 Де молоко дешевше? Rema 1000, Bilka й Nemlig в одному списку, найдешевше за літр — зверху. "
+                "Відкрийте застосунок у @ActiveUkrainians_bot",
+     "facts": {"price_items": {"value": "22 000", "as_of": "2026-12-22", "source": "mini app #/prices header («близько 22 000 товарів»)"},
+               "milk_min": {"value": "8,00 kr", "as_of": "2026-12-22",
+                            "source": "mini app #/prices chip «Молоко», sort «Дешевше за кг / л», first card (Nemlig, Naturmælk 1 l)"}},
+     "placement": {"topic": "general chat — coordinator picks",
+                   "when": "Wed 18:00 or Sat 10:00 — before shopping",
+                   "channel": "yes, same text + video", "stories": "video + stories text"}},
 ]
 
 

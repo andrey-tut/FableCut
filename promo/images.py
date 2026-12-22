@@ -41,3 +41,7 @@ if __name__ == "__main__":
         p = d / "assets" / "img" / f"{it['id']}.png"
         if not p.exists():
             gen(it["prompt"], p)
+        j = p.with_suffix(".jpg")             # compose.py references the JPG (smaller render inputs)
+        if not j.exists():
+            from PIL import Image
+            Image.open(p).convert("RGB").save(j, quality=90)

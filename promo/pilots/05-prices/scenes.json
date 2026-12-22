@@ -1,0 +1,43 @@
+{
+ "lead": 0.3,
+ "tail": 2.2,
+ "pre": 0.12,
+ "cover": 2.4,
+ "scenes": [
+  {
+   "type": "illus",
+   "from": "0",
+   "img": "hook",
+   "headline": "Де молоко\n<em>дешевше</em>?"
+  },
+  {
+   "type": "phone",
+   "from": "w:3",
+   "shots": [
+    {
+     "src": "milk.mp4",
+     "at": "w:3"
+    }
+   ],
+   "labels": [
+    {
+     "at": "w:3",
+     "text": "Rema · Bilka · <em>Nemlig</em>"
+    },
+    {
+     "at": "Тиснете",
+     "text": "Найдешевше <em>за літр</em>"
+    },
+    {
+     "at": "Або",
+     "text": "Лише <em>свій магазин</em>"
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "from": "Відкрийте",
+   "line": "Відкрийте застосунок у"
+  }
+ ]
+}

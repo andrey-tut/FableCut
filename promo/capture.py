@@ -182,6 +182,10 @@ def record(page, cdp, shot, out_mp4):
             taps.append({"t": round(time.monotonic() - t0, 3), "x": round(x), "y": round(y)})
             page.wait_for_timeout(180)
             page.mouse.click(x, y)
+        elif "key" in a:                     # keyboard into the focused element/iframe (e.g. 2048 moves)
+            page.keyboard.press(a["key"])
+        elif "focus" in a:                   # silent click to focus an iframe; not drawn as a tap
+            page.mouse.click(*a["focus"])
         elif "type" in a:
             page.locator(a["sel"]).click()
             page.keyboard.type(a["type"], delay=90)
@@ -209,10 +213,47 @@ def record(page, cdp, shot, out_mp4):
     print(f"{out_mp4.name}: {n / FPS:.1f}s, {len(frames)} captured frames, taps {taps}")
 
 
+def main_prod(pilot, spec, only):
+    """Record the LIVE mini app as a prod QA user (au-miniapp's signing helper on hostbc; the bot token never leaves it).
+    No mocks: what is filmed is what members see. Hide/blur member data with each shot's `css`."""
+    sys.path.insert(0, str(pathlib.Path(__file__).parent))
+    from prod_shots import signed_url
+    url = signed_url(spec.get("qa_id", 9000000062), spec.get("env", "prod"))
+    base = url.split("#")[0].split("?")[0].rstrip("/")
+    out_dir = pilot / "assets" / "screens"
+    out_dir.mkdir(parents=True, exist_ok=True)
+    with sync_playwright() as p:
+        br = p.chromium.launch()
+        for name, shot in spec["shots"].items():
+            if only and name != only:
+                continue
+            ctx = br.new_context(viewport={"width": VW, "height": VH}, device_scale_factor=DPR, locale="uk-UA",
+                                 timezone_id="Europe/Copenhagen", color_scheme=shot.get("scheme", "light"),
+                                 is_mobile=True, has_touch=False)
+            page = ctx.new_page()
+            page.goto(base + "/robots.txt")
+            page.goto(url)
+            page.wait_for_timeout(3000)
+            page.add_style_tag(content=".ai-assist__bubble{display:none!important}" + shot.get("css", ""))
+            page.evaluate(f"location.hash = {json.dumps('#' + shot['route'])}")
+            page.wait_for_timeout(shot.get("settle", 2500))
+            for sel in shot.get("pre", []):          # untimed setup clicks before filming
+                page.locator(sel).first.click()
+                page.wait_for_timeout(1200)
+            if shot.get("still"):
+                page.screenshot(path=str(out_dir / f"{name}.png"))
+            cdp = ctx.new_cdp_session(page)
+            record(page, cdp, shot, out_dir / f"{name}.mp4")
+            ctx.close()
+        br.close()
+
+
 def main():
     pilot = pathlib.Path(sys.argv[1])
     only = sys.argv[2] if len(sys.argv) > 2 else None
     spec = json.loads((pilot / "capture.json").read_text())
+    if spec.get("host") == "prod":
+        return main_prod(pilot, spec, only)
     stage_app()
     srv = subprocess.Popen(["php", "-S", f"127.0.0.1:{PORT}", "router.php"], cwd=BUILD / "public",
                            stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)

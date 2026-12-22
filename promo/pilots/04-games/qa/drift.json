@@ -1,0 +1,182 @@
+{
+ "matched": 29,
+ "of": 33,
+ "median_abs_lag": 0.0,
+ "max_abs_lag": 0.3,
+ "words": [
+  {
+   "word": "Маєте",
+   "caption_t": 0.3,
+   "audio_t": 0.0,
+   "lag": -0.3
+  },
+  {
+   "word": "пʼять",
+   "caption_t": 0.9,
+   "audio_t": 0.9,
+   "lag": -0.0
+  },
+  {
+   "word": "вільних",
+   "caption_t": 1.42,
+   "audio_t": 1.42,
+   "lag": -0.0
+  },
+  {
+   "word": "хвилин?",
+   "caption_t": 1.84,
+   "audio_t": 1.84,
+   "lag": 0.0
+  },
+  {
+   "word": "Пограйте!",
+   "caption_t": 2.88,
+   "audio_t": 2.88,
+   "lag": 0.0
+  },
+  {
+   "word": "16",
+   "caption_t": 3.8,
+   "audio_t": 3.8,
+   "lag": -0.0
+  },
+  {
+   "word": "ігор",
+   "caption_t": 4.32,
+   "audio_t": 4.34,
+   "lag": 0.02
+  },
+  {
+   "word": "просто",
+   "caption_t": 4.68,
+   "audio_t": 4.68,
+   "lag": -0.0
+  },
+  {
+   "word": "в",
+   "caption_t": 5.07,
+   "audio_t": 5.36,
+   "lag": 0.29
+  },
+  {
+   "word": "застосунку —",
+   "caption_t": 5.46,
+   "audio_t": 5.52,
+   "lag": 0.06
+  },
+  {
+   "word": "нічого",
+   "caption_t": 6.66,
+   "audio_t": 6.66,
+   "lag": -0.0
+  },
+  {
+   "word": "не",
+   "caption_t": 6.88,
+   "audio_t": 6.88,
+   "lag": 0.0
+  },
+  {
+   "word": "треба",
+   "caption_t": 7.08,
+   "audio_t": 7.08,
+   "lag": -0.0
+  },
+  {
+   "word": "завантажувати.",
+   "caption_t": 7.32,
+   "audio_t": 7.3,
+   "lag": -0.02
+  },
+  {
+   "word": "2048,",
+   "caption_t": 8.6,
+   "audio_t": 8.58,
+   "lag": -0.02
+  },
+  {
+   "word": "сапер,",
+   "caption_t": 10.2,
+   "audio_t": 10.2,
+   "lag": -0.0
+  },
+  {
+   "word": "анаграми",
+   "caption_t": 10.84,
+   "audio_t": 10.84,
+   "lag": 0.0
+  },
+  {
+   "word": "вікторина",
+   "caption_t": 11.76,
+   "audio_t": 11.76,
+   "lag": 0.0
+  },
+  {
+   "word": "У",
+   "caption_t": 13.44,
+   "audio_t": 13.44,
+   "lag": -0.0
+  },
+  {
+   "word": "багатьох",
+   "caption_t": 13.52,
+   "audio_t": 13.52,
+   "lag": 0.0
+  },
+  {
+   "word": "ігор",
+   "caption_t": 14.04,
+   "audio_t": 14.04,
+   "lag": -0.0
+  },
+  {
+   "word": "є",
+   "caption_t": 14.44,
+   "audio_t": 14.44,
+   "lag": -0.0
+  },
+  {
+   "word": "рейтинг —",
+   "caption_t": 14.92,
+   "audio_t": 14.92,
+   "lag": 0.0
+  },
+  {
+   "word": "позмагайтеся",
+   "caption_t": 15.3,
+   "audio_t": 15.3,
+   "lag": 0.0
+  },
+  {
+   "word": "зі",
+   "caption_t": 16.16,
+   "audio_t": 16.18,
+   "lag": 0.02
+  },
+  {
+   "word": "своїми.",
+   "caption_t": 16.48,
+   "audio_t": 16.5,
+   "lag": 0.02
+  },
+  {
+   "word": "Відкрийте",
+   "caption_t": 17.18,
+   "audio_t": 17.16,
+   "lag": -0.02
+  },
+  {
+   "word": "застосунок",
+   "caption_t": 17.86,
+   "audio_t": 17.84,
+   "lag": -0.02
+  },
+  {
+   "word": "у",
+   "caption_t": 18.56,
+   "audio_t": 18.56,
+   "lag": -0.0
+  }
+ ]
+}

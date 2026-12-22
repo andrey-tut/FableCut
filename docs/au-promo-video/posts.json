@@ -127,5 +127,88 @@
     ]
    ]
   }
+ },
+ {
+  "pilot": "04-games",
+  "video": "au-04-games.mp4",
+  "section": "games",
+  "facts": {
+   "games_count": {
+    "value": "16",
+    "as_of": "2026-12-22",
+    "source": "mini app #/games, cards in «Усі» (prod)"
+   }
+  },
+  "placement": {
+   "topic": "general chat (no games topic known) — coordinator picks",
+   "when": "Sat or Sun 11:00 — leisure time",
+   "channel": "yes, same text + video",
+   "stories": "video + stories text"
+  },
+  "parse_mode": "HTML",
+  "long": "🎮 <b>Маєте пʼять вільних хвилин? Пограйте.</b>\n\nУ застосунку Активних Українців — <b>16 ігор</b> просто в Telegram, нічого не треба завантажувати.\n\n• 2048, сапер, анаграми, «Три в ряд»\n• вікторина про Данію: документи, свята, міста\n• у багатьох ігор є рейтинг тижня — позмагайтеся зі своїми\n\nЗібралися компанією — є гра-шоу з ведучим українською.",
+  "long_template": "🎮 <b>Маєте пʼять вільних хвилин? Пограйте.</b>\n\nУ застосунку Активних Українців — <b>{games_count} ігор</b> просто в Telegram, нічого не треба завантажувати.\n\n• 2048, сапер, анаграми, «Три в ряд»\n• вікторина про Данію: документи, свята, міста\n• у багатьох ігор є рейтинг тижня — позмагайтеся зі своїми\n\nЗібралися компанією — є гра-шоу з ведучим українською.",
+  "long_chars": 332,
+  "stories": "🎮 16 ігор просто в Telegram: 2048, сапер, вікторина про Данію. З рейтингом тижня. Відкрийте застосунок у @ActiveUkrainians_bot",
+  "stories_template": "🎮 {games_count} ігор просто в Telegram: 2048, сапер, вікторина про Данію. З рейтингом тижня. Відкрийте застосунок у @ActiveUkrainians_bot",
+  "stories_chars": 126,
+  "reply_markup": {
+   "inline_keyboard": [
+    [
+     {
+      "text": "📱 Відкрити застосунок",
+      "url": "https://t.me/ActiveUkrainians_bot/app?startapp=games"
+     },
+     {
+      "text": "📤 Поділитися",
+      "url": "https://t.me/share/url?url=https%3A%2F%2Ft.me%2FActiveUkrainians_bot%2Fapp%3Fstartapp%3Dgames&text=16%20%D1%96%D0%B3%D0%BE%D1%80%20%D1%83%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%BE%D1%8E%20%D0%BF%D1%80%D0%BE%D1%81%D1%82%D0%BE%20%D0%B2%20Telegram%20%E2%80%94%20%D0%B1%D0%B5%D0%B7%20%D0%B7%D0%B0%D0%B2%D0%B0%D0%BD%D1%82%D0%B0%D0%B6%D0%B5%D0%BD%D0%BD%D1%8F"
+     }
+    ]
+   ]
+  }
+ },
+ {
+  "pilot": "05-prices",
+  "video": "au-05-prices.mp4",
+  "section": "prices",
+  "facts": {
+   "price_items": {
+    "value": "22 000",
+    "as_of": "2026-12-22",
+    "source": "mini app #/prices header («близько 22 000 товарів»)"
+   },
+   "milk_min": {
+    "value": "8,00 kr",
+    "as_of": "2026-12-22",
+    "source": "mini app #/prices chip «Молоко», sort «Дешевше за кг / л», first card (Nemlig, Naturmælk 1 l)"
+   }
+  },
+  "placement": {
+   "topic": "general chat — coordinator picks",
+   "when": "Wed 18:00 or Sat 10:00 — before shopping",
+   "channel": "yes, same text + video",
+   "stories": "video + stories text"
+  },
+  "parse_mode": "HTML",
+  "long": "🛒 <b>Де молоко дешевше?</b>\n\n«Де дешевше» порівнює ціни Rema 1000, Bilka й Nemlig — близько <b>22 000 товарів</b>, за кілограм чи літр.\n\n• тиснете «Молоко», «Хліб» чи «Яйця» — найдешевше вже зверху\n• сьогодні найдешевше молоко — <b>8,00 kr</b> за літр\n• можна залишити лише свій магазин\n\n<i>Ціни з онлайн-магазинів мереж; у вашому магазині можуть трохи відрізнятися.</i>",
+  "long_template": "🛒 <b>Де молоко дешевше?</b>\n\n«Де дешевше» порівнює ціни Rema 1000, Bilka й Nemlig — близько <b>{price_items} товарів</b>, за кілограм чи літр.\n\n• тиснете «Молоко», «Хліб» чи «Яйця» — найдешевше вже зверху\n• сьогодні найдешевше молоко — <b>{milk_min}</b> за літр\n• можна залишити лише свій магазин\n\n<i>Ціни з онлайн-магазинів мереж; у вашому магазині можуть трохи відрізнятися.</i>",
+  "long_chars": 342,
+  "stories": "🛒 Де молоко дешевше? Rema 1000, Bilka й Nemlig в одному списку, найдешевше за літр — зверху. Відкрийте застосунок у @ActiveUkrainians_bot",
+  "stories_template": "🛒 Де молоко дешевше? Rema 1000, Bilka й Nemlig в одному списку, найдешевше за літр — зверху. Відкрийте застосунок у @ActiveUkrainians_bot",
+  "stories_chars": 137,
+  "reply_markup": {
+   "inline_keyboard": [
+    [
+     {
+      "text": "📱 Відкрити застосунок",
+      "url": "https://t.me/ActiveUkrainians_bot/app?startapp=prices"
+     },
+     {
+      "text": "📤 Поділитися",
+      "url": "https://t.me/share/url?url=https%3A%2F%2Ft.me%2FActiveUkrainians_bot%2Fapp%3Fstartapp%3Dprices&text=%D0%94%D0%B5%20%D0%B4%D0%B5%D1%88%D0%B5%D0%B2%D1%88%D0%B5%3A%20%D1%86%D1%96%D0%BD%D0%B8%20Rema%201000%2C%20Bilka%20%D0%B9%20Nemlig%20%D0%B7%D0%B0%20%D0%BA%D1%96%D0%BB%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%20%D1%87%D0%B8%20%D0%BB%D1%96%D1%82%D1%80"
+     }
+    ]
+   ]
+  }
  }
 ]

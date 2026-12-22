@@ -13,6 +13,7 @@ HOST = "https://app.aktive-ukrainere.dk"
 
 
 def signed_url(qa_id, env="prod", sp=None):
+    assert env in ("prod", "stand")
     cmd = f"python3 /root/au_qa_url.py {env} {int(qa_id)} light"
     if sp:
         cmd = f"SP={sp} " + cmd

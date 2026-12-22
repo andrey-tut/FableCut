@@ -1,0 +1,134 @@
+{
+ "matched": 21,
+ "of": 31,
+ "median_abs_lag": 0.02,
+ "max_abs_lag": 0.3,
+ "words": [
+  {
+   "word": "Де",
+   "caption_t": 0.3,
+   "audio_t": 0.0,
+   "lag": -0.3
+  },
+  {
+   "word": "молоко",
+   "caption_t": 0.98,
+   "audio_t": 1.0,
+   "lag": 0.02
+  },
+  {
+   "word": "дешевше?",
+   "caption_t": 1.58,
+   "audio_t": 1.58,
+   "lag": 0.0
+  },
+  {
+   "word": "«Де",
+   "caption_t": 3.1,
+   "audio_t": 3.12,
+   "lag": 0.02
+  },
+  {
+   "word": "дешевше»",
+   "caption_t": 3.24,
+   "audio_t": 3.3,
+   "lag": 0.06
+  },
+  {
+   "word": "порівнює",
+   "caption_t": 4.28,
+   "audio_t": 4.44,
+   "lag": 0.16
+  },
+  {
+   "word": "ціни",
+   "caption_t": 4.74,
+   "audio_t": 4.76,
+   "lag": 0.02
+  },
+  {
+   "word": "близько",
+   "caption_t": 7.04,
+   "audio_t": 7.04,
+   "lag": -0.0
+  },
+  {
+   "word": "товарів.",
+   "caption_t": 9.14,
+   "audio_t": 9.14,
+   "lag": 0.0
+  },
+  {
+   "word": "«Молоко» —",
+   "caption_t": 10.82,
+   "audio_t": 10.9,
+   "lag": 0.08
+  },
+  {
+   "word": "і",
+   "caption_t": 11.32,
+   "audio_t": 11.32,
+   "lag": -0.0
+  },
+  {
+   "word": "найдешевше",
+   "caption_t": 11.9,
+   "audio_t": 11.88,
+   "lag": -0.02
+  },
+  {
+   "word": "уже",
+   "caption_t": 13.1,
+   "audio_t": 13.08,
+   "lag": -0.02
+  },
+  {
+   "word": "зверху.",
+   "caption_t": 13.7,
+   "audio_t": 13.66,
+   "lag": -0.04
+  },
+  {
+   "word": "Або",
+   "caption_t": 14.96,
+   "audio_t": 14.94,
+   "lag": -0.02
+  },
+  {
+   "word": "залиште",
+   "caption_t": 15.04,
+   "audio_t": 15.06,
+   "lag": 0.02
+  },
+  {
+   "word": "лише",
+   "caption_t": 15.74,
+   "audio_t": 15.76,
+   "lag": 0.02
+  },
+  {
+   "word": "свій",
+   "caption_t": 16.38,
+   "audio_t": 16.36,
+   "lag": -0.02
+  },
+  {
+   "word": "магазин.",
+   "caption_t": 16.74,
+   "audio_t": 16.76,
+   "lag": 0.02
+  },
+  {
+   "word": "застосунок",
+   "caption_t": 18.52,
+   "audio_t": 18.54,
+   "lag": 0.02
+  },
+  {
+   "word": "у",
+   "caption_t": 19.26,
+   "audio_t": 19.26,
+   "lag": 0.0
+  }
+ ]
+}
