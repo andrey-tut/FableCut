@@ -194,7 +194,7 @@ Rema 1000, Bilka чи Nemlig: де молоко дешевше? 🛒
 ```
 **Перший коментар**
 ```
-Знайти партнера через бота в Telegram 👉 https://t.me/ActiveUkrainians_bot?start=rz_sport
+Знайти партнера через бота в Telegram 👉 https://t.me/ActiveUkrainians_bot?start=rz_sport_padel
 ```
 
 ## 09. Ігри ввечері — `au-09-evening.mp4`

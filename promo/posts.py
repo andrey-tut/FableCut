@@ -20,7 +20,7 @@ def share(section, text, url=None):
 
 
 def link(p):
-    """Main button: the app section, or a bot deep link (p["url"]) for bot flows such as «Разом» (?start=rz_sport)."""
+    """Main button: the app section, or a bot deep link (p["url"]) for bot flows such as «Разом» (?start=rz_sport_padel)."""
     return p.get("url") or deep(p["section"])
 
 
@@ -139,7 +139,7 @@ POSTS = [
      "placement": {"topic": "general chat — coordinator picks", "when": "Thu 18:00",
                    "channel": "yes, same text + video", "stories": "video + stories text"}},
     {"pilot": "08-padel", "video": "au-08-padel.mp4", "section": "sport",
-     "url": "https://t.me/ActiveUkrainians_bot?start=rz_sport", "button": "🎾 Знайти партнера",
+     "url": "https://t.me/ActiveUkrainians_bot?start=rz_sport_padel", "button": "🎾 Знайти партнера",
      "share_text": "Партнер для падела, тенісу чи бігу поруч — знайомство лише за згодою обох",
      "long": (
          "🎾 <b>Шукаєте, з ким пограти в падел?</b>\n\n"
@@ -150,7 +150,7 @@ POSTS = [
          "<i>Вас ніхто не бачить, поки ви самі не погодитесь познайомитися.</i>"),
      "stories": "🎾 Шукаєте, з ким пограти в падел? Скажіть боту, що, коли й де — познайомимо лише за згодою обох. "
                 "@ActiveUkrainians_bot",
-     "facts": {"sport_kinds": {"value": "48", "as_of": "2026-12-22", "source": "au-together sport catalog (bot ?start=rz_sport)"}},
+     "facts": {"sport_kinds": {"value": "48", "as_of": "2026-12-22", "source": "au-together sport catalog, counted in the full sport list (bot ?start=rz_sport); the reel links to ?start=rz_sport_padel"}},
      "placement": {"topic": "«Спорт…» or main topic — coordinator picks", "when": "Wed 18:00",
                    "channel": "yes, same text + video", "stories": "video + stories text"}},
     {"pilot": "09-evening", "video": "au-09-evening.mp4", "section": "games",

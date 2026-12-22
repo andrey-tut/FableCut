@@ -297,7 +297,7 @@
    "sport_kinds": {
     "value": "48",
     "as_of": "2026-12-22",
-    "source": "au-together sport catalog (bot ?start=rz_sport)"
+    "source": "au-together sport catalog, counted in the full sport list (bot ?start=rz_sport); the reel links to ?start=rz_sport_padel"
    }
   },
   "placement": {
@@ -318,11 +318,11 @@
     [
      {
       "text": "🎾 Знайти партнера",
-      "url": "https://t.me/ActiveUkrainians_bot?start=rz_sport"
+      "url": "https://t.me/ActiveUkrainians_bot?start=rz_sport_padel"
      },
      {
       "text": "📤 Поділитися",
-      "url": "https://t.me/share/url?url=https%3A%2F%2Ft.me%2FActiveUkrainians_bot%3Fstart%3Drz_sport&text=%D0%9F%D0%B0%D1%80%D1%82%D0%BD%D0%B5%D1%80%20%D0%B4%D0%BB%D1%8F%20%D0%BF%D0%B0%D0%B4%D0%B5%D0%BB%D0%B0%2C%20%D1%82%D0%B5%D0%BD%D1%96%D1%81%D1%83%20%D1%87%D0%B8%20%D0%B1%D1%96%D0%B3%D1%83%20%D0%BF%D0%BE%D1%80%D1%83%D1%87%20%E2%80%94%20%D0%B7%D0%BD%D0%B0%D0%B9%D0%BE%D0%BC%D1%81%D1%82%D0%B2%D0%BE%20%D0%BB%D0%B8%D1%88%D0%B5%20%D0%B7%D0%B0%20%D0%B7%D0%B3%D0%BE%D0%B4%D0%BE%D1%8E%20%D0%BE%D0%B1%D0%BE%D1%85"
+      "url": "https://t.me/share/url?url=https%3A%2F%2Ft.me%2FActiveUkrainians_bot%3Fstart%3Drz_sport_padel&text=%D0%9F%D0%B0%D1%80%D1%82%D0%BD%D0%B5%D1%80%20%D0%B4%D0%BB%D1%8F%20%D0%BF%D0%B0%D0%B4%D0%B5%D0%BB%D0%B0%2C%20%D1%82%D0%B5%D0%BD%D1%96%D1%81%D1%83%20%D1%87%D0%B8%20%D0%B1%D1%96%D0%B3%D1%83%20%D0%BF%D0%BE%D1%80%D1%83%D1%87%20%E2%80%94%20%D0%B7%D0%BD%D0%B0%D0%B9%D0%BE%D0%BC%D1%81%D1%82%D0%B2%D0%BE%20%D0%BB%D0%B8%D1%88%D0%B5%20%D0%B7%D0%B0%20%D0%B7%D0%B3%D0%BE%D0%B4%D0%BE%D1%8E%20%D0%BE%D0%B1%D0%BE%D1%85"
      }
     ]
    ]
