@@ -9,7 +9,7 @@ scenes.json: {"lead": 0.3, "tail": 2.2, "scenes": [ {type, from, ...}, ... ], "s
   from: an anchor — "0" (start), a caption word ("Відкриваєш"), or "w:12" (word index); searched forward from the
         previous scene's anchor. A scene lasts until the next scene starts (the last one until the end).
   types: illus {img, headline, sub?}, wall {headline, items}, chats {headline, items, stamp}, tabs {headline, tabs},
-         phone {shots:[{src, at, poster?}], taps:[{at,x,y}], zooms:[{at,scale,x,y,dur?}], labels:[{at,text}]},
+         phone {shots:[{src, at, poster?}], taps:[{at,x,y}], zooms:[{at,scale,x,y,dur?}], labels:[{at,text}], fade_below?},
          chips {img, headline, chips:[...]}, cta {line?, line_size?, button?},
          card {headline, items:[{at,icon,text}], big?:{at,value,unit,tag,old?,old_at?}, stamp?:{at,text}, items_top?}
            — animated fact cards (stand-in for, or companion to, real screen recordings)
@@ -271,8 +271,10 @@ def sc_phone(sid, s, t0, dur):
     taps = "".join(f'<div class="tap" id="{sid}-tap{i}" style="left:{tp["x"] * PHONE_SCALE - 60}px;top:{tp["y"] * PHONE_SCALE - 60}px"></div>'
                    for i, tp in enumerate(s.get("taps", [])))
     labels = "".join(f'<div class="label" id="{sid}-lb{i}"><span>{lb["text"]}</span></div>' for i, lb in enumerate(s.get("labels", [])))
+    # fade_below: hide the screen below this viewport y (css px) — keeps chosen page lines out of frame
+    fade = (f'<div class="phfade" style="top:{round(18 + s["fade_below"] * PHONE_SCALE)}px"></div>' if s.get("fade_below") else "")
     inner = (f'<div class="fill navy grad"></div>'
-             f'<div class="phone-cam" id="{sid}-cam"><div class="phone" id="{sid}-ph" data-layout-allow-overflow><div class="screen">{"".join(media)}{taps}</div></div></div>'
+             f'<div class="phone-cam" id="{sid}-cam"><div class="phone" id="{sid}-ph" data-layout-allow-overflow><div class="screen">{"".join(media)}{taps}</div>{fade}</div></div>'
              f'<div class="labels">{labels}</div>')
     tw = [f'tl.fromTo("#{sid}-ph", {{y:900, rotation:6}}, {{y:0, rotation:0, duration:0.6, ease:"power4.out"}}, {t0});']
     for i, sh in enumerate(shots):
@@ -421,6 +423,7 @@ html, body { width:1080px; height:1920px; overflow:hidden; background:#0b1b3a; }
   padding:18px; box-shadow:0 40px 90px rgba(0,0,0,.55), 0 0 0 3px #2a3550; }
 .screen { position:relative; width:100%; height:100%; border-radius:60px; overflow:hidden; background:#fff; }
 .scr { position:absolute; left:0; top:0; width:100%; height:auto; }
+.phfade { position:absolute; left:-120px; right:-120px; height:2400px; background:linear-gradient(rgba(9,26,56,0), #091a38 40px); }
 .scrimg { position:absolute; inset:0; } .scrimg img { position:absolute; left:0; top:0; width:100%; height:auto; }
 .tap { position:absolute; width:120px; height:120px; border-radius:50%; background:rgba(255,213,0,.55); border:6px solid #ffd500; opacity:0; }
 .labels { position:absolute; left:0; right:0; top:330px; text-align:center; }

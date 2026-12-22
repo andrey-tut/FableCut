@@ -1,5 +1,5 @@
 {
- "matched": 41,
+ "matched": 42,
  "of": 46,
  "median_abs_lag": 0.0,
  "max_abs_lag": 0.3,
@@ -169,8 +169,8 @@
   {
    "word": "трьох",
    "caption_t": 17.46,
-   "audio_t": 17.46,
-   "lag": -0.0
+   "audio_t": 17.44,
+   "lag": -0.02
   },
   {
    "word": "місяців",
@@ -235,13 +235,19 @@
   {
    "word": "Як",
    "caption_t": 23.14,
-   "audio_t": 23.12,
-   "lag": -0.02
+   "audio_t": 23.14,
+   "lag": -0.0
   },
   {
    "word": "саме —",
    "caption_t": 23.44,
-   "audio_t": 23.46,
+   "audio_t": 23.44,
+   "lag": 0.0
+  },
+  {
+   "word": "застосунок",
+   "caption_t": 24.88,
+   "audio_t": 24.9,
    "lag": 0.02
   },
   {
