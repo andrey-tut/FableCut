@@ -3,12 +3,12 @@
 # swap in the prepared scenes (scenes.release.json), render, QA, contact sheets.
 # Run from the FableCut root after the content release and the coordinator's walk:
 #     bash promo/release_batch.sh            # all three
-#     bash promo/release_batch.sh 22-lapse   # one
+#     bash promo/release_batch.sh 22-lapse   # one (24-diploma: after guide_diploma is on prod)
 # Not 03:30–07:05. Stops if release_check.py finds a missing block.
 set -e
 cd "$(dirname "$0")"
 PILOTS=${@:-"21-danish 22-lapse 19-jan2027"}
-.venv/bin/python release_check.py
+.venv/bin/python release_check.py $PILOTS
 for p in $PILOTS; do
   echo "== $p"
   .venv/bin/python capture.py pilots/$p guide

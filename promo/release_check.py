@@ -2,7 +2,7 @@
 that each guide route exists and shows the blocks the recording scrolls to. Prints each guide's title
 (the end-card button should match it). Exit code 1 if anything is missing — then do not record.
 
-    promo/.venv/bin/python promo/release_check.py
+    promo/.venv/bin/python promo/release_check.py [pilot ...]     # no pilots = all
 """
 import sys
 sys.path.insert(0, __file__.rsplit("/", 1)[0])
@@ -13,6 +13,7 @@ NEED = {
     "21-danish": ("/guide/danish", ["Готові листи в комуну", "Скопіювати", "§ 2 e"], "🗣 Уроки данської"),
     "22-lapse": ("/guide/protection", ["Поїхали з Данії надовго", "BF1/US", "BF2-3/US", "до повернення в Данію", "opholdskort"], "✈️ Довго за кордоном"),
     "19-jan2027": ("/guide/jan2027", ["37 годин", "1 травня 2027", "forskudsopgørelse", "55 700"], "📅 Що змінюється з 1 січня"),
+    "24-diploma": ("/guide/diploma", ["Uddannelses- og Forskningsstyrelsen", "1–2 місяці", "Як отримати оцінку", "без MitID", "31 грудня 2027"], "🎓 Визнання дипломів"),
 }
 
 def main():
@@ -22,7 +23,8 @@ def main():
         br = p.chromium.launch()
         page = br.new_context(viewport={"width": 390, "height": 844}, locale="uk-UA").new_page()
         page.goto(base + "/robots.txt"); page.goto(url, wait_until="commit"); page.wait_for_timeout(5000)
-        for pilot, (route, keys, button) in NEED.items():
+        want = sys.argv[1:] or list(NEED)
+        for pilot, (route, keys, button) in ((k, NEED[k]) for k in want):
             page.evaluate("location.hash='#/'"); page.wait_for_timeout(800)
             page.evaluate(f"location.hash='#{route}'"); page.wait_for_timeout(3000)
             page.evaluate("document.querySelectorAll('details').forEach(d=>d.open=true)"); page.wait_for_timeout(400)

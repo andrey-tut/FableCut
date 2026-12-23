@@ -1,0 +1,338 @@
+{
+ "matched": 55,
+ "of": 56,
+ "median_abs_lag": 0.0,
+ "max_abs_lag": 0.3,
+ "words": [
+  {
+   "word": "Що",
+   "caption_t": 0.3,
+   "audio_t": 0.0,
+   "lag": -0.3
+  },
+  {
+   "word": "ваш",
+   "caption_t": 0.76,
+   "audio_t": 0.76,
+   "lag": -0.0
+  },
+  {
+   "word": "український",
+   "caption_t": 1.34,
+   "audio_t": 1.36,
+   "lag": 0.02
+  },
+  {
+   "word": "диплом",
+   "caption_t": 2.06,
+   "audio_t": 2.08,
+   "lag": 0.02
+  },
+  {
+   "word": "означає",
+   "caption_t": 2.48,
+   "audio_t": 2.48,
+   "lag": 0.0
+  },
+  {
+   "word": "в",
+   "caption_t": 3.08,
+   "audio_t": 3.08,
+   "lag": -0.0
+  },
+  {
+   "word": "Данії?",
+   "caption_t": 3.54,
+   "audio_t": 3.58,
+   "lag": 0.04
+  },
+  {
+   "word": "Його",
+   "caption_t": 4.4,
+   "audio_t": 4.4,
+   "lag": 0.0
+  },
+  {
+   "word": "оцінюють",
+   "caption_t": 4.52,
+   "audio_t": 4.4,
+   "lag": -0.12
+  },
+  {
+   "word": "безкоштовно,",
+   "caption_t": 5.04,
+   "audio_t": 5.04,
+   "lag": -0.0
+  },
+  {
+   "word": "зазвичай",
+   "caption_t": 6.38,
+   "audio_t": 6.4,
+   "lag": 0.02
+  },
+  {
+   "word": "за",
+   "caption_t": 6.74,
+   "audio_t": 6.74,
+   "lag": -0.0
+  },
+  {
+   "word": "місяці.",
+   "caption_t": 7.44,
+   "audio_t": 7.46,
+   "lag": 0.02
+  },
+  {
+   "word": "Але",
+   "caption_t": 8.5,
+   "audio_t": 8.5,
+   "lag": 0.0
+  },
+  {
+   "word": "оцінка —",
+   "caption_t": 8.62,
+   "audio_t": 8.62,
+   "lag": -0.0
+  },
+  {
+   "word": "не",
+   "caption_t": 9.44,
+   "audio_t": 9.46,
+   "lag": 0.02
+  },
+  {
+   "word": "дозвіл:",
+   "caption_t": 9.58,
+   "audio_t": 9.6,
+   "lag": 0.02
+  },
+  {
+   "word": "про",
+   "caption_t": 10.44,
+   "audio_t": 10.46,
+   "lag": 0.02
+  },
+  {
+   "word": "роботу",
+   "caption_t": 10.56,
+   "audio_t": 10.46,
+   "lag": -0.1
+  },
+  {
+   "word": "вирішує",
+   "caption_t": 10.92,
+   "audio_t": 10.94,
+   "lag": 0.02
+  },
+  {
+   "word": "роботодавець,",
+   "caption_t": 11.5,
+   "audio_t": 11.5,
+   "lag": 0.0
+  },
+  {
+   "word": "про",
+   "caption_t": 12.64,
+   "audio_t": 12.64,
+   "lag": 0.0
+  },
+  {
+   "word": "навчання —",
+   "caption_t": 12.76,
+   "audio_t": 12.64,
+   "lag": -0.12
+  },
+  {
+   "word": "навчальний",
+   "caption_t": 13.48,
+   "audio_t": 13.48,
+   "lag": -0.0
+  },
+  {
+   "word": "заклад.",
+   "caption_t": 13.86,
+   "audio_t": 13.86,
+   "lag": -0.0
+  },
+  {
+   "word": "Ви",
+   "caption_t": 14.8,
+   "audio_t": 14.84,
+   "lag": 0.04
+  },
+  {
+   "word": "лікар",
+   "caption_t": 14.84,
+   "audio_t": 14.88,
+   "lag": 0.04
+  },
+  {
+   "word": "чи",
+   "caption_t": 15.22,
+   "audio_t": 15.22,
+   "lag": 0.0
+  },
+  {
+   "word": "медсестра",
+   "caption_t": 15.54,
+   "audio_t": 15.56,
+   "lag": 0.02
+  },
+  {
+   "word": "з",
+   "caption_t": 16.18,
+   "audio_t": 16.18,
+   "lag": 0.0
+  },
+  {
+   "word": "освітою",
+   "caption_t": 16.3,
+   "audio_t": 16.3,
+   "lag": -0.0
+  },
+  {
+   "word": "поза",
+   "caption_t": 16.86,
+   "audio_t": 16.8,
+   "lag": -0.06
+  },
+  {
+   "word": "ЄС?",
+   "caption_t": 17.2,
+   "audio_t": 17.2,
+   "lag": 0.0
+  },
+  {
+   "word": "Нові",
+   "caption_t": 17.94,
+   "audio_t": 17.94,
+   "lag": 0.0
+  },
+  {
+   "word": "заяви",
+   "caption_t": 18.24,
+   "audio_t": 18.26,
+   "lag": 0.02
+  },
+  {
+   "word": "зараз",
+   "caption_t": 18.75,
+   "audio_t": 18.74,
+   "lag": -0.01
+  },
+  {
+   "word": "зупинені,",
+   "caption_t": 19.18,
+   "audio_t": 19.18,
+   "lag": 0.0
+  },
+  {
+   "word": "але",
+   "caption_t": 20.18,
+   "audio_t": 20.2,
+   "lag": 0.02
+  },
+  {
+   "word": "для",
+   "caption_t": 20.28,
+   "audio_t": 20.28,
+   "lag": 0.0
+  },
+  {
+   "word": "тих,",
+   "caption_t": 20.52,
+   "audio_t": 20.52,
+   "lag": 0.0
+  },
+  {
+   "word": "хто",
+   "caption_t": 21.0,
+   "audio_t": 21.02,
+   "lag": 0.02
+  },
+  {
+   "word": "вже",
+   "caption_t": 21.02,
+   "audio_t": 21.04,
+   "lag": 0.02
+  },
+  {
+   "word": "легально",
+   "caption_t": 21.38,
+   "audio_t": 21.4,
+   "lag": 0.02
+  },
+  {
+   "word": "живе",
+   "caption_t": 21.78,
+   "audio_t": 21.78,
+   "lag": 0.0
+  },
+  {
+   "word": "в",
+   "caption_t": 22.04,
+   "audio_t": 22.04,
+   "lag": 0.0
+  },
+  {
+   "word": "Данії,",
+   "caption_t": 22.22,
+   "audio_t": 22.22,
+   "lag": -0.0
+  },
+  {
+   "word": "є",
+   "caption_t": 22.88,
+   "audio_t": 22.88,
+   "lag": -0.0
+  },
+  {
+   "word": "виняток.",
+   "caption_t": 22.98,
+   "audio_t": 22.98,
+   "lag": -0.0
+  },
+  {
+   "word": "Як",
+   "caption_t": 23.84,
+   "audio_t": 23.84,
+   "lag": 0.0
+  },
+  {
+   "word": "подати —",
+   "caption_t": 23.92,
+   "audio_t": 23.92,
+   "lag": 0.0
+  },
+  {
+   "word": "коротко,",
+   "caption_t": 25.04,
+   "audio_t": 25.06,
+   "lag": 0.02
+  },
+  {
+   "word": "у",
+   "caption_t": 25.54,
+   "audio_t": 25.54,
+   "lag": 0.0
+  },
+  {
+   "word": "застосунку",
+   "caption_t": 25.58,
+   "audio_t": 25.58,
+   "lag": -0.0
+  },
+  {
+   "word": "«Активні",
+   "caption_t": 26.2,
+   "audio_t": 26.2,
+   "lag": 0.0
+  },
+  {
+   "word": "Українці».",
+   "caption_t": 26.82,
+   "audio_t": 26.82,
+   "lag": -0.0
+  }
+ ]
+}

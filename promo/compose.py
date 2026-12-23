@@ -12,6 +12,7 @@ scenes.json: {"lead": 0.3, "tail": 2.2, "scenes": [ {type, from, ...}, ... ], "s
          phone {shots:[{src, at, poster?, media_start?}], taps:[{at,x,y}] (+ capture.py sidecar taps/drags → tap rings / finger dot), zooms:[{at,scale,x,y,dur?}], labels:[{at,text}], fade_below?, badge?},
          chips {img, headline, chips:[...]}, cta {line?, line_size?, button?},
          card {headline, items:[{at,icon,text}], big?:{at,value,unit,tag,old?,old_at?}, stamp?:{at,text}, items_top?, note?:{at,text,top?}},
+         illus badge? {text, t, top}: a pill fading in t s after the scene start
          week {pill?, headline, big, unit, segments:[{label,h,color}], legend_lead?, steps:[{at,icon,text}], miss?:{at,day,tag}},
          pic {img, headline, sub?, items?, tags?:[{at,x,y,label,value}], note?}
            — animated fact cards (stand-in for, or companion to, real screen recordings)
@@ -193,7 +194,10 @@ def sc_illus(sid, s, t0, dur):
     inner = (f'<div id="{sid}-in" class="fill"><img class="bg" id="{sid}-img" src="assets/img/{s["img"]}.jpg">'
              f'<div class="shade"></div>'
              f'<div class="hl" id="{sid}-hl">{headline_html(s["headline"])}</div>'
-             + (f'<div class="sub" id="{sid}-sub"' + (f' style="top:{s["sub_top"]}px"' if s.get("sub_top") else "") + f'>{s["sub"]}</div>' if s.get("sub") else "") + '</div>')
+             + (f'<div class="sub" id="{sid}-sub"' + (f' style="top:{s["sub_top"]}px"' if s.get("sub_top") else "") + f'>{s["sub"]}</div>' if s.get("sub") else "")
+             # badge {"text", "t" (seconds after scene start), "top"}: a pill that appears early, so frame 1 changes before 1.5 s
+             + (f'<div class="phbadge ilbadge" id="{sid}-bd" style="top:{s["badge"].get("top", 660)}px"><span>{s["badge"]["text"]}</span></div>' if s.get("badge") else "")
+             + '</div>')
     tw = [f'tl.fromTo("#{sid}-img", {{scale:1.0, yPercent:0}}, {{scale:1.12, yPercent:-2, duration:{dur}, ease:"none"}}, {t0});']
     if first:   # frame 0 is the thumbnail: the hook is already readable
         tw.append(f'tl.fromTo("#{sid}-hl .hl-line span", {{scale:1.0}}, {{scale:1.04, duration:0.5, yoyo:true, repeat:1, ease:"sine.inOut"}}, 0.2);')
@@ -201,6 +205,8 @@ def sc_illus(sid, s, t0, dur):
         tw += hl_tweens(f"#{sid}-hl", t0)
     if s.get("sub") and not first:   # on frame 0 the sub line is part of the claim: visible from the first frame
         tw.append(f'tl.fromTo("#{sid}-sub", {{opacity:0, y:30}}, {{opacity:1, y:0, duration:0.4, ease:"power3.out"}}, {t0 + 0.5});')
+    if s.get("badge"):
+        tw.append(f'tl.fromTo("#{sid}-bd", {{opacity:0, y:24, scale:0.9}}, {{opacity:1, y:0, scale:1, duration:0.35, ease:"back.out(2)"}}, {t0 + s["badge"].get("t", 1.3)});')
     if s.get("counter"):
         c = s["counter"]
         tw.append(f'(function(){{const o={{v:{c["from"]}}}; const el=document.querySelector("#{sid}-hl em"); '
@@ -552,6 +558,7 @@ html, body { width:1080px; height:1920px; overflow:hidden; background:#0b1b3a; }
 .labels { position:absolute; left:0; right:0; top:330px; text-align:center; }
 .phbadge { position:absolute; left:0; right:0; top:215px; text-align:center; }
 .phbadge span { display:inline-block; padding:12px 30px; border-radius:40px; background:rgba(255,255,255,0.14); color:#fff; font-size:48px; font-weight:600; letter-spacing:0.5px; }
+.ilbadge span { background:#0b1b3a; color:#fff; line-height:1.2; box-shadow:0 8px 24px rgba(11,27,58,.25); }
 .label { position:absolute; left:0; right:0; text-align:center; opacity:0; }
 .label span { display:inline-block; font-weight:800; font-size:70px; line-height:1.08; color:#fff; background:#0b1b3a; border-radius:26px; padding:16px 34px; box-shadow:0 14px 34px rgba(0,0,0,.45); max-width:780px; }
 .label em { font-style:normal; color:#ffd500; }

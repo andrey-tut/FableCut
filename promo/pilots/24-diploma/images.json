@@ -1,0 +1,14 @@
+[
+ {
+  "id": "hook",
+  "prompt": "A university diploma in a dark blue hardcover folder lying open on a light wooden desk next to an open laptop and a cup of coffee; soft winter daylight from a Copenhagen window with rooftops outside; no people, no readable text."
+ },
+ {
+  "id": "notperm",
+  "prompt": "Two doors side by side in a bright Copenhagen street: the glass entrance of a modern office and the entrance of a friendly college with bicycles parked outside; a person seen from behind holding a folder stands between them deciding; calm daylight; no faces, no readable text."
+ },
+ {
+  "id": "clinic",
+  "prompt": "A calm, clean hospital corridor in Denmark; in the foreground a white doctor's coat and a stethoscope hang on a wall hook; soft light; no people, no readable text."
+ }
+]
