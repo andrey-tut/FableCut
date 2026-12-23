@@ -11,7 +11,7 @@ scenes.json: {"lead": 0.3, "tail": 2.2, "scenes": [ {type, from, ...}, ... ], "s
   types: illus {img, headline, sub?}, wall {headline, items}, chats {headline, items, stamp}, tabs {headline, tabs},
          phone {shots:[{src, at, poster?}], taps:[{at,x,y}], zooms:[{at,scale,x,y,dur?}], labels:[{at,text}], fade_below?, badge?},
          chips {img, headline, chips:[...]}, cta {line?, line_size?, button?},
-         card {headline, items:[{at,icon,text}], big?:{at,value,unit,tag,old?,old_at?}, stamp?:{at,text}, items_top?}
+         card {headline, items:[{at,icon,text}], big?:{at,value,unit,tag,old?,old_at?}, stamp?:{at,text}, items_top?, note?:{at,text,top?}}
            — animated fact cards (stand-in for, or companion to, real screen recordings)
   scenes.json "nocap_before": N — no captions for groups entirely before word N (hook headline = same words).
   headline: HTML, <em>…</em> = yellow accent.
@@ -89,7 +89,7 @@ def build(d):
         for k in ("shots", "taps", "zooms", "labels", "chips_at", "items"):
             for it in s.get(k, []):
                 it["t"] = c2.at(it["at"], move=False) if "at" in it else s["t0"]
-        for k in ("big", "stamp"):
+        for k in ("big", "stamp", "note"):
             if isinstance(s.get(k), dict):
                 s[k]["t"] = c2.at(s[k]["at"], move=False) if "at" in s[k] else s["t0"]
                 if "old_at" in s[k]:
@@ -315,8 +315,13 @@ def sc_card(sid, s, t0, dur):
     fcls = "fact lg" if s.get("large") else "fact"
     for i, it in enumerate(s.get("items", [])):
         parts.append(f'<div class="{fcls}" id="{sid}-f{i}" style="top:{top + i * s.get("items_gap", 158)}px"><b>{it.get("icon", "")}</b><span>{it["text"]}</span></div>')
+    nt = s.get("note")                       # a small line under the items (e.g. «для родин, які мають на неї право · skat.dk»)
+    if nt:
+        parts.append(f'<div class="card-note" id="{sid}-nt" style="top:{nt.get("top", top + len(s.get("items", [])) * s.get("items_gap", 158) + 10)}px">{nt["text"]}</div>')
     inner = f'<div id="{sid}-in" class="fill navy grad">{"".join(parts)}</div>'
     tw = hl_tweens(f"#{sid}-hl", t0)
+    if nt:
+        tw.append(f'tl.fromTo("#{sid}-nt", {{opacity:0}}, {{opacity:1, duration:0.4}}, {nt["t"]});')
     if big:
         tw.append(f'tl.fromTo("#{sid}-bv", {{scale:0.4, opacity:0}}, {{scale:1, opacity:1, duration:0.45, ease:"back.out(2.2)"}}, {big["t"]});')
         if big.get("tag"):
@@ -449,6 +454,7 @@ html, body { width:1080px; height:1920px; overflow:hidden; background:#0b1b3a; }
 .big-v { font-weight:800; font-size:170px; line-height:1; color:#ffd500; letter-spacing:-0.03em; }
 .big-v small { font-size:70px; color:#fff; margin-left:16px; letter-spacing:0; }
 .big-tag { display:inline-block; margin-top:28px; font-weight:800; font-size:46px; color:#0b1b3a; background:#fff; border-radius:999px; padding:12px 34px; }
+.card-note { position:absolute; left:90px; right:90px; text-align:center; font-weight:600; font-size:38px; line-height:1.25; color:rgba(255,255,255,.85); }
 .card-stamp { left:0; right:0; margin:0 auto; width:max-content; top:600px; }
 .cta { display:flex; flex-direction:column; align-items:center; }
 .cta-mark { margin-top:300px; font-weight:800; font-size:52px; color:#ffd500; }

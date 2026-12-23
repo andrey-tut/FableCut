@@ -1,0 +1,290 @@
+{
+ "matched": 47,
+ "of": 58,
+ "median_abs_lag": 0.04,
+ "max_abs_lag": 0.33,
+ "words": [
+  {
+   "word": "З",
+   "caption_t": 0.32,
+   "audio_t": 0.0,
+   "lag": -0.32
+  },
+  {
+   "word": "січня",
+   "caption_t": 1.0,
+   "audio_t": 1.0,
+   "lag": 0.0
+  },
+  {
+   "word": "годин",
+   "caption_t": 2.66,
+   "audio_t": 2.64,
+   "lag": -0.02
+  },
+  {
+   "word": "на",
+   "caption_t": 3.0,
+   "audio_t": 2.98,
+   "lag": -0.02
+  },
+  {
+   "word": "тиждень",
+   "caption_t": 3.34,
+   "audio_t": 3.34,
+   "lag": -0.0
+  },
+  {
+   "word": "мають",
+   "caption_t": 3.78,
+   "audio_t": 3.56,
+   "lag": -0.22
+  },
+  {
+   "word": "бути",
+   "caption_t": 4.16,
+   "audio_t": 4.12,
+   "lag": -0.04
+  },
+  {
+   "word": "українці",
+   "caption_t": 4.92,
+   "audio_t": 4.88,
+   "lag": -0.04
+  },
+  {
+   "word": "на",
+   "caption_t": 5.54,
+   "audio_t": 5.56,
+   "lag": 0.02
+  },
+  {
+   "word": "Хто",
+   "caption_t": 7.38,
+   "audio_t": 7.38,
+   "lag": 0.0
+  },
+  {
+   "word": "вже",
+   "caption_t": 7.4,
+   "audio_t": 7.38,
+   "lag": -0.02
+  },
+  {
+   "word": "отримує",
+   "caption_t": 7.92,
+   "audio_t": 7.9,
+   "lag": -0.02
+  },
+  {
+   "word": "допомогу,",
+   "caption_t": 8.28,
+   "audio_t": 8.28,
+   "lag": -0.0
+  },
+  {
+   "word": "почне",
+   "caption_t": 9.4,
+   "audio_t": 9.42,
+   "lag": 0.02
+  },
+  {
+   "word": "не",
+   "caption_t": 9.52,
+   "audio_t": 9.62,
+   "lag": 0.1
+  },
+  {
+   "word": "пізніше",
+   "caption_t": 9.86,
+   "audio_t": 9.86,
+   "lag": -0.0
+  },
+  {
+   "word": "травня.",
+   "caption_t": 10.86,
+   "audio_t": 10.88,
+   "lag": 0.02
+  },
+  {
+   "word": "Без",
+   "caption_t": 12.08,
+   "audio_t": 12.1,
+   "lag": 0.02
+  },
+  {
+   "word": "поважної",
+   "caption_t": 12.14,
+   "audio_t": 12.14,
+   "lag": 0.0
+  },
+  {
+   "word": "причини",
+   "caption_t": 12.84,
+   "audio_t": 12.84,
+   "lag": 0.0
+  },
+  {
+   "word": "пропустили",
+   "caption_t": 13.16,
+   "audio_t": 13.2,
+   "lag": 0.04
+  },
+  {
+   "word": "заняття —",
+   "caption_t": 13.86,
+   "audio_t": 13.9,
+   "lag": 0.04
+  },
+  {
+   "word": "допомогу",
+   "caption_t": 15.04,
+   "audio_t": 15.04,
+   "lag": -0.0
+  },
+  {
+   "word": "зменшать",
+   "caption_t": 15.4,
+   "audio_t": 15.54,
+   "lag": 0.14
+  },
+  {
+   "word": "за",
+   "caption_t": 15.96,
+   "audio_t": 16.08,
+   "lag": 0.12
+  },
+  {
+   "word": "ці",
+   "caption_t": 16.2,
+   "audio_t": 16.3,
+   "lag": 0.1
+  },
+  {
+   "word": "дні.",
+   "caption_t": 16.54,
+   "audio_t": 16.52,
+   "lag": -0.02
+  },
+  {
+   "word": "перевірте",
+   "caption_t": 18.03,
+   "audio_t": 17.7,
+   "lag": -0.33
+  },
+  {
+   "word": "податкову",
+   "caption_t": 18.62,
+   "audio_t": 18.64,
+   "lag": 0.02
+  },
+  {
+   "word": "картку",
+   "caption_t": 19.26,
+   "audio_t": 19.26,
+   "lag": 0.0
+  },
+  {
+   "word": "на",
+   "caption_t": 19.64,
+   "audio_t": 19.66,
+   "lag": 0.02
+  },
+  {
+   "word": "Допомога",
+   "caption_t": 21.9,
+   "audio_t": 21.92,
+   "lag": 0.02
+  },
+  {
+   "word": "на",
+   "caption_t": 22.16,
+   "audio_t": 22.24,
+   "lag": 0.08
+  },
+  {
+   "word": "дітей:",
+   "caption_t": 22.32,
+   "audio_t": 22.44,
+   "lag": 0.12
+  },
+  {
+   "word": "нові",
+   "caption_t": 23.3,
+   "audio_t": 23.34,
+   "lag": 0.04
+  },
+  {
+   "word": "суми,",
+   "caption_t": 23.4,
+   "audio_t": 23.52,
+   "lag": 0.12
+  },
+  {
+   "word": "робити",
+   "caption_t": 24.34,
+   "audio_t": 24.52,
+   "lag": 0.18
+  },
+  {
+   "word": "нічого",
+   "caption_t": 24.46,
+   "audio_t": 24.56,
+   "lag": 0.1
+  },
+  {
+   "word": "не",
+   "caption_t": 24.96,
+   "audio_t": 25.04,
+   "lag": 0.08
+  },
+  {
+   "word": "треба.",
+   "caption_t": 25.16,
+   "audio_t": 25.3,
+   "lag": 0.14
+  },
+  {
+   "word": "Усі",
+   "caption_t": 25.92,
+   "audio_t": 25.78,
+   "lag": -0.14
+  },
+  {
+   "word": "зміни",
+   "caption_t": 26.3,
+   "audio_t": 26.32,
+   "lag": 0.02
+  },
+  {
+   "word": "українською —",
+   "caption_t": 26.62,
+   "audio_t": 26.6,
+   "lag": -0.02
+  },
+  {
+   "word": "Українці»,",
+   "caption_t": 29.24,
+   "audio_t": 29.32,
+   "lag": 0.08
+  },
+  {
+   "word": "посилання",
+   "caption_t": 30.25,
+   "audio_t": 30.3,
+   "lag": 0.05
+  },
+  {
+   "word": "в",
+   "caption_t": 30.86,
+   "audio_t": 30.94,
+   "lag": 0.08
+  },
+  {
+   "word": "описі.",
+   "caption_t": 31.28,
+   "audio_t": 31.32,
+   "lag": 0.04
+  }
+ ]
+}

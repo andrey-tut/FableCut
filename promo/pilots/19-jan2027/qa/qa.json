@@ -1,0 +1,52 @@
+{
+ "file": "au-19-jan2027.mp4",
+ "size_mb": 2.73,
+ "duration": 33.1,
+ "asr_final_4o": "З 1 січня 37 годин на тиждень мають бути зайняті українці на контант ялп. Хто вже отримує допомогу, почне не пізніше 1 травня. Без поважної причини пропустили заняття - допомогу зменшать за ці дні. Податки: перевірте податкову картку на skat.deka. Допомога на дітей: нові суми, робити нічого не треба. Усі зміни українською в застосунку Активні українці, посилання в описі.",
+ "asr_ratio": 0.902,
+ "vo_silences_over_0.6s": 0,
+ "loudness_lufs": -14.29,
+ "true_peak_db": -1.38,
+ "sync_check": [
+  {
+   "word": "сім",
+   "t": 2.5,
+   "frame": "sync-w4-2.50.png",
+   "audio_window": "1.60-3.21",
+   "heard": "Тридцять сім годин на",
+   "word_heard_in_window": true
+  },
+  {
+   "word": "годин",
+   "t": 2.83,
+   "frame": "sync-w5-2.83.png",
+   "audio_window": "1.93-3.53",
+   "heard": "Тридцять сім годин на тиждень",
+   "word_heard_in_window": true
+  },
+  {
+   "word": "kontanthjælp.",
+   "t": 6.29,
+   "frame": "sync-w13-6.29.png",
+   "audio_window": "5.39-6.99",
+   "heard": "na kontant jelp",
+   "word_heard_in_window": false
+  },
+  {
+   "word": "зменшать",
+   "t": 15.68,
+   "frame": "sync-w29-15.68.png",
+   "audio_window": "14.78-16.38",
+   "heard": "Да помогу зменшыць зацік.",
+   "word_heard_in_window": true
+  },
+  {
+   "word": "skat.dk.",
+   "t": 20.68,
+   "frame": "sync-w38-20.68.png",
+   "audio_window": "19.79-21.39",
+   "heard": "Na skat.de.",
+   "word_heard_in_window": false
+  }
+ ]
+}
