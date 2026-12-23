@@ -289,7 +289,23 @@ POSTS = [
      "placement": {"topic": "general chat — coordinator picks",
                    "when": "HOLD: after the prod re-record on 23.12 (18:00–21:30, merged cards live) and the coordinator says go",
                    "channel": "yes, same text + video", "stories": "video + stories text"},
-     "source": "mini app #/deals on prod (QA 061), 22.12: 13 chains, 1 591 offers; script approved by the coordinator 22.12"},
+     "source": "mini app #/deals on prod (QA 061), 22.12: 13 chains, 1 591 offers; script approved by the coordinator 22.12"},    {"pilot": "19-jan2027", "video": "au-19-jan2027.mp4", "section": "guide_jan2027", "button": "📅 Що змінюється з 1 січня",
+     "share_text": "Що змінюється в Данії з 1 січня 2027: коротко українською",
+     "long": (
+         "📅 <b>З 1 січня українці на kontanthjælp мають бути зайняті 37 годин на тиждень.</b>\n\n"
+         "• рахують уроки данської, заняття від комуни, оплачувану роботу й зустрічі в комуні\n"
+         "• хто вже отримує kontanthjælp, почне не пізніше 1 травня 2027\n"
+         "• пропустили заняття без поважної причини — допомогу зменшать за ці дні\n\n"
+         "Податки: перевірте forskudsopgørelse 2027 на skat.dk, особливо якщо змінили роботу.\n"
+         "Допомога на дітей на рік: до 2 років — 21 912,00 kr, 3–6 — 17 328,00 kr, 7–17 — 13 632,00 kr. Робити нічого не треба.\n\n"
+         "Що з цього стосується вас?"),
+     "stories": "📅 З 1 січня: 37 годин на тиждень для українців на kontanthjælp, нові суми допомоги на дітей. "
+                "Усі зміни — у @ActiveUkrainians_bot",
+     "facts": {},
+     "placement": {"topic": "general chat — coordinator picks",
+                   "when": "HOLD: publish 1–3.01.2027, after the final cut (guide recorded from prod after the 24.12 deploy) and the coordinator says go",
+                   "channel": "yes, same text + video", "stories": "video + stories text"},
+     "source": "au-product JAN-2027-CHANGES v3.1 (6a84627, checked 23.12.2026): lines 1, 2, 3, 4; script and v3 cut approved by the coordinator 23.12"},
 ]
 
 

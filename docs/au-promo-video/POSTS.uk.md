@@ -438,3 +438,31 @@ Telegram HTML. Живі цифри — станом на 21–22.12.2026 (11–1
 ☕ Де цього тижня дешевша кава? Акції понад десяти мереж в одному списку, ціна за кілограм поруч. Відкрийте застосунок у @ActiveUkrainians_bot
 ```
 **Живі факти:** `deals_count` = 1 591 (mini app #/deals «Знайдено» with all chains (re-check on the day of posting))
+
+
+## 19-jan2027 — `au-19-jan2027.mp4`
+
+**Куди:** топік general chat — coordinator picks; коли: HOLD: publish 1–3.01.2027, after the final cut (guide recorded from prod after the 24.12 deploy) and the coordinator says go. Канал: yes, same text + video. Сторіз: video + stories text.
+
+**Довгий (527 симв.)**
+
+```html
+📅 <b>З 1 січня українці на kontanthjælp мають бути зайняті 37 годин на тиждень.</b>
+
+• рахують уроки данської, заняття від комуни, оплачувану роботу й зустрічі в комуні
+• хто вже отримує kontanthjælp, почне не пізніше 1 травня 2027
+• пропустили заняття без поважної причини — допомогу зменшать за ці дні
+
+Податки: перевірте forskudsopgørelse 2027 на skat.dk, особливо якщо змінили роботу.
+Допомога на дітей на рік: до 2 років — 21 912,00 kr, 3–6 — 17 328,00 kr, 7–17 — 13 632,00 kr. Робити нічого не треба.
+
+Що з цього стосується вас?
+```
+**Кнопки:** [📅 Що змінюється з 1 січня](https://t.me/ActiveUkrainians_bot/app?startapp=guide_jan2027) · [📤 Поділитися](https://t.me/share/url?url=https%3A%2F%2Ft.me%2FActiveUkrainians_bot%2Fapp%3Fstartapp%3Dguide_jan2027&text=%D0%A9%D0%BE%20%D0%B7%D0%BC%D1%96%D0%BD%D1%8E%D1%94%D1%82%D1%8C%D1%81%D1%8F%20%D0%B2%20%D0%94%D0%B0%D0%BD%D1%96%D1%97%20%D0%B7%201%20%D1%81%D1%96%D1%87%D0%BD%D1%8F%202027%3A%20%D0%BA%D0%BE%D1%80%D0%BE%D1%82%D0%BA%D0%BE%20%D1%83%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%BE%D1%8E)
+
+**Сторіз (128 симв.)**
+
+```
+📅 З 1 січня: 37 годин на тиждень для українців на kontanthjælp, нові суми допомоги на дітей. Усі зміни — у @ActiveUkrainians_bot
+```
+**Живі факти:** 
