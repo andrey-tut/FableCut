@@ -12,7 +12,7 @@ from playwright.sync_api import sync_playwright
 NEED = {
     "21-danish": ("/guide/danish", ["Готові листи в комуну", "Скопіювати", "§ 2 e"], "🗣 Уроки данської"),
     "22-lapse": ("/guide/protection", ["Поїхали з Данії надовго", "BF1/US", "BF2-3/US", "до повернення в Данію", "opholdskort"], "✈️ Довго за кордоном"),
-    "19-jan2027": ("/guide/jan2027", ["37 годин", "1.05.2027", "forskudsopgørelse", "55 700"], "📅 Що змінюється з 1 січня"),
+    "19-jan2027": ("/guide/jan2027", ["37 годин", "1 травня 2027", "forskudsopgørelse", "55 700"], "📅 Що змінюється з 1 січня"),
 }
 
 def main():

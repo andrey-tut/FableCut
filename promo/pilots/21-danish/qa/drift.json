@@ -1,9 +1,15 @@
 {
- "matched": 35,
+ "matched": 36,
  "of": 41,
  "median_abs_lag": 0.0,
- "max_abs_lag": 0.24,
+ "max_abs_lag": 0.3,
  "words": [
+  {
+   "word": "Приїхали",
+   "caption_t": 0.3,
+   "audio_t": 0.0,
+   "lag": -0.3
+  },
   {
    "word": "навесні",
    "caption_t": 0.96,
@@ -13,8 +19,8 @@
   {
    "word": "Для",
    "caption_t": 3.14,
-   "audio_t": 3.22,
-   "lag": 0.08
+   "audio_t": 3.12,
+   "lag": -0.02
   },
   {
    "word": "багатьох",
@@ -133,14 +139,14 @@
   {
    "word": "годин?",
    "caption_t": 13.44,
-   "audio_t": 13.44,
-   "lag": -0.0
+   "audio_t": 13.46,
+   "lag": 0.02
   },
   {
    "word": "Цей",
    "caption_t": 14.26,
-   "audio_t": 14.28,
-   "lag": 0.02
+   "audio_t": 14.3,
+   "lag": 0.04
   },
   {
    "word": "час",
@@ -193,8 +199,8 @@
   {
    "word": "у",
    "caption_t": 19.11,
-   "audio_t": 18.88,
-   "lag": -0.23
+   "audio_t": 18.82,
+   "lag": -0.29
   },
   {
    "word": "застосунку",

@@ -52,19 +52,23 @@
    ]
   },
   {
-   "type": "card",
+   "type": "phone",
    "from": "w:32",
-   "headline": "Готовий лист у комуну\n<em>данською</em>",
-   "items": [
+   "shots": [
     {
-     "at": "w:33",
-     "icon": "🇩🇰",
-     "text": "«Jeg beder om at få tilbud om danskuddannelse…»"
+     "src": "guide.mp4",
+     "at": "w:32",
+     "media_start": 0.9
+    }
+   ],
+   "labels": [
+    {
+     "at": "w:32",
+     "text": "✉️ Готовий лист у комуну <em>данською</em>"
     },
     {
      "at": "w:35",
-     "icon": "📋",
-     "text": "Скопіювати — і <em>надіслати в комуну</em>"
+     "text": "📋 <em>Скопіювати</em> — і надіслати"
     }
    ]
   },

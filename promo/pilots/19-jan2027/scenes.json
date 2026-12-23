@@ -1,6 +1,6 @@
 {
  "lead": 0.3,
- "tail": 1.6,
+ "tail": 2.2,
  "pre": 0.12,
  "cover": 0.9,
  "nocap_before": 3,
@@ -120,8 +120,25 @@
    }
   },
   {
-   "type": "cta",
+   "type": "phone",
    "from": "w:45",
+   "shots": [
+    {
+     "src": "guide.mp4",
+     "at": "w:45",
+     "media_start": 0.4
+    }
+   ],
+   "labels": [
+    {
+     "at": "w:45",
+     "text": "📅 Усі зміни з 1 січня — <em>українською</em>"
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "from": "w:49",
    "line": "Усі зміни українською —<br>у застосунку",
    "line_size": 64,
    "button": "📅 Що змінюється з 1 січня"

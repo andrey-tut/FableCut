@@ -57,19 +57,23 @@
    ]
   },
   {
-   "type": "card",
+   "type": "phone",
    "from": "w:40",
-   "headline": "Що робити й де подати —\n<em>коротко</em>",
-   "items": [
+   "shots": [
     {
-     "at": "w:41",
-     "icon": "📋",
-     "text": "Заяви <em>BF1/US</em> і <em>BF2-3/US</em> — кнопками"
+     "src": "guide.mp4",
+     "at": "w:40",
+     "media_start": 0.5
+    }
+   ],
+   "labels": [
+    {
+     "at": "w:40",
+     "text": "✈️ Що робити й де подати — <em>коротко</em>"
     },
     {
      "at": "w:42",
-     "icon": "🔗",
-     "text": "Сторінка Udlændingestyrelsen <em>українською</em>"
+     "text": "📋 Кнопки: <em>BF1/US</em>, <em>BF2-3/US</em>"
     }
    ]
   },

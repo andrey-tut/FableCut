@@ -63,7 +63,7 @@
     {
      "src": "guide.mp4",
      "at": "w:40",
-     "media_start": 0.9
+     "media_start": 0.5
     }
    ],
    "labels": [
@@ -73,7 +73,7 @@
     },
     {
      "at": "w:42",
-     "text": "📋 Заяви <em>BF1/US</em> і <em>BF2-3/US</em> — кнопками"
+     "text": "📋 Кнопки: <em>BF1/US</em>, <em>BF2-3/US</em>"
     }
    ]
   },
