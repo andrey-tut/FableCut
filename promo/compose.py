@@ -393,7 +393,8 @@ def sc_week(sid, s, t0, dur):
             parts.append(f'<div class="wk-tag" id="{sid}-xt" style="left:{mx - 40}px;top:{base - 120}px;width:{colw + 80}px">{miss["tag"]}</div>')
     top = s.get("steps_top", 1390)
     for i, st in enumerate(s.get("steps", [])):
-        parts.append(f'<div class="fact" id="{sid}-f{i}" style="top:{top}px"><b>{st.get("icon", "")}</b><span>{st["text"]}</span></div>')
+        hh = f';height:{st["h"]}px' if st.get("h") else ""   # a three-line step needs a taller box (layout_check.py)
+        parts.append(f'<div class="fact" id="{sid}-f{i}" style="top:{top}px{hh}"><b>{st.get("icon", "")}</b><span>{st["text"]}</span></div>')
     inner = f'<div id="{sid}-in" class="fill navy grad">{"".join(parts)}</div>'
     first = t0 == 0
     tw = [] if first else hl_tweens(f"#{sid}-hl", t0)
@@ -598,7 +599,7 @@ html, body { width:1080px; height:1920px; overflow:hidden; background:#0b1b3a; }
 .captions { position:absolute; left:0; right:0; top:0; height:1920px; z-index:50; pointer-events:none; }
 .cap { position:absolute; left:0; right:0; top:1030px; height:220px; display:flex; align-items:flex-end; justify-content:center; }
 .cap.low { top:1500px; }
-.cap-in { max-width:700px; text-align:center; font-weight:800; font-size:60px; line-height:1.18; padding:12px 24px;
+.cap-in { max-width:880px; text-align:center; font-weight:800; font-size:60px; line-height:1.18; padding:12px 24px;
   background:rgba(11,27,58,0.88); border-radius:28px; box-shadow:0 10px 30px rgba(0,0,0,.35); }
 .w { display:inline-block; margin:0 0.13em; color:#fff; opacity:0.62; -webkit-text-stroke: 8px #0b1b3a; paint-order: stroke fill; }
 </style>

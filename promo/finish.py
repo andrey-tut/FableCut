@@ -132,6 +132,7 @@ def qa(d, mp4, tl):
 def main(d, skip_render=False, draft=False):
     d = pathlib.Path(d).resolve()
     run(sys.executable, ROOT / "compose.py", d)
+    run(sys.executable, ROOT / "layout_check.py", d)   # stops here if any text sticks out of its box
     tl = json.loads((d / "timeline.json").read_text())
     outdir = d / "out"; outdir.mkdir(exist_ok=True)
     audio = mix(d, tl, outdir / "audio.wav")

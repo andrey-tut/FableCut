@@ -1,8 +1,8 @@
 {
  "file": "au-15-deals.mp4",
- "size_mb": 4.86,
+ "size_mb": 4.85,
  "duration": 20.7,
- "asr_final_4o": "Де цього тижня дешевша кава? У знижках акції 13 мереж в одному списку. Пишете кава і бачите всі поруч. Ціна за кілограм показує, що вигідніше, а ліміт на людину видно ще до каси. Відкрийте застосунок у @activeukrainiansbot",
+ "asr_final_4o": "Де цього тижня дешевша кава? У знижках акції 13 мереж в одному списку. Пишете кава і бачите всі поруч. Ціна за кілограм показує, що вигідніше, а ліміт на людину видно ще до каси. Відкрийте застосунок у ActiveUkrainiansBot",
  "asr_ratio": 0.921,
  "vo_silences_over_0.6s": 0,
  "loudness_lufs": -14.32,
@@ -13,7 +13,7 @@
    "t": 1.54,
    "frame": "sync-w2-1.54.png",
    "audio_window": "0.64-2.24",
-   "heard": "Etz hot tifn ia beschäftigt",
+   "heard": "Hetz so hotivnia beschäft.",
    "word_heard_in_window": false
   },
   {
@@ -29,7 +29,7 @@
    "t": 7.76,
    "frame": "sync-w14-7.76.png",
    "audio_window": "6.86-8.46",
-   "heard": "Foi chatecada e",
+   "heard": "Fui chateada e",
    "word_heard_in_window": false
   },
   {
