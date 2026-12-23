@@ -442,7 +442,7 @@ Telegram HTML. Живі цифри — станом на 21–22.12.2026 (11–1
 
 ## 18-games — `au-18-games.mp4`
 
-**Куди:** топік general chat — coordinator picks; коли: HOLD: the coordinator checks the cut first; not the same day as reel 09 (also games). Канал: yes, same text + video. Сторіз: video + stories text.
+**Куди:** топік general chat — coordinator picks; коли: approved by the coordinator 23.12; not the same day as reel 09 (also games); re-check the game count on the day. Канал: yes, same text + video. Сторіз: video + stories text.
 
 **Довгий (373 симв.)**
 

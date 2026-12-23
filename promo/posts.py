@@ -304,7 +304,7 @@ POSTS = [
                 "Відкрийте застосунок у @ActiveUkrainians_bot",
      "facts": {"games_total": {"value": "120 ігор", "as_of": "2026-12-23", "source": "prod /api/v1/games as QA 061, 23.12 15:23: 120 games, all with covers (re-check on the day of posting)"}},
      "placement": {"topic": "general chat — coordinator picks",
-                   "when": "HOLD: the coordinator checks the cut first; not the same day as reel 09 (also games)",
+                   "when": "approved by the coordinator 23.12; not the same day as reel 09 (also games); re-check the game count on the day",
                    "channel": "yes, same text + video", "stories": "video + stories text"},
      "source": "mini app #/games on prod (QA 061, full screen via the test event), recorded 23.12 after the 15:15 deploy; script approved by the coordinator 23.12"},
     {"pilot": "19-jan2027", "video": "au-19-jan2027.mp4", "section": "guide_jan2027", "button": "📅 Що змінюється з 1 січня",

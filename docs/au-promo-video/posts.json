@@ -633,7 +633,7 @@
   },
   "placement": {
    "topic": "general chat — coordinator picks",
-   "when": "HOLD: the coordinator checks the cut first; not the same day as reel 09 (also games)",
+   "when": "approved by the coordinator 23.12; not the same day as reel 09 (also games); re-check the game count on the day",
    "channel": "yes, same text + video",
    "stories": "video + stories text"
   },
