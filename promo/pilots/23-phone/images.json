@@ -1,0 +1,14 @@
+[
+ {
+  "id": "hook",
+  "prompt": "A smartphone lying on a white windowsill of a cosy Copenhagen flat, a small potted plant beside it; outside the window colourful Copenhagen rooftops and a green copper spire in soft winter daylight; no people, no readable text, screen dark."
+ },
+ {
+  "id": "travel",
+  "prompt": "A small cabin suitcase, a passport and a smartphone on a bench at a bright airport gate with a large window showing a plane outside; calm daylight; no people, no readable text."
+ },
+ {
+  "id": "sim",
+  "prompt": "A smartphone with its SIM tray pulled out and a tiny SIM card beside it on a light wooden desk, next to a paper wall calendar seen slightly blurred in the background and a cup of tea; soft morning light; no people, no readable text."
+ }
+]

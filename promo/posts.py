@@ -324,6 +324,37 @@ POSTS = [
                    "when": "NOT USED (coordinator 23.12): no separate Telegram post — au-engagement posts the January changes on 2.01 10:30; this video is offered to them as that post's media",
                    "channel": "yes, same text + video", "stories": "video + stories text"},
      "source": "au-product JAN-2027-CHANGES v3.1 (6a84627, checked 23.12.2026): lines 1, 2, 3, 4; script and v3 cut approved by the coordinator 23.12"},
+    {"pilot": "23-phone", "video": "au-23-phone.mp4", "section": "guide_phone", "button": "📱 Телефон і SIM",
+     "share_text": "Український номер у Данії: чи буде доплата — коротко українською",
+     "long": (
+         "📱 <b>Живете в Данії з українським номером — чи буде доплата?</b>\n\n"
+         "• «як удома» з 1 січня 2026 — це правило роумінгу ЄС для поїздок\n"
+         "• хто живе тут постійно, тим оператор може після попередження брати доплату\n"
+         "• для українців за кордоном через війну оператори домовилися про пільгові умови до 4 березня 2027; участь добровільна — уточніть у свого\n\n"
+         "Ми не радимо жодного оператора. Як зберегти номер і як мати данський — коротко в застосунку.\n\n"
+         "Як у вас з українським номером?"),
+     "stories": "📱 Український номер у Данії: пільгові умови для українців — до 4 березня 2027. Уточніть у свого оператора. "
+                "Деталі — у @ActiveUkrainians_bot",
+     "facts": {},
+     "placement": {"topic": "general chat — coordinator picks",
+                   "when": "HOLD until startapp=guide_phone works on prod and the coordinator says go; not later than January 2027; the reel expires on 4.03.2027 (recheck 1.03.2027)",
+                   "channel": "yes, same text + video", "stories": "video + stories text"},
+     "source": "au-product PHONE.uk.md 2e2b80f (coordinator review 23.12, 22:30): EEAS 12.01.2026, Your Europe «Mobile roaming costs», NCEC joint statement «until 4 March 2027»"},
+    {"pilot": "24-diploma", "video": "au-24-diploma.mp4", "section": "guide_diploma", "button": "🎓 Визнання дипломів",
+     "share_text": "Український диплом у Данії: оцінка безкоштовна — коротко українською",
+     "long": (
+         "🎓 <b>Український диплом у Данії можна оцінити безкоштовно</b>\n\n"
+         "• зазвичай 1–2 місяці; переклад документів — за ваш рахунок, файли лише PDF\n"
+         "• оцінка — не дозвіл: про роботу вирішує роботодавець, про навчання — навчальний заклад\n"
+         "• шкільні Свідоцтво й Атестат перекладати не треба\n"
+         "• лікарі й медсестри з громадянством або освітою поза ЄС: нові заяви зупинені, але є виняток, якщо ви вже легально живете в Данії\n\n"
+         "Як подати — коротко в застосунку. Який у вас фах?"),
+     "stories": "🎓 Оцінка українського диплома в Данії — безкоштовно, зазвичай 1–2 місяці. Як подати — у @ActiveUkrainians_bot",
+     "facts": {},
+     "placement": {"topic": "general chat — coordinator picks",
+                   "when": "HOLD until startapp=guide_diploma works on prod, frame 4 is recorded and the coordinator says go",
+                   "channel": "yes, same text + video", "stories": "video + stories text"},
+     "source": "au-product DIPLOMA.uk.md 147b17b (coordinator read against ufsn.dk and stps.dk 23.12, 22:30)"},
 ]
 
 

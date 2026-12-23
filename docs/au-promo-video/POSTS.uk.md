@@ -498,3 +498,56 @@ Telegram HTML. Живі цифри — станом на 21–22.12.2026 (11–1
 📅 З 1 січня: 37 годин на тиждень для українців на kontanthjælp, нові суми допомоги на дітей. Усі зміни — у @ActiveUkrainians_bot
 ```
 **Живі факти:** 
+
+
+## 23-phone — `au-23-phone.mp4`
+
+**Куди:** топік general chat — coordinator picks; коли: HOLD until startapp=guide_phone works on prod and the coordinator says go; not later than January 2027; the reel expires on 4.03.2027 (recheck 1.03.2027). Канал: yes, same text + video. Сторіз: video + stories text.
+
+**Довгий (463 симв.)**
+
+```html
+📱 <b>Живете в Данії з українським номером — чи буде доплата?</b>
+
+• «як удома» з 1 січня 2026 — це правило роумінгу ЄС для поїздок
+• хто живе тут постійно, тим оператор може після попередження брати доплату
+• для українців за кордоном через війну оператори домовилися про пільгові умови до 4 березня 2027; участь добровільна — уточніть у свого
+
+Ми не радимо жодного оператора. Як зберегти номер і як мати данський — коротко в застосунку.
+
+Як у вас з українським номером?
+```
+**Кнопки:** [📱 Телефон і SIM](https://t.me/ActiveUkrainians_bot/app?startapp=guide_phone) · [📤 Поділитися](https://t.me/share/url?url=https%3A%2F%2Ft.me%2FActiveUkrainians_bot%2Fapp%3Fstartapp%3Dguide_phone&text=%D0%A3%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%B8%D0%B9%20%D0%BD%D0%BE%D0%BC%D0%B5%D1%80%20%D1%83%20%D0%94%D0%B0%D0%BD%D1%96%D1%97%3A%20%D1%87%D0%B8%20%D0%B1%D1%83%D0%B4%D0%B5%20%D0%B4%D0%BE%D0%BF%D0%BB%D0%B0%D1%82%D0%B0%20%E2%80%94%20%D0%BA%D0%BE%D1%80%D0%BE%D1%82%D0%BA%D0%BE%20%D1%83%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%BE%D1%8E)
+
+**Сторіз (139 симв.)**
+
+```
+📱 Український номер у Данії: пільгові умови для українців — до 4 березня 2027. Уточніть у свого оператора. Деталі — у @ActiveUkrainians_bot
+```
+**Живі факти:** 
+
+
+## 24-diploma — `au-24-diploma.mp4`
+
+**Куди:** топік general chat — coordinator picks; коли: HOLD until startapp=guide_diploma works on prod, frame 4 is recorded and the coordinator says go. Канал: yes, same text + video. Сторіз: video + stories text.
+
+**Довгий (451 симв.)**
+
+```html
+🎓 <b>Український диплом у Данії можна оцінити безкоштовно</b>
+
+• зазвичай 1–2 місяці; переклад документів — за ваш рахунок, файли лише PDF
+• оцінка — не дозвіл: про роботу вирішує роботодавець, про навчання — навчальний заклад
+• шкільні Свідоцтво й Атестат перекладати не треба
+• лікарі й медсестри з громадянством або освітою поза ЄС: нові заяви зупинені, але є виняток, якщо ви вже легально живете в Данії
+
+Як подати — коротко в застосунку. Який у вас фах?
+```
+**Кнопки:** [🎓 Визнання дипломів](https://t.me/ActiveUkrainians_bot/app?startapp=guide_diploma) · [📤 Поділитися](https://t.me/share/url?url=https%3A%2F%2Ft.me%2FActiveUkrainians_bot%2Fapp%3Fstartapp%3Dguide_diploma&text=%D0%A3%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%B8%D0%B9%20%D0%B4%D0%B8%D0%BF%D0%BB%D0%BE%D0%BC%20%D1%83%20%D0%94%D0%B0%D0%BD%D1%96%D1%97%3A%20%D0%BE%D1%86%D1%96%D0%BD%D0%BA%D0%B0%20%D0%B1%D0%B5%D0%B7%D0%BA%D0%BE%D1%88%D1%82%D0%BE%D0%B2%D0%BD%D0%B0%20%E2%80%94%20%D0%BA%D0%BE%D1%80%D0%BE%D1%82%D0%BA%D0%BE%20%D1%83%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%BE%D1%8E)
+
+**Сторіз (109 симв.)**
+
+```
+🎓 Оцінка українського диплома в Данії — безкоштовно, зазвичай 1–2 місяці. Як подати — у @ActiveUkrainians_bot
+```
+**Живі факти:** 
