@@ -285,9 +285,9 @@ POSTS = [
          "Що ви купуєте лише зі знижкою?"),
      "stories": "☕ Де цього тижня дешевша кава? Акції понад десяти мереж в одному списку, ціна за кілограм поруч. "
                 "Відкрийте застосунок у @ActiveUkrainians_bot",
-     "facts": {"deals_count": {"value": "1 591", "as_of": "2026-12-22", "source": "mini app #/deals «Знайдено» with all chains (re-check on the day of posting)"}},
+     "facts": {"deals_count": {"value": "2 269", "as_of": "2026-12-23", "source": "mini app #/deals «Знайдено» with all chains, 23.12 ~19:00 after the 17:50 update (re-check on the day of posting)"}},
      "placement": {"topic": "general chat — coordinator picks",
-                   "when": "HOLD: after the prod re-record on 23.12 (18:00–21:30, merged cards live) and the coordinator says go",
+                   "when": "HOLD: recorded 23.12 ~19:00; coffee cards on screen end 24.12 (Bilka), 26.12 (føtex), 31.12 (365discount limit card) — publish by 24.12 or re-record with the next flyers; coordinator says go",
                    "channel": "yes, same text + video", "stories": "video + stories text"},
      "source": "mini app #/deals on prod (QA 061), 22.12: 13 chains, 1 591 offers; script approved by the coordinator 22.12"},    {"pilot": "18-games", "video": "au-18-games.mp4", "section": "games", "button": "🎮 Ігри",
      "share_text": "120 ігор просто в Telegram — на телефоні тепер на весь екран",

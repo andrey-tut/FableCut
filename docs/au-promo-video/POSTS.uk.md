@@ -413,14 +413,14 @@ Telegram HTML. Живі цифри — станом на 21–22.12.2026 (11–1
 
 ## 15-deals — `au-15-deals.mp4`
 
-**Куди:** топік general chat — coordinator picks; коли: HOLD: after the prod re-record on 23.12 (18:00–21:30, merged cards live) and the coordinator says go. Канал: yes, same text + video. Сторіз: video + stories text.
+**Куди:** топік general chat — coordinator picks; коли: HOLD: recorded 23.12 ~19:00; coffee cards on screen end 24.12 (Bilka), 26.12 (føtex), 31.12 (365discount limit card) — publish by 24.12 or re-record with the next flyers; coordinator says go. Канал: yes, same text + video. Сторіз: video + stories text.
 
 **Довгий (388 симв.)**
 
 ```html
 ☕ <b>Де цього тижня дешевша кава?</b>
 
-У «Знижках» — акції понад десяти мереж (Netto, Lidl, REMA 1000, føtex, Bilka та інших), зараз <b>1 591 пропозицій</b>.
+У «Знижках» — акції понад десяти мереж (Netto, Lidl, REMA 1000, føtex, Bilka та інших), зараз <b>2 269 пропозицій</b>.
 
 • пишете «кава» чи «масло» — усі акції на товар поруч
 • ціна за кілограм чи літр показує, що вигідніше
@@ -437,7 +437,7 @@ Telegram HTML. Живі цифри — станом на 21–22.12.2026 (11–1
 ```
 ☕ Де цього тижня дешевша кава? Акції понад десяти мереж в одному списку, ціна за кілограм поруч. Відкрийте застосунок у @ActiveUkrainians_bot
 ```
-**Живі факти:** `deals_count` = 1 591 (mini app #/deals «Знайдено» with all chains (re-check on the day of posting))
+**Живі факти:** `deals_count` = 2 269 (mini app #/deals «Знайдено» with all chains, 23.12 ~19:00 after the 17:50 update (re-check on the day of posting))
 
 
 ## 18-games — `au-18-games.mp4`
