@@ -1,7 +1,7 @@
 {
  "matched": 47,
  "of": 58,
- "median_abs_lag": 0.04,
+ "median_abs_lag": 0.02,
  "max_abs_lag": 0.33,
  "words": [
   {
@@ -31,8 +31,8 @@
   {
    "word": "тиждень",
    "caption_t": 3.34,
-   "audio_t": 3.34,
-   "lag": -0.0
+   "audio_t": 3.36,
+   "lag": 0.02
   },
   {
    "word": "мають",
@@ -97,8 +97,8 @@
   {
    "word": "пізніше",
    "caption_t": 9.86,
-   "audio_t": 9.86,
-   "lag": -0.0
+   "audio_t": 9.88,
+   "lag": 0.02
   },
   {
    "word": "травня.",
@@ -211,8 +211,8 @@
   {
    "word": "нові",
    "caption_t": 23.3,
-   "audio_t": 23.34,
-   "lag": 0.04
+   "audio_t": 23.3,
+   "lag": -0.0
   },
   {
    "word": "суми,",
@@ -271,20 +271,20 @@
   {
    "word": "посилання",
    "caption_t": 30.25,
-   "audio_t": 30.3,
-   "lag": 0.05
+   "audio_t": 30.28,
+   "lag": 0.03
   },
   {
    "word": "в",
    "caption_t": 30.86,
-   "audio_t": 30.94,
-   "lag": 0.08
+   "audio_t": 30.92,
+   "lag": 0.06
   },
   {
    "word": "описі.",
    "caption_t": 31.28,
-   "audio_t": 31.32,
-   "lag": 0.04
+   "audio_t": 31.3,
+   "lag": 0.02
   }
  ]
 }

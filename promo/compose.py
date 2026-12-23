@@ -11,7 +11,9 @@ scenes.json: {"lead": 0.3, "tail": 2.2, "scenes": [ {type, from, ...}, ... ], "s
   types: illus {img, headline, sub?}, wall {headline, items}, chats {headline, items, stamp}, tabs {headline, tabs},
          phone {shots:[{src, at, poster?}], taps:[{at,x,y}], zooms:[{at,scale,x,y,dur?}], labels:[{at,text}], fade_below?, badge?},
          chips {img, headline, chips:[...]}, cta {line?, line_size?, button?},
-         card {headline, items:[{at,icon,text}], big?:{at,value,unit,tag,old?,old_at?}, stamp?:{at,text}, items_top?, note?:{at,text,top?}}
+         card {headline, items:[{at,icon,text}], big?:{at,value,unit,tag,old?,old_at?}, stamp?:{at,text}, items_top?, note?:{at,text,top?}},
+         week {pill?, headline, big, unit, segments:[{label,h,color}], legend_lead?, steps:[{at,icon,text}], miss?:{at,day,tag}},
+         pic {img, headline, sub?, items?, tags?:[{at,x,y,label,value}], note?}
            — animated fact cards (stand-in for, or companion to, real screen recordings)
   scenes.json "nocap_before": N — no captions for groups entirely before word N (hook headline = same words).
   headline: HTML, <em>…</em> = yellow accent.
@@ -86,10 +88,10 @@ def build(d):
         c2 = Clock(W_, lead); c2.cur = clk.cur = 0
         if s["from"] not in (0, "0"):
             c2.at(s["from"])
-        for k in ("shots", "taps", "zooms", "labels", "chips_at", "items"):
+        for k in ("shots", "taps", "zooms", "labels", "chips_at", "items", "tags", "steps"):
             for it in s.get(k, []):
                 it["t"] = c2.at(it["at"], move=False) if "at" in it else s["t0"]
-        for k in ("big", "stamp", "note"):
+        for k in ("big", "stamp", "note", "miss"):
             if isinstance(s.get(k), dict):
                 s[k]["t"] = c2.at(s[k]["at"], move=False) if "at" in s[k] else s["t0"]
                 if "old_at" in s[k]:
@@ -131,7 +133,7 @@ def build(d):
         z += 1
 
     # captions
-    cap_html, cap_js = captions(W_, words["groups"], lead, total, [(x["t0"], x["t1"]) for x in scenes if x["type"] in ("phone", "card")],
+    cap_html, cap_js = captions(W_, words["groups"], lead, total, [(x["t0"], x["t1"]) for x in scenes if x["type"] in ("phone", "card", "week", "pic") and x.get("cap") != "mid"],
                                spec.get("nocap_before", 0))
     body.append(cap_html); js += cap_js
 
@@ -337,6 +339,89 @@ def sc_card(sid, s, t0, dur):
     return inner, tw
 
 
+def sc_week(sid, s, t0, dur):
+    """A work week filling up to N hours: stacked bars Mon–Fri (segments = kinds of activity), a big number, a legend,
+    then fact pills (steps) one after another; a step may strike out one day (missed day)."""
+    segs = s["segments"]                       # [{"label","h","color"}] hours per day per kind
+    days = s.get("days", ["Пн", "Вт", "Ср", "Чт", "Пт"])
+    per_day = sum(g["h"] for g in segs)
+    base, maxh = s.get("base", 1300), s.get("max_h", 470)
+    pxh = maxh / per_day
+    colw, gap = 128, 50
+    x0 = (W - (len(days) * colw + (len(days) - 1) * gap)) / 2
+    parts = [f'<div class="wk-pill" id="{sid}-pill">{s.get("pill", "")}</div>' if s.get("pill") else "",
+             f'<div class="hl wk-hl" id="{sid}-hl">{headline_html(s["headline"])}</div>',
+             f'<div class="wk-big" id="{sid}-big"><span class="wk-n">{s["big"]}</span><span class="wk-u">{s.get("unit", "")}</span></div>',
+             '<div class="wk-leg" id="' + sid + '-leg">' + s.get("legend_lead", "") + "".join(
+                 f'<span><i style="background:{g["color"]}"></i>{g["label"]}</span>' for g in segs) + '</div>']
+    for di, dname in enumerate(days):
+        x = x0 + di * (colw + gap); y = base
+        for gi, g in enumerate(segs):
+            h = g["h"] * pxh
+            parts.append(f'<div class="wk-seg wk-d{di}" id="{sid}-d{di}g{gi}" style="left:{x}px;top:{y - h}px;width:{colw}px;height:{h - 6}px;background:{g["color"]}"></div>')
+            y -= h
+        parts.append(f'<div class="wk-day" style="left:{x}px;top:{base + 8}px;width:{colw}px">{dname}</div>')
+    miss = s.get("miss")                       # {"at", "day": index, "tag": "−kr"}
+    if miss:
+        mx = x0 + miss["day"] * (colw + gap)
+        parts.append(f'<div class="wk-x" id="{sid}-x" style="left:{mx - 20}px;top:{base - maxh - 10}px;width:{colw + 40}px;height:{maxh + 20}px">✕</div>')
+        if miss.get("tag"):
+            parts.append(f'<div class="wk-tag" id="{sid}-xt" style="left:{mx - 40}px;top:{base - 120}px;width:{colw + 80}px">{miss["tag"]}</div>')
+    top = s.get("steps_top", 1390)
+    for i, st in enumerate(s.get("steps", [])):
+        parts.append(f'<div class="fact" id="{sid}-f{i}" style="top:{top}px"><b>{st.get("icon", "")}</b><span>{st["text"]}</span></div>')
+    inner = f'<div id="{sid}-in" class="fill navy grad">{"".join(parts)}</div>'
+    first = t0 == 0
+    tw = [] if first else hl_tweens(f"#{sid}-hl", t0)
+    # frame 0 already shows who and how much; movement = the big number breathes, the week fills day by day
+    tw.append(f'tl.fromTo("#{sid}-big", {{scale:0.92}}, {{scale:1.05, duration:0.6, yoyo:true, repeat:3, ease:"sine.inOut"}}, {t0});')
+    for di in range(len(days)):
+        for gi in range(len(segs)):
+            tw.append(f'tl.fromTo("#{sid}-d{di}g{gi}", {{scaleY:0, transformOrigin:"50% 100%"}}, {{scaleY:1, duration:0.28, ease:"power2.out"}}, {round(t0 + 0.05 + di * 0.42 + gi * 0.13, 3)});')
+    tw.append(f'tl.fromTo("#{sid}-leg", {{opacity:0, y:20}}, {{opacity:1, y:0, duration:0.4}}, {t0 + s.get("legend_delay", 0.6)});')
+    steps = s.get("steps", [])
+    for i, st in enumerate(steps):
+        tw.append(f'tl.fromTo("#{sid}-f{i}", {{x:-80, opacity:0}}, {{x:0, opacity:1, duration:0.4, ease:"back.out(1.8)"}}, {st["t"]});')
+        if i + 1 < len(steps):
+            tw.append(f'tl.to("#{sid}-f{i}", {{opacity:0, x:80, duration:0.25}}, {round(steps[i + 1]["t"] - 0.25, 3)});')
+    if miss:
+        mt = miss["t"]
+        tw.append(f'tl.to(".wk-d{miss["day"]}", {{opacity:0.22, duration:0.3}}, {mt});')
+        tw.append(f'tl.fromTo("#{sid}-x", {{scale:2.2, opacity:0}}, {{scale:1, opacity:1, duration:0.28, ease:"power4.in"}}, {mt + 0.1});')
+        if miss.get("tag"):
+            tw.append(f'tl.fromTo("#{sid}-xt", {{y:20, opacity:0}}, {{y:0, opacity:1, duration:0.3, ease:"back.out(2)"}}, {mt + 0.35});')
+    return inner, tw
+
+
+def sc_pic(sid, s, t0, dur):
+    """An illustration as the background (top kept calm for the headline), fact pills and/or tags pinned to the picture."""
+    parts = [f'<img class="bg" id="{sid}-img" src="assets/img/{s["img"]}.jpg">',
+             f'<div class="hl" id="{sid}-hl"' + (f' style="top:{s["hl_top"]}px"' if s.get("hl_top") else "") + f'>{headline_html(s["headline"])}</div>']
+    if s.get("sub"):
+        parts.append(f'<div class="pic-sub" id="{sid}-sub"' + (f' style="top:{s["sub_top"]}px"' if s.get("sub_top") else "") + f'>{s["sub"]}</div>')
+    top = s.get("items_top", 640)
+    for i, it in enumerate(s.get("items", [])):
+        parts.append(f'<div class="fact" id="{sid}-f{i}" style="top:{top + i * s.get("items_gap", 158)}px"><b>{it.get("icon", "")}</b><span>{it["text"]}</span></div>')
+    for i, tg in enumerate(s.get("tags", [])):     # {"at","x","y","label","value"}: a price tag pointing down at (x, y)
+        parts.append(f'<div class="pic-tag" id="{sid}-t{i}" style="left:{tg["x"] - 170}px;top:{tg["y"]}px">'
+                     f'<small>{tg["label"]}</small><b>{tg["value"]}</b><i></i></div>')
+    nt = s.get("note")
+    if nt:
+        parts.append(f'<div class="card-note pic-note" id="{sid}-nt" style="top:{nt.get("top", 1420)}px' + (";right:540px;text-align:left;font-size:34px" if nt.get("left") else "") + f'">{nt["text"]}</div>')
+    inner = f'<div id="{sid}-in" class="fill paper">{"".join(parts)}</div>'
+    tw = [f'tl.fromTo("#{sid}-img", {{scale:1.0}}, {{scale:1.04, duration:{dur}, ease:"none"}}, {t0});']
+    tw += hl_tweens(f"#{sid}-hl", t0)
+    if s.get("sub"):
+        tw.append(f'tl.fromTo("#{sid}-sub", {{opacity:0, y:20}}, {{opacity:1, y:0, duration:0.4}}, {t0 + 0.35});')
+    for i, it in enumerate(s.get("items", [])):
+        tw.append(f'tl.fromTo("#{sid}-f{i}", {{x:-80, opacity:0}}, {{x:0, opacity:1, duration:0.4, ease:"back.out(1.8)"}}, {it["t"]});')
+    for i, tg in enumerate(s.get("tags", [])):
+        tw.append(f'tl.fromTo("#{sid}-t{i}", {{y:-40, opacity:0, scale:0.8}}, {{y:0, opacity:1, scale:1, duration:0.4, ease:"back.out(2.2)"}}, {tg["t"]});')
+    if nt:
+        tw.append(f'tl.fromTo("#{sid}-nt", {{opacity:0}}, {{opacity:1, duration:0.4}}, {nt["t"]});')
+    return inner, tw
+
+
 def sc_cta(sid, s, t0, dur):
     inner = (f'<div id="{sid}-in" class="fill navy cta">'
              f'<div class="cta-mark" id="{sid}-mk">Активні Українці <span class="flags">🇺🇦🇩🇰</span></div>'
@@ -355,7 +440,7 @@ def sc_cta(sid, s, t0, dur):
     return inner, tw
 
 
-SCENES = {"card": sc_card, "illus": sc_illus, "wall": sc_wall, "chats": sc_chats, "tabs": sc_tabs, "chips": sc_chips, "phone": sc_phone, "cta": sc_cta}
+SCENES = {"card": sc_card, "illus": sc_illus, "wall": sc_wall, "chats": sc_chats, "tabs": sc_tabs, "chips": sc_chips, "phone": sc_phone, "cta": sc_cta, "week": sc_week, "pic": sc_pic}
 
 
 # ---------------------------------------------------------------- captions
@@ -441,6 +526,8 @@ html, body { width:1080px; height:1920px; overflow:hidden; background:#0b1b3a; }
 .label { position:absolute; left:0; right:0; text-align:center; opacity:0; }
 .label span { display:inline-block; font-weight:800; font-size:70px; line-height:1.08; color:#fff; background:#0b1b3a; border-radius:26px; padding:16px 34px; box-shadow:0 14px 34px rgba(0,0,0,.45); max-width:780px; }
 .label em { font-style:normal; color:#ffd500; }
+.scene-week .hl-line span { color:#fff; font-size:72px; } .scene-week .hl em { color:#ffd500; }
+.scene-pic .hl { top:150px; left:60px; right:60px; } .scene-pic .hl-line span { font-size:78px; }
 .scene-card .hl { top:250px; } .scene-card .hl-line span { color:#fff; font-size:80px; } .scene-card .hl em { color:#ffd500; }
 .fact { position:absolute; left:90px; right:90px; height:134px; display:flex; align-items:center; gap:26px; background:#fff; border-radius:30px;
   padding:0 36px; box-shadow:0 14px 34px rgba(0,0,0,.35); }
@@ -455,6 +542,22 @@ html, body { width:1080px; height:1920px; overflow:hidden; background:#0b1b3a; }
 .big-v small { font-size:70px; color:#fff; margin-left:16px; letter-spacing:0; }
 .big-tag { display:inline-block; margin-top:28px; font-weight:800; font-size:46px; color:#0b1b3a; background:#fff; border-radius:999px; padding:12px 34px; }
 .card-note { position:absolute; left:90px; right:90px; text-align:center; font-weight:600; font-size:38px; line-height:1.25; color:rgba(255,255,255,.85); }
+.wk-pill { position:absolute; left:0; right:0; margin:0 auto; width:max-content; top:150px; font-weight:800; font-size:44px; color:#0b1b3a; background:#ffd500; border-radius:999px; padding:10px 34px; }
+.wk-hl { top:250px; left:60px; right:60px; }
+.wk-big { position:absolute; left:0; right:0; top:390px; text-align:center; white-space:nowrap; }
+.wk-n { font-weight:800; font-size:230px; line-height:1; color:#ffd500; letter-spacing:-0.04em; }
+.wk-u { font-weight:800; font-size:64px; color:#fff; margin-left:18px; }
+.wk-leg { position:absolute; left:40px; right:40px; top:690px; display:flex; justify-content:center; flex-wrap:wrap; gap:10px 26px; font-weight:700; font-size:38px; color:#fff; }
+.wk-leg span { display:flex; align-items:center; gap:10px; } .wk-leg i { width:34px; height:34px; border-radius:8px; display:inline-block; }
+.wk-seg { position:absolute; border-radius:14px; }
+.wk-day { position:absolute; text-align:center; font-weight:800; font-size:40px; color:rgba(255,255,255,.85); }
+.wk-x { position:absolute; display:flex; align-items:center; justify-content:center; font-size:230px; font-weight:800; color:#ff4d5e; }
+.wk-tag { position:absolute; text-align:center; font-weight:800; font-size:44px; color:#fff; background:#c8102e; border-radius:999px; padding:8px 0; }
+.pic-sub { position:absolute; left:80px; right:80px; top:520px; text-align:center; font-weight:800; font-size:48px; color:#0b1b3a; }
+.pic-tag { position:absolute; width:340px; display:flex; flex-direction:column; align-items:center; background:#fff; border-radius:28px; padding:14px 0 16px; box-shadow:0 10px 30px rgba(11,27,58,.25); }
+.pic-tag small { font-weight:700; font-size:36px; color:#0b1b3a; } .pic-tag b { font-weight:800; font-size:50px; color:#0057b7; white-space:nowrap; }
+.pic-tag i { position:absolute; bottom:-18px; left:150px; width:40px; height:40px; background:#fff; transform:rotate(45deg); border-radius:6px; z-index:-1; }
+.pic-note { color:#0b1b3a; background:rgba(246,241,231,.92); border-radius:20px; padding:10px 20px; }
 .card-stamp { left:0; right:0; margin:0 auto; width:max-content; top:600px; }
 .cta { display:flex; flex-direction:column; align-items:center; }
 .cta-mark { margin-top:300px; font-weight:800; font-size:52px; color:#ffd500; }
