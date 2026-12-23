@@ -338,7 +338,8 @@ def fill(s, facts):
 def main():
     out, md = [], ["# Пости до промо-відео «Активні Українці» (пара: відео + текст)\n",
                    "Telegram HTML. Живі цифри — станом на 21–22.12.2026 (11–12: правила на 22.12.2026, n8n-ops 4c70fb1; 13–14: au/product dff9e5c): у день публікації оновити (джерела в `posts.json` → `facts`). "
-                   "Кнопки: inline keyboard (url). Публікує au-engagement; звідси нічого не надсилається.\n"]
+                   "Кнопки: inline keyboard (url). Публікує au-engagement; звідси нічого не надсилається.\n",
+                   "**Ритм:** один ролик на день, ніколи кілька за раз (координатор 23.12: 22.12 шість роликів вийшли за 21 хвилину, і кожен зібрав 2–5 с перегляду).\n"]
     for p in POSTS:
         long_, stories = fill(p["long"], p["facts"]), fill(p["stories"], p["facts"])
         assert visible(long_) <= 600, (p["pilot"], visible(long_))

@@ -183,7 +183,7 @@ def sc_illus(sid, s, t0, dur):
     inner = (f'<div id="{sid}-in" class="fill"><img class="bg" id="{sid}-img" src="assets/img/{s["img"]}.jpg">'
              f'<div class="shade"></div>'
              f'<div class="hl" id="{sid}-hl">{headline_html(s["headline"])}</div>'
-             + (f'<div class="sub" id="{sid}-sub">{s["sub"]}</div>' if s.get("sub") else "") + '</div>')
+             + (f'<div class="sub" id="{sid}-sub"' + (f' style="top:{s["sub_top"]}px"' if s.get("sub_top") else "") + f'>{s["sub"]}</div>' if s.get("sub") else "") + '</div>')
     tw = [f'tl.fromTo("#{sid}-img", {{scale:1.0, yPercent:0}}, {{scale:1.12, yPercent:-2, duration:{dur}, ease:"none"}}, {t0});']
     if first:   # frame 0 is the thumbnail: the hook is already readable
         tw.append(f'tl.fromTo("#{sid}-hl .hl-line span", {{scale:1.0}}, {{scale:1.04, duration:0.5, yoyo:true, repeat:1, ease:"sine.inOut"}}, 0.2);')

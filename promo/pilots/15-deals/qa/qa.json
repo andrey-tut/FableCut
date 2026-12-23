@@ -1,52 +1,52 @@
 {
  "file": "au-15-deals.mp4",
- "size_mb": 5.59,
- "duration": 30.18,
- "asr_final_4o": "Де цього тижня дешевша кава? У застосунку є знижки. Акції понад десяти мереж: Netto, Lidl, Rewe, Fettex та інших. В одному списку. Пишете \"кава\" і бачите всі акції на каву поруч. Ціна за кілограм одразу показує, що вигідніше. Є ліміт, наприклад три штуки на людину, видно ще до каси. Відкрийте застосунок у @activeUkrainiansBot",
- "asr_ratio": 0.889,
+ "size_mb": 4.85,
+ "duration": 20.7,
+ "asr_final_4o": "Де цього тижня дешевша кава? У знижках акції 13 мереж в одному списку. Пишете \"кава\" і бачите всі поруч. Ціна за кілограм показує, що вигідніше. А ліміт на людину видно ще до каси. Відкрийте застосунок у Active Ukrainians Bot.",
+ "asr_ratio": 0.974,
  "vo_silences_over_0.6s": 0,
- "loudness_lufs": -14.46,
- "true_peak_db": -1.4,
+ "loudness_lufs": -14.32,
+ "true_peak_db": -1.39,
  "sync_check": [
   {
-   "word": "кава?",
-   "t": 2.67,
-   "frame": "sync-w4-2.67.png",
-   "audio_window": "1.77-3.37",
-   "heard": "დაშეფშაკავა.",
+   "word": "тижня",
+   "t": 1.54,
+   "frame": "sync-w2-1.54.png",
+   "audio_window": "0.64-2.24",
+   "heard": "Ez soha tífnyi a besaf.",
    "word_heard_in_window": false
   },
   {
-   "word": "застосунку",
-   "t": 3.77,
-   "frame": "sync-w6-3.77.png",
-   "audio_window": "2.87-4.47",
-   "heard": "U sastosolku",
+   "word": "«Знижках» —",
+   "t": 3.46,
+   "frame": "sync-w6-3.46.png",
+   "audio_window": "2.56-4.16",
+   "heard": "о скидках",
    "word_heard_in_window": false
   },
   {
-   "word": "Netto,",
-   "t": 8.15,
-   "frame": "sync-w13-8.15.png",
-   "audio_window": "7.25-8.85",
-   "heard": "Netto li.",
+   "word": "«кава» —",
+   "t": 7.76,
+   "frame": "sync-w14-7.76.png",
+   "audio_window": "6.86-8.46",
+   "heard": "Fui chateada e",
    "word_heard_in_window": false
   },
   {
-   "word": "каву",
-   "t": 16.0,
-   "frame": "sync-w29-16.00.png",
-   "audio_window": "15.10-16.70",
-   "heard": "Акції на каву поруч.",
+   "word": "всі",
+   "t": 9.02,
+   "frame": "sync-w17-9.02.png",
+   "audio_window": "8.12-9.72",
+   "heard": "І бачите всі поруч.",
    "word_heard_in_window": true
   },
   {
-   "word": "вигідніше.",
-   "t": 20.29,
-   "frame": "sync-w37-20.29.png",
-   "audio_window": "19.39-20.99",
-   "heard": "შოვრიხიგნიშა.",
-   "word_heard_in_window": false
+   "word": "Відкрийте",
+   "t": 16.55,
+   "frame": "sync-w33-16.55.png",
+   "audio_window": "15.65-17.25",
+   "heard": "Відкрите застосу",
+   "word_heard_in_window": true
   }
  ]
 }

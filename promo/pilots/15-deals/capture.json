@@ -7,14 +7,14 @@
    "settle": 4500,
    "actions": [
     {
-     "wait": 5.5
+     "wait": 2.2
     },
     {
      "scroll": 140,
-     "dur": 1.0
+     "dur": 0.8
     },
     {
-     "wait": 3.0
+     "wait": 0.9
     },
     {
      "tap": "input.ax-input"
@@ -24,20 +24,20 @@
      "sel": "input.ax-input"
     },
     {
-     "wait": 1.5
+     "wait": 1.2
     },
     {
      "scroll": 830,
-     "dur": 1.5
+     "dur": 1.2
     },
     {
-     "wait": 3.0
+     "wait": 2.6
     },
     {
      "eval": "(() => { const c=[...document.querySelectorAll('div,article,li')].filter(e=>/365discount/.test(e.textContent)&&/до 3 шт/.test(e.textContent)&&/кава/i.test(e.textContent)&&e.textContent.length<420).sort((a,b)=>a.textContent.length-b.textContent.length)[0]; if(!c) return false; const se=document.scrollingElement; se.scrollTo({top: se.scrollTop + c.getBoundingClientRect().top - 110, behavior:'smooth'}); return true; })()"
     },
     {
-     "wait": 5.5
+     "wait": 4.8
     }
    ]
   }

@@ -1,51 +1,51 @@
 {
  "file": "au-22-lapse.mp4",
- "size_mb": 11.18,
- "duration": 31.72,
- "asr_final_4o": "Уїхали з Данії надовго? Дозвіл може припинитися. Поїздка на свята? Не проблема, якщо житло тут лишається за вами. Дозвіл може припинитися, якщо ви понад шість місяців поспіль за кордоном або відмовилися від житла в Данії. Плануєте довше? Подайте заяву ще до виїзду. Уже за кордоном? Подайте її до повернення. Що робити і де подати? Коротко. У застосунку Активні Українці. Посилання в описі.",
- "asr_ratio": 0.968,
+ "size_mb": 9.07,
+ "duration": 26.18,
+ "asr_final_4o": "Дозвіл може припинитися, якщо ви понад шість місяців поспіль за кордоном або відмовилися від житла в Данії. Поїздка на свята — не проблема, якщо житло тут лишається за вами. Плануєте довше? Подайте заяву ще до виїзду. Уже за кордоном? Подайте її до повернення. Що робити? Коротко — у застосунку «Активні Українці».",
+ "asr_ratio": 1.0,
  "vo_silences_over_0.6s": 0,
- "loudness_lufs": -14.24,
- "true_peak_db": -1.4,
+ "loudness_lufs": -14.41,
+ "true_peak_db": -1.46,
  "sync_check": [
   {
-   "word": "припинитися.",
-   "t": 3.7,
-   "frame": "sync-w6-3.70.png",
-   "audio_window": "2.80-4.40",
-   "heard": "Тому може припинитися.",
+   "word": "може",
+   "t": 1.14,
+   "frame": "sync-w1-1.14.png",
+   "audio_window": "0.24-1.84",
+   "heard": "Гозвіл можа перапыніць?",
+   "word_heard_in_window": true
+  },
+  {
+   "word": "понад",
+   "t": 3.37,
+   "frame": "sync-w5-3.37.png",
+   "audio_window": "2.47-4.07",
+   "heard": "Якщо ви понад шість.",
+   "word_heard_in_window": true
+  },
+  {
+   "word": "відмовилися",
+   "t": 6.44,
+   "frame": "sync-w12-6.44.png",
+   "audio_window": "5.54-7.14",
+   "heard": "Abo vidmovaly se vid žatwy?",
    "word_heard_in_window": true
   },
   {
    "word": "Поїздка",
-   "t": 4.64,
-   "frame": "sync-w7-4.64.png",
-   "audio_window": "3.74-5.34",
-   "heard": "Pojistka na svatá?",
+   "t": 8.5,
+   "frame": "sync-w17-8.50.png",
+   "audio_window": "7.60-9.20",
+   "heard": "Po jistka na svijata?",
    "word_heard_in_window": false
   },
   {
-   "word": "лишається",
-   "t": 8.12,
-   "frame": "sync-w15-8.12.png",
-   "audio_window": "7.22-8.82",
-   "heard": "Тло тут лишається за вами.",
-   "word_heard_in_window": true
-  },
-  {
-   "word": "житла",
-   "t": 15.95,
-   "frame": "sync-w32-15.95.png",
-   "audio_window": "15.05-16.65",
-   "heard": "Змовилися від житла в Данії.",
-   "word_heard_in_window": true
-  },
-  {
-   "word": "заяву",
-   "t": 19.13,
-   "frame": "sync-w38-19.13.png",
-   "audio_window": "18.23-19.83",
-   "heard": "Подайте заяву ще",
+   "word": "Подайте",
+   "t": 14.59,
+   "frame": "sync-w30-14.59.png",
+   "audio_window": "13.69-15.29",
+   "heard": "Podajte zajavo.",
    "word_heard_in_window": true
   }
  ]

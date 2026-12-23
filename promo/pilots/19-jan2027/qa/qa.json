@@ -1,51 +1,51 @@
 {
  "file": "au-19-jan2027.mp4",
- "size_mb": 5.69,
- "duration": 33.1,
- "asr_final_4o": "З 1 січня 37 годин на тиждень мають бути заняття українці на контант ялт. Хто вже отримує допомогу, почне не пізніше 1 травня. Без поважної причини пропустили заняття – допомогу зменшать за ці дні. Податки – перевірте податкову картку на skat.deka. Допомога на дітей – нові суми, робити нічого не треба. Усі зміни українською – за стосунку активні українці. Посилання в описі.",
- "asr_ratio": 0.852,
+ "size_mb": 5.18,
+ "duration": 29.18,
+ "asr_final_4o": "З першого січня 37 годин на тиждень мають бути зайняті українці на контант'єльп. Хто все отримає, почне не пізніше першого травня. Пропустили без поважної причини – допомогу за ці дні зменшать. Перевірте податкову картку на skat.dk. Допомога на дітей – нові суми. Робити нічого не треба. Усе українською у застосунку «Активні українці».",
+ "asr_ratio": 0.879,
  "vo_silences_over_0.6s": 0,
- "loudness_lufs": -14.29,
- "true_peak_db": -1.35,
+ "loudness_lufs": -14.44,
+ "true_peak_db": -1.39,
  "sync_check": [
   {
-   "word": "сім",
-   "t": 2.5,
-   "frame": "sync-w4-2.50.png",
-   "audio_window": "1.60-3.21",
-   "heard": "Тридцять сім годин натирав.",
+   "word": "мають",
+   "t": 4.05,
+   "frame": "sync-w8-4.05.png",
+   "audio_window": "3.15-4.75",
+   "heard": "На тиждень мають бути",
    "word_heard_in_window": true
   },
   {
-   "word": "годин",
-   "t": 2.83,
-   "frame": "sync-w5-2.83.png",
-   "audio_window": "1.93-3.53",
-   "heard": "Тридцять сім годин на тиждень",
+   "word": "бути",
+   "t": 4.56,
+   "frame": "sync-w9-4.56.png",
+   "audio_window": "3.66-5.26",
+   "heard": "мають бути зайняті",
    "word_heard_in_window": true
   },
   {
-   "word": "kontanthjælp.",
-   "t": 6.29,
-   "frame": "sync-w13-6.29.png",
-   "audio_window": "5.39-6.99",
-   "heard": "na kontantjalt.",
-   "word_heard_in_window": false
+   "word": "отримує —",
+   "t": 8.28,
+   "frame": "sync-w16-8.28.png",
+   "audio_window": "7.38-8.98",
+   "heard": "Хто все отримає?",
+   "word_heard_in_window": true
   },
   {
-   "word": "зменшать",
-   "t": 15.68,
-   "frame": "sync-w29-15.68.png",
-   "audio_window": "14.78-16.38",
-   "heard": "To pomogło zmniejszyć.",
-   "word_heard_in_window": false
+   "word": "податкову",
+   "t": 16.96,
+   "frame": "sync-w32-16.96.png",
+   "audio_window": "16.06-17.66",
+   "heard": "Перевірте податкову картку.",
+   "word_heard_in_window": true
   },
   {
-   "word": "skat.dk.",
-   "t": 20.68,
-   "frame": "sync-w38-20.68.png",
-   "audio_window": "19.79-21.39",
-   "heard": "Na skat.de.",
+   "word": "суми,",
+   "t": 21.74,
+   "frame": "sync-w40-21.74.png",
+   "audio_window": "20.84-22.44",
+   "heard": "No vi sole, robi!",
    "word_heard_in_window": false
   }
  ]

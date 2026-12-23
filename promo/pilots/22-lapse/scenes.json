@@ -1,26 +1,84 @@
 {
  "lead": 0.3,
- "tail": 1.6,
+ "tail": 2.4,
  "pre": 0.12,
  "cover": 0.9,
- "nocap_before": 4,
+ "nocap_before": 0,
  "scenes": [
-  {"type": "illus", "from": "0", "img": "hook", "headline": "Поїхали з Данії\n<em>надовго</em>?"},
-  {"type": "pic", "from": "w:7", "img": "home", "cap": "mid",
-   "headline": "Поїздка на свята —\n<em>не проблема</em>", "items_top": 420, "items_gap": 152,
-   "items": [{"at": "w:12", "icon": "🏠", "text": "якщо житло тут <em>лишається за&nbsp;вами</em>"}]},
-  {"type": "pic", "from": "w:18", "img": "months", "cap": "mid",
-   "headline": "Дозвіл може\n<em>припинитися</em>, якщо:", "items_top": 420, "items_gap": 140,
-   "items": [{"at": "w:23", "icon": "📅", "text": "понад <em>6 місяців поспіль</em> за&nbsp;кордоном"},
-             {"at": "w:30", "icon": "🏠", "text": "ви <em>відмовилися від житла</em> в&nbsp;Данії"}]},
-  {"type": "pic", "from": "w:35", "img": "form", "cap": "mid",
-   "headline": "Плануєте\n<em>довше</em>?", "items_top": 420, "items_gap": 140,
-   "items": [{"at": "w:37", "icon": "✈️", "text": "До виїзду — заява <em>BF1/US</em>"},
-             {"at": "w:42", "icon": "🌍", "text": "Уже за кордоном — <em>BF2-3/US</em>, до&nbsp;повернення"}]},
-  {"type": "card", "from": "w:49",
+  {
+   "type": "illus",
+   "from": "0",
+   "img": "months",
+   "headline": "Понад <em>6 місяців</em>\nза кордоном?",
+   "sub": "Дозвіл може припинитися"
+  },
+  {
+   "type": "pic",
+   "from": "w:11",
+   "img": "home",
+   "cap": "mid",
+   "headline": "…або відмовилися\nвід <em>житла в Данії</em>"
+  },
+  {
+   "type": "pic",
+   "from": "w:17",
+   "img": "hook",
+   "cap": "mid",
+   "headline": "Поїздка на свята —\n<em>не проблема</em>",
+   "items_top": 420,
+   "items_gap": 152,
+   "items": [
+    {
+     "at": "w:22",
+     "icon": "🏠",
+     "text": "якщо житло тут <em>лишається за&nbsp;вами</em>"
+    }
+   ]
+  },
+  {
+   "type": "pic",
+   "from": "w:28",
+   "img": "form",
+   "cap": "mid",
+   "headline": "Плануєте\n<em>довше</em>?",
+   "items_top": 420,
+   "items_gap": 140,
+   "items": [
+    {
+     "at": "w:30",
+     "icon": "✈️",
+     "text": "До виїзду — заява <em>BF1/US</em>"
+    },
+    {
+     "at": "w:35",
+     "icon": "🌍",
+     "text": "Уже за кордоном — <em>BF2-3/US</em>, до&nbsp;повернення"
+    }
+   ]
+  },
+  {
+   "type": "card",
+   "from": "w:42",
    "headline": "Що робити й де подати —\n<em>коротко</em>",
-   "items": [{"at": "w:50", "icon": "📋", "text": "Заяви <em>BF1/US</em> і <em>BF2-3/US</em> — кнопками"},
-             {"at": "w:53", "icon": "🔗", "text": "Сторінка Udlændingestyrelsen <em>українською</em>"}]},
-  {"type": "cta", "from": "w:55", "line": "Що робити, коротко —<br>у застосунку", "line_size": 64, "button": "✈️ Довго за кордоном"}
+   "items": [
+    {
+     "at": "w:43",
+     "icon": "📋",
+     "text": "Заяви <em>BF1/US</em> і <em>BF2-3/US</em> — кнопками"
+    },
+    {
+     "at": "w:44",
+     "icon": "🔗",
+     "text": "Сторінка Udlændingestyrelsen <em>українською</em>"
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "from": "w:47",
+   "line": "Що робити, коротко —<br>у застосунку",
+   "line_size": 64,
+   "button": "✈️ Довго за кордоном"
+  }
  ]
 }
