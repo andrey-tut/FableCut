@@ -440,6 +440,36 @@ Telegram HTML. Живі цифри — станом на 21–22.12.2026 (11–1
 **Живі факти:** `deals_count` = 1 591 (mini app #/deals «Знайдено» with all chains (re-check on the day of posting))
 
 
+## 18-games — `au-18-games.mp4`
+
+**Куди:** топік general chat — coordinator picks; коли: HOLD: the coordinator checks the cut first; not the same day as reel 09 (also games). Канал: yes, same text + video. Сторіз: video + stories text.
+
+**Довгий (373 симв.)**
+
+```html
+🚆 <b>У поїзді немає чим зайнятися?</b>
+
+У застосунку — <b>120 ігор</b>, і на телефоні вони тепер відкриваються на весь екран.
+
+• «Косинка»: карти тягнете пальцем
+• «Захист городу»: не пустіть жуків до картоплі
+• «П’ять літер»: вгадайте слово за шість спроб
+• рейтинг тижня: хто з наших найсильніший
+
+Нічого не треба завантажувати: грати можна просто в Telegram.
+
+У що ви граєте в дорозі?
+```
+**Кнопки:** [🎮 Ігри](https://t.me/ActiveUkrainians_bot/app?startapp=games) · [📤 Поділитися](https://t.me/share/url?url=https%3A%2F%2Ft.me%2FActiveUkrainians_bot%2Fapp%3Fstartapp%3Dgames&text=120%20%D1%96%D0%B3%D0%BE%D1%80%20%D0%BF%D1%80%D0%BE%D1%81%D1%82%D0%BE%20%D0%B2%20Telegram%20%E2%80%94%20%D0%BD%D0%B0%20%D1%82%D0%B5%D0%BB%D0%B5%D1%84%D0%BE%D0%BD%D1%96%20%D1%82%D0%B5%D0%BF%D0%B5%D1%80%20%D0%BD%D0%B0%20%D0%B2%D0%B5%D1%81%D1%8C%20%D0%B5%D0%BA%D1%80%D0%B0%D0%BD)
+
+**Сторіз (119 симв.)**
+
+```
+🚆 У поїзді нудно? 120 ігор просто в Telegram, на телефоні — на весь екран. Відкрийте застосунок у @ActiveUkrainians_bot
+```
+**Живі факти:** `games_total` = 120 ігор (prod /api/v1/games as QA 061, 23.12 15:23: 120 games, all with covers (re-check on the day of posting))
+
+
 ## 19-jan2027 — `au-19-jan2027.mp4`
 
 **Куди:** топік general chat — coordinator picks; коли: NOT USED (coordinator 23.12): no separate Telegram post — au-engagement posts the January changes on 2.01 10:30; this video is offered to them as that post's media. Канал: yes, same text + video. Сторіз: video + stories text.

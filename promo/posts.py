@@ -289,7 +289,25 @@ POSTS = [
      "placement": {"topic": "general chat — coordinator picks",
                    "when": "HOLD: after the prod re-record on 23.12 (18:00–21:30, merged cards live) and the coordinator says go",
                    "channel": "yes, same text + video", "stories": "video + stories text"},
-     "source": "mini app #/deals on prod (QA 061), 22.12: 13 chains, 1 591 offers; script approved by the coordinator 22.12"},    {"pilot": "19-jan2027", "video": "au-19-jan2027.mp4", "section": "guide_jan2027", "button": "📅 Що змінюється з 1 січня",
+     "source": "mini app #/deals on prod (QA 061), 22.12: 13 chains, 1 591 offers; script approved by the coordinator 22.12"},    {"pilot": "18-games", "video": "au-18-games.mp4", "section": "games", "button": "🎮 Ігри",
+     "share_text": "120 ігор просто в Telegram — на телефоні тепер на весь екран",
+     "long": (
+         "🚆 <b>У поїзді немає чим зайнятися?</b>\n\n"
+         "У застосунку — <b>{games_total}</b>, і на телефоні вони тепер відкриваються на весь екран.\n\n"
+         "• «Косинка»: карти тягнете пальцем\n"
+         "• «Захист городу»: не пустіть жуків до картоплі\n"
+         "• «П’ять літер»: вгадайте слово за шість спроб\n"
+         "• рейтинг тижня: хто з наших найсильніший\n\n"
+         "Нічого не треба завантажувати: грати можна просто в Telegram.\n\n"
+         "У що ви граєте в дорозі?"),
+     "stories": "🚆 У поїзді нудно? {games_total} просто в Telegram, на телефоні — на весь екран. "
+                "Відкрийте застосунок у @ActiveUkrainians_bot",
+     "facts": {"games_total": {"value": "120 ігор", "as_of": "2026-12-23", "source": "prod /api/v1/games as QA 061, 23.12 15:23: 120 games, all with covers (re-check on the day of posting)"}},
+     "placement": {"topic": "general chat — coordinator picks",
+                   "when": "HOLD: the coordinator checks the cut first; not the same day as reel 09 (also games)",
+                   "channel": "yes, same text + video", "stories": "video + stories text"},
+     "source": "mini app #/games on prod (QA 061, full screen via the test event), recorded 23.12 after the 15:15 deploy; script approved by the coordinator 23.12"},
+    {"pilot": "19-jan2027", "video": "au-19-jan2027.mp4", "section": "guide_jan2027", "button": "📅 Що змінюється з 1 січня",
      "share_text": "Що змінюється в Данії з 1 січня 2027: коротко українською",
      "long": (
          "📅 <b>З 1 січня українці на kontanthjælp мають бути зайняті 37 годин на тиждень.</b>\n\n"

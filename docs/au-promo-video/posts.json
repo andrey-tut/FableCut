@@ -621,6 +621,45 @@
   }
  },
  {
+  "pilot": "18-games",
+  "video": "au-18-games.mp4",
+  "section": "games",
+  "facts": {
+   "games_total": {
+    "value": "120 ігор",
+    "as_of": "2026-12-23",
+    "source": "prod /api/v1/games as QA 061, 23.12 15:23: 120 games, all with covers (re-check on the day of posting)"
+   }
+  },
+  "placement": {
+   "topic": "general chat — coordinator picks",
+   "when": "HOLD: the coordinator checks the cut first; not the same day as reel 09 (also games)",
+   "channel": "yes, same text + video",
+   "stories": "video + stories text"
+  },
+  "parse_mode": "HTML",
+  "long": "🚆 <b>У поїзді немає чим зайнятися?</b>\n\nУ застосунку — <b>120 ігор</b>, і на телефоні вони тепер відкриваються на весь екран.\n\n• «Косинка»: карти тягнете пальцем\n• «Захист городу»: не пустіть жуків до картоплі\n• «П’ять літер»: вгадайте слово за шість спроб\n• рейтинг тижня: хто з наших найсильніший\n\nНічого не треба завантажувати: грати можна просто в Telegram.\n\nУ що ви граєте в дорозі?",
+  "long_template": "🚆 <b>У поїзді немає чим зайнятися?</b>\n\nУ застосунку — <b>{games_total}</b>, і на телефоні вони тепер відкриваються на весь екран.\n\n• «Косинка»: карти тягнете пальцем\n• «Захист городу»: не пустіть жуків до картоплі\n• «П’ять літер»: вгадайте слово за шість спроб\n• рейтинг тижня: хто з наших найсильніший\n\nНічого не треба завантажувати: грати можна просто в Telegram.\n\nУ що ви граєте в дорозі?",
+  "long_chars": 373,
+  "stories": "🚆 У поїзді нудно? 120 ігор просто в Telegram, на телефоні — на весь екран. Відкрийте застосунок у @ActiveUkrainians_bot",
+  "stories_template": "🚆 У поїзді нудно? {games_total} просто в Telegram, на телефоні — на весь екран. Відкрийте застосунок у @ActiveUkrainians_bot",
+  "stories_chars": 119,
+  "reply_markup": {
+   "inline_keyboard": [
+    [
+     {
+      "text": "🎮 Ігри",
+      "url": "https://t.me/ActiveUkrainians_bot/app?startapp=games"
+     },
+     {
+      "text": "📤 Поділитися",
+      "url": "https://t.me/share/url?url=https%3A%2F%2Ft.me%2FActiveUkrainians_bot%2Fapp%3Fstartapp%3Dgames&text=120%20%D1%96%D0%B3%D0%BE%D1%80%20%D0%BF%D1%80%D0%BE%D1%81%D1%82%D0%BE%20%D0%B2%20Telegram%20%E2%80%94%20%D0%BD%D0%B0%20%D1%82%D0%B5%D0%BB%D0%B5%D1%84%D0%BE%D0%BD%D1%96%20%D1%82%D0%B5%D0%BF%D0%B5%D1%80%20%D0%BD%D0%B0%20%D0%B2%D0%B5%D1%81%D1%8C%20%D0%B5%D0%BA%D1%80%D0%B0%D0%BD"
+     }
+    ]
+   ]
+  }
+ },
+ {
   "pilot": "19-jan2027",
   "video": "au-19-jan2027.mp4",
   "section": "guide_jan2027",

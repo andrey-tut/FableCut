@@ -9,7 +9,7 @@ scenes.json: {"lead": 0.3, "tail": 2.2, "scenes": [ {type, from, ...}, ... ], "s
   from: an anchor — "0" (start), a caption word ("Відкриваєш"), or "w:12" (word index); searched forward from the
         previous scene's anchor. A scene lasts until the next scene starts (the last one until the end).
   types: illus {img, headline, sub?}, wall {headline, items}, chats {headline, items, stamp}, tabs {headline, tabs},
-         phone {shots:[{src, at, poster?}], taps:[{at,x,y}], zooms:[{at,scale,x,y,dur?}], labels:[{at,text}], fade_below?, badge?},
+         phone {shots:[{src, at, poster?, media_start?}], taps:[{at,x,y}] (+ capture.py sidecar taps/drags → tap rings / finger dot), zooms:[{at,scale,x,y,dur?}], labels:[{at,text}], fade_below?, badge?},
          chips {img, headline, chips:[...]}, cta {line?, line_size?, button?},
          card {headline, items:[{at,icon,text}], big?:{at,value,unit,tag,old?,old_at?}, stamp?:{at,text}, items_top?, note?:{at,text,top?}},
          week {pill?, headline, big, unit, segments:[{label,h,color}], legend_lead?, steps:[{at,icon,text}], miss?:{at,day,tag}},
@@ -83,7 +83,8 @@ def build(d):
         for sh in s.get("shots", []):   # recorded taps (capture.py sidecar) → tap rings at the recorded spot and time
             side = d / "assets" / "screens" / (pathlib.Path(sh["src"]).stem + ".json")
             if sh["src"].endswith(".mp4") and side.exists():
-                sh["_rec"] = json.loads(side.read_text()).get("taps", [])
+                rec = json.loads(side.read_text())
+                sh["_rec"], sh["_drags"] = rec.get("taps", []), rec.get("drags", [])
     for s in scenes:
         c2 = Clock(W_, lead); c2.cur = clk.cur = 0
         if s["from"] not in (0, "0"):
@@ -100,6 +101,10 @@ def build(d):
             for tp in sh.get("_rec", []):
                 s.setdefault("taps", []).append({"t": round(sh["t"] + tp["t"] - sh.get("media_start", 0) + 0.18, 3),
                                                  "x": tp["x"], "y": tp["y"], "rec": True})
+            for dg in sh.get("_drags", []):   # recorded finger drags → a finger dot that follows the card
+                t = round(sh["t"] + dg["t"] - sh.get("media_start", 0) + 0.18, 3)
+                if t >= sh["t"]:
+                    s.setdefault("drags", []).append({**dg, "t": t})
 
     out = d / "hf"; (out / "assets").mkdir(parents=True, exist_ok=True)
     root = pathlib.Path(__file__).resolve().parent
@@ -272,6 +277,8 @@ def sc_phone(sid, s, t0, dur):
                          f'data-track-index="2"><img id="{sid}-i{i}" src="assets/screens/{src}"></div>')
     taps = "".join(f'<div class="tap" id="{sid}-tap{i}" style="left:{tp["x"] * PHONE_SCALE - 60}px;top:{tp["y"] * PHONE_SCALE - 60}px"></div>'
                    for i, tp in enumerate(s.get("taps", [])))
+    taps += "".join(f'<div class="finger" id="{sid}-fg{i}" style="left:{dg["x0"] * PHONE_SCALE - 38}px;top:{dg["y0"] * PHONE_SCALE - 38}px"></div>'
+                    for i, dg in enumerate(s.get("drags", [])))
     labels = "".join(f'<div class="label" id="{sid}-lb{i}"><span>{lb["text"]}</span></div>' for i, lb in enumerate(s.get("labels", [])))
     # fade_below: hide the screen below this viewport y (css px) — keeps chosen page lines out of frame
     fade = (f'<div class="phfade" style="top:{round(18 + s["fade_below"] * PHONE_SCALE)}px"></div>' if s.get("fade_below") else "")
@@ -289,6 +296,12 @@ def sc_phone(sid, s, t0, dur):
             tw.append(f'tl.fromTo("#{sid}-i{i}", {{y:0}}, {{y:{-sh["scroll"] * PHONE_SCALE}, duration:{round(en - sh["t"] - 0.6, 2)}, ease:"power1.inOut"}}, {sh["t"] + 0.4});')
     for i, tp in enumerate(s.get("taps", [])):
         tw.append(f'tl.fromTo("#{sid}-tap{i}", {{scale:0.2, opacity:0.95}}, {{scale:1.4, opacity:0, duration:0.5, ease:"power2.out", immediateRender:false}}, {tp["t"]});')
+    for i, dg in enumerate(s.get("drags", [])):   # mouse down at +0.37 s, eased move for dur, up, fade
+        t, d = dg["t"], dg["dur"]
+        dx, dy = round((dg["x1"] - dg["x0"]) * PHONE_SCALE), round((dg["y1"] - dg["y0"]) * PHONE_SCALE)
+        tw.append(f'tl.fromTo("#{sid}-fg{i}", {{opacity:0, scale:1.4, x:0, y:0}}, {{opacity:1, scale:1, duration:0.2, ease:"power2.out", immediateRender:false}}, {round(t + 0.17, 3)});')
+        tw.append(f'tl.to("#{sid}-fg{i}", {{x:{dx}, y:{dy}, duration:{d}, ease:"power1.inOut"}}, {round(t + 0.37, 3)});')
+        tw.append(f'tl.to("#{sid}-fg{i}", {{opacity:0, scale:0.7, duration:0.25}}, {round(t + 0.37 + d + 0.1, 3)});')
     for i, zm in enumerate(s.get("zooms", [])):
         ox, oy = zm["x"] * PHONE_SCALE, zm["y"] * PHONE_SCALE
         fx, fy = (W - PHONE_W) / 2 + ox, PHONE_TOP + oy
@@ -519,6 +532,7 @@ html, body { width:1080px; height:1920px; overflow:hidden; background:#0b1b3a; }
 .scr { position:absolute; left:0; top:0; width:100%; height:auto; }
 .phfade { position:absolute; left:-120px; right:-120px; height:2400px; background:linear-gradient(rgba(9,26,56,0), #091a38 40px); }
 .scrimg { position:absolute; inset:0; } .scrimg img { position:absolute; left:0; top:0; width:100%; height:auto; }
+.finger { position:absolute; width:76px; height:76px; border-radius:50%; background:rgba(255,213,0,.45); border:5px solid #ffd500; box-shadow:0 4px 14px rgba(0,0,0,.25); opacity:0; }
 .tap { position:absolute; width:120px; height:120px; border-radius:50%; background:rgba(255,213,0,.55); border:6px solid #ffd500; opacity:0; }
 .labels { position:absolute; left:0; right:0; top:330px; text-align:center; }
 .phbadge { position:absolute; left:0; right:0; top:215px; text-align:center; }

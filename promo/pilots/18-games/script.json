@@ -1,0 +1,7 @@
+{
+ "engine": "speech",
+ "voice": "coral",
+ "tries": 5,
+ "vo": "У поїзді немає чим зайнятися? У застосунку — понад сто ігор, і тепер вони на весь екран. Косинка: карти тягнете пальцем. Захист городу: не пустіть жуків до картоплі. П'ять літер: вгадайте слово. А ще є рейтинг тижня. Пограти — відкрийте застосунок у {@ActiveUkrainians_bot.|Active Ukrainians bot.}",
+ "style": "Warm, lively and friendly, a little faster than normal conversation; short natural pauses only between sentences."
+}

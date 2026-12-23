@@ -1,0 +1,248 @@
+{
+ "matched": 40,
+ "of": 41,
+ "median_abs_lag": 0.02,
+ "max_abs_lag": 0.3,
+ "words": [
+  {
+   "word": "У",
+   "caption_t": 0.3,
+   "audio_t": 0.0,
+   "lag": -0.3
+  },
+  {
+   "word": "поїзді",
+   "caption_t": 0.5,
+   "audio_t": 0.48,
+   "lag": -0.02
+  },
+  {
+   "word": "немає",
+   "caption_t": 1.14,
+   "audio_t": 1.14,
+   "lag": -0.0
+  },
+  {
+   "word": "чим",
+   "caption_t": 1.58,
+   "audio_t": 1.6,
+   "lag": 0.02
+  },
+  {
+   "word": "зайнятися?",
+   "caption_t": 1.86,
+   "audio_t": 1.86,
+   "lag": 0.0
+  },
+  {
+   "word": "У",
+   "caption_t": 3.1,
+   "audio_t": 3.12,
+   "lag": 0.02
+  },
+  {
+   "word": "застосунку —",
+   "caption_t": 3.22,
+   "audio_t": 3.12,
+   "lag": -0.1
+  },
+  {
+   "word": "понад",
+   "caption_t": 4.09,
+   "audio_t": 3.82,
+   "lag": -0.27
+  },
+  {
+   "word": "сто",
+   "caption_t": 4.44,
+   "audio_t": 4.44,
+   "lag": 0.0
+  },
+  {
+   "word": "ігор,",
+   "caption_t": 4.84,
+   "audio_t": 4.84,
+   "lag": 0.0
+  },
+  {
+   "word": "і",
+   "caption_t": 5.66,
+   "audio_t": 5.64,
+   "lag": -0.02
+  },
+  {
+   "word": "тепер",
+   "caption_t": 5.7,
+   "audio_t": 5.72,
+   "lag": 0.02
+  },
+  {
+   "word": "вони",
+   "caption_t": 6.04,
+   "audio_t": 6.04,
+   "lag": -0.0
+  },
+  {
+   "word": "на",
+   "caption_t": 6.32,
+   "audio_t": 6.32,
+   "lag": 0.0
+  },
+  {
+   "word": "весь",
+   "caption_t": 6.6,
+   "audio_t": 6.6,
+   "lag": -0.0
+  },
+  {
+   "word": "екран.",
+   "caption_t": 6.84,
+   "audio_t": 6.86,
+   "lag": 0.02
+  },
+  {
+   "word": "Косинка:",
+   "caption_t": 7.64,
+   "audio_t": 7.64,
+   "lag": -0.0
+  },
+  {
+   "word": "карти",
+   "caption_t": 8.9,
+   "audio_t": 8.9,
+   "lag": -0.0
+  },
+  {
+   "word": "тягнете",
+   "caption_t": 8.98,
+   "audio_t": 9.0,
+   "lag": 0.02
+  },
+  {
+   "word": "пальцем.",
+   "caption_t": 9.5,
+   "audio_t": 9.52,
+   "lag": 0.02
+  },
+  {
+   "word": "Захист",
+   "caption_t": 10.78,
+   "audio_t": 10.8,
+   "lag": 0.02
+  },
+  {
+   "word": "городу:",
+   "caption_t": 11.0,
+   "audio_t": 11.02,
+   "lag": 0.02
+  },
+  {
+   "word": "не",
+   "caption_t": 12.06,
+   "audio_t": 12.08,
+   "lag": 0.02
+  },
+  {
+   "word": "пустіть",
+   "caption_t": 12.1,
+   "audio_t": 12.1,
+   "lag": 0.0
+  },
+  {
+   "word": "жуків",
+   "caption_t": 12.56,
+   "audio_t": 12.56,
+   "lag": 0.0
+  },
+  {
+   "word": "до",
+   "caption_t": 13.0,
+   "audio_t": 13.02,
+   "lag": 0.02
+  },
+  {
+   "word": "картоплі.",
+   "caption_t": 13.24,
+   "audio_t": 13.26,
+   "lag": 0.02
+  },
+  {
+   "word": "Пʼять",
+   "caption_t": 14.16,
+   "audio_t": 14.18,
+   "lag": 0.02
+  },
+  {
+   "word": "літер:",
+   "caption_t": 14.52,
+   "audio_t": 14.52,
+   "lag": 0.0
+  },
+  {
+   "word": "вгадайте",
+   "caption_t": 15.34,
+   "audio_t": 15.26,
+   "lag": -0.08
+  },
+  {
+   "word": "слово.",
+   "caption_t": 15.66,
+   "audio_t": 15.66,
+   "lag": -0.0
+  },
+  {
+   "word": "А",
+   "caption_t": 16.5,
+   "audio_t": 16.5,
+   "lag": 0.0
+  },
+  {
+   "word": "ще",
+   "caption_t": 16.74,
+   "audio_t": 16.74,
+   "lag": -0.0
+  },
+  {
+   "word": "є",
+   "caption_t": 16.88,
+   "audio_t": 16.88,
+   "lag": -0.0
+  },
+  {
+   "word": "рейтинг",
+   "caption_t": 17.38,
+   "audio_t": 17.38,
+   "lag": -0.0
+  },
+  {
+   "word": "тижня.",
+   "caption_t": 17.76,
+   "audio_t": 17.76,
+   "lag": 0.0
+  },
+  {
+   "word": "Пограти —",
+   "caption_t": 18.74,
+   "audio_t": 18.74,
+   "lag": -0.0
+  },
+  {
+   "word": "відкрийте",
+   "caption_t": 19.72,
+   "audio_t": 19.74,
+   "lag": 0.02
+  },
+  {
+   "word": "застосунок",
+   "caption_t": 20.1,
+   "audio_t": 20.08,
+   "lag": -0.02
+  },
+  {
+   "word": "у",
+   "caption_t": 20.98,
+   "audio_t": 20.78,
+   "lag": -0.2
+  }
+ ]
+}

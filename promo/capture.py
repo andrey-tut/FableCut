@@ -11,7 +11,13 @@ and records it with the CDP screencast → constant-30-fps MP4 (780×1688, i.e. 
 <pilot>/capture.json: {"shots": {"travel": {"route": "/travel", "actions": [...]}, ...}}
 actions: {"wait": s} · {"scroll": px, "dur": s} · {"tap": "css selector" | [x, y], "nth": 0, "frame": iframe css, "silent": bool}
          · {"type": "text", "sel": css} · {"select": [css, value]} · {"eval": js} · {"key": k} · {"focus": [x, y]}
+         · {"drag": [x0, y0, x1, y1] | "js returning [x0,y0,x1,y1] or null (evaluated in `frame`)", "frame": css, "dur": s}
+           — a finger drag with mouse events; recorded as "drags" [{t, dur, x0, y0, x1, y1}] for compose's finger dot
 shot keys (prod): route, settle, css, pre, still, block (URL globs answered {"ok":true}), file (local page instead)
+  pre items: "css" (click) · {"frame": css, "sel": css} (click inside the game iframe)
+             · {"frame": css, "until": js, "retry": css, "tries": n} (click `retry` in the frame until `until` is truthy, e.g. a new deal)
+spec/shot "fullscreen": true — Telegram's full-screen mode (Bot API 8.0, ios): a test TelegramWebviewProxy answers
+  web_app_request_fullscreen with the same events Telegram sends, so the app runs its own full-screen layout. Nothing is drawn.
 Writes <pilot>/assets/screens/<shot>.mp4 and <shot>.json ({"taps": [{t, x, y}]}: seconds from clip start, css px of the 390-wide
 viewport). compose.py draws the tap ring and the click SFX from it (headless screencast misses CSS-only animation frames).
 """
@@ -64,6 +70,25 @@ CITY_UK = {"København": "Копенгаген", "Aarhus": "Орхус", "Odense
            "Khmelnytskyi": "Хмельницький", "Kharkiv": "Харків", "Lutsk": "Луцьк", "Pyriatyn": "Пирятин"}
 IATA_UK = {"BGY": "Бергамо", "KUN": "Каунас", "POZ": "Познань", "BUD": "Будапешт", "SOF": "Софія", "NAP": "Неаполь", "VIE": "Відень",
            "GDN": "Гданськ", "WAW": "Варшава", "FAO": "Фару", "OTP": "Бухарест", "RMO": "Кишинів"}
+
+
+FULLSCREEN_PROXY = """
+window.TelegramWebviewProxy = { postEvent(type, data) {
+  const W = () => window.Telegram && window.Telegram.WebView;
+  if (type === 'web_app_request_fullscreen') setTimeout(() => { if (!W()) return;
+    W().receiveEvent('safe_area_changed', {top: 59, bottom: 34, left: 0, right: 0});
+    W().receiveEvent('content_safe_area_changed', {top: 46, bottom: 0, left: 0, right: 0});
+    W().receiveEvent('fullscreen_changed', {is_fullscreen: true}); }, 120);
+  if (type === 'web_app_exit_fullscreen') setTimeout(() => W() && W().receiveEvent('fullscreen_changed', {is_fullscreen: false}), 80);
+}};
+"""
+
+
+def _frame(page, css):
+    """(Frame, (dx, dy)) for an iframe: coordinates inside it + its offset = page coordinates."""
+    h = page.locator(css).first.element_handle()
+    b = h.bounding_box()
+    return h.content_frame(), (b["x"], b["y"])
 
 
 def _load(name):
@@ -162,7 +187,7 @@ def record(page, cdp, shot, out_mp4):
     cdp.on("Page.screencastFrame", on_frame)
     cdp.send("Page.startScreencast", {"format": "jpeg", "quality": 92, "maxWidth": VW * DPR, "maxHeight": VH * DPR, "everyNthFrame": 1})
     t0 = time.monotonic()
-    taps = []
+    taps, drags = [], []
     for a in shot.get("actions", []):
         if "wait" in a:
             page.wait_for_timeout(a["wait"] * 1000)
@@ -189,6 +214,23 @@ def record(page, cdp, shot, out_mp4):
             taps.append({"t": round(time.monotonic() - t0, 3), "x": round(x), "y": round(y)})
             page.wait_for_timeout(180)
             page.mouse.click(x, y)
+        elif "drag" in a:                    # finger drag: mouse down, eased move, mouse up
+            v, (dx, dy) = a["drag"], (0, 0)
+            if isinstance(v, str):
+                fr, (dx, dy) = _frame(page, a["frame"]) if a.get("frame") else (page.main_frame, (0, 0))
+                v = fr.evaluate(v)
+                if not v:
+                    print("drag: no move found, skipped"); continue
+            x0, y0, x1, y1 = v[0] + dx, v[1] + dy, v[2] + dx, v[3] + dy
+            dur = a.get("dur", 0.6)
+            drags.append({"t": round(time.monotonic() - t0, 3), "dur": dur, "x0": round(x0), "y0": round(y0), "x1": round(x1), "y1": round(y1)})
+            page.mouse.move(x0, y0); page.wait_for_timeout(250); page.mouse.down(); page.wait_for_timeout(120)
+            steps = max(2, int(dur * 60))
+            for i in range(1, steps + 1):
+                k = i / steps; e = k * k * (3 - 2 * k)
+                page.mouse.move(x0 + (x1 - x0) * e, y0 + (y1 - y0) * e)
+                page.wait_for_timeout(1000 / 60)
+            page.wait_for_timeout(80); page.mouse.up()
         elif "select" in a:                  # [css, value]: set a <select> (native list is not drawn anyway)
             page.locator(a["select"][0]).first.select_option(a["select"][1])
         elif "eval" in a:
@@ -220,8 +262,8 @@ def record(page, cdp, shot, out_mp4):
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-framerate", str(FPS), "-i", str(tmp / "%05d.jpg"),
                     "-vf", f"scale={VW * DPR}:{VH * DPR}:flags=lanczos,format=yuv420p", "-c:v", "libx264", "-crf", "16", "-g", "30", "-keyint_min", "30",
                     "-preset", "slow", "-movflags", "+faststart", str(out_mp4)], check=True)
-    out_mp4.with_suffix(".json").write_text(json.dumps({"taps": taps, "duration": round(n / FPS, 3)}))
-    print(f"{out_mp4.name}: {n / FPS:.1f}s, {len(frames)} captured frames, taps {taps}")
+    out_mp4.with_suffix(".json").write_text(json.dumps({"taps": taps, "drags": drags, "duration": round(n / FPS, 3)}))
+    print(f"{out_mp4.name}: {n / FPS:.1f}s, {len(frames)} captured frames, taps {taps}, drags {drags}")
 
 
 def main_prod(pilot, spec, only):
@@ -230,6 +272,7 @@ def main_prod(pilot, spec, only):
     sys.path.insert(0, str(pathlib.Path(__file__).parent))
     from prod_shots import signed_url
     url = signed_url(spec.get("qa_id", 9000000062), spec.get("env", "prod"))
+    fs_url = url.replace("tgWebAppPlatform=unknown", "tgWebAppPlatform=ios")
     base = url.split("#")[0].split("?")[0].rstrip("/")
     out_dir = pilot / "assets" / "screens"
     out_dir.mkdir(parents=True, exist_ok=True)
@@ -243,20 +286,34 @@ def main_prod(pilot, spec, only):
                                  is_mobile=True, has_touch=False)
             for pat in shot.get("block", []):       # keep the QA user's play out of prod data (e.g. scores)
                 ctx.route(pat, lambda r: r.fulfill(status=200, content_type="application/json", body='{"ok":true}'))
+            fs = shot.get("fullscreen", spec.get("fullscreen", False))
+            if fs:
+                ctx.add_init_script(FULLSCREEN_PROXY)
             page = ctx.new_page()
             if shot.get("file"):                     # a local page (e.g. the bot chat built from the bot's own texts)
                 page.goto(pathlib.Path(shot["file"]).resolve().as_uri() + shot.get("query", ""))
                 page.wait_for_timeout(shot.get("settle", 1200))
             else:
                 page.goto(base + "/robots.txt")
-                page.goto(url)
-                page.wait_for_timeout(3000)
+                page.goto(fs_url if fs else url, wait_until="commit")   # "load" can hang on the live app
+                page.wait_for_timeout(5000)
                 page.add_style_tag(content=".ai-assist__bubble{display:none!important}" + shot.get("css", ""))
                 page.evaluate(f"location.hash = {json.dumps('#' + shot['route'])}")
                 page.wait_for_timeout(shot.get("settle", 2500))
             for sel in shot.get("pre", []):          # untimed setup clicks before filming
-                page.locator(sel).first.click()
-                page.wait_for_timeout(1200)
+                if isinstance(sel, str):
+                    page.locator(sel).first.click()
+                elif "until" in sel:                 # e.g. deal again until the deal has the moves the shot needs
+                    fr, _ = _frame(page, sel["frame"])
+                    for _ in range(sel.get("tries", 20)):
+                        if fr.evaluate(sel["until"]):
+                            break
+                        fr.locator(sel["retry"]).first.click(); page.wait_for_timeout(700)
+                    else:
+                        raise SystemExit(f"{name}: pre condition never met")
+                else:
+                    page.frame_locator(sel["frame"]).locator(sel["sel"]).first.click()
+                page.wait_for_timeout(sel.get("wait", 1200) if isinstance(sel, dict) else 1200)
             if shot.get("still"):
                 page.screenshot(path=str(out_dir / f"{name}.png"))
             cdp = ctx.new_cdp_session(page)

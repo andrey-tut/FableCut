@@ -1,0 +1,256 @@
+{
+ "host": "prod",
+ "qa_id": 9000000061,
+ "fullscreen": true,
+ "shots": {
+  "catalog": {
+   "route": "/games",
+   "settle": 4500,
+   "block": [
+    "**/api/v1/games/score",
+    "**/api/v1/games/*/play",
+    "**/api/v1/games/me"
+   ],
+   "fullscreen": false,
+   "actions": [
+    {
+     "wait": 4.5
+    }
+   ]
+  },
+  "klondike": {
+   "route": "/games/klondike",
+   "settle": 4500,
+   "block": [
+    "**/api/v1/games/score",
+    "**/api/v1/games/*/play",
+    "**/api/v1/games/me"
+   ],
+   "pre": [
+    {
+     "frame": "iframe.gm-play__frame",
+     "sel": "text=Зрозуміло"
+    },
+    {
+     "frame": "iframe.gm-play__frame",
+     "until": "(window.__count=1, (()=>{const r=(() => {\n  const R = { A: 1, J: 11, Q: 12, K: 13 };\n  const rank = (t) => { const m = t.match(/^(10|[2-9AJQK])/); return m ? (R[m[1]] || +m[1]) : 0; };\n  const cards = [...document.querySelectorAll('.cd')].map((e) => ({ e, p: e.dataset.p, i: +e.dataset.i,\n    down: e.classList.contains('down'), red: e.classList.contains('r'), rk: rank(e.textContent.trim()) }));\n  const piles = {};\n  cards.forEach((c) => (piles[c.p] = piles[c.p] || []).push(c));\n  Object.values(piles).forEach((a) => a.sort((x, y) => x.i - y.i));\n  const top = (k) => { const a = piles[k] || []; return a[a.length - 1]; };\n  const box = (e) => e.getBoundingClientRect();\n  const moves = [];\n  for (let s = 0; s < 7; s++) {\n    const a = piles['t' + s] || [];\n    a.forEach((c, idx) => {\n      if (c.down) return;\n      const single = idx === a.length - 1, reveal = idx > 0 && a[idx - 1].down;\n      for (let d = 0; d < 7; d++) {\n        if (d === s) continue;\n        const t = top('t' + d);\n        if (t && !t.down && t.red !== c.red && t.rk === c.rk + 1)\n          moves.push({ c, dst: t.e, score: (reveal ? 4 : 0) + (single ? 2 : 0) + (c.rk > 2 ? 1 : 0) });\n      }\n      if (single && c.rk === 1) {\n        const f = document.querySelector('.slot[data-p=\"f0\"]');\n        moves.push({ c, dst: f, score: 3, found: true });\n      }\n    });\n  }\n  if (window.__count) return moves.length;\n  moves.sort((x, y) => y.score - x.score);\n  const m = moves[0];\n  if (!m) return null;\n  const b = box(m.c.e), t = box(m.dst);\n  const grabY = b.y + Math.min(16, b.height / 2);\n  return [b.x + b.width / 2, grabY, t.x + t.width / 2, m.found ? t.y + 16 : t.y + 16 + 28];\n})(); window.__count=0; return r;})()) >= 2",
+     "retry": "#new",
+     "tries": 25
+    }
+   ],
+   "actions": [
+    {
+     "wait": 1.0
+    },
+    {
+     "drag": "(() => {\n  const R = { A: 1, J: 11, Q: 12, K: 13 };\n  const rank = (t) => { const m = t.match(/^(10|[2-9AJQK])/); return m ? (R[m[1]] || +m[1]) : 0; };\n  const cards = [...document.querySelectorAll('.cd')].map((e) => ({ e, p: e.dataset.p, i: +e.dataset.i,\n    down: e.classList.contains('down'), red: e.classList.contains('r'), rk: rank(e.textContent.trim()) }));\n  const piles = {};\n  cards.forEach((c) => (piles[c.p] = piles[c.p] || []).push(c));\n  Object.values(piles).forEach((a) => a.sort((x, y) => x.i - y.i));\n  const top = (k) => { const a = piles[k] || []; return a[a.length - 1]; };\n  const box = (e) => e.getBoundingClientRect();\n  const moves = [];\n  for (let s = 0; s < 7; s++) {\n    const a = piles['t' + s] || [];\n    a.forEach((c, idx) => {\n      if (c.down) return;\n      const single = idx === a.length - 1, reveal = idx > 0 && a[idx - 1].down;\n      for (let d = 0; d < 7; d++) {\n        if (d === s) continue;\n        const t = top('t' + d);\n        if (t && !t.down && t.red !== c.red && t.rk === c.rk + 1)\n          moves.push({ c, dst: t.e, score: (reveal ? 4 : 0) + (single ? 2 : 0) + (c.rk > 2 ? 1 : 0) });\n      }\n      if (single && c.rk === 1) {\n        const f = document.querySelector('.slot[data-p=\"f0\"]');\n        moves.push({ c, dst: f, score: 3, found: true });\n      }\n    });\n  }\n  if (window.__count) return moves.length;\n  moves.sort((x, y) => y.score - x.score);\n  const m = moves[0];\n  if (!m) return null;\n  const b = box(m.c.e), t = box(m.dst);\n  const grabY = b.y + Math.min(16, b.height / 2);\n  return [b.x + b.width / 2, grabY, t.x + t.width / 2, m.found ? t.y + 16 : t.y + 16 + 28];\n})()\n",
+     "frame": "iframe.gm-play__frame",
+     "dur": 0.7
+    },
+    {
+     "wait": 0.9
+    },
+    {
+     "drag": "(() => {\n  const R = { A: 1, J: 11, Q: 12, K: 13 };\n  const rank = (t) => { const m = t.match(/^(10|[2-9AJQK])/); return m ? (R[m[1]] || +m[1]) : 0; };\n  const cards = [...document.querySelectorAll('.cd')].map((e) => ({ e, p: e.dataset.p, i: +e.dataset.i,\n    down: e.classList.contains('down'), red: e.classList.contains('r'), rk: rank(e.textContent.trim()) }));\n  const piles = {};\n  cards.forEach((c) => (piles[c.p] = piles[c.p] || []).push(c));\n  Object.values(piles).forEach((a) => a.sort((x, y) => x.i - y.i));\n  const top = (k) => { const a = piles[k] || []; return a[a.length - 1]; };\n  const box = (e) => e.getBoundingClientRect();\n  const moves = [];\n  for (let s = 0; s < 7; s++) {\n    const a = piles['t' + s] || [];\n    a.forEach((c, idx) => {\n      if (c.down) return;\n      const single = idx === a.length - 1, reveal = idx > 0 && a[idx - 1].down;\n      for (let d = 0; d < 7; d++) {\n        if (d === s) continue;\n        const t = top('t' + d);\n        if (t && !t.down && t.red !== c.red && t.rk === c.rk + 1)\n          moves.push({ c, dst: t.e, score: (reveal ? 4 : 0) + (single ? 2 : 0) + (c.rk > 2 ? 1 : 0) });\n      }\n      if (single && c.rk === 1) {\n        const f = document.querySelector('.slot[data-p=\"f0\"]');\n        moves.push({ c, dst: f, score: 3, found: true });\n      }\n    });\n  }\n  if (window.__count) return moves.length;\n  moves.sort((x, y) => y.score - x.score);\n  const m = moves[0];\n  if (!m) return null;\n  const b = box(m.c.e), t = box(m.dst);\n  const grabY = b.y + Math.min(16, b.height / 2);\n  return [b.x + b.width / 2, grabY, t.x + t.width / 2, m.found ? t.y + 16 : t.y + 16 + 28];\n})()\n",
+     "frame": "iframe.gm-play__frame",
+     "dur": 0.7
+    },
+    {
+     "wait": 1.5
+    }
+   ]
+  },
+  "gorod": {
+   "route": "/games/gorod",
+   "settle": 4500,
+   "block": [
+    "**/api/v1/games/score",
+    "**/api/v1/games/*/play",
+    "**/api/v1/games/me"
+   ],
+   "pre": [
+    {
+     "frame": "iframe.gm-play__frame",
+     "sel": "text=Зрозуміло",
+     "wait": 600
+    },
+    {
+     "frame": "iframe.gm-play__frame",
+     "sel": "text=Захищати город",
+     "wait": 800
+    }
+   ],
+   "actions": [
+    {
+     "tap": [
+      124.7,
+      346.8
+     ],
+     "silent": true,
+     "pause": 0.4
+    },
+    {
+     "tap": [
+      72,
+      780
+     ],
+     "silent": true,
+     "pause": 0.5
+    },
+    {
+     "tap": [
+      265.3,
+      393.7
+     ],
+     "silent": true,
+     "pause": 0.4
+    },
+    {
+     "tap": [
+      318,
+      780
+     ],
+     "silent": true,
+     "pause": 0.5
+    },
+    {
+     "tap": [
+      140,
+      780
+     ],
+     "silent": true,
+     "pause": 0.3
+    },
+    {
+     "wait": 10
+    }
+   ]
+  },
+  "fiveletters": {
+   "route": "/games/fiveletters",
+   "settle": 4500,
+   "block": [
+    "**/api/v1/games/score",
+    "**/api/v1/games/*/play",
+    "**/api/v1/games/me"
+   ],
+   "pre": [
+    {
+     "frame": "iframe.gm-play__frame",
+     "sel": "text=Зрозуміло",
+     "wait": 600
+    }
+   ],
+   "actions": [
+    {
+     "wait": 0.6
+    },
+    {
+     "tap": ".kb button:text-is(\"в\"), button:text-is(\"в\")",
+     "frame": "iframe.gm-play__frame",
+     "silent": true,
+     "pause": 0.16
+    },
+    {
+     "tap": ".kb button:text-is(\"і\"), button:text-is(\"і\")",
+     "frame": "iframe.gm-play__frame",
+     "silent": true,
+     "pause": 0.16
+    },
+    {
+     "tap": ".kb button:text-is(\"к\"), button:text-is(\"к\")",
+     "frame": "iframe.gm-play__frame",
+     "silent": true,
+     "pause": 0.16
+    },
+    {
+     "tap": ".kb button:text-is(\"н\"), button:text-is(\"н\")",
+     "frame": "iframe.gm-play__frame",
+     "silent": true,
+     "pause": 0.16
+    },
+    {
+     "tap": ".kb button:text-is(\"о\"), button:text-is(\"о\")",
+     "frame": "iframe.gm-play__frame",
+     "silent": true,
+     "pause": 0.16
+    },
+    {
+     "tap": "button:text-is(\"✓\")",
+     "frame": "iframe.gm-play__frame",
+     "silent": true,
+     "pause": 1.6
+    },
+    {
+     "tap": ".kb button:text-is(\"к\"), button:text-is(\"к\")",
+     "frame": "iframe.gm-play__frame",
+     "silent": true,
+     "pause": 0.16
+    },
+    {
+     "tap": ".kb button:text-is(\"н\"), button:text-is(\"н\")",
+     "frame": "iframe.gm-play__frame",
+     "silent": true,
+     "pause": 0.16
+    },
+    {
+     "tap": ".kb button:text-is(\"и\"), button:text-is(\"и\")",
+     "frame": "iframe.gm-play__frame",
+     "silent": true,
+     "pause": 0.16
+    },
+    {
+     "tap": ".kb button:text-is(\"г\"), button:text-is(\"г\")",
+     "frame": "iframe.gm-play__frame",
+     "silent": true,
+     "pause": 0.16
+    },
+    {
+     "tap": ".kb button:text-is(\"а\"), button:text-is(\"а\")",
+     "frame": "iframe.gm-play__frame",
+     "silent": true,
+     "pause": 0.16
+    },
+    {
+     "tap": "button:text-is(\"✓\")",
+     "frame": "iframe.gm-play__frame",
+     "silent": true,
+     "pause": 1.6
+    },
+    {
+     "tap": ".kb button:text-is(\"п\"), button:text-is(\"п\")",
+     "frame": "iframe.gm-play__frame",
+     "silent": true,
+     "pause": 0.3
+    },
+    {
+     "tap": ".kb button:text-is(\"о\"), button:text-is(\"о\")",
+     "frame": "iframe.gm-play__frame",
+     "silent": true,
+     "pause": 0.3
+    },
+    {
+     "tap": ".kb button:text-is(\"т\"), button:text-is(\"т\")",
+     "frame": "iframe.gm-play__frame",
+     "silent": true,
+     "pause": 0.3
+    },
+    {
+     "tap": ".kb button:text-is(\"я\"), button:text-is(\"я\")",
+     "frame": "iframe.gm-play__frame",
+     "silent": true,
+     "pause": 0.3
+    },
+    {
+     "tap": ".kb button:text-is(\"г\"), button:text-is(\"г\")",
+     "frame": "iframe.gm-play__frame",
+     "silent": true,
+     "pause": 0.3
+    },
+    {
+     "wait": 1.2
+    }
+   ]
+  }
+ }
+}

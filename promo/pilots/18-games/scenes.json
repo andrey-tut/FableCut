@@ -1,0 +1,91 @@
+{
+ "lead": 0.3,
+ "tail": 1.6,
+ "pre": 0.12,
+ "cover": 0.9,
+ "nocap_before": 2.7,
+ "scenes": [
+  {
+   "type": "illus",
+   "from": "0",
+   "img": "hook",
+   "headline": "У поїзді\n<em>нудно</em>?"
+  },
+  {
+   "type": "phone",
+   "from": "w:5",
+   "shots": [
+    {
+     "src": "catalog.mp4",
+     "at": "w:5"
+    },
+    {
+     "src": "klondike.mp4",
+     "at": "w:13"
+    },
+    {
+     "src": "gorod.mp4",
+     "at": "w:20",
+     "media_start": 6.0
+    },
+    {
+     "src": "fiveletters.mp4",
+     "at": "w:27",
+     "media_start": 3.0
+    },
+    {
+     "src": "catalog.mp4",
+     "at": "w:31"
+    }
+   ],
+   "labels": [
+    {
+     "at": "w:7",
+     "text": "🎮 <em>120 ігор</em> просто в Telegram"
+    },
+    {
+     "at": "w:13",
+     "text": "📱 Тепер — <em>на весь екран</em>"
+    },
+    {
+     "at": "w:17",
+     "text": "🃏 Карти — <em>пальцем</em>"
+    },
+    {
+     "at": "w:20",
+     "text": "🥔 <em>Захист городу</em>"
+    },
+    {
+     "at": "w:27",
+     "text": "🔤 <em>Пʼять літер</em>"
+    },
+    {
+     "at": "w:31",
+     "text": "🏆 Рейтинг <em>тижня</em>"
+    }
+   ],
+   "zooms": [
+    {
+     "at": "w:27",
+     "scale": 1.2,
+     "x": 195,
+     "y": 250
+    },
+    {
+     "at": "w:31",
+     "scale": 1.45,
+     "x": 195,
+     "y": 272,
+     "ty": 1060
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "from": "w:36",
+   "line": "Пограти — відкрийте<br>застосунок у",
+   "line_size": 64,
+   "button": "🎮 Ігри"
+  }
+ ]
+}
