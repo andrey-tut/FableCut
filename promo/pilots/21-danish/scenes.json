@@ -1,0 +1,86 @@
+{
+ "lead": 0.3,
+ "tail": 1.6,
+ "pre": 0.12,
+ "cover": 0.9,
+ "nocap_before": 4,
+ "scenes": [
+  {
+   "type": "illus",
+   "from": "0",
+   "img": "hook",
+   "headline": "Приїхали навесні\n<em>2022</em>?"
+  },
+  {
+   "type": "pic",
+   "from": "w:4",
+   "img": "lessons",
+   "cap": "mid",
+   "headline": "Данська безкоштовно —\n<em>до 5 років</em>",
+   "items_top": 420,
+   "items_gap": 152,
+   "items": [
+    {
+     "at": "w:7",
+     "icon": "📅",
+     "text": "Рахують від дня, коли вам <em>дозволили почати</em>"
+    },
+    {
+     "at": "w:10",
+     "icon": "⏳",
+     "text": "Для багатьох можуть закінчитися <em>навесні 2027</em>"
+    }
+   ]
+  },
+  {
+   "type": "pic",
+   "from": "w:18",
+   "img": "time",
+   "cap": "mid",
+   "headline": "Хворіли, декрет,\n<em>робота 30+ годин</em>?",
+   "items_top": 400,
+   "items_gap": 140,
+   "items": [
+    {
+     "at": "w:24",
+     "icon": "💼",
+     "text": "Робота — від 30 годин на тиждень, <em>без løntilskud</em>"
+    },
+    {
+     "at": "w:29",
+     "icon": "↩️",
+     "text": "Цей час <em>можна повернути</em>"
+    },
+    {
+     "at": "w:33",
+     "icon": "✉️",
+     "text": "<em>Попросіть комуну</em> — вирішує вона"
+    }
+   ]
+  },
+  {
+   "type": "card",
+   "from": "w:35",
+   "headline": "Готовий лист у комуну\n<em>данською</em>",
+   "items": [
+    {
+     "at": "w:36",
+     "icon": "🇩🇰",
+     "text": "«Jeg beder om at få tilbud om danskuddannelse…»"
+    },
+    {
+     "at": "w:38",
+     "icon": "📋",
+     "text": "Скопіювати — і <em>надіслати в комуну</em>"
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "from": "w:40",
+   "line": "Готові листи в комуну —<br>у застосунку",
+   "line_size": 64,
+   "button": "🗣 Уроки данської"
+  }
+ ]
+}

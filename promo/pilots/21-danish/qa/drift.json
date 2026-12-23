@@ -1,0 +1,242 @@
+{
+ "matched": 39,
+ "of": 47,
+ "median_abs_lag": 0.02,
+ "max_abs_lag": 0.3,
+ "words": [
+  {
+   "word": "Приїхали",
+   "caption_t": 0.3,
+   "audio_t": 0.0,
+   "lag": -0.3
+  },
+  {
+   "word": "Безкоштовні",
+   "caption_t": 3.14,
+   "audio_t": 3.36,
+   "lag": 0.22
+  },
+  {
+   "word": "уроки",
+   "caption_t": 3.98,
+   "audio_t": 3.98,
+   "lag": 0.0
+  },
+  {
+   "word": "данської —",
+   "caption_t": 4.44,
+   "audio_t": 4.46,
+   "lag": 0.02
+  },
+  {
+   "word": "лише",
+   "caption_t": 5.33,
+   "audio_t": 5.54,
+   "lag": 0.21
+  },
+  {
+   "word": "пʼять",
+   "caption_t": 5.6,
+   "audio_t": 5.7,
+   "lag": 0.1
+  },
+  {
+   "word": "років.",
+   "caption_t": 6.1,
+   "audio_t": 6.1,
+   "lag": -0.0
+  },
+  {
+   "word": "Для",
+   "caption_t": 6.87,
+   "audio_t": 7.04,
+   "lag": 0.17
+  },
+  {
+   "word": "багатьох",
+   "caption_t": 7.06,
+   "audio_t": 7.08,
+   "lag": 0.02
+  },
+  {
+   "word": "вони",
+   "caption_t": 7.56,
+   "audio_t": 7.58,
+   "lag": 0.02
+  },
+  {
+   "word": "можуть",
+   "caption_t": 7.82,
+   "audio_t": 7.8,
+   "lag": -0.02
+  },
+  {
+   "word": "закінчитися",
+   "caption_t": 8.16,
+   "audio_t": 8.16,
+   "lag": -0.0
+  },
+  {
+   "word": "Хворіли,",
+   "caption_t": 11.19,
+   "audio_t": 11.46,
+   "lag": 0.27
+  },
+  {
+   "word": "були",
+   "caption_t": 12.13,
+   "audio_t": 12.24,
+   "lag": 0.11
+  },
+  {
+   "word": "в",
+   "caption_t": 12.38,
+   "audio_t": 12.38,
+   "lag": 0.0
+  },
+  {
+   "word": "декреті",
+   "caption_t": 12.62,
+   "audio_t": 12.64,
+   "lag": 0.02
+  },
+  {
+   "word": "чи",
+   "caption_t": 13.43,
+   "audio_t": 13.46,
+   "lag": 0.03
+  },
+  {
+   "word": "працювали",
+   "caption_t": 13.6,
+   "audio_t": 13.6,
+   "lag": 0.0
+  },
+  {
+   "word": "від",
+   "caption_t": 14.12,
+   "audio_t": 14.12,
+   "lag": -0.0
+  },
+  {
+   "word": "годин",
+   "caption_t": 14.8,
+   "audio_t": 14.8,
+   "lag": 0.0
+  },
+  {
+   "word": "на",
+   "caption_t": 15.14,
+   "audio_t": 15.14,
+   "lag": 0.0
+  },
+  {
+   "word": "тиждень?",
+   "caption_t": 15.46,
+   "audio_t": 15.5,
+   "lag": 0.04
+  },
+  {
+   "word": "Цей",
+   "caption_t": 16.06,
+   "audio_t": 16.2,
+   "lag": 0.14
+  },
+  {
+   "word": "час",
+   "caption_t": 16.46,
+   "audio_t": 16.46,
+   "lag": -0.0
+  },
+  {
+   "word": "можна",
+   "caption_t": 16.72,
+   "audio_t": 16.72,
+   "lag": -0.0
+  },
+  {
+   "word": "повернути.",
+   "caption_t": 17.12,
+   "audio_t": 17.12,
+   "lag": 0.0
+  },
+  {
+   "word": "Попросіть",
+   "caption_t": 18.05,
+   "audio_t": 18.2,
+   "lag": 0.15
+  },
+  {
+   "word": "комуну.",
+   "caption_t": 18.66,
+   "audio_t": 18.68,
+   "lag": 0.02
+  },
+  {
+   "word": "Готовий",
+   "caption_t": 19.42,
+   "audio_t": 19.72,
+   "lag": 0.3
+  },
+  {
+   "word": "лист",
+   "caption_t": 20.04,
+   "audio_t": 20.04,
+   "lag": 0.0
+  },
+  {
+   "word": "у",
+   "caption_t": 20.34,
+   "audio_t": 20.32,
+   "lag": -0.02
+  },
+  {
+   "word": "комуну",
+   "caption_t": 20.58,
+   "audio_t": 20.6,
+   "lag": 0.02
+  },
+  {
+   "word": "данською —",
+   "caption_t": 20.9,
+   "audio_t": 20.9,
+   "lag": -0.0
+  },
+  {
+   "word": "застосунку",
+   "caption_t": 22.0,
+   "audio_t": 22.06,
+   "lag": 0.06
+  },
+  {
+   "word": "«Активні",
+   "caption_t": 22.7,
+   "audio_t": 22.7,
+   "lag": 0.0
+  },
+  {
+   "word": "Українці»,",
+   "caption_t": 23.4,
+   "audio_t": 23.4,
+   "lag": -0.0
+  },
+  {
+   "word": "посилання",
+   "caption_t": 24.37,
+   "audio_t": 24.36,
+   "lag": -0.01
+  },
+  {
+   "word": "в",
+   "caption_t": 25.0,
+   "audio_t": 25.0,
+   "lag": 0.0
+  },
+  {
+   "word": "описі.",
+   "caption_t": 25.22,
+   "audio_t": 25.22,
+   "lag": -0.0
+  }
+ ]
+}
