@@ -1,0 +1,45 @@
+{
+ "host": "prod",
+ "qa_id": 9000000061,
+ "shots": {
+  "deals": {
+   "route": "/deals",
+   "settle": 4500,
+   "actions": [
+    {
+     "wait": 5.5
+    },
+    {
+     "scroll": 140,
+     "dur": 1.0
+    },
+    {
+     "wait": 3.0
+    },
+    {
+     "tap": "input.ax-input"
+    },
+    {
+     "type": "кава",
+     "sel": "input.ax-input"
+    },
+    {
+     "wait": 1.5
+    },
+    {
+     "scroll": 830,
+     "dur": 1.5
+    },
+    {
+     "wait": 3.0
+    },
+    {
+     "eval": "(() => { const c=[...document.querySelectorAll('div,article,li')].filter(e=>/365discount/.test(e.textContent)&&/до 3 шт/.test(e.textContent)&&/кава/i.test(e.textContent)&&e.textContent.length<420).sort((a,b)=>a.textContent.length-b.textContent.length)[0]; if(!c) return false; const se=document.scrollingElement; se.scrollTo({top: se.scrollTop + c.getBoundingClientRect().top - 110, behavior:'smooth'}); return true; })()"
+    },
+    {
+     "wait": 5.5
+    }
+   ]
+  }
+ }
+}

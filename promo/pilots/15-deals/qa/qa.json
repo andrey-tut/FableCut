@@ -1,0 +1,52 @@
+{
+ "file": "au-15-deals.mp4",
+ "size_mb": 5.59,
+ "duration": 30.18,
+ "asr_final_4o": "Де цього тижня дешевша кава? У застосунку є знижки. Акції понад десяти мереж: Netto, Lidl, Rewe, Fettex та інших. В одному списку. Пишете \"кава\" і бачите всі акції на каву поруч. Ціна за кілограм одразу показує, що вигідніше. Є ліміт, наприклад три штуки на людину, видно ще до каси. Відкрийте застосунок у @activeUkrainiansBot",
+ "asr_ratio": 0.889,
+ "vo_silences_over_0.6s": 0,
+ "loudness_lufs": -14.46,
+ "true_peak_db": -1.4,
+ "sync_check": [
+  {
+   "word": "кава?",
+   "t": 2.67,
+   "frame": "sync-w4-2.67.png",
+   "audio_window": "1.77-3.37",
+   "heard": "დაშეფშაკავა.",
+   "word_heard_in_window": false
+  },
+  {
+   "word": "застосунку",
+   "t": 3.77,
+   "frame": "sync-w6-3.77.png",
+   "audio_window": "2.87-4.47",
+   "heard": "U sastosolku",
+   "word_heard_in_window": false
+  },
+  {
+   "word": "Netto,",
+   "t": 8.15,
+   "frame": "sync-w13-8.15.png",
+   "audio_window": "7.25-8.85",
+   "heard": "Netto li.",
+   "word_heard_in_window": false
+  },
+  {
+   "word": "каву",
+   "t": 16.0,
+   "frame": "sync-w29-16.00.png",
+   "audio_window": "15.10-16.70",
+   "heard": "Акції на каву поруч.",
+   "word_heard_in_window": true
+  },
+  {
+   "word": "вигідніше.",
+   "t": 20.29,
+   "frame": "sync-w37-20.29.png",
+   "audio_window": "19.39-20.99",
+   "heard": "შოვრიხიგნიშა.",
+   "word_heard_in_window": false
+  }
+ ]
+}

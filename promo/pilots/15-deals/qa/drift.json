@@ -1,0 +1,296 @@
+{
+ "matched": 48,
+ "of": 53,
+ "median_abs_lag": 0.0,
+ "max_abs_lag": 0.3,
+ "words": [
+  {
+   "word": "Де",
+   "caption_t": 0.3,
+   "audio_t": 0.0,
+   "lag": -0.3
+  },
+  {
+   "word": "цього",
+   "caption_t": 0.72,
+   "audio_t": 0.72,
+   "lag": 0.0
+  },
+  {
+   "word": "тижня",
+   "caption_t": 1.2,
+   "audio_t": 1.2,
+   "lag": 0.0
+  },
+  {
+   "word": "дешевша",
+   "caption_t": 1.7,
+   "audio_t": 1.72,
+   "lag": 0.02
+  },
+  {
+   "word": "кава?",
+   "caption_t": 2.52,
+   "audio_t": 2.54,
+   "lag": 0.02
+  },
+  {
+   "word": "У",
+   "caption_t": 3.36,
+   "audio_t": 3.36,
+   "lag": -0.0
+  },
+  {
+   "word": "застосунку",
+   "caption_t": 3.36,
+   "audio_t": 3.38,
+   "lag": 0.02
+  },
+  {
+   "word": "є",
+   "caption_t": 4.18,
+   "audio_t": 4.18,
+   "lag": -0.0
+  },
+  {
+   "word": "«Знижки»:",
+   "caption_t": 4.66,
+   "audio_t": 4.68,
+   "lag": 0.02
+  },
+  {
+   "word": "акції",
+   "caption_t": 5.84,
+   "audio_t": 5.84,
+   "lag": 0.0
+  },
+  {
+   "word": "понад",
+   "caption_t": 5.98,
+   "audio_t": 5.98,
+   "lag": 0.0
+  },
+  {
+   "word": "мереж,",
+   "caption_t": 6.96,
+   "audio_t": 6.96,
+   "lag": 0.0
+  },
+  {
+   "word": "Netto,",
+   "caption_t": 8.0,
+   "audio_t": 8.18,
+   "lag": 0.18
+  },
+  {
+   "word": "Lidl,",
+   "caption_t": 8.54,
+   "audio_t": 8.66,
+   "lag": 0.12
+  },
+  {
+   "word": "REMA,",
+   "caption_t": 9.22,
+   "audio_t": 9.38,
+   "lag": 0.16
+  },
+  {
+   "word": "та",
+   "caption_t": 10.69,
+   "audio_t": 10.42,
+   "lag": -0.27
+  },
+  {
+   "word": "інших,",
+   "caption_t": 10.86,
+   "audio_t": 10.86,
+   "lag": -0.0
+  },
+  {
+   "word": "в",
+   "caption_t": 11.66,
+   "audio_t": 11.68,
+   "lag": 0.02
+  },
+  {
+   "word": "одному",
+   "caption_t": 11.78,
+   "audio_t": 11.8,
+   "lag": 0.02
+  },
+  {
+   "word": "списку.",
+   "caption_t": 12.14,
+   "audio_t": 12.16,
+   "lag": 0.02
+  },
+  {
+   "word": "Пишете",
+   "caption_t": 13.16,
+   "audio_t": 13.18,
+   "lag": 0.02
+  },
+  {
+   "word": "«кава» —",
+   "caption_t": 13.4,
+   "audio_t": 13.38,
+   "lag": -0.02
+  },
+  {
+   "word": "і",
+   "caption_t": 13.94,
+   "audio_t": 13.98,
+   "lag": 0.04
+  },
+  {
+   "word": "бачите",
+   "caption_t": 14.42,
+   "audio_t": 14.42,
+   "lag": 0.0
+  },
+  {
+   "word": "всі",
+   "caption_t": 14.82,
+   "audio_t": 14.82,
+   "lag": -0.0
+  },
+  {
+   "word": "акції",
+   "caption_t": 15.18,
+   "audio_t": 15.18,
+   "lag": 0.0
+  },
+  {
+   "word": "на",
+   "caption_t": 15.52,
+   "audio_t": 15.52,
+   "lag": 0.0
+  },
+  {
+   "word": "каву",
+   "caption_t": 15.86,
+   "audio_t": 15.88,
+   "lag": 0.02
+  },
+  {
+   "word": "поруч.",
+   "caption_t": 16.14,
+   "audio_t": 16.14,
+   "lag": -0.0
+  },
+  {
+   "word": "Ціна",
+   "caption_t": 17.16,
+   "audio_t": 17.18,
+   "lag": 0.02
+  },
+  {
+   "word": "за",
+   "caption_t": 17.28,
+   "audio_t": 17.28,
+   "lag": 0.0
+  },
+  {
+   "word": "кілограм",
+   "caption_t": 17.5,
+   "audio_t": 17.5,
+   "lag": 0.0
+  },
+  {
+   "word": "одразу",
+   "caption_t": 18.0,
+   "audio_t": 18.02,
+   "lag": 0.02
+  },
+  {
+   "word": "показує,",
+   "caption_t": 18.84,
+   "audio_t": 18.84,
+   "lag": 0.0
+  },
+  {
+   "word": "що",
+   "caption_t": 20.0,
+   "audio_t": 20.0,
+   "lag": 0.0
+  },
+  {
+   "word": "Є",
+   "caption_t": 21.06,
+   "audio_t": 21.04,
+   "lag": -0.02
+  },
+  {
+   "word": "ліміт,",
+   "caption_t": 21.18,
+   "audio_t": 21.18,
+   "lag": 0.0
+  },
+  {
+   "word": "наприклад",
+   "caption_t": 21.86,
+   "audio_t": 21.84,
+   "lag": -0.02
+  },
+  {
+   "word": "три",
+   "caption_t": 22.36,
+   "audio_t": 22.36,
+   "lag": 0.0
+  },
+  {
+   "word": "штуки",
+   "caption_t": 22.54,
+   "audio_t": 22.56,
+   "lag": 0.02
+  },
+  {
+   "word": "на",
+   "caption_t": 22.82,
+   "audio_t": 22.82,
+   "lag": -0.0
+  },
+  {
+   "word": "людину?",
+   "caption_t": 22.98,
+   "audio_t": 22.98,
+   "lag": -0.0
+  },
+  {
+   "word": "Видно",
+   "caption_t": 23.9,
+   "audio_t": 23.88,
+   "lag": -0.02
+  },
+  {
+   "word": "ще",
+   "caption_t": 24.12,
+   "audio_t": 24.12,
+   "lag": 0.0
+  },
+  {
+   "word": "до",
+   "caption_t": 24.44,
+   "audio_t": 24.44,
+   "lag": 0.0
+  },
+  {
+   "word": "каси.",
+   "caption_t": 24.82,
+   "audio_t": 24.82,
+   "lag": -0.0
+  },
+  {
+   "word": "застосунок",
+   "caption_t": 26.04,
+   "audio_t": 26.02,
+   "lag": -0.02
+  },
+  {
+   "word": "у",
+   "caption_t": 26.74,
+   "audio_t": 26.74,
+   "lag": -0.0
+  }
+ ]
+}
