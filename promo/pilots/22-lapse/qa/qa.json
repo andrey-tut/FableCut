@@ -1,51 +1,51 @@
 {
  "file": "au-22-lapse.mp4",
- "size_mb": 9.07,
- "duration": 26.18,
- "asr_final_4o": "Дозвіл може припинитися, якщо ви понад шість місяців поспіль за кордоном або відмовилися від житла в Данії. Поїздка на свята — не проблема, якщо житло тут лишається за вами. Плануєте довше? Подайте заяву ще до виїзду. Уже за кордоном? Подайте її до повернення. Що робити? Коротко — у застосунку «Активні Українці».",
+ "size_mb": 8.74,
+ "duration": 24.96,
+ "asr_final_4o": "Понад шість місяців поспіль за кордоном або відмовилися від житла в Данії? Дозвіл може припинитися. Поїздка на свята – не проблема, якщо житло тут лишається за вами. Плануєте довше? Подайте заяву ще до виїзду. Уже за кордоном? Подайте її до повернення. Що робити? Коротко – у застосунку Активні Українці.",
  "asr_ratio": 1.0,
  "vo_silences_over_0.6s": 0,
- "loudness_lufs": -14.41,
+ "loudness_lufs": -14.53,
  "true_peak_db": -1.46,
  "sync_check": [
   {
-   "word": "може",
-   "t": 1.14,
-   "frame": "sync-w1-1.14.png",
-   "audio_window": "0.24-1.84",
-   "heard": "Гозвіл можа перапыніць?",
-   "word_heard_in_window": true
+   "word": "шість",
+   "t": 0.93,
+   "frame": "sync-w1-0.93.png",
+   "audio_window": "0.03-1.63",
+   "heard": "Bonać šist měsacow.",
+   "word_heard_in_window": false
   },
   {
-   "word": "понад",
-   "t": 3.37,
-   "frame": "sync-w5-3.37.png",
-   "audio_window": "2.47-4.07",
-   "heard": "Якщо ви понад шість.",
-   "word_heard_in_window": true
-  },
-  {
-   "word": "відмовилися",
-   "t": 6.44,
-   "frame": "sync-w12-6.44.png",
-   "audio_window": "5.54-7.14",
-   "heard": "Abo vidmovaly se vid žatwy?",
+   "word": "кордоном —",
+   "t": 2.77,
+   "frame": "sync-w5-2.77.png",
+   "audio_window": "1.87-3.47",
+   "heard": "Pospiesz za pordonem.",
    "word_heard_in_window": true
   },
   {
    "word": "Поїздка",
-   "t": 8.5,
-   "frame": "sync-w17-8.50.png",
-   "audio_window": "7.60-9.20",
-   "heard": "Po jistka na svijata?",
+   "t": 8.0,
+   "frame": "sync-w15-8.00.png",
+   "audio_window": "7.10-8.70",
+   "heard": "Pojíst na smetá?",
    "word_heard_in_window": false
   },
   {
-   "word": "Подайте",
-   "t": 14.59,
-   "frame": "sync-w30-14.59.png",
-   "audio_window": "13.69-15.29",
-   "heard": "Podajte zajavo.",
+   "word": "проблема,",
+   "t": 9.36,
+   "frame": "sync-w19-9.36.png",
+   "audio_window": "8.46-10.06",
+   "heard": "Та, не проблема.",
+   "word_heard_in_window": true
+  },
+  {
+   "word": "виїзду.",
+   "t": 15.14,
+   "frame": "sync-w32-15.14.png",
+   "audio_window": "14.24-15.84",
+   "heard": "Puszcze do wyjazdu.",
    "word_heard_in_window": true
   }
  ]

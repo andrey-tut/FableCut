@@ -1,19 +1,19 @@
 {
  "file": "au-15-deals.mp4",
- "size_mb": 4.85,
+ "size_mb": 4.86,
  "duration": 20.7,
- "asr_final_4o": "Де цього тижня дешевша кава? У знижках акції 13 мереж в одному списку. Пишете \"кава\" і бачите всі поруч. Ціна за кілограм показує, що вигідніше. А ліміт на людину видно ще до каси. Відкрийте застосунок у Active Ukrainians Bot.",
- "asr_ratio": 0.974,
+ "asr_final_4o": "Де цього тижня дешевша кава? У знижках акції 13 мереж в одному списку. Пишете кава і бачите всі поруч. Ціна за кілограм показує, що вигідніше, а ліміт на людину видно ще до каси. Відкрийте застосунок у @activeukrainiansbot",
+ "asr_ratio": 0.921,
  "vo_silences_over_0.6s": 0,
  "loudness_lufs": -14.32,
- "true_peak_db": -1.39,
+ "true_peak_db": -1.43,
  "sync_check": [
   {
    "word": "тижня",
    "t": 1.54,
    "frame": "sync-w2-1.54.png",
    "audio_window": "0.64-2.24",
-   "heard": "Ez soha tífnyi a besaf.",
+   "heard": "Etz hot tifn ia beschäftigt",
    "word_heard_in_window": false
   },
   {
@@ -21,15 +21,15 @@
    "t": 3.46,
    "frame": "sync-w6-3.46.png",
    "audio_window": "2.56-4.16",
-   "heard": "о скидках",
-   "word_heard_in_window": false
+   "heard": "У знижках",
+   "word_heard_in_window": true
   },
   {
    "word": "«кава» —",
    "t": 7.76,
    "frame": "sync-w14-7.76.png",
    "audio_window": "6.86-8.46",
-   "heard": "Fui chateada e",
+   "heard": "Foi chatecada e",
    "word_heard_in_window": false
   },
   {
@@ -45,7 +45,7 @@
    "t": 16.55,
    "frame": "sync-w33-16.55.png",
    "audio_window": "15.65-17.25",
-   "heard": "Відкрите застосу",
+   "heard": "Відкрийте застосунок",
    "word_heard_in_window": true
   }
  ]

@@ -10,10 +10,11 @@
    "img": "hook",
    "headline": "Кава від\n<em>30 kr</em>?",
    "counter": {
-    "from": 79,
+    "from": 60,
     "to": 30,
     "dur": 1.2
-   }
+   },
+   "counter_source": "REMA 1000 Blanding 66, 400 г: 60 kr → 30 kr (−50 %), prod #/deals 23.12, до 26.12; on 2.01 take both numbers from one real card"
   },
   {
    "type": "phone",
@@ -71,7 +72,8 @@
    "type": "cta",
    "from": "w:33",
    "line": "Відкрийте застосунок у",
-   "button": "🛒 Знижки"
+   "button": "🛒 Знижки",
+   "line_size": 64
   }
  ],
  "nocap_before": 0
