@@ -1,0 +1,29 @@
+{
+ "host": "prod",
+ "qa_id": 9000000061,
+ "shots": {
+  "guide": {
+   "route": "/guide/jan2027",
+   "settle": 3500,
+   "actions": [
+    {
+     "wait": 1.2
+    },
+    {
+     "scroll": 520,
+     "dur": 1.6
+    },
+    {
+     "wait": 1.2
+    },
+    {
+     "scroll": 620,
+     "dur": 1.6
+    },
+    {
+     "wait": 3.0
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,27 @@
+{
+ "host": "prod",
+ "qa_id": 9000000061,
+ "shots": {
+  "guide": {
+   "route": "/guide/danish",
+   "settle": 3500,
+   "actions": [
+    {
+     "wait": 1.2
+    },
+    {
+     "eval": "(()=>{const t=\"✉️ Готові листи в комуну\";const el=[...document.querySelectorAll('summary,h1,h2,h3,h4,b,strong,div,p')].filter(e=>e.textContent.trim().startsWith(t)).sort((a,b)=>a.textContent.length-b.textContent.length)[0];if(!el)return 'MISSING '+t;const d=el.closest('details');if(d&&!d.open){const s=d.querySelector('summary');s&&s.click();}window.scrollTo({top:el.getBoundingClientRect().top+scrollY-90,behavior:'smooth'});return 'ok';})()"
+    },
+    {
+     "wait": 2.2
+    },
+    {
+     "eval": "(()=>{const t=\"Скопіювати\";const el=[...document.querySelectorAll('summary,h1,h2,h3,h4,b,strong,div,p')].filter(e=>e.textContent.trim().startsWith(t)).sort((a,b)=>a.textContent.length-b.textContent.length)[0];if(!el)return 'MISSING '+t;const d=el.closest('details');if(d&&!d.open){const s=d.querySelector('summary');s&&s.click();}window.scrollTo({top:el.getBoundingClientRect().top+scrollY-260,behavior:'smooth'});return 'ok';})()"
+    },
+    {
+     "wait": 3.5
+    }
+   ]
+  }
+ }
+}
