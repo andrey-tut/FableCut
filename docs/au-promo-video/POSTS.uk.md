@@ -442,7 +442,7 @@ Telegram HTML. Живі цифри — станом на 21–22.12.2026 (11–1
 
 ## 19-jan2027 — `au-19-jan2027.mp4`
 
-**Куди:** топік general chat — coordinator picks; коли: HOLD: publish 1–3.01.2027, after the final cut (guide recorded from prod after the 24.12 deploy) and the coordinator says go. Канал: yes, same text + video. Сторіз: video + stories text.
+**Куди:** топік general chat — coordinator picks; коли: NOT USED (coordinator 23.12): no separate Telegram post — au-engagement posts the January changes on 2.01 10:30; this video is offered to them as that post's media. Канал: yes, same text + video. Сторіз: video + stories text.
 
 **Довгий (527 симв.)**
 

@@ -303,7 +303,7 @@ POSTS = [
                 "Усі зміни — у @ActiveUkrainians_bot",
      "facts": {},
      "placement": {"topic": "general chat — coordinator picks",
-                   "when": "HOLD: publish 1–3.01.2027, after the final cut (guide recorded from prod after the 24.12 deploy) and the coordinator says go",
+                   "when": "NOT USED (coordinator 23.12): no separate Telegram post — au-engagement posts the January changes on 2.01 10:30; this video is offered to them as that post's media",
                    "channel": "yes, same text + video", "stories": "video + stories text"},
      "source": "au-product JAN-2027-CHANGES v3.1 (6a84627, checked 23.12.2026): lines 1, 2, 3, 4; script and v3 cut approved by the coordinator 23.12"},
 ]
