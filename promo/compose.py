@@ -15,6 +15,7 @@ scenes.json: {"lead": 0.3, "tail": 2.2, "scenes": [ {type, from, ...}, ... ], "s
          week {pill?, headline, big, unit, segments:[{label,h,color}], legend_lead?, steps:[{at,icon,text}], miss?:{at,day,tag}},
          pic {img, headline, sub?, items?, tags?:[{at,x,y,label,value}], note?}
            — animated fact cards (stand-in for, or companion to, real screen recordings)
+  any scene: "cap": "mid" (captions stay mid-screen in phone/card/week/pic) · "cap_dy": px (move its captions down)
   scenes.json "nocap_before": N — no captions for groups entirely before word N (hook headline = same words).
   headline: HTML, <em>…</em> = yellow accent.
 """
@@ -139,7 +140,7 @@ def build(d):
 
     # captions
     cap_html, cap_js = captions(W_, words["groups"], lead, total, [(x["t0"], x["t1"]) for x in scenes if x["type"] in ("phone", "card", "week", "pic") and x.get("cap") != "mid"],
-                               spec.get("nocap_before", 0))
+                               spec.get("nocap_before", 0), [(x["t0"], x["t1"], x["cap_dy"]) for x in scenes if x.get("cap_dy")])
     body.append(cap_html); js += cap_js
 
     page = TEMPLATE.replace("{{TOTAL}}", str(total)).replace("{{BODY}}", "\n".join(body)).replace("{{JS}}", "\n".join(js))
@@ -457,8 +458,9 @@ SCENES = {"card": sc_card, "illus": sc_illus, "wall": sc_wall, "chats": sc_chats
 
 
 # ---------------------------------------------------------------- captions
-def captions(words, groups, lead, total, low=(), nocap_before=0):
+def captions(words, groups, lead, total, low=(), nocap_before=0, shift=()):
     """low: (t0, t1) windows (phone scenes) where captions sit low, off the app content.
+    shift: (t0, t1, dy) windows — a scene's "cap_dy" moves its captions dy px down (e.g. off a face in the picture).
     nocap_before: word index — caption groups made only of earlier words are left out (the hook headline already says them)."""
     out, tw = [], []
     for gi, g in enumerate(groups):
@@ -470,7 +472,9 @@ def captions(words, groups, lead, total, low=(), nocap_before=0):
         e = min(nxt, total)
         spans = " ".join(f'<span class="w" id="w{i}">{esc(words[i]["w"])}</span>' for i in g)
         lo = " low" if any(t0 <= s + 0.1 < t1 for t0, t1 in low) else ""
-        out.append(f'<div class="cap clip{lo}" id="g{gi}" data-start="{max(0.05, s)}" data-duration="{round(e - max(0.05, s), 3)}" '
+        dy = next((d for t0, t1, d in shift if t0 <= s + 0.1 < t1), 0)
+        st = f' style="top:{(1500 if lo else 1030) + dy}px"' if dy else ""
+        out.append(f'<div class="cap clip{lo}"{st} id="g{gi}" data-start="{max(0.05, s)}" data-duration="{round(e - max(0.05, s), 3)}" '
                    f'data-track-index="3"><div class="cap-in" id="g{gi}-in">{spans}</div></div>')
         tw.append(f'tl.fromTo("#g{gi}-in", {{y:24, scale:0.94}}, {{y:0, scale:1, duration:0.16, ease:"back.out(2)"}}, {max(0.05, s)});')
         for i in g:
