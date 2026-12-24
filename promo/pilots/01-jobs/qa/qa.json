@@ -1,51 +1,51 @@
 {
  "file": "au-01-jobs.mp4",
- "size_mb": 3.38,
- "duration": 22.16,
- "asr_final_4o": "Шукаєте роботу без данської? У застосунку є фільтр без данської. Десятки вакансій, де вистачить англійської. Кожна назва українською, поруч оригінал. Вкажіть свою адресу, і найближчі будуть зверху. Відкрийте застосунок у Active Ukrainians Bot.",
- "asr_ratio": 1.0,
+ "size_mb": 3.27,
+ "duration": 21.3,
+ "asr_final_4o": "Шукаєте роботу без данської? У застосунку є фільтр без данської. Сотні вакансій, де вистачить англійської. Кожна назва українською, поруч оригінал. Вкажіть свою адресу, і найближчі будуть зверху. Відкрийте застосунок у @activeukrainiansbot.",
+ "asr_ratio": 0.938,
  "vo_silences_over_0.6s": 0,
- "loudness_lufs": -14.36,
- "true_peak_db": -1.48,
+ "loudness_lufs": -14.43,
+ "true_peak_db": -1.42,
  "sync_check": [
   {
    "word": "роботу",
-   "t": 1.36,
-   "frame": "sync-w1-1.36.png",
-   "audio_window": "0.46-2.06",
-   "heard": "Тукај ете роботу без",
+   "t": 1.23,
+   "frame": "sync-w1-1.23.png",
+   "audio_window": "0.33-1.93",
+   "heard": "Шукаєте роботу без да?",
    "word_heard_in_window": true
   },
   {
    "word": "застосунку",
-   "t": 3.66,
-   "frame": "sync-w5-3.66.png",
-   "audio_window": "2.76-4.36",
-   "heard": "U zastosunku je.",
+   "t": 3.33,
+   "frame": "sync-w5-3.33.png",
+   "audio_window": "2.43-4.03",
+   "heard": "У застосунку є.",
    "word_heard_in_window": true
   },
   {
    "word": "англійської.",
-   "t": 8.71,
-   "frame": "sync-w14-8.71.png",
-   "audio_window": "7.81-9.41",
-   "heard": "Wystarczy ten wiskoje.",
-   "word_heard_in_window": false
-  },
-  {
-   "word": "українською,",
-   "t": 10.72,
-   "frame": "sync-w17-10.72.png",
-   "audio_window": "9.82-11.42",
-   "heard": "Назва українською?",
+   "t": 8.32,
+   "frame": "sync-w14-8.32.png",
+   "audio_window": "7.42-9.02",
+   "heard": "Wystarczy ć anghijskoj.",
    "word_heard_in_window": true
   },
   {
-   "word": "зверху.",
-   "t": 16.08,
-   "frame": "sync-w26-16.08.png",
-   "audio_window": "15.18-16.78",
-   "heard": "Будуть зверху.",
+   "word": "українською,",
+   "t": 10.51,
+   "frame": "sync-w17-10.51.png",
+   "audio_window": "9.61-11.21",
+   "heard": "Назва українською.",
+   "word_heard_in_window": true
+  },
+  {
+   "word": "Відкрийте",
+   "t": 16.42,
+   "frame": "sync-w27-16.42.png",
+   "audio_window": "15.52-17.12",
+   "heard": "Відкрийте застосунок",
    "word_heard_in_window": true
   }
  ]

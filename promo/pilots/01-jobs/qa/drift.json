@@ -1,7 +1,7 @@
 {
- "matched": 26,
+ "matched": 25,
  "of": 31,
- "median_abs_lag": 0.02,
+ "median_abs_lag": 0.0,
  "max_abs_lag": 0.3,
  "words": [
   {
@@ -12,153 +12,147 @@
   },
   {
    "word": "роботу",
-   "caption_t": 1.08,
-   "audio_t": 1.08,
+   "caption_t": 1.0,
+   "audio_t": 1.0,
    "lag": 0.0
   },
   {
    "word": "У",
-   "caption_t": 3.26,
-   "audio_t": 3.28,
-   "lag": 0.02
+   "caption_t": 2.96,
+   "audio_t": 2.92,
+   "lag": -0.04
   },
   {
    "word": "застосунку",
-   "caption_t": 3.26,
-   "audio_t": 3.28,
+   "caption_t": 2.98,
+   "audio_t": 3.0,
    "lag": 0.02
   },
   {
    "word": "є",
-   "caption_t": 4.06,
-   "audio_t": 4.06,
-   "lag": -0.0
-  },
-  {
-   "word": "фільтр",
-   "caption_t": 4.4,
-   "audio_t": 4.4,
+   "caption_t": 3.68,
+   "audio_t": 3.68,
    "lag": 0.0
   },
   {
-   "word": "десятки",
-   "caption_t": 6.6,
-   "audio_t": 6.38,
-   "lag": -0.22
+   "word": "фільтр",
+   "caption_t": 3.96,
+   "audio_t": 3.96,
+   "lag": 0.0
+  },
+  {
+   "word": "сотні",
+   "caption_t": 6.31,
+   "audio_t": 6.26,
+   "lag": -0.05
   },
   {
    "word": "вакансій,",
-   "caption_t": 6.76,
-   "audio_t": 6.76,
+   "caption_t": 6.42,
+   "audio_t": 6.42,
    "lag": 0.0
   },
   {
    "word": "де",
-   "caption_t": 7.76,
-   "audio_t": 7.76,
-   "lag": 0.0
+   "caption_t": 7.34,
+   "audio_t": 7.36,
+   "lag": 0.02
   },
   {
    "word": "вистачить",
-   "caption_t": 7.88,
-   "audio_t": 7.88,
+   "caption_t": 7.46,
+   "audio_t": 7.46,
    "lag": 0.0
   },
   {
    "word": "англійської.",
-   "caption_t": 8.38,
-   "audio_t": 8.38,
+   "caption_t": 7.96,
+   "audio_t": 7.96,
    "lag": 0.0
   },
   {
    "word": "Кожна",
-   "caption_t": 9.64,
-   "audio_t": 9.66,
+   "caption_t": 9.38,
+   "audio_t": 9.4,
    "lag": 0.02
   },
   {
    "word": "назва —",
-   "caption_t": 9.82,
-   "audio_t": 9.82,
-   "lag": -0.0
+   "caption_t": 9.5,
+   "audio_t": 9.5,
+   "lag": 0.0
   },
   {
    "word": "українською,",
-   "caption_t": 10.22,
-   "audio_t": 10.24,
-   "lag": 0.02
+   "caption_t": 10.18,
+   "audio_t": 10.18,
+   "lag": 0.0
   },
   {
    "word": "поруч",
-   "caption_t": 11.22,
-   "audio_t": 11.24,
-   "lag": 0.02
+   "caption_t": 11.26,
+   "audio_t": 11.26,
+   "lag": 0.0
   },
   {
    "word": "оригінал.",
-   "caption_t": 11.78,
-   "audio_t": 11.78,
-   "lag": -0.0
+   "caption_t": 11.54,
+   "audio_t": 11.56,
+   "lag": 0.02
   },
   {
    "word": "Вкажіть",
-   "caption_t": 12.98,
-   "audio_t": 13.02,
-   "lag": 0.04
+   "caption_t": 12.74,
+   "audio_t": 12.74,
+   "lag": -0.0
   },
   {
    "word": "свою",
-   "caption_t": 13.24,
-   "audio_t": 13.24,
+   "caption_t": 12.94,
+   "audio_t": 12.94,
    "lag": -0.0
   },
   {
    "word": "адресу —",
-   "caption_t": 13.6,
-   "audio_t": 13.62,
+   "caption_t": 13.32,
+   "audio_t": 13.34,
    "lag": 0.02
   },
   {
    "word": "і",
-   "caption_t": 14.06,
-   "audio_t": 14.32,
-   "lag": 0.26
+   "caption_t": 14.1,
+   "audio_t": 14.02,
+   "lag": -0.08
   },
   {
    "word": "найближчі",
-   "caption_t": 14.54,
-   "audio_t": 14.62,
-   "lag": 0.08
-  },
-  {
-   "word": "будуть",
-   "caption_t": 15.2,
-   "audio_t": 15.18,
-   "lag": -0.02
-  },
-  {
-   "word": "зверху.",
-   "caption_t": 15.7,
-   "audio_t": 15.7,
+   "caption_t": 14.32,
+   "audio_t": 14.32,
    "lag": -0.0
   },
   {
-   "word": "Відкрийте",
-   "caption_t": 16.78,
-   "audio_t": 16.8,
+   "word": "будуть",
+   "caption_t": 14.84,
+   "audio_t": 14.84,
+   "lag": 0.0
+  },
+  {
+   "word": "зверху.",
+   "caption_t": 15.1,
+   "audio_t": 15.12,
    "lag": 0.02
   },
   {
    "word": "застосунок",
-   "caption_t": 17.16,
-   "audio_t": 17.24,
-   "lag": 0.08
+   "caption_t": 16.66,
+   "audio_t": 16.62,
+   "lag": -0.04
   },
   {
    "word": "у",
-   "caption_t": 17.92,
-   "audio_t": 18.22,
-   "lag": 0.3
+   "caption_t": 17.57,
+   "audio_t": 17.54,
+   "lag": -0.03
   }
  ]
 }
