@@ -1,0 +1,7 @@
+{
+ "engine": "speech",
+ "voice": "coral",
+ "vo": "Шукаєте житло — і боїтеся шахраїв? Тут оголошення з усієї Данії: ціна за місяць, депозит і комунальні — одразу видно. Не платіть, поки не побачили житло й не підписали договір. А в кожному оголошенні — кнопка «Як не втратити гроші». Відкрийте застосунок у {@ActiveUkrainians_bot|Active Ukrainians bot}.",
+ "style": "Calm, warm and helpful, like a friend sharing useful news; clear and a little brisk; short natural pauses only between sentences.",
+ "note": "T3 weekly «Оренда без шахраїв» (#/housing). au-product 24.12: «🛡 Як не втратити гроші» opens a fixed sheet from the card's own fields (below-usual rent %, deposit over 3 months + rent law § 59, «Не платіть, поки не побачили житло й не підписали договір.» on every card, number check, guide_rent); the voice line is identical to the app. Source: «з усієї Данії» (BoligPortal is the only source today, may change). For the law on screen, pick a card with the deposit line. Recorded before the gpt-4o-mini-tts shutdown on 6.01.2027."
+}
