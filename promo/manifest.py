@@ -1,0 +1,170 @@
+# -*- coding: utf-8 -*-
+"""Publishing calendar → promo/publish/manifest.json (+ MANIFEST.uk.md), read by au-ads (Facebook) and au-engagement (Telegram).
+
+  promo/.venv/bin/python promo/manifest.py            # build from SOCIAL.uk.md + posts.json + the mp4s in pilots/*/out
+  promo/.venv/bin/python promo/manifest.py --verify   # on hub: re-hash every file and compare with the manifest
+
+The same reel goes to every place on its day; each place gets its own source label in the app link:
+Facebook __sfbNN, Telegram channel __schNN, Telegram group __sgrNN (startapp keeps the section before "__").
+Paths are absolute and identical on air and hub (/Users/mac/Developer/FableCut). The video session owns this calendar and the texts;
+au-ads and au-engagement publish. Change the calendar here, never in the manifest by hand.
+"""
+import hashlib, json, pathlib, re, sys
+
+ROOT = pathlib.Path(__file__).resolve().parents[1]
+PROMO = ROOT / "promo"
+OUT = PROMO / "publish"
+SOCIAL = ROOT / "docs" / "au-promo-video" / "SOCIAL.uk.md"
+POSTS = ROOT / "docs" / "au-promo-video" / "posts.json"
+TZ = "Europe/Copenhagen"
+
+# date, reel, places (fb, channel, group), condition (None = go), facts to re-check on the day.
+# Coordinator 24.12: one reel a day over the holidays, same reel everywhere; then weekly.
+CAL = [
+    ("2026-12-24", "21-danish", ("channel", "group"), None,
+     "Facebook skipped: the owner posted it on 24.12 morning. No live numbers."),
+    ("2026-12-25", "22-lapse", ("fb", "channel", "group"), None,
+     "No live numbers. Rules checked 23.12.2026 on nyidanmark.dk."),
+    ("2026-12-26", "08-padel", ("fb", "channel", "group"), None,
+     "Telegram text: number of sports in «Разом» (sport_kinds, 48 on 22.12). The link is a bot deep link (?start=rz_sport_padel_…), not the mini app."),
+    ("2026-12-27", "11-igu", ("fb", "channel", "group"), None,
+     "IGU from 1.01.2027: guide_igu unchanged on prod (open it once)."),
+    ("2026-12-28", "16-igu-pay", ("fb", "channel", "group"), None,
+     "Must go before 31.12.2026: the guide screen in the reel shows the 2026 allowance rates."),
+    ("2026-12-29", "12-workpermit", ("fb", "channel", "group"),
+     "only after the coordinator's SIRI re-check at 09:41 says the 322 000 kr level and «SIRI does not take applications yet» still hold",
+     "SIRI: 322 000 kr (2026 level), applications not open yet (as of 22.12.2026) — the description says «станом на 22.12.2026»; update the date if re-checked."),
+    ("2026-12-30", "14-kids", ("fb", "channel", "group"), None,
+     "Daycare limits: the description says 2027 limits apply from 1.01 and 2026 limits until 31.12 — still right on 30.12."),
+    ("2026-12-31", "18-games", ("fb", "channel", "group"), None,
+     "Telegram text: number of games (games_total, 120 on 23.12) — re-read prod /api/v1/games."),
+    ("2027-01-01", "24-diploma", ("fb", "channel", "group"), None,
+     "No live numbers. Doctors' stop «до кінця 2027» unchanged on stps.dk."),
+    ("2027-01-02", "19-jan2027", ("fb", "channel", "group"),
+     "only if L 64 (dental) passed — the coordinator says by 1.01; otherwise the phone frame is re-recorded first and this day moves",
+     "Telegram: no separate post — au-engagement posts its own January-changes text at 10:30 with this video (agreed 23.12). Child benefit amounts 2027."),
+    ("2027-01-03", "23-phone", ("fb", "channel", "group"), None,
+     "The operators' arrangement runs to 4.03.2027 — must be out by the end of January; take it down after the 1.03.2027 re-check."),
+    ("2027-01-04", "13-bank", ("fb", "channel", "group"), None,
+     "No live numbers. guide_bank unchanged on prod."),
+    ("2027-01-05", "06-household", ("fb", "channel", "group"),
+     "re-record the guide frame on hub on 4.01 (no paid calls): the frame shows fuel prices dated «вт, 22 груд.»",
+     "Telegram text: lowest petrol price in Denmark (fuel_min, 13,49 kr on 24.12)."),
+]
+LATER = ("Weekly after 5.01: #15 (deals, re-record first), #17 (events, not finished), #01 (jobs, HOLD), "
+         "and for Telegram also 02, 03, 05, 07, 09 (Facebook had them on 22.12) with numbers refreshed.")
+
+PLACE = {"fb": ("facebook", "sfb"), "channel": ("telegram_channel", "sch"), "group": ("telegram_group", "sgr")}
+
+
+def sha(p):
+    h = hashlib.sha256()
+    with open(p, "rb") as f:
+        for b in iter(lambda: f.read(1 << 20), b""):
+            h.update(b)
+    return h.hexdigest()
+
+
+def fileinfo(p):
+    p = pathlib.Path(p)
+    return {"path": str(p), "bytes": p.stat().st_size, "sha256": sha(p)} if p.exists() else {"path": str(p), "missing": True}
+
+
+def social_sections():
+    text = SOCIAL.read_text(encoding="utf-8")
+    out = {}
+    for m in re.finditer(r"^## (\d+)\. .*?$(.*?)(?=^## |\Z)", text, re.S | re.M):
+        body = m.group(2)
+        blocks = re.findall(r"\*\*(Заголовок|Опис|Перший коментар)\*\*\s*```\n(.*?)\n```", body, re.S)
+        out[m.group(1).zfill(2)] = {k: v.strip() for k, v in blocks}
+    return out
+
+
+def relabel(url, num, label):
+    """Put this place's source label on an app link: startapp=X[__anything] → startapp=X__<label><NN>; bot links ?start=rz_…_fb → _<label><NN>."""
+    if "startapp=" in url:
+        return re.sub(r"startapp=([A-Za-z0-9_]+?)(?:__[A-Za-z0-9]*)?(?=$|[&\s])", lambda m: f"startapp={m.group(1)}__{label}{num}", url)
+    if "start=rz_" in url:
+        # bot deep links: only the _fb suffix is known to the bot (au-together, checked 23.12); channel/group get the plain link
+        # until au-together confirms it accepts _schNN/_sgrNN.
+        return re.sub(r"start=(rz_[a-z_]+?)(?:_fb)?(?=$|[&\s])", lambda m: f"start={m.group(1)}" + ("_fb" if label == "sfb" else ""), url)
+    return url
+
+
+def build():
+    soc, posts = social_sections(), {p["pilot"]: p for p in json.load(open(POSTS, encoding="utf-8"))}
+    days = []
+    for date, reel, places, cond, recheck in CAL:
+        num = reel[:2]
+        d = PROMO / "pilots" / reel
+        qa = json.load(open(d / "qa" / "qa.json")) if (d / "qa" / "qa.json").exists() else {}
+        e = {"date": date, "reel": reel, "status": "conditional" if cond else "go", "condition": cond,
+             "video": {**fileinfo(d / "out" / f"au-{reel}.mp4"), "duration_s": qa.get("duration")},
+             "cover": fileinfo(d / "out" / f"au-{reel}-cover.png"),
+             "srt": fileinfo(d / "out" / f"au-{reel}.srt"),
+             "recheck_on_the_day": recheck, "places": {}}
+        s = soc.get(num, {})
+        for key in ("fb", "channel", "group"):
+            name, label = PLACE[key]
+            if key not in places:
+                e["places"][name] = {"skip": True, "reason": "already on Facebook (posted by the owner 24.12)"}
+                continue
+            if key == "fb":
+                fc = s.get("Перший коментар", "")
+                link = (re.findall(r"https://t\.me/\S+", fc) or [""])[0]
+                new = relabel(link, num, label)
+                e["places"][name] = {"title": s.get("Заголовок"), "description": s.get("Опис"),
+                                     "first_comment": fc.replace(link, new) if link else fc, "link": new,
+                                     "src": re.split(r"start(?:app)?=", new)[-1] if new else None,
+                                     "note": "first comment right after publishing, then pin it"}
+            else:
+                p = posts.get(reel)
+                if reel == "19-jan2027":
+                    e["places"][name] = {"text_html": None, "note": "au-engagement's own January post (2.01 10:30) with this video; no text from here"}
+                    continue
+                if not p:
+                    e["places"][name] = {"missing": "no Telegram text in posts.json"}
+                    continue
+                kb = json.loads(json.dumps(p["reply_markup"]))
+                main = kb["inline_keyboard"][0][0]
+                main["url"] = relabel(main["url"], num, label)
+                e["places"][name] = {"parse_mode": "HTML", "text_html": p["long"], "reply_markup": kb, "link": main["url"],
+                                     "src": re.split(r"start(?:app)?=", main["url"])[-1],
+                                     "live_facts": {k: v["value"] + " (as of " + v["as_of"] + "; " + v["source"] + ")" for k, v in p["facts"].items()}}
+        days.append(e)
+    man = {"generated_by": "promo/manifest.py (video session)", "timezone": TZ,
+           "rule": "one reel a day, the same reel in every place; a 'conditional' day goes out only when its condition is confirmed by the coordinator",
+           "labels": {"facebook": "__sfbNN", "telegram_channel": "__schNN", "telegram_group": "__sgrNN"},
+           "later": LATER, "days": days}
+    OUT.mkdir(exist_ok=True)
+    (OUT / "manifest.json").write_text(json.dumps(man, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    md = ["# Календар публікацій (генерує promo/manifest.py; не редагувати вручну)\n",
+          "Один ролик на день, той самий у Facebook, каналі й групі. Facebook — au-ads, Telegram — au-engagement. Мітки: FB `__sfbNN`, канал `__schNN`, група `__sgrNN`.\n",
+          "| Дата | Ролик | Куди | Умова | Перевірити в день публікації |", "|---|---|---|---|---|"]
+    for e in days:
+        where = ", ".join(k for k, v in e["places"].items() if not v.get("skip"))
+        md.append(f"| {e['date']} | {e['reel']} | {where} | {e['condition'] or '—'} | {e['recheck_on_the_day']} |")
+    md += ["", f"Далі: {LATER}", ""]
+    (OUT / "MANIFEST.uk.md").write_text("\n".join(md), encoding="utf-8")
+    bad = [(e["reel"], k) for e in days for k in ("video", "cover", "srt") if e[k].get("missing")]
+    bad += [(e["reel"], n) for e in days for n, v in e["places"].items() if v.get("missing")]
+    for e in days:
+        print(e["date"], e["reel"], e["status"], e["video"].get("bytes"), {n: v.get("src") for n, v in e["places"].items()})
+    if bad:
+        sys.exit(f"missing: {bad}")
+
+
+def verify():
+    man = json.load(open(OUT / "manifest.json", encoding="utf-8"))
+    bad = 0
+    for e in man["days"]:
+        for k in ("video", "cover", "srt"):
+            f = e[k]
+            ok = pathlib.Path(f["path"]).exists() and sha(f["path"]) == f["sha256"]
+            bad += not ok
+            print("OK " if ok else "BAD", e["date"], f["path"])
+    sys.exit(1 if bad else 0)
+
+
+if __name__ == "__main__":
+    verify() if "--verify" in sys.argv else build()

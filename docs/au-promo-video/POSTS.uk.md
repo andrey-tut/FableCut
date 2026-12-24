@@ -500,6 +500,59 @@ Telegram HTML. Живі цифри — станом на 21–22.12.2026 (11–1
 **Живі факти:** 
 
 
+## 21-danish — `au-21-danish.mp4`
+
+**Куди:** топік general chat — coordinator picks; коли: 24.12 (publishing calendar; Facebook had it from the owner on 24.12). Канал: yes, same text + video. Сторіз: video + stories text.
+
+**Довгий (536 симв.)**
+
+```html
+⏳ <b>Приїхали в Данію навесні 2022? Безкоштовні уроки данської можуть скоро закінчитися.</b>
+
+• вчитися можна до 5 років від дня, коли вам дозволили почати, а не від приїзду; для багатьох це весна 2027 — свою дату запитайте в комуні
+• хворіли, були в декреті або працювали щонайменше 30 годин на тиждень без løntilskud — комуна має дати стільки ж часу додатково
+• не встигли — комуна може дозволити вчитися далі, але не мусить
+
+Просіть відповідь письмово. Готові листи в комуну данською, з перекладом, — у застосунку.
+
+Ви вже знаєте свою дату?
+```
+**Кнопки:** [🗣 Уроки данської](https://t.me/ActiveUkrainians_bot/app?startapp=guide_danish) · [📤 Поділитися](https://t.me/share/url?url=https%3A%2F%2Ft.me%2FActiveUkrainians_bot%2Fapp%3Fstartapp%3Dguide_danish&text=%D0%91%D0%B5%D0%B7%D0%BA%D0%BE%D1%88%D1%82%D0%BE%D0%B2%D0%BD%D1%96%20%D1%83%D1%80%D0%BE%D0%BA%D0%B8%20%D0%B4%D0%B0%D0%BD%D1%81%D1%8C%D0%BA%D0%BE%D1%97%3A%20%D0%B4%D0%BE%205%20%D1%80%D0%BE%D0%BA%D1%96%D0%B2%20%E2%80%94%20%D1%96%20%D1%8F%D0%BA%20%D0%BF%D0%BE%D0%BF%D1%80%D0%BE%D1%81%D0%B8%D1%82%D0%B8%20%D0%B1%D1%96%D0%BB%D1%8C%D1%88%D0%B5%20%D1%87%D0%B0%D1%81%D1%83)
+
+**Сторіз (125 симв.)**
+
+```
+⏳ Приїхали навесні 2022? Безкоштовні уроки данської можуть скоро закінчитися. Готові листи в комуну — у @ActiveUkrainians_bot
+```
+**Живі факти:** 
+
+
+## 22-lapse — `au-22-lapse.mp4`
+
+**Куди:** топік general chat — coordinator picks; коли: 25.12 (publishing calendar), the day after 21. Канал: yes, same text + video. Сторіз: video + stories text.
+
+**Довгий (530 симв.)**
+
+```html
+✈️ <b>Їдете з Данії надовго? Що варто знати про дозвіл за спецзаконом.</b>
+
+• коротка поїздка, наприклад на свята, — не проблема, якщо житло в Данії лишається за вами
+• дозвіл може припинитися, якщо ви понад 6 місяців поспіль за кордоном або відмовилися від житла
+• плануєте понад 6 місяців — подайте BF1/US ще до виїзду; уже за кордоном довше — BF2-3/US до повернення
+• для поїздки в Україну з поважною причиною є виняток, вирішує Udlændingestyrelsen
+
+Щоб повернутися, потрібна чинна opholdskort. Перевірено 23.12.2026 за nyidanmark.dk.
+```
+**Кнопки:** [🛡 Довга поїздка](https://t.me/ActiveUkrainians_bot/app?startapp=guide_lapse) · [📤 Поділитися](https://t.me/share/url?url=https%3A%2F%2Ft.me%2FActiveUkrainians_bot%2Fapp%3Fstartapp%3Dguide_lapse&text=%D0%9F%D0%BE%D1%97%D1%85%D0%B0%D0%BB%D0%B8%20%D0%B7%20%D0%94%D0%B0%D0%BD%D1%96%D1%97%20%D0%BD%D0%B0%D0%B4%D0%BE%D0%B2%D0%B3%D0%BE%3F%20%D0%9A%D0%BE%D0%BB%D0%B8%20%D0%B4%D0%BE%D0%B7%D0%B2%D1%96%D0%BB%20%D0%B7%D0%B0%20%D1%81%D0%BF%D0%B5%D1%86%D0%B7%D0%B0%D0%BA%D0%BE%D0%BD%D0%BE%D0%BC%20%D0%BC%D0%BE%D0%B6%D0%B5%20%D0%BF%D1%80%D0%B8%D0%BF%D0%B8%D0%BD%D0%B8%D1%82%D0%B8%D1%81%D1%8F)
+
+**Сторіз (108 симв.)**
+
+```
+✈️ Їдете з Данії надовго? Коли дозвіл може припинитися і яку заяву подати. Коротко — у @ActiveUkrainians_bot
+```
+**Живі факти:** 
+
+
 ## 23-phone — `au-23-phone.mp4`
 
 **Куди:** топік general chat — coordinator picks; коли: READY 24.12 (frame 4 from prod, link checked); the owner posts it when the coordinator hands over 23+24; not later than January 2027; the reel expires on 4.03.2027 (recheck 1.03.2027). Канал: yes, same text + video. Сторіз: video + stories text.

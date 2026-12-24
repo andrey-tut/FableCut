@@ -324,6 +324,36 @@ POSTS = [
                    "when": "NOT USED (coordinator 23.12): no separate Telegram post — au-engagement posts the January changes on 2.01 10:30; this video is offered to them as that post's media",
                    "channel": "yes, same text + video", "stories": "video + stories text"},
      "source": "au-product JAN-2027-CHANGES v3.1 (6a84627, checked 23.12.2026): lines 1, 2, 3, 4; script and v3 cut approved by the coordinator 23.12"},
+    {"pilot": "21-danish", "video": "au-21-danish.mp4", "section": "guide_danish", "button": "🗣 Уроки данської",
+     "share_text": "Безкоштовні уроки данської: до 5 років — і як попросити більше часу",
+     "long": (
+         "⏳ <b>Приїхали в Данію навесні 2022? Безкоштовні уроки данської можуть скоро закінчитися.</b>\n\n"
+         "• вчитися можна до 5 років від дня, коли вам дозволили почати, а не від приїзду; для багатьох це весна 2027 — свою дату запитайте в комуні\n"
+         "• хворіли, були в декреті або працювали щонайменше 30 годин на тиждень без løntilskud — комуна має дати стільки ж часу додатково\n"
+         "• не встигли — комуна може дозволити вчитися далі, але не мусить\n\n"
+         "Просіть відповідь письмово. Готові листи в комуну данською, з перекладом, — у застосунку.\n\n"
+         "Ви вже знаєте свою дату?"),
+     "stories": "⏳ Приїхали навесні 2022? Безкоштовні уроки данської можуть скоро закінчитися. "
+                "Готові листи в комуну — у @ActiveUkrainians_bot",
+     "facts": {},
+     "placement": {"topic": "general chat — coordinator picks", "when": "24.12 (publishing calendar; Facebook had it from the owner on 24.12)",
+                   "channel": "yes, same text + video", "stories": "video + stories text"},
+     "source": "SOCIAL §21 (checked 23.12.2026, danskuddannelsesloven); approved by the coordinator 23.12"},
+    {"pilot": "22-lapse", "video": "au-22-lapse.mp4", "section": "guide_lapse", "button": "🛡 Довга поїздка",
+     "share_text": "Поїхали з Данії надовго? Коли дозвіл за спецзаконом може припинитися",
+     "long": (
+         "✈️ <b>Їдете з Данії надовго? Що варто знати про дозвіл за спецзаконом.</b>\n\n"
+         "• коротка поїздка, наприклад на свята, — не проблема, якщо житло в Данії лишається за вами\n"
+         "• дозвіл може припинитися, якщо ви понад 6 місяців поспіль за кордоном або відмовилися від житла\n"
+         "• плануєте понад 6 місяців — подайте BF1/US ще до виїзду; уже за кордоном довше — BF2-3/US до повернення\n"
+         "• для поїздки в Україну з поважною причиною є виняток, вирішує Udlændingestyrelsen\n\n"
+         "Щоб повернутися, потрібна чинна opholdskort. Перевірено 23.12.2026 за nyidanmark.dk."),
+     "stories": "✈️ Їдете з Данії надовго? Коли дозвіл може припинитися і яку заяву подати. "
+                "Коротко — у @ActiveUkrainians_bot",
+     "facts": {},
+     "placement": {"topic": "general chat — coordinator picks", "when": "25.12 (publishing calendar), the day after 21",
+                   "channel": "yes, same text + video", "stories": "video + stories text"},
+     "source": "SOCIAL §22 (checked 23.12.2026, nyidanmark.dk); approved by the coordinator 23.12; startapp=guide_lapse live since release 2 (24.12)"},
     {"pilot": "23-phone", "video": "au-23-phone.mp4", "section": "guide_phone", "button": "📱 Телефон і SIM",
      "share_text": "Український номер у Данії: чи буде доплата — коротко українською",
      "long": (

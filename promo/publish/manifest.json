@@ -1,0 +1,962 @@
+{
+ "generated_by": "promo/manifest.py (video session)",
+ "timezone": "Europe/Copenhagen",
+ "rule": "one reel a day, the same reel in every place; a 'conditional' day goes out only when its condition is confirmed by the coordinator",
+ "labels": {
+  "facebook": "__sfbNN",
+  "telegram_channel": "__schNN",
+  "telegram_group": "__sgrNN"
+ },
+ "later": "Weekly after 5.01: #15 (deals, re-record first), #17 (events, not finished), #01 (jobs, HOLD), and for Telegram also 02, 03, 05, 07, 09 (Facebook had them on 22.12) with numbers refreshed.",
+ "days": [
+  {
+   "date": "2026-12-24",
+   "reel": "21-danish",
+   "status": "go",
+   "condition": null,
+   "video": {
+    "path": "/Users/mac/Developer/FableCut/promo/pilots/21-danish/out/au-21-danish.mp4",
+    "bytes": 7705850,
+    "sha256": "048fb12344c77dac6882f6452ba210a09ee7b3bd07348f051be54f050c5d3f6b",
+    "duration_s": 22.72
+   },
+   "cover": {
+    "path": "/Users/mac/Developer/FableCut/promo/pilots/21-danish/out/au-21-danish-cover.png",
+    "bytes": 2065433,
+    "sha256": "973a300e924c420977101be596714c3878236cf7d554132d5ce71b3c57b20983"
+   },
+   "srt": {
+    "path": "/Users/mac/Developer/FableCut/promo/pilots/21-danish/out/au-21-danish.srt",
+    "bytes": 980,
+    "sha256": "1433d33a767750aff02e9630a0192054f76ab72742d269136b222fb75e3ecf57"
+   },
+   "recheck_on_the_day": "Facebook skipped: the owner posted it on 24.12 morning. No live numbers.",
+   "places": {
+    "facebook": {
+     "skip": true,
+     "reason": "already on Facebook (posted by the owner 24.12)"
+    },
+    "telegram_channel": {
+     "parse_mode": "HTML",
+     "text_html": "⏳ <b>Приїхали в Данію навесні 2022? Безкоштовні уроки данської можуть скоро закінчитися.</b>\n\n• вчитися можна до 5 років від дня, коли вам дозволили почати, а не від приїзду; для багатьох це весна 2027 — свою дату запитайте в комуні\n• хворіли, були в декреті або працювали щонайменше 30 годин на тиждень без løntilskud — комуна має дати стільки ж часу додатково\n• не встигли — комуна може дозволити вчитися далі, але не мусить\n\nПросіть відповідь письмово. Готові листи в комуну данською, з перекладом, — у застосунку.\n\nВи вже знаєте свою дату?",
+     "reply_markup": {
+      "inline_keyboard": [
+       [
+        {
+         "text": "🗣 Уроки данської",
+         "url": "https://t.me/ActiveUkrainians_bot/app?startapp=guide_danish__sch21"
+        },
+        {
+         "text": "📤 Поділитися",
+         "url": "https://t.me/share/url?url=https%3A%2F%2Ft.me%2FActiveUkrainians_bot%2Fapp%3Fstartapp%3Dguide_danish&text=%D0%91%D0%B5%D0%B7%D0%BA%D0%BE%D1%88%D1%82%D0%BE%D0%B2%D0%BD%D1%96%20%D1%83%D1%80%D0%BE%D0%BA%D0%B8%20%D0%B4%D0%B0%D0%BD%D1%81%D1%8C%D0%BA%D0%BE%D1%97%3A%20%D0%B4%D0%BE%205%20%D1%80%D0%BE%D0%BA%D1%96%D0%B2%20%E2%80%94%20%D1%96%20%D1%8F%D0%BA%20%D0%BF%D0%BE%D0%BF%D1%80%D0%BE%D1%81%D0%B8%D1%82%D0%B8%20%D0%B1%D1%96%D0%BB%D1%8C%D1%88%D0%B5%20%D1%87%D0%B0%D1%81%D1%83"
+        }
+       ]
+      ]
+     },
+     "link": "https://t.me/ActiveUkrainians_bot/app?startapp=guide_danish__sch21",
+     "src": "guide_danish__sch21",
+     "live_facts": {}
+    },
+    "telegram_group": {
+     "parse_mode": "HTML",
+     "text_html": "⏳ <b>Приїхали в Данію навесні 2022? Безкоштовні уроки данської можуть скоро закінчитися.</b>\n\n• вчитися можна до 5 років від дня, коли вам дозволили почати, а не від приїзду; для багатьох це весна 2027 — свою дату запитайте в комуні\n• хворіли, були в декреті або працювали щонайменше 30 годин на тиждень без løntilskud — комуна має дати стільки ж часу додатково\n• не встигли — комуна може дозволити вчитися далі, але не мусить\n\nПросіть відповідь письмово. Готові листи в комуну данською, з перекладом, — у застосунку.\n\nВи вже знаєте свою дату?",
+     "reply_markup": {
+      "inline_keyboard": [
+       [
+        {
+         "text": "🗣 Уроки данської",
+         "url": "https://t.me/ActiveUkrainians_bot/app?startapp=guide_danish__sgr21"
+        },
+        {
+         "text": "📤 Поділитися",
+         "url": "https://t.me/share/url?url=https%3A%2F%2Ft.me%2FActiveUkrainians_bot%2Fapp%3Fstartapp%3Dguide_danish&text=%D0%91%D0%B5%D0%B7%D0%BA%D0%BE%D1%88%D1%82%D0%BE%D0%B2%D0%BD%D1%96%20%D1%83%D1%80%D0%BE%D0%BA%D0%B8%20%D0%B4%D0%B0%D0%BD%D1%81%D1%8C%D0%BA%D0%BE%D1%97%3A%20%D0%B4%D0%BE%205%20%D1%80%D0%BE%D0%BA%D1%96%D0%B2%20%E2%80%94%20%D1%96%20%D1%8F%D0%BA%20%D0%BF%D0%BE%D0%BF%D1%80%D0%BE%D1%81%D0%B8%D1%82%D0%B8%20%D0%B1%D1%96%D0%BB%D1%8C%D1%88%D0%B5%20%D1%87%D0%B0%D1%81%D1%83"
+        }
+       ]
+      ]
+     },
+     "link": "https://t.me/ActiveUkrainians_bot/app?startapp=guide_danish__sgr21",
+     "src": "guide_danish__sgr21",
+     "live_facts": {}
+    }
+   }
+  },
+  {
+   "date": "2026-12-25",
+   "reel": "22-lapse",
+   "status": "go",
+   "condition": null,
+   "video": {
+    "path": "/Users/mac/Developer/FableCut/promo/pilots/22-lapse/out/au-22-lapse.mp4",
+    "bytes": 9682195,
+    "sha256": "a3c85cbbd6620ba25743e51dbec1258de41ddeddcbcf505edbb6cf8152dd2c2f",
+    "duration_s": 24.96
+   },
+   "cover": {
+    "path": "/Users/mac/Developer/FableCut/promo/pilots/22-lapse/out/au-22-lapse-cover.png",
+    "bytes": 1929857,
+    "sha256": "72322af0821a9fdc2272756f7cde0c1cb626f49afabad1c43882ad6df28e8fab"
+   },
+   "srt": {
+    "path": "/Users/mac/Developer/FableCut/promo/pilots/22-lapse/out/au-22-lapse.srt",
+    "bytes": 1197,
+    "sha256": "690f45db744d20d3e490600d65636d757f0a84a6e56e5e5de4ea5a3c58b210dd"
+   },
+   "recheck_on_the_day": "No live numbers. Rules checked 23.12.2026 on nyidanmark.dk.",
+   "places": {
+    "facebook": {
+     "title": "Поїхали з Данії надовго? Дозвіл може припинитися",
+     "description": "Їдете з Данії надовго? Ось що варто знати про дозвіл за спецзаконом ✈️\n\n– Коротка поїздка, наприклад на свята, — не проблема, якщо житло в Данії лишається за вами.\n– Дозвіл може припинитися, якщо ви понад 6 місяців поспіль за кордоном або відмовилися від житла в Данії.\n– Для багатьох є виняток, якщо поїздка в Україну має поважну причину; вирішує Udlændingestyrelsen.\n– Плануєте поїхати понад 6 місяців? Подайте заяву ще до виїзду: форма BF1/US на nyidanmark.dk, потрібен MitID.\n– Уже за кордоном довше? Подайте заяву BF2-3/US до повернення в Данію: онлайн або в посольстві чи візовому центрі Данії.\n\nЩоб повернутися, потрібна чинна картка проживання (opholdskort).\n\nПеревірено 23.12.2026 за сторінкою Udlændingestyrelsen (nyidanmark.dk). Це коротке пояснення, а не юридична порада.\n\nЗбережіть, якщо плануєте довгу поїздку 👇\n\n#українцівданії #данія #дозвілнапроживання #спецзакон #nyidanmark",
+     "first_comment": "Що робити й де подати, коротко українською, з кнопками на заяви — відкривається в Telegram 👉 https://t.me/ActiveUkrainians_bot?startapp=guide_lapse__sfb22",
+     "link": "https://t.me/ActiveUkrainians_bot?startapp=guide_lapse__sfb22",
+     "src": "guide_lapse__sfb22",
+     "note": "first comment right after publishing, then pin it"
+    },
+    "telegram_channel": {
+     "parse_mode": "HTML",
+     "text_html": "✈️ <b>Їдете з Данії надовго? Що варто знати про дозвіл за спецзаконом.</b>\n\n• коротка поїздка, наприклад на свята, — не проблема, якщо житло в Данії лишається за вами\n• дозвіл може припинитися, якщо ви понад 6 місяців поспіль за кордоном або відмовилися від житла\n• плануєте понад 6 місяців — подайте BF1/US ще до виїзду; уже за кордоном довше — BF2-3/US до повернення\n• для поїздки в Україну з поважною причиною є виняток, вирішує Udlændingestyrelsen\n\nЩоб повернутися, потрібна чинна opholdskort. Перевірено 23.12.2026 за nyidanmark.dk.",
+     "reply_markup": {
+      "inline_keyboard": [
+       [
+        {
+         "text": "🛡 Довга поїздка",
+         "url": "https://t.me/ActiveUkrainians_bot/app?startapp=guide_lapse__sch22"
+        },
+        {
+         "text": "📤 Поділитися",
+         "url": "https://t.me/share/url?url=https%3A%2F%2Ft.me%2FActiveUkrainians_bot%2Fapp%3Fstartapp%3Dguide_lapse&text=%D0%9F%D0%BE%D1%97%D1%85%D0%B0%D0%BB%D0%B8%20%D0%B7%20%D0%94%D0%B0%D0%BD%D1%96%D1%97%20%D0%BD%D0%B0%D0%B4%D0%BE%D0%B2%D0%B3%D0%BE%3F%20%D0%9A%D0%BE%D0%BB%D0%B8%20%D0%B4%D0%BE%D0%B7%D0%B2%D1%96%D0%BB%20%D0%B7%D0%B0%20%D1%81%D0%BF%D0%B5%D1%86%D0%B7%D0%B0%D0%BA%D0%BE%D0%BD%D0%BE%D0%BC%20%D0%BC%D0%BE%D0%B6%D0%B5%20%D0%BF%D1%80%D0%B8%D0%BF%D0%B8%D0%BD%D0%B8%D1%82%D0%B8%D1%81%D1%8F"
+        }
+       ]
+      ]
+     },
+     "link": "https://t.me/ActiveUkrainians_bot/app?startapp=guide_lapse__sch22",
+     "src": "guide_lapse__sch22",
+     "live_facts": {}
+    },
+    "telegram_group": {
+     "parse_mode": "HTML",
+     "text_html": "✈️ <b>Їдете з Данії надовго? Що варто знати про дозвіл за спецзаконом.</b>\n\n• коротка поїздка, наприклад на свята, — не проблема, якщо житло в Данії лишається за вами\n• дозвіл може припинитися, якщо ви понад 6 місяців поспіль за кордоном або відмовилися від житла\n• плануєте понад 6 місяців — подайте BF1/US ще до виїзду; уже за кордоном довше — BF2-3/US до повернення\n• для поїздки в Україну з поважною причиною є виняток, вирішує Udlændingestyrelsen\n\nЩоб повернутися, потрібна чинна opholdskort. Перевірено 23.12.2026 за nyidanmark.dk.",
+     "reply_markup": {
+      "inline_keyboard": [
+       [
+        {
+         "text": "🛡 Довга поїздка",
+         "url": "https://t.me/ActiveUkrainians_bot/app?startapp=guide_lapse__sgr22"
+        },
+        {
+         "text": "📤 Поділитися",
+         "url": "https://t.me/share/url?url=https%3A%2F%2Ft.me%2FActiveUkrainians_bot%2Fapp%3Fstartapp%3Dguide_lapse&text=%D0%9F%D0%BE%D1%97%D1%85%D0%B0%D0%BB%D0%B8%20%D0%B7%20%D0%94%D0%B0%D0%BD%D1%96%D1%97%20%D0%BD%D0%B0%D0%B4%D0%BE%D0%B2%D0%B3%D0%BE%3F%20%D0%9A%D0%BE%D0%BB%D0%B8%20%D0%B4%D0%BE%D0%B7%D0%B2%D1%96%D0%BB%20%D0%B7%D0%B0%20%D1%81%D0%BF%D0%B5%D1%86%D0%B7%D0%B0%D0%BA%D0%BE%D0%BD%D0%BE%D0%BC%20%D0%BC%D0%BE%D0%B6%D0%B5%20%D0%BF%D1%80%D0%B8%D0%BF%D0%B8%D0%BD%D0%B8%D1%82%D0%B8%D1%81%D1%8F"
+        }
+       ]
+      ]
+     },
+     "link": "https://t.me/ActiveUkrainians_bot/app?startapp=guide_lapse__sgr22",
+     "src": "guide_lapse__sgr22",
+     "live_facts": {}
+    }
+   }
+  },
+  {
+   "date": "2026-12-26",
+   "reel": "08-padel",
+   "status": "go",
+   "condition": null,
+   "video": {
+    "path": "/Users/mac/Developer/FableCut/promo/pilots/08-padel/out/au-08-padel.mp4",
+    "bytes": 4524827,
+    "sha256": "c442a5216db0d9538fbc0c43fee478f1361ca507a9fe9ab78f48fc2fe7f8ef56",
+    "duration_s": 25.26
+   },
+   "cover": {
+    "path": "/Users/mac/Developer/FableCut/promo/pilots/08-padel/out/au-08-padel-cover.png",
+    "bytes": 1960501,
+    "sha256": "c8ef81cd204b767f7ac15cdd27f9fd83513b21dcf811fb8809f4d1a4fc0ed273"
+   },
+   "srt": {
+    "path": "/Users/mac/Developer/FableCut/promo/pilots/08-padel/out/au-08-padel.srt",
+    "bytes": 1016,
+    "sha256": "4bbba2b971bec09dbfadc15b5374b203b567e253c15c66122b49127d455f2e03"
+   },
+   "recheck_on_the_day": "Telegram text: number of sports in «Разом» (sport_kinds, 48 on 22.12). The link is a bot deep link (?start=rz_sport_padel_…), not the mini app.",
+   "places": {
+    "facebook": {
+     "title": "З ким пограти в падел у Данії?",
+     "description": "Шукаєте, з ким пограти в падел? 🎾\n\nСкажіть боту, що, коли й де. Щойно поруч хтось шукає те саме, він спитає обох. Імена відкриються, лише якщо обоє скажуть «Так». Є теніс, футбол, біг та інші види спорту.\n\nУ що граєте й у якому місті? Пишіть у коментарях, раптом партнер знайдеться просто тут 👇\n\nНадішліть тому, хто давно обіцяє піти з вами на корт.\n\n#падел #українцівданії #данія #спорт #padeldanmark",
+     "first_comment": "Знайти партнера через бота в Telegram 👉 https://t.me/ActiveUkrainians_bot?start=rz_sport_padel_fb",
+     "link": "https://t.me/ActiveUkrainians_bot?start=rz_sport_padel_fb",
+     "src": "rz_sport_padel_fb",
+     "note": "first comment right after publishing, then pin it"
+    },
+    "telegram_channel": {
+     "parse_mode": "HTML",
+     "text_html": "🎾 <b>Шукаєте, з ким пограти в падел?</b>\n\nСкажіть боту, що, коли й де — падел, теніс, футбол, біг, зал: усього 48 видів спорту.\n\n• щойно поруч хтось шукає те саме — бот спитає обох\n• імена й контакти — лише коли погодились обоє\n• у застосунку: «Разом» → «🎾 Шукаю партнера», без дати\n\n<i>Вас ніхто не бачить, поки ви самі не погодитесь познайомитися.</i>",
+     "reply_markup": {
+      "inline_keyboard": [
+       [
+        {
+         "text": "🎾 Знайти партнера для падела",
+         "url": "https://t.me/ActiveUkrainians_bot?start=rz_sport_padel"
+        },
+        {
+         "text": "📤 Поділитися",
+         "url": "https://t.me/share/url?url=https%3A%2F%2Ft.me%2FActiveUkrainians_bot%3Fstart%3Drz_sport_padel&text=%D0%9F%D0%B0%D1%80%D1%82%D0%BD%D0%B5%D1%80%20%D0%B4%D0%BB%D1%8F%20%D0%BF%D0%B0%D0%B4%D0%B5%D0%BB%D0%B0%2C%20%D1%82%D0%B5%D0%BD%D1%96%D1%81%D1%83%20%D1%87%D0%B8%20%D0%B1%D1%96%D0%B3%D1%83%20%D0%BF%D0%BE%D1%80%D1%83%D1%87%20%E2%80%94%20%D0%B7%D0%BD%D0%B0%D0%B9%D0%BE%D0%BC%D1%81%D1%82%D0%B2%D0%BE%20%D0%BB%D0%B8%D1%88%D0%B5%20%D0%B7%D0%B0%20%D0%B7%D0%B3%D0%BE%D0%B4%D0%BE%D1%8E%20%D0%BE%D0%B1%D0%BE%D1%85"
+        }
+       ]
+      ]
+     },
+     "link": "https://t.me/ActiveUkrainians_bot?start=rz_sport_padel",
+     "src": "rz_sport_padel",
+     "live_facts": {
+      "sport_kinds": "48 (as of 2026-12-22; au-together sport catalog, counted in the full sport list (bot ?start=rz_sport); the reel links to ?start=rz_sport_padel)"
+     }
+    },
+    "telegram_group": {
+     "parse_mode": "HTML",
+     "text_html": "🎾 <b>Шукаєте, з ким пограти в падел?</b>\n\nСкажіть боту, що, коли й де — падел, теніс, футбол, біг, зал: усього 48 видів спорту.\n\n• щойно поруч хтось шукає те саме — бот спитає обох\n• імена й контакти — лише коли погодились обоє\n• у застосунку: «Разом» → «🎾 Шукаю партнера», без дати\n\n<i>Вас ніхто не бачить, поки ви самі не погодитесь познайомитися.</i>",
+     "reply_markup": {
+      "inline_keyboard": [
+       [
+        {
+         "text": "🎾 Знайти партнера для падела",
+         "url": "https://t.me/ActiveUkrainians_bot?start=rz_sport_padel"
+        },
+        {
+         "text": "📤 Поділитися",
+         "url": "https://t.me/share/url?url=https%3A%2F%2Ft.me%2FActiveUkrainians_bot%3Fstart%3Drz_sport_padel&text=%D0%9F%D0%B0%D1%80%D1%82%D0%BD%D0%B5%D1%80%20%D0%B4%D0%BB%D1%8F%20%D0%BF%D0%B0%D0%B4%D0%B5%D0%BB%D0%B0%2C%20%D1%82%D0%B5%D0%BD%D1%96%D1%81%D1%83%20%D1%87%D0%B8%20%D0%B1%D1%96%D0%B3%D1%83%20%D0%BF%D0%BE%D1%80%D1%83%D1%87%20%E2%80%94%20%D0%B7%D0%BD%D0%B0%D0%B9%D0%BE%D0%BC%D1%81%D1%82%D0%B2%D0%BE%20%D0%BB%D0%B8%D1%88%D0%B5%20%D0%B7%D0%B0%20%D0%B7%D0%B3%D0%BE%D0%B4%D0%BE%D1%8E%20%D0%BE%D0%B1%D0%BE%D1%85"
+        }
+       ]
+      ]
+     },
+     "link": "https://t.me/ActiveUkrainians_bot?start=rz_sport_padel",
+     "src": "rz_sport_padel",
+     "live_facts": {
+      "sport_kinds": "48 (as of 2026-12-22; au-together sport catalog, counted in the full sport list (bot ?start=rz_sport); the reel links to ?start=rz_sport_padel)"
+     }
+    }
+   }
+  },
+  {
+   "date": "2026-12-27",
+   "reel": "11-igu",
+   "status": "go",
+   "condition": null,
+   "video": {
+    "path": "/Users/mac/Developer/FableCut/promo/pilots/11-igu/out/au-11-igu.mp4",
+    "bytes": 4795399,
+    "sha256": "04a7f3fad7a45e974d32f5b20438d62ef99998a9e4284812e1ea80048b5225dd",
+    "duration_s": 32.58
+   },
+   "cover": {
+    "path": "/Users/mac/Developer/FableCut/promo/pilots/11-igu/out/au-11-igu-cover.png",
+    "bytes": 1654224,
+    "sha256": "0569a45168e50b5f71466c92aba02970d1bca56ec81123fa06b0c7d053ce1e61"
+   },
+   "srt": {
+    "path": "/Users/mac/Developer/FableCut/promo/pilots/11-igu/out/au-11-igu.srt",
+    "bytes": 1194,
+    "sha256": "71d29911f2b760871f7dda26fe83360d4c641ae45e52579369365328e0f6a12a"
+   },
+   "recheck_on_the_day": "IGU from 1.01.2027: guide_igu unchanged on prod (open it once).",
+   "places": {
+    "facebook": {
+     "title": "IGU: робота в Данії, а данську оплачує держава",
+     "description": "Без данської не беруть на роботу? 💼\n\nЄ IGU: два роки роботи в данській компанії, а данську мову й курси оплачує держава. У середньому 25–29 годин роботи на тиждень і ще 23 тижні навчання за два роки. Вік 18–49, дозвіл за спецзаконом підходить.\n\nЗа роботу компанія платить за ставкою учня: вона нижча за звичайну зарплату. За навчання платить комуна.\n\nВажливо: це не віза. Дозвіл на проживання вже має бути.\n\nХто вже пройшов IGU? Розкажіть, як було 👇\n\nНадішліть тому, хто шукає роботу, але ще вчить данську.\n\n#українцівданії #данія #igu #роботавданії #данськамова",
+     "first_comment": "Як потрапити на IGU і що показати роботодавцю, відкривається в Telegram 👉 https://t.me/ActiveUkrainians_bot?startapp=guide_igu__sfb11",
+     "link": "https://t.me/ActiveUkrainians_bot?startapp=guide_igu__sfb11",
+     "src": "guide_igu__sfb11",
+     "note": "first comment right after publishing, then pin it"
+    },
+    "telegram_channel": {
+     "parse_mode": "HTML",
+     "text_html": "<b>Два роки роботи в данській компанії, а данську й курси оплачує держава.</b> Це IGU, і українці зі спецдозволом можуть на нього піти.\n\n• у середньому 25–29 годин роботи на тиждень і ще 23 тижні навчання за два роки\n• вік 18–49, данську знати не обов'язково\n• за роботу платить компанія за ставкою учня (вона нижча за звичайну зарплату), за навчання — комуна\n• приватний роботодавець отримує від держави до 40 000 kr.\n\nВажливо: це не віза, дозвіл на проживання вже має бути. Почати можна до 31.12.2027.\n\nХто вже був на IGU? Як вам?",
+     "reply_markup": {
+      "inline_keyboard": [
+       [
+        {
+         "text": "🎓 Як потрапити на IGU",
+         "url": "https://t.me/ActiveUkrainians_bot/app?startapp=guide_igu__sch11"
+        },
+        {
+         "text": "📤 Поділитися",
+         "url": "https://t.me/share/url?url=https%3A%2F%2Ft.me%2FActiveUkrainians_bot%2Fapp%3Fstartapp%3Dguide_igu&text=IGU%3A%20%D0%B4%D0%B2%D0%B0%20%D1%80%D0%BE%D0%BA%D0%B8%20%D1%80%D0%BE%D0%B1%D0%BE%D1%82%D0%B8%20%D0%B2%20%D0%B4%D0%B0%D0%BD%D1%81%D1%8C%D0%BA%D1%96%D0%B9%20%D0%BA%D0%BE%D0%BC%D0%BF%D0%B0%D0%BD%D1%96%D1%97%2C%20%D0%B0%20%D0%B4%D0%B0%D0%BD%D1%81%D1%8C%D0%BA%D1%83%20%D0%B9%20%D0%BA%D1%83%D1%80%D1%81%D0%B8%20%D0%BE%D0%BF%D0%BB%D0%B0%D1%87%D1%83%D1%94%20%D0%B4%D0%B5%D1%80%D0%B6%D0%B0%D0%B2%D0%B0"
+        }
+       ]
+      ]
+     },
+     "link": "https://t.me/ActiveUkrainians_bot/app?startapp=guide_igu__sch11",
+     "src": "guide_igu__sch11",
+     "live_facts": {}
+    },
+    "telegram_group": {
+     "parse_mode": "HTML",
+     "text_html": "<b>Два роки роботи в данській компанії, а данську й курси оплачує держава.</b> Це IGU, і українці зі спецдозволом можуть на нього піти.\n\n• у середньому 25–29 годин роботи на тиждень і ще 23 тижні навчання за два роки\n• вік 18–49, данську знати не обов'язково\n• за роботу платить компанія за ставкою учня (вона нижча за звичайну зарплату), за навчання — комуна\n• приватний роботодавець отримує від держави до 40 000 kr.\n\nВажливо: це не віза, дозвіл на проживання вже має бути. Почати можна до 31.12.2027.\n\nХто вже був на IGU? Як вам?",
+     "reply_markup": {
+      "inline_keyboard": [
+       [
+        {
+         "text": "🎓 Як потрапити на IGU",
+         "url": "https://t.me/ActiveUkrainians_bot/app?startapp=guide_igu__sgr11"
+        },
+        {
+         "text": "📤 Поділитися",
+         "url": "https://t.me/share/url?url=https%3A%2F%2Ft.me%2FActiveUkrainians_bot%2Fapp%3Fstartapp%3Dguide_igu&text=IGU%3A%20%D0%B4%D0%B2%D0%B0%20%D1%80%D0%BE%D0%BA%D0%B8%20%D1%80%D0%BE%D0%B1%D0%BE%D1%82%D0%B8%20%D0%B2%20%D0%B4%D0%B0%D0%BD%D1%81%D1%8C%D0%BA%D1%96%D0%B9%20%D0%BA%D0%BE%D0%BC%D0%BF%D0%B0%D0%BD%D1%96%D1%97%2C%20%D0%B0%20%D0%B4%D0%B0%D0%BD%D1%81%D1%8C%D0%BA%D1%83%20%D0%B9%20%D0%BA%D1%83%D1%80%D1%81%D0%B8%20%D0%BE%D0%BF%D0%BB%D0%B0%D1%87%D1%83%D1%94%20%D0%B4%D0%B5%D1%80%D0%B6%D0%B0%D0%B2%D0%B0"
+        }
+       ]
+      ]
+     },
+     "link": "https://t.me/ActiveUkrainians_bot/app?startapp=guide_igu__sgr11",
+     "src": "guide_igu__sgr11",
+     "live_facts": {}
+    }
+   }
+  },
+  {
+   "date": "2026-12-28",
+   "reel": "16-igu-pay",
+   "status": "go",
+   "condition": null,
+   "video": {
+    "path": "/Users/mac/Developer/FableCut/promo/pilots/16-igu-pay/out/au-16-igu-pay.mp4",
+    "bytes": 4381750,
+    "sha256": "295a2565910289193f3654c7a87a72d905faa5f34846c7c1e35beba341a6f0c4",
+    "duration_s": 30.54
+   },
+   "cover": {
+    "path": "/Users/mac/Developer/FableCut/promo/pilots/16-igu-pay/out/au-16-igu-pay-cover.png",
+    "bytes": 1672799,
+    "sha256": "7df2a813f96134bccac60518755a50d8f0b56515c4659cb19bc2576a8149d3b9"
+   },
+   "srt": {
+    "path": "/Users/mac/Developer/FableCut/promo/pilots/16-igu-pay/out/au-16-igu-pay.srt",
+    "bytes": 1270,
+    "sha256": "fc03c9576a0621b9846416fa8d490a75e4f6ae870ec722ee1cb82a2fc99797d9"
+   },
+   "recheck_on_the_day": "Must go before 31.12.2026: the guide screen in the reel shows the 2026 allowance rates.",
+   "places": {
+    "facebook": {
+     "title": "IGU: працюєте й навчаєтесь, і за обидва платять",
+     "description": "Навчаєтесь — і отримуєте гроші? 💼📚\n\nТак працює IGU — два роки роботи в данській компанії з навчанням:\n– за години роботи платить компанія, за ставкою учня (вона нижча за звичайну зарплату);\n– за години навчання платить комуна, виплату просять у своїй комуні;\n– данська й курси безкоштовні.\n\nЧерез два роки у вас свідоцтво й досвід. Щоб потім мати допомогу з безробіття, заявку в a-kasse треба подати до 2 тижнів після завершення.\n\nВажливо: це не віза. Дозвіл на проживання вже має бути. Почати можна до 31.12.2027, місць до 1 500 на рік.\n\nХто вже пройшов IGU? Розкажіть, як було 👇\n\n#українцівданії #данія #igu #роботавданії #akasse",
+     "first_comment": "Як потрапити на IGU і що показати роботодавцю, відкривається в Telegram 👉 https://t.me/ActiveUkrainians_bot?startapp=guide_igu__sfb16",
+     "link": "https://t.me/ActiveUkrainians_bot?startapp=guide_igu__sfb16",
+     "src": "guide_igu__sfb16",
+     "note": "first comment right after publishing, then pin it"
+    },
+    "telegram_channel": {
+     "parse_mode": "HTML",
+     "text_html": "<b>Навчаєтесь — і отримуєте гроші? Так працює IGU.</b>\n\n• за години роботи платить компанія, за ставкою учня (вона нижча за звичайну зарплату)\n• за години навчання платить комуна, виплату просять у своїй комуні\n• данська й курси безкоштовні\n• через два роки — свідоцтво й досвід; заявку в a-kasse треба подати до 2 тижнів після завершення\n\nВажливо: це не віза, дозвіл на проживання вже має бути. Почати можна до 31.12.2027, місць до 1 500 на рік.\n\nХто вже був на IGU? Як вам?",
+     "reply_markup": {
+      "inline_keyboard": [
+       [
+        {
+         "text": "🎓 Як потрапити на IGU",
+         "url": "https://t.me/ActiveUkrainians_bot/app?startapp=guide_igu__sch16"
+        },
+        {
+         "text": "📤 Поділитися",
+         "url": "https://t.me/share/url?url=https%3A%2F%2Ft.me%2FActiveUkrainians_bot%2Fapp%3Fstartapp%3Dguide_igu&text=IGU%3A%20%D0%B7%D0%B0%20%D1%80%D0%BE%D0%B1%D0%BE%D1%82%D1%83%20%D0%BF%D0%BB%D0%B0%D1%82%D0%B8%D1%82%D1%8C%20%D0%BA%D0%BE%D0%BC%D0%BF%D0%B0%D0%BD%D1%96%D1%8F%2C%20%D0%B7%D0%B0%20%D0%BD%D0%B0%D0%B2%D1%87%D0%B0%D0%BD%D0%BD%D1%8F%20%E2%80%94%20%D0%BA%D0%BE%D0%BC%D1%83%D0%BD%D0%B0"
+        }
+       ]
+      ]
+     },
+     "link": "https://t.me/ActiveUkrainians_bot/app?startapp=guide_igu__sch16",
+     "src": "guide_igu__sch16",
+     "live_facts": {}
+    },
+    "telegram_group": {
+     "parse_mode": "HTML",
+     "text_html": "<b>Навчаєтесь — і отримуєте гроші? Так працює IGU.</b>\n\n• за години роботи платить компанія, за ставкою учня (вона нижча за звичайну зарплату)\n• за години навчання платить комуна, виплату просять у своїй комуні\n• данська й курси безкоштовні\n• через два роки — свідоцтво й досвід; заявку в a-kasse треба подати до 2 тижнів після завершення\n\nВажливо: це не віза, дозвіл на проживання вже має бути. Почати можна до 31.12.2027, місць до 1 500 на рік.\n\nХто вже був на IGU? Як вам?",
+     "reply_markup": {
+      "inline_keyboard": [
+       [
+        {
+         "text": "🎓 Як потрапити на IGU",
+         "url": "https://t.me/ActiveUkrainians_bot/app?startapp=guide_igu__sgr16"
+        },
+        {
+         "text": "📤 Поділитися",
+         "url": "https://t.me/share/url?url=https%3A%2F%2Ft.me%2FActiveUkrainians_bot%2Fapp%3Fstartapp%3Dguide_igu&text=IGU%3A%20%D0%B7%D0%B0%20%D1%80%D0%BE%D0%B1%D0%BE%D1%82%D1%83%20%D0%BF%D0%BB%D0%B0%D1%82%D0%B8%D1%82%D1%8C%20%D0%BA%D0%BE%D0%BC%D0%BF%D0%B0%D0%BD%D1%96%D1%8F%2C%20%D0%B7%D0%B0%20%D0%BD%D0%B0%D0%B2%D1%87%D0%B0%D0%BD%D0%BD%D1%8F%20%E2%80%94%20%D0%BA%D0%BE%D0%BC%D1%83%D0%BD%D0%B0"
+        }
+       ]
+      ]
+     },
+     "link": "https://t.me/ActiveUkrainians_bot/app?startapp=guide_igu__sgr16",
+     "src": "guide_igu__sgr16",
+     "live_facts": {}
+    }
+   }
+  },
+  {
+   "date": "2026-12-29",
+   "reel": "12-workpermit",
+   "status": "conditional",
+   "condition": "only after the coordinator's SIRI re-check at 09:41 says the 322 000 kr level and «SIRI does not take applications yet» still hold",
+   "video": {
+    "path": "/Users/mac/Developer/FableCut/promo/pilots/12-workpermit/out/au-12-workpermit.mp4",
+    "bytes": 3813485,
+    "sha256": "801c8a50ef821f510143129cf63df200187973037bbcdc00a213d6bfc8d34c8f",
+    "duration_s": 30.64
+   },
+   "cover": {
+    "path": "/Users/mac/Developer/FableCut/promo/pilots/12-workpermit/out/au-12-workpermit-cover.png",
+    "bytes": 1593175,
+    "sha256": "04aa1ff7e0e436cc2597aa3b06555f45f7e345825b31320785c977f5ec5b69fd"
+   },
+   "srt": {
+    "path": "/Users/mac/Developer/FableCut/promo/pilots/12-workpermit/out/au-12-workpermit.srt",
+    "bytes": 1123,
+    "sha256": "f28d62e0c25d77b11e19ed079c9a1e68f7eeb885afcb88835a13d9c6022113bf"
+   },
+   "recheck_on_the_day": "SIRI: 322 000 kr (2026 level), applications not open yet (as of 22.12.2026) — the description says «станом на 22.12.2026»; update the date if re-checked.",
+   "places": {
+    "facebook": {
+     "title": "Робоча віза: поріг зарплати знизили",
+     "description": "Робоча віза: поріг зарплати знизили 📄\n\nЗ 1 січня 2027 року українцям вистачить зарплати 322 000 kr на рік замість 552 000 за звичайною схемою. Але лише на повний робочий день, за колективною угодою (overenskomst) і в компанії з окремим сертифікатом SIRI.\n\nМаєте дозвіл за спецзаконом? Переходити не обов'язково, його продовжують до 17.03.2028.\n\nУ вашій компанії є overenskomst? 👇\n\nНадішліть тому, хто думає про робочу візу.\n\nСума за рівнем 2026 року, на 2027-й Dansk Erhverv називає 333 000 kr. Заяви SIRI ще не приймає (станом на 22.12.2026).\n\n#українцівданії #данія #роботавданії #робочавіза #siri",
+     "first_comment": "Умови й порівняння зі спецдозволом, відкривається в Telegram 👉 https://t.me/ActiveUkrainians_bot?startapp=guide_workpermit__sfb12",
+     "link": "https://t.me/ActiveUkrainians_bot?startapp=guide_workpermit__sfb12",
+     "src": "guide_workpermit__sfb12",
+     "note": "first comment right after publishing, then pin it"
+    },
+    "telegram_channel": {
+     "parse_mode": "HTML",
+     "text_html": "<b>З 1 січня для робочої візи українцям вистачить зарплати 322 000 kr. на рік замість 552 000.</b> Але не в кожній компанії.\n\n• робота має бути на повний час і за колективною угодою\n• компанія спершу отримує окремий сертифікат SIRI\n• пенсійні внески в цю суму рахуються, житло й авто — ні\n• сума за рівнем 2026 року, на 2027-й Dansk Erhverv називає 333 000 kr.\n\nМаєте спецдозвіл? Переходити не обов'язково, його продовжують до 17.03.2028. Але роки за спецзаконом не рахуються для постійного проживання, а за робочим дозволом рахуються.\n\nЧи є у вашій компанії overenskomst?",
+     "reply_markup": {
+      "inline_keyboard": [
+       [
+        {
+         "text": "📄 Умови й порівняння",
+         "url": "https://t.me/ActiveUkrainians_bot/app?startapp=guide_workpermit__sch12"
+        },
+        {
+         "text": "📤 Поділитися",
+         "url": "https://t.me/share/url?url=https%3A%2F%2Ft.me%2FActiveUkrainians_bot%2Fapp%3Fstartapp%3Dguide_workpermit&text=%D0%97%201%20%D1%81%D1%96%D1%87%D0%BD%D1%8F%20%D1%80%D0%BE%D0%B1%D0%BE%D1%87%D0%B0%20%D0%B2%D1%96%D0%B7%D0%B0%20%D0%B4%D0%BB%D1%8F%20%D1%83%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D1%86%D1%96%D0%B2%20%E2%80%94%20%D0%B2%D1%96%D0%B4%20322%20000%20kr%20%D0%BD%D0%B0%20%D1%80%D1%96%D0%BA%3A%20%D1%83%D0%BC%D0%BE%D0%B2%D0%B8%20%D0%B9%20%D0%BF%D0%BE%D1%80%D1%96%D0%B2%D0%BD%D1%8F%D0%BD%D0%BD%D1%8F"
+        }
+       ]
+      ]
+     },
+     "link": "https://t.me/ActiveUkrainians_bot/app?startapp=guide_workpermit__sch12",
+     "src": "guide_workpermit__sch12",
+     "live_facts": {}
+    },
+    "telegram_group": {
+     "parse_mode": "HTML",
+     "text_html": "<b>З 1 січня для робочої візи українцям вистачить зарплати 322 000 kr. на рік замість 552 000.</b> Але не в кожній компанії.\n\n• робота має бути на повний час і за колективною угодою\n• компанія спершу отримує окремий сертифікат SIRI\n• пенсійні внески в цю суму рахуються, житло й авто — ні\n• сума за рівнем 2026 року, на 2027-й Dansk Erhverv називає 333 000 kr.\n\nМаєте спецдозвіл? Переходити не обов'язково, його продовжують до 17.03.2028. Але роки за спецзаконом не рахуються для постійного проживання, а за робочим дозволом рахуються.\n\nЧи є у вашій компанії overenskomst?",
+     "reply_markup": {
+      "inline_keyboard": [
+       [
+        {
+         "text": "📄 Умови й порівняння",
+         "url": "https://t.me/ActiveUkrainians_bot/app?startapp=guide_workpermit__sgr12"
+        },
+        {
+         "text": "📤 Поділитися",
+         "url": "https://t.me/share/url?url=https%3A%2F%2Ft.me%2FActiveUkrainians_bot%2Fapp%3Fstartapp%3Dguide_workpermit&text=%D0%97%201%20%D1%81%D1%96%D1%87%D0%BD%D1%8F%20%D1%80%D0%BE%D0%B1%D0%BE%D1%87%D0%B0%20%D0%B2%D1%96%D0%B7%D0%B0%20%D0%B4%D0%BB%D1%8F%20%D1%83%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D1%86%D1%96%D0%B2%20%E2%80%94%20%D0%B2%D1%96%D0%B4%20322%20000%20kr%20%D0%BD%D0%B0%20%D1%80%D1%96%D0%BA%3A%20%D1%83%D0%BC%D0%BE%D0%B2%D0%B8%20%D0%B9%20%D0%BF%D0%BE%D1%80%D1%96%D0%B2%D0%BD%D1%8F%D0%BD%D0%BD%D1%8F"
+        }
+       ]
+      ]
+     },
+     "link": "https://t.me/ActiveUkrainians_bot/app?startapp=guide_workpermit__sgr12",
+     "src": "guide_workpermit__sgr12",
+     "live_facts": {}
+    }
+   }
+  },
+  {
+   "date": "2026-12-30",
+   "reel": "14-kids",
+   "status": "go",
+   "condition": null,
+   "video": {
+    "path": "/Users/mac/Developer/FableCut/promo/pilots/14-kids/out/au-14-kids.mp4",
+    "bytes": 4726579,
+    "sha256": "ef655848853d09dd1ec9721486727c6689a124ce37a83f604994b6fc0742eeed",
+    "duration_s": 31.38
+   },
+   "cover": {
+    "path": "/Users/mac/Developer/FableCut/promo/pilots/14-kids/out/au-14-kids-cover.png",
+    "bytes": 2079806,
+    "sha256": "d7061d1e80ff5b7f8141c2a0a5d94311432fee3977e9248801b395bfcee16762"
+   },
+   "srt": {
+    "path": "/Users/mac/Developer/FableCut/promo/pilots/14-kids/out/au-14-kids.srt",
+    "bytes": 1070,
+    "sha256": "32928879ac6f0f5deab8ad9bbd4dbe51a22c1bcfefe4481671a2f2f88998d37a"
+   },
+   "recheck_on_the_day": "Daycare limits: the description says 2027 limits apply from 1.01 and 2026 limits until 31.12 — still right on 30.12.",
+   "places": {
+    "facebook": {
+     "title": "Садок у Данії може бути безкоштовним",
+     "description": "Садок у Данії може бути безкоштовним 👧\n\nЯкщо дохід родини до 224 400 kr на рік, за місце не платять. До 697 099 kr — часткова знижка. Виховуєте дитину самі? Межа вища.\n\nЗ 1 січня 2027 року батьки платитимуть не більше 21,3 % вартості місця замість 25 %, а ціну визначає комуна.\n\nКомуна має дати місце дитині з 26 тижнів, зазвичай протягом 3 місяців після заяви. Заяву на знижку (friplads) подають онлайн у своїй комуні.\n\nСкільки ви чекали на місце в садку? 👇\n\nЦе межі на 2027 рік. До 31 грудня діють межі 2026 року: 218 100 і 677 499 kr.\n\n#українцівданії #данія #садок #дітивданії #friplads",
+     "first_comment": "Садок, школа й дитяча допомога, відкривається в Telegram 👉 https://t.me/ActiveUkrainians_bot?startapp=guide_kids__sfb14",
+     "link": "https://t.me/ActiveUkrainians_bot?startapp=guide_kids__sfb14",
+     "src": "guide_kids__sfb14",
+     "note": "first comment right after publishing, then pin it"
+    },
+    "telegram_channel": {
+     "parse_mode": "HTML",
+     "text_html": "<b>Садок у Данії може бути безкоштовним.</b> Якщо дохід родини до 224 400 kr на рік, за місце не платять.\n\n• До 697 099 kr — часткова знижка\n• Виховуєте дитину самі? Межа вища\n• Місце дають з 26 тижнів, зазвичай протягом 3 місяців після заяви\n• Заяву на знижку (friplads) подають онлайн у своїй комуні\n\nЦе межі на 2027 рік. До 31 грудня діють межі 2026 року: 218 100 і 677 499 kr.\n\nСкільки ви чекали на місце в садку?",
+     "reply_markup": {
+      "inline_keyboard": [
+       [
+        {
+         "text": "👧 Діти в Данії",
+         "url": "https://t.me/ActiveUkrainians_bot/app?startapp=guide_kids__sch14"
+        },
+        {
+         "text": "📤 Поділитися",
+         "url": "https://t.me/share/url?url=https%3A%2F%2Ft.me%2FActiveUkrainians_bot%2Fapp%3Fstartapp%3Dguide_kids&text=%D0%A1%D0%B0%D0%B4%D0%BE%D0%BA%20%D1%83%20%D0%94%D0%B0%D0%BD%D1%96%D1%97%20%D0%BC%D0%BE%D0%B6%D0%B5%20%D0%B1%D1%83%D1%82%D0%B8%20%D0%B1%D0%B5%D0%B7%D0%BA%D0%BE%D1%88%D1%82%D0%BE%D0%B2%D0%BD%D0%B8%D0%BC%3A%20%D0%BC%D0%B5%D0%B6%D1%96%20%D0%B4%D0%BE%D1%85%D0%BE%D0%B4%D1%83%20%D0%B9%20%D0%B7%D0%B0%D1%8F%D0%B2%D0%B0%20%D0%BD%D0%B0%20%D0%B7%D0%BD%D0%B8%D0%B6%D0%BA%D1%83"
+        }
+       ]
+      ]
+     },
+     "link": "https://t.me/ActiveUkrainians_bot/app?startapp=guide_kids__sch14",
+     "src": "guide_kids__sch14",
+     "live_facts": {}
+    },
+    "telegram_group": {
+     "parse_mode": "HTML",
+     "text_html": "<b>Садок у Данії може бути безкоштовним.</b> Якщо дохід родини до 224 400 kr на рік, за місце не платять.\n\n• До 697 099 kr — часткова знижка\n• Виховуєте дитину самі? Межа вища\n• Місце дають з 26 тижнів, зазвичай протягом 3 місяців після заяви\n• Заяву на знижку (friplads) подають онлайн у своїй комуні\n\nЦе межі на 2027 рік. До 31 грудня діють межі 2026 року: 218 100 і 677 499 kr.\n\nСкільки ви чекали на місце в садку?",
+     "reply_markup": {
+      "inline_keyboard": [
+       [
+        {
+         "text": "👧 Діти в Данії",
+         "url": "https://t.me/ActiveUkrainians_bot/app?startapp=guide_kids__sgr14"
+        },
+        {
+         "text": "📤 Поділитися",
+         "url": "https://t.me/share/url?url=https%3A%2F%2Ft.me%2FActiveUkrainians_bot%2Fapp%3Fstartapp%3Dguide_kids&text=%D0%A1%D0%B0%D0%B4%D0%BE%D0%BA%20%D1%83%20%D0%94%D0%B0%D0%BD%D1%96%D1%97%20%D0%BC%D0%BE%D0%B6%D0%B5%20%D0%B1%D1%83%D1%82%D0%B8%20%D0%B1%D0%B5%D0%B7%D0%BA%D0%BE%D1%88%D1%82%D0%BE%D0%B2%D0%BD%D0%B8%D0%BC%3A%20%D0%BC%D0%B5%D0%B6%D1%96%20%D0%B4%D0%BE%D1%85%D0%BE%D0%B4%D1%83%20%D0%B9%20%D0%B7%D0%B0%D1%8F%D0%B2%D0%B0%20%D0%BD%D0%B0%20%D0%B7%D0%BD%D0%B8%D0%B6%D0%BA%D1%83"
+        }
+       ]
+      ]
+     },
+     "link": "https://t.me/ActiveUkrainians_bot/app?startapp=guide_kids__sgr14",
+     "src": "guide_kids__sgr14",
+     "live_facts": {}
+    }
+   }
+  },
+  {
+   "date": "2026-12-31",
+   "reel": "18-games",
+   "status": "go",
+   "condition": null,
+   "video": {
+    "path": "/Users/mac/Developer/FableCut/promo/pilots/18-games/out/au-18-games.mp4",
+    "bytes": 3420730,
+    "sha256": "fe0d952e22ac9d773f6dcdc8e765869b4c98504681772a58e0745d64f8caae81",
+    "duration_s": 24.18
+   },
+   "cover": {
+    "path": "/Users/mac/Developer/FableCut/promo/pilots/18-games/out/au-18-games-cover.png",
+    "bytes": 1695392,
+    "sha256": "b99ad589c36cbcb6dc1f6248c74f914666218c8774f12509a87624ea117e7c9e"
+   },
+   "srt": {
+    "path": "/Users/mac/Developer/FableCut/promo/pilots/18-games/out/au-18-games.srt",
+    "bytes": 1075,
+    "sha256": "47d428442c95c13934f186b1e9f52557fc4ccdd694a20551523497c781fb5eec"
+   },
+   "recheck_on_the_day": "Telegram text: number of games (games_total, 120 on 23.12) — re-read prod /api/v1/games.",
+   "places": {
+    "facebook": {
+     "title": "У поїзді нудно? 120 ігор просто в Telegram",
+     "description": "У поїзді немає чим зайнятися? 🚆\n\nУ застосунку «Активні Українці» — 120 ігор, і на телефоні вони тепер відкриваються на весь екран:\n– «Косинка»: карти тягнете пальцем;\n– «Захист городу»: не пустіть колорадських жуків до картоплі;\n– «П’ять літер»: вгадайте слово за шість спроб;\n– а ще рейтинг тижня.\n\nНічого не треба завантажувати: ігри відкриваються просто в Telegram.\n\nУ що ви граєте в дорозі? 👇\n\n#українцівданії #данія #ігри #telegram #дозвілля",
+     "first_comment": "Ігри відкриваються в Telegram 👉 https://t.me/ActiveUkrainians_bot?startapp=games__sfb18",
+     "link": "https://t.me/ActiveUkrainians_bot?startapp=games__sfb18",
+     "src": "games__sfb18",
+     "note": "first comment right after publishing, then pin it"
+    },
+    "telegram_channel": {
+     "parse_mode": "HTML",
+     "text_html": "🚆 <b>У поїзді немає чим зайнятися?</b>\n\nУ застосунку — <b>120 ігор</b>, і на телефоні вони тепер відкриваються на весь екран.\n\n• «Косинка»: карти тягнете пальцем\n• «Захист городу»: не пустіть жуків до картоплі\n• «П’ять літер»: вгадайте слово за шість спроб\n• рейтинг тижня: хто з наших найсильніший\n\nНічого не треба завантажувати: грати можна просто в Telegram.\n\nУ що ви граєте в дорозі?",
+     "reply_markup": {
+      "inline_keyboard": [
+       [
+        {
+         "text": "🎮 Ігри",
+         "url": "https://t.me/ActiveUkrainians_bot/app?startapp=games__sch18"
+        },
+        {
+         "text": "📤 Поділитися",
+         "url": "https://t.me/share/url?url=https%3A%2F%2Ft.me%2FActiveUkrainians_bot%2Fapp%3Fstartapp%3Dgames&text=120%20%D1%96%D0%B3%D0%BE%D1%80%20%D0%BF%D1%80%D0%BE%D1%81%D1%82%D0%BE%20%D0%B2%20Telegram%20%E2%80%94%20%D0%BD%D0%B0%20%D1%82%D0%B5%D0%BB%D0%B5%D1%84%D0%BE%D0%BD%D1%96%20%D1%82%D0%B5%D0%BF%D0%B5%D1%80%20%D0%BD%D0%B0%20%D0%B2%D0%B5%D1%81%D1%8C%20%D0%B5%D0%BA%D1%80%D0%B0%D0%BD"
+        }
+       ]
+      ]
+     },
+     "link": "https://t.me/ActiveUkrainians_bot/app?startapp=games__sch18",
+     "src": "games__sch18",
+     "live_facts": {
+      "games_total": "120 ігор (as of 2026-12-23; prod /api/v1/games as QA 061, 23.12 15:23: 120 games, all with covers (re-check on the day of posting))"
+     }
+    },
+    "telegram_group": {
+     "parse_mode": "HTML",
+     "text_html": "🚆 <b>У поїзді немає чим зайнятися?</b>\n\nУ застосунку — <b>120 ігор</b>, і на телефоні вони тепер відкриваються на весь екран.\n\n• «Косинка»: карти тягнете пальцем\n• «Захист городу»: не пустіть жуків до картоплі\n• «П’ять літер»: вгадайте слово за шість спроб\n• рейтинг тижня: хто з наших найсильніший\n\nНічого не треба завантажувати: грати можна просто в Telegram.\n\nУ що ви граєте в дорозі?",
+     "reply_markup": {
+      "inline_keyboard": [
+       [
+        {
+         "text": "🎮 Ігри",
+         "url": "https://t.me/ActiveUkrainians_bot/app?startapp=games__sgr18"
+        },
+        {
+         "text": "📤 Поділитися",
+         "url": "https://t.me/share/url?url=https%3A%2F%2Ft.me%2FActiveUkrainians_bot%2Fapp%3Fstartapp%3Dgames&text=120%20%D1%96%D0%B3%D0%BE%D1%80%20%D0%BF%D1%80%D0%BE%D1%81%D1%82%D0%BE%20%D0%B2%20Telegram%20%E2%80%94%20%D0%BD%D0%B0%20%D1%82%D0%B5%D0%BB%D0%B5%D1%84%D0%BE%D0%BD%D1%96%20%D1%82%D0%B5%D0%BF%D0%B5%D1%80%20%D0%BD%D0%B0%20%D0%B2%D0%B5%D1%81%D1%8C%20%D0%B5%D0%BA%D1%80%D0%B0%D0%BD"
+        }
+       ]
+      ]
+     },
+     "link": "https://t.me/ActiveUkrainians_bot/app?startapp=games__sgr18",
+     "src": "games__sgr18",
+     "live_facts": {
+      "games_total": "120 ігор (as of 2026-12-23; prod /api/v1/games as QA 061, 23.12 15:23: 120 games, all with covers (re-check on the day of posting))"
+     }
+    }
+   }
+  },
+  {
+   "date": "2027-01-01",
+   "reel": "24-diploma",
+   "status": "go",
+   "condition": null,
+   "video": {
+    "path": "/Users/mac/Developer/FableCut/promo/pilots/24-diploma/out/au-24-diploma.mp4",
+    "bytes": 9782804,
+    "sha256": "4b25f095b127b871aef9d0a635108f7f6de4a7c8923db394166d5af7c1603a07",
+    "duration_s": 29.57
+   },
+   "cover": {
+    "path": "/Users/mac/Developer/FableCut/promo/pilots/24-diploma/out/au-24-diploma-cover.png",
+    "bytes": 1850074,
+    "sha256": "aa0e9990b6fecc1bb25789b3be8e62d5e0a4324d284ab132031ae765a32e3f53"
+   },
+   "srt": {
+    "path": "/Users/mac/Developer/FableCut/promo/pilots/24-diploma/out/au-24-diploma.srt",
+    "bytes": 1368,
+    "sha256": "1c318f9ac735a45a8c579d5f36931510ca71a5f21c0ff4fc139887e64ecdf6ce"
+   },
+   "recheck_on_the_day": "No live numbers. Doctors' stop «до кінця 2027» unchanged on stps.dk.",
+   "places": {
+    "facebook": {
+     "title": "Український диплом у Данії: оцінка безкоштовна",
+     "description": "Що ваш український диплом означає в Данії? Його можна безкоштовно оцінити 🎓\n\n– Оцінку робить Uddannelses- og Forskningsstyrelsen, зазвичай за 1–2 місяці після того, як ви надіслали всі документи.\n– Оцінка — не дозвіл: чи підходить вам робота, вирішує роботодавець, а про навчання — навчальний заклад.\n– Переклад документів — за ваш рахунок, але він не потрібен, якщо документ англійською або є Diploma Supplement англійською. Файли подають лише в PDF.\n– Шкільні Свідоцтво й Атестат перекладати не треба. Для коледжних програм їх зазвичай досить, для університетського бакалаврату потрібні ще додаткові курси.\n– Лікарі й медсестри з громадянством або освітою поза ЄС: нові заяви зараз зупинені (лікарям — до 31 грудня 2027). Виняток — ви вже легально живете в Данії на момент подання; інші винятки дивіться на stps.dk.\n– Освіту лікаря чи медсестри закінчили понад 6 років тому? Потрібно ще 12 місяців роботи за фахом на повну ставку за останні 6 років або окремий виняток.\n\nПеревірено 23.12.2026 за сторінками ufsn.dk і stps.dk. Це коротке пояснення, а не юридична порада.\n\nВаш фах регульований у Данії? 👇\n\n#українцівданії #данія #диплом #визнаннядиплому #робота",
+     "first_comment": "Як подати заяву, що перекладати і що з атестатом — коротко українською, відкривається в Telegram 👉 https://t.me/ActiveUkrainians_bot?startapp=guide_diploma__sfb24",
+     "link": "https://t.me/ActiveUkrainians_bot?startapp=guide_diploma__sfb24",
+     "src": "guide_diploma__sfb24",
+     "note": "first comment right after publishing, then pin it"
+    },
+    "telegram_channel": {
+     "parse_mode": "HTML",
+     "text_html": "🎓 <b>Український диплом у Данії можна оцінити безкоштовно</b>\n\n• зазвичай 1–2 місяці, файли лише PDF\n• переклад документів — за ваш рахунок, але він не потрібен, якщо документ англійською або є Diploma Supplement англійською\n• оцінка — не дозвіл: про роботу вирішує роботодавець, про навчання — навчальний заклад\n• шкільні Свідоцтво й Атестат перекладати не треба\n• лікарі й медсестри з громадянством або освітою поза ЄС: нові заяви зупинені, але є виняток, якщо ви вже легально живете в Данії\n\nЯк подати — коротко в застосунку. Який у вас фах?",
+     "reply_markup": {
+      "inline_keyboard": [
+       [
+        {
+         "text": "🎓 Визнання дипломів",
+         "url": "https://t.me/ActiveUkrainians_bot/app?startapp=guide_diploma__sch24"
+        },
+        {
+         "text": "📤 Поділитися",
+         "url": "https://t.me/share/url?url=https%3A%2F%2Ft.me%2FActiveUkrainians_bot%2Fapp%3Fstartapp%3Dguide_diploma&text=%D0%A3%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%B8%D0%B9%20%D0%B4%D0%B8%D0%BF%D0%BB%D0%BE%D0%BC%20%D1%83%20%D0%94%D0%B0%D0%BD%D1%96%D1%97%3A%20%D0%BE%D1%86%D1%96%D0%BD%D0%BA%D0%B0%20%D0%B1%D0%B5%D0%B7%D0%BA%D0%BE%D1%88%D1%82%D0%BE%D0%B2%D0%BD%D0%B0%20%E2%80%94%20%D0%BA%D0%BE%D1%80%D0%BE%D1%82%D0%BA%D0%BE%20%D1%83%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%BE%D1%8E"
+        }
+       ]
+      ]
+     },
+     "link": "https://t.me/ActiveUkrainians_bot/app?startapp=guide_diploma__sch24",
+     "src": "guide_diploma__sch24",
+     "live_facts": {}
+    },
+    "telegram_group": {
+     "parse_mode": "HTML",
+     "text_html": "🎓 <b>Український диплом у Данії можна оцінити безкоштовно</b>\n\n• зазвичай 1–2 місяці, файли лише PDF\n• переклад документів — за ваш рахунок, але він не потрібен, якщо документ англійською або є Diploma Supplement англійською\n• оцінка — не дозвіл: про роботу вирішує роботодавець, про навчання — навчальний заклад\n• шкільні Свідоцтво й Атестат перекладати не треба\n• лікарі й медсестри з громадянством або освітою поза ЄС: нові заяви зупинені, але є виняток, якщо ви вже легально живете в Данії\n\nЯк подати — коротко в застосунку. Який у вас фах?",
+     "reply_markup": {
+      "inline_keyboard": [
+       [
+        {
+         "text": "🎓 Визнання дипломів",
+         "url": "https://t.me/ActiveUkrainians_bot/app?startapp=guide_diploma__sgr24"
+        },
+        {
+         "text": "📤 Поділитися",
+         "url": "https://t.me/share/url?url=https%3A%2F%2Ft.me%2FActiveUkrainians_bot%2Fapp%3Fstartapp%3Dguide_diploma&text=%D0%A3%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%B8%D0%B9%20%D0%B4%D0%B8%D0%BF%D0%BB%D0%BE%D0%BC%20%D1%83%20%D0%94%D0%B0%D0%BD%D1%96%D1%97%3A%20%D0%BE%D1%86%D1%96%D0%BD%D0%BA%D0%B0%20%D0%B1%D0%B5%D0%B7%D0%BA%D0%BE%D1%88%D1%82%D0%BE%D0%B2%D0%BD%D0%B0%20%E2%80%94%20%D0%BA%D0%BE%D1%80%D0%BE%D1%82%D0%BA%D0%BE%20%D1%83%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%BE%D1%8E"
+        }
+       ]
+      ]
+     },
+     "link": "https://t.me/ActiveUkrainians_bot/app?startapp=guide_diploma__sgr24",
+     "src": "guide_diploma__sgr24",
+     "live_facts": {}
+    }
+   }
+  },
+  {
+   "date": "2027-01-02",
+   "reel": "19-jan2027",
+   "status": "conditional",
+   "condition": "only if L 64 (dental) passed — the coordinator says by 1.01; otherwise the phone frame is re-recorded first and this day moves",
+   "video": {
+    "path": "/Users/mac/Developer/FableCut/promo/pilots/19-jan2027/out/au-19-jan2027.mp4",
+    "bytes": 5781491,
+    "sha256": "4cd54f344dd8033478be50088cee0d99289f451dff61f3eb510f84cb4faaa5a0",
+    "duration_s": 29.8
+   },
+   "cover": {
+    "path": "/Users/mac/Developer/FableCut/promo/pilots/19-jan2027/out/au-19-jan2027-cover.png",
+    "bytes": 424084,
+    "sha256": "79e4d6825236fee87eca87d1ee5113548366e0e4e21c05596dffc25491468939"
+   },
+   "srt": {
+    "path": "/Users/mac/Developer/FableCut/promo/pilots/19-jan2027/out/au-19-jan2027.srt",
+    "bytes": 1192,
+    "sha256": "1980d80551f00ac143ca37939f17097c68f1830b6b2353b1f51304b34a4f1969"
+   },
+   "recheck_on_the_day": "Telegram: no separate post — au-engagement posts its own January-changes text at 10:30 with this video (agreed 23.12). Child benefit amounts 2027.",
+   "places": {
+    "facebook": {
+     "title": "З 1 січня: 37 годин на тиждень і нові суми на дітей",
+     "description": "З 1 січня 2027 українці на kontanthjælp мають бути зайняті 37 годин на тиждень 📅\n\n– у 37 годин рахують уроки данської, заняття від комуни, звичайну оплачувану роботу й зустрічі в комуні;\n– хто вже отримує kontanthjælp, почне не пізніше 1 травня 2027;\n– пропустили заняття без поважної причини — допомогу зменшать за ці дні. Захворіли чи не можете прийти — одразу повідомте комуну.\n\nПодатки: перевірте forskudsopgørelse 2027 на skat.dk, особливо якщо змінили роботу, дорогу на роботу чи садочок. Неоподатковувана сума (personfradrag) на 2027 рік — 55 700,00 kr.\n\nДопомога на дітей (børne- og ungeydelse) на рік, на кожну дитину: до 2 років — 21 912,00 kr, 3–6 років — 17 328,00 kr, 7–17 років — 13 632,00 kr. Робити нічого не треба.\n\nПеревірено за офіційними джерелами 23.12.2026. Це коротке пояснення, а не юридична порада.\n\nЩо з цього стосується вас? Питайте в коментарях 👇\n\n#українцівданії #данія #kontanthjælp #skat #2027",
+     "first_comment": "Усі зміни з 1 січня українською — ліки, зуби, садочок, проїзд — відкриваються в Telegram 👉 https://t.me/ActiveUkrainians_bot?startapp=guide_jan2027__sfb19",
+     "link": "https://t.me/ActiveUkrainians_bot?startapp=guide_jan2027__sfb19",
+     "src": "guide_jan2027__sfb19",
+     "note": "first comment right after publishing, then pin it"
+    },
+    "telegram_channel": {
+     "text_html": null,
+     "note": "au-engagement's own January post (2.01 10:30) with this video; no text from here"
+    },
+    "telegram_group": {
+     "text_html": null,
+     "note": "au-engagement's own January post (2.01 10:30) with this video; no text from here"
+    }
+   }
+  },
+  {
+   "date": "2027-01-03",
+   "reel": "23-phone",
+   "status": "go",
+   "condition": null,
+   "video": {
+    "path": "/Users/mac/Developer/FableCut/promo/pilots/23-phone/out/au-23-phone.mp4",
+    "bytes": 9111767,
+    "sha256": "ab5c50c21dfc67f458c1430f9fe50409b824e4a80b256b57bbf2abb93c5f411c",
+    "duration_s": 29.64
+   },
+   "cover": {
+    "path": "/Users/mac/Developer/FableCut/promo/pilots/23-phone/out/au-23-phone-cover.png",
+    "bytes": 1871677,
+    "sha256": "ab8eeba1cea41c3f9723748f1db194bd0fff33ef6324e7043060631264cbfa97"
+   },
+   "srt": {
+    "path": "/Users/mac/Developer/FableCut/promo/pilots/23-phone/out/au-23-phone.srt",
+    "bytes": 1408,
+    "sha256": "830408e3710c8e3b427dae9b43a3af3f9cb96e51761f1a517fe6ef2b04106f98"
+   },
+   "recheck_on_the_day": "The operators' arrangement runs to 4.03.2027 — must be out by the end of January; take it down after the 1.03.2027 re-check.",
+   "places": {
+    "facebook": {
+     "title": "Український номер у Данії: чи буде доплата?",
+     "description": "Живете в Данії з українським номером? Ось що варто знати 📱\n\n– З 1 січня 2026 року Україна в роумінговій зоні ЄС: дзвінки, SMS та інтернет з українською SIM у Данії коштують як удома. Але це правило для поїздок.\n– Якщо ви живете в Данії постійно, за загальними правилами ЄС оператор може перевірити, де ви користуєтеся номером, і після попередження брати доплату.\n– Для українців, які за кордоном через війну, оператори домовилися про пільгові умови до 4 березня 2027 року. Участь операторів добровільна — уточніть у свого.\n– Дешеві й безлімітні тарифи можуть мати окремий ліміт інтернету в роумінгу.\n– Номер потрібен для кодів від банку й «Дії». Як часто його поповнювати, щоб не відключили, теж питайте в оператора.\n\nПеревірено 23.12.2026 за сторінками ЄС (Your Europe, EEAS) і НКЕК. Ми не радимо жодного оператора й не отримуємо від них грошей.\n\nЯк у вас з українським номером? 👇\n\n#українцівданії #данія #роумінг #українськийномер #sim",
+     "first_comment": "Як зберегти український номер і як мати данський — коротко українською, відкривається в Telegram 👉 https://t.me/ActiveUkrainians_bot?startapp=guide_phone__sfb23",
+     "link": "https://t.me/ActiveUkrainians_bot?startapp=guide_phone__sfb23",
+     "src": "guide_phone__sfb23",
+     "note": "first comment right after publishing, then pin it"
+    },
+    "telegram_channel": {
+     "parse_mode": "HTML",
+     "text_html": "📱 <b>Живете в Данії з українським номером — чи буде доплата?</b>\n\n• «як удома» з 1 січня 2026 — це правило роумінгу ЄС для поїздок\n• хто живе тут постійно, тим оператор може після попередження брати доплату\n• для українців за кордоном через війну оператори домовилися про пільгові умови до 4 березня 2027; участь добровільна — уточніть у свого\n\nМи не радимо жодного оператора. Як зберегти номер і як мати данський — коротко в застосунку.\n\nЯк у вас з українським номером?",
+     "reply_markup": {
+      "inline_keyboard": [
+       [
+        {
+         "text": "📱 Телефон і SIM",
+         "url": "https://t.me/ActiveUkrainians_bot/app?startapp=guide_phone__sch23"
+        },
+        {
+         "text": "📤 Поділитися",
+         "url": "https://t.me/share/url?url=https%3A%2F%2Ft.me%2FActiveUkrainians_bot%2Fapp%3Fstartapp%3Dguide_phone&text=%D0%A3%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%B8%D0%B9%20%D0%BD%D0%BE%D0%BC%D0%B5%D1%80%20%D1%83%20%D0%94%D0%B0%D0%BD%D1%96%D1%97%3A%20%D1%87%D0%B8%20%D0%B1%D1%83%D0%B4%D0%B5%20%D0%B4%D0%BE%D0%BF%D0%BB%D0%B0%D1%82%D0%B0%20%E2%80%94%20%D0%BA%D0%BE%D1%80%D0%BE%D1%82%D0%BA%D0%BE%20%D1%83%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%BE%D1%8E"
+        }
+       ]
+      ]
+     },
+     "link": "https://t.me/ActiveUkrainians_bot/app?startapp=guide_phone__sch23",
+     "src": "guide_phone__sch23",
+     "live_facts": {}
+    },
+    "telegram_group": {
+     "parse_mode": "HTML",
+     "text_html": "📱 <b>Живете в Данії з українським номером — чи буде доплата?</b>\n\n• «як удома» з 1 січня 2026 — це правило роумінгу ЄС для поїздок\n• хто живе тут постійно, тим оператор може після попередження брати доплату\n• для українців за кордоном через війну оператори домовилися про пільгові умови до 4 березня 2027; участь добровільна — уточніть у свого\n\nМи не радимо жодного оператора. Як зберегти номер і як мати данський — коротко в застосунку.\n\nЯк у вас з українським номером?",
+     "reply_markup": {
+      "inline_keyboard": [
+       [
+        {
+         "text": "📱 Телефон і SIM",
+         "url": "https://t.me/ActiveUkrainians_bot/app?startapp=guide_phone__sgr23"
+        },
+        {
+         "text": "📤 Поділитися",
+         "url": "https://t.me/share/url?url=https%3A%2F%2Ft.me%2FActiveUkrainians_bot%2Fapp%3Fstartapp%3Dguide_phone&text=%D0%A3%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%B8%D0%B9%20%D0%BD%D0%BE%D0%BC%D0%B5%D1%80%20%D1%83%20%D0%94%D0%B0%D0%BD%D1%96%D1%97%3A%20%D1%87%D0%B8%20%D0%B1%D1%83%D0%B4%D0%B5%20%D0%B4%D0%BE%D0%BF%D0%BB%D0%B0%D1%82%D0%B0%20%E2%80%94%20%D0%BA%D0%BE%D1%80%D0%BE%D1%82%D0%BA%D0%BE%20%D1%83%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%BE%D1%8E"
+        }
+       ]
+      ]
+     },
+     "link": "https://t.me/ActiveUkrainians_bot/app?startapp=guide_phone__sgr23",
+     "src": "guide_phone__sgr23",
+     "live_facts": {}
+    }
+   }
+  },
+  {
+   "date": "2027-01-04",
+   "reel": "13-bank",
+   "status": "go",
+   "condition": null,
+   "video": {
+    "path": "/Users/mac/Developer/FableCut/promo/pilots/13-bank/out/au-13-bank.mp4",
+    "bytes": 4677008,
+    "sha256": "9bd6cc24d6765b26a50adafa98116a904d6f7103393a5d518d229c2a79a241e8",
+    "duration_s": 31.4
+   },
+   "cover": {
+    "path": "/Users/mac/Developer/FableCut/promo/pilots/13-bank/out/au-13-bank-cover.png",
+    "bytes": 1645957,
+    "sha256": "e59124828682446dc17a6403fd57d1951a0d412ca41a5bcd9475a867b81070a9"
+   },
+   "srt": {
+    "path": "/Users/mac/Developer/FableCut/promo/pilots/13-bank/out/au-13-bank.srt",
+    "bytes": 1266,
+    "sha256": "d570c00378a2afea75d04563895479d11084b36c71842663af0ebefed255b76a"
+   },
+   "recheck_on_the_day": "No live numbers. guide_bank unchanged on prod.",
+   "places": {
+    "facebook": {
+     "title": "Банк відмовив у рахунку? Вимагайте письмову відповідь",
+     "description": "Банк відмовив у рахунку? Вимагайте письмову відповідь 🏦\n\nЯкщо ви законно перебуваєте в Данії, банк має відкрити вам базовий рахунок. Відповідь мають дати щонайпізніше за 10 робочих днів після повної заяви.\n\nВідмовити можуть лише з кількох причин і тільки письмово. У листі має бути, куди скаржитися, і зазвичай причина. Причину можуть не назвати, якщо йдеться про відмивання грошей.\n\nСкаргу спершу подають у сам банк, а якщо не вирішили — у Det finansielle ankenævn.\n\nСкільки ви чекали на рахунок у Данії? 👇\n\n#українцівданії #данія #банквданії #базовийрахунок #nemkonto",
+     "first_comment": "Базовий рахунок, MitID і NemKonto, відкривається в Telegram 👉 https://t.me/ActiveUkrainians_bot?startapp=guide_bank__sfb13",
+     "link": "https://t.me/ActiveUkrainians_bot?startapp=guide_bank__sfb13",
+     "src": "guide_bank__sfb13",
+     "note": "first comment right after publishing, then pin it"
+    },
+    "telegram_channel": {
+     "parse_mode": "HTML",
+     "text_html": "<b>Банк відмовив у рахунку? Вимагайте письмову відповідь.</b>\n\n• Якщо ви законно перебуваєте в Данії, банк має відкрити вам базовий рахунок\n• Відповідь — щонайпізніше за 10 робочих днів після повної заяви\n• Відмовити можуть лише з кількох причин і тільки письмово: у листі має бути, куди скаржитися, і зазвичай причина\n• Причину можуть не назвати, якщо йдеться про відмивання грошей\n\nСкаргу спершу подають у сам банк, а якщо не вирішили — у Det finansielle ankenævn.\n\nСкільки ви чекали на рахунок у Данії?",
+     "reply_markup": {
+      "inline_keyboard": [
+       [
+        {
+         "text": "🏦 Банк у Данії",
+         "url": "https://t.me/ActiveUkrainians_bot/app?startapp=guide_bank__sch13"
+        },
+        {
+         "text": "📤 Поділитися",
+         "url": "https://t.me/share/url?url=https%3A%2F%2Ft.me%2FActiveUkrainians_bot%2Fapp%3Fstartapp%3Dguide_bank&text=%D0%91%D0%B0%D0%BD%D0%BA%20%D0%B2%D1%96%D0%B4%D0%BC%D0%BE%D0%B2%D0%B8%D0%B2%20%D1%83%20%D1%80%D0%B0%D1%85%D1%83%D0%BD%D0%BA%D1%83%3F%20%D0%91%D0%B0%D0%B7%D0%BE%D0%B2%D0%B8%D0%B9%20%D1%80%D0%B0%D1%85%D1%83%D0%BD%D0%BE%D0%BA%2C%20%D1%81%D1%82%D1%80%D0%BE%D0%BA%D0%B8%20%D0%B9%20%D0%BA%D1%83%D0%B4%D0%B8%20%D1%81%D0%BA%D0%B0%D1%80%D0%B6%D0%B8%D1%82%D0%B8%D1%81%D1%8F"
+        }
+       ]
+      ]
+     },
+     "link": "https://t.me/ActiveUkrainians_bot/app?startapp=guide_bank__sch13",
+     "src": "guide_bank__sch13",
+     "live_facts": {}
+    },
+    "telegram_group": {
+     "parse_mode": "HTML",
+     "text_html": "<b>Банк відмовив у рахунку? Вимагайте письмову відповідь.</b>\n\n• Якщо ви законно перебуваєте в Данії, банк має відкрити вам базовий рахунок\n• Відповідь — щонайпізніше за 10 робочих днів після повної заяви\n• Відмовити можуть лише з кількох причин і тільки письмово: у листі має бути, куди скаржитися, і зазвичай причина\n• Причину можуть не назвати, якщо йдеться про відмивання грошей\n\nСкаргу спершу подають у сам банк, а якщо не вирішили — у Det finansielle ankenævn.\n\nСкільки ви чекали на рахунок у Данії?",
+     "reply_markup": {
+      "inline_keyboard": [
+       [
+        {
+         "text": "🏦 Банк у Данії",
+         "url": "https://t.me/ActiveUkrainians_bot/app?startapp=guide_bank__sgr13"
+        },
+        {
+         "text": "📤 Поділитися",
+         "url": "https://t.me/share/url?url=https%3A%2F%2Ft.me%2FActiveUkrainians_bot%2Fapp%3Fstartapp%3Dguide_bank&text=%D0%91%D0%B0%D0%BD%D0%BA%20%D0%B2%D1%96%D0%B4%D0%BC%D0%BE%D0%B2%D0%B8%D0%B2%20%D1%83%20%D1%80%D0%B0%D1%85%D1%83%D0%BD%D0%BA%D1%83%3F%20%D0%91%D0%B0%D0%B7%D0%BE%D0%B2%D0%B8%D0%B9%20%D1%80%D0%B0%D1%85%D1%83%D0%BD%D0%BE%D0%BA%2C%20%D1%81%D1%82%D1%80%D0%BE%D0%BA%D0%B8%20%D0%B9%20%D0%BA%D1%83%D0%B4%D0%B8%20%D1%81%D0%BA%D0%B0%D1%80%D0%B6%D0%B8%D1%82%D0%B8%D1%81%D1%8F"
+        }
+       ]
+      ]
+     },
+     "link": "https://t.me/ActiveUkrainians_bot/app?startapp=guide_bank__sgr13",
+     "src": "guide_bank__sgr13",
+     "live_facts": {}
+    }
+   }
+  },
+  {
+   "date": "2027-01-05",
+   "reel": "06-household",
+   "status": "conditional",
+   "condition": "re-record the guide frame on hub on 4.01 (no paid calls): the frame shows fuel prices dated «вт, 22 груд.»",
+   "video": {
+    "path": "/Users/mac/Developer/FableCut/promo/pilots/06-household/out/au-06-household.mp4",
+    "bytes": 3139163,
+    "sha256": "3284be1b548beae9a33d57bc56332558b24ee9bc9a39ab01a1cc5183fa292e5a",
+    "duration_s": 21.38
+   },
+   "cover": {
+    "path": "/Users/mac/Developer/FableCut/promo/pilots/06-household/out/au-06-household-cover.png",
+    "bytes": 1784766,
+    "sha256": "37707778da5d88bee621c4d819131d58ec7536fb24cc2c9d625a3b305dbb61a6"
+   },
+   "srt": {
+    "path": "/Users/mac/Developer/FableCut/promo/pilots/06-household/out/au-06-household.srt",
+    "bytes": 779,
+    "sha256": "2e66e6a7b09d1bf3227006581ceb5c7b346541b368ef654b03da007e776a0516"
+   },
+   "recheck_on_the_day": "Telegram text: lowest petrol price in Denmark (fuel_min, 13,49 kr on 24.12).",
+   "places": {
+    "facebook": {
+     "title": "Коли в Данії найдешевша електрика?",
+     "description": "Коли вмикати пралку, щоб платити менше? 💡\n\nУ Данії ціна електрики може змінюватися щогодини. Тут видно найдешевші години на сьогодні. А нижче найдешевші заправки поруч.\n\nВи дивитеся на години чи вмикаєте, коли зручно? 👇\n\nНадішліть тому, хто пере о шостій вечора 😅\n\nПогодинна ціна важлива, якщо у вас змінний тариф.\n\n#українцівданії #данія #електрика #економія #elpriser",
+     "first_comment": "Найдешевші години сьогодні, відкривається в Telegram 👉 https://t.me/ActiveUkrainians_bot?startapp=household__sfb06",
+     "link": "https://t.me/ActiveUkrainians_bot?startapp=household__sfb06",
+     "src": "household__sfb06",
+     "note": "first comment right after publishing, then pin it"
+    },
+    "telegram_channel": {
+     "parse_mode": "HTML",
+     "text_html": "💡 <b>Коли вмикати пралку?</b>\n\n«Світло й пальне» показує ціну електрики по годинах — для Зеландії й Копенгагена та для Ютландії й Фюну.\n\n• найдешевші години сьогодні й «3 години поспіль» — для пральки чи посудомийки\n• пальне: бензин чи дизель, найдешевші заправки поруч — зверху\n• сьогодні найнижча ціна бензину в Данії — <b>13,49 kr</b>\n\n<i>Спотова ціна біржі — без мережевих тарифів і податків; найдешевші години ті самі.</i>",
+     "reply_markup": {
+      "inline_keyboard": [
+       [
+        {
+         "text": "📱 Відкрити застосунок",
+         "url": "https://t.me/ActiveUkrainians_bot/app?startapp=household__sch06"
+        },
+        {
+         "text": "📤 Поділитися",
+         "url": "https://t.me/share/url?url=https%3A%2F%2Ft.me%2FActiveUkrainians_bot%2Fapp%3Fstartapp%3Dhousehold&text=%D0%9A%D0%BE%D0%BB%D0%B8%20%D0%B5%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%B8%D0%BA%D0%B0%20%D0%BD%D0%B0%D0%B9%D0%B4%D0%B5%D1%88%D0%B5%D0%B2%D1%88%D0%B0%20%D1%81%D1%8C%D0%BE%D0%B3%D0%BE%D0%B4%D0%BD%D1%96%20%D0%B9%20%D0%B4%D0%B5%20%D0%BD%D0%B0%D0%B9%D0%B4%D0%B5%D1%88%D0%B5%D0%B2%D1%88%D0%B5%20%D0%BF%D0%B0%D0%BB%D1%8C%D0%BD%D0%B5%20%D0%BF%D0%BE%D1%80%D1%83%D1%87"
+        }
+       ]
+      ]
+     },
+     "link": "https://t.me/ActiveUkrainians_bot/app?startapp=household__sch06",
+     "src": "household__sch06",
+     "live_facts": {
+      "fuel_min": "13,49 kr (as of 2026-12-24; mini app #/household «Найнижча ціна в Данії» (Бензин 95 E10; Q8 and F24 only))"
+     }
+    },
+    "telegram_group": {
+     "parse_mode": "HTML",
+     "text_html": "💡 <b>Коли вмикати пралку?</b>\n\n«Світло й пальне» показує ціну електрики по годинах — для Зеландії й Копенгагена та для Ютландії й Фюну.\n\n• найдешевші години сьогодні й «3 години поспіль» — для пральки чи посудомийки\n• пальне: бензин чи дизель, найдешевші заправки поруч — зверху\n• сьогодні найнижча ціна бензину в Данії — <b>13,49 kr</b>\n\n<i>Спотова ціна біржі — без мережевих тарифів і податків; найдешевші години ті самі.</i>",
+     "reply_markup": {
+      "inline_keyboard": [
+       [
+        {
+         "text": "📱 Відкрити застосунок",
+         "url": "https://t.me/ActiveUkrainians_bot/app?startapp=household__sgr06"
+        },
+        {
+         "text": "📤 Поділитися",
+         "url": "https://t.me/share/url?url=https%3A%2F%2Ft.me%2FActiveUkrainians_bot%2Fapp%3Fstartapp%3Dhousehold&text=%D0%9A%D0%BE%D0%BB%D0%B8%20%D0%B5%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%B8%D0%BA%D0%B0%20%D0%BD%D0%B0%D0%B9%D0%B4%D0%B5%D1%88%D0%B5%D0%B2%D1%88%D0%B0%20%D1%81%D1%8C%D0%BE%D0%B3%D0%BE%D0%B4%D0%BD%D1%96%20%D0%B9%20%D0%B4%D0%B5%20%D0%BD%D0%B0%D0%B9%D0%B4%D0%B5%D1%88%D0%B5%D0%B2%D1%88%D0%B5%20%D0%BF%D0%B0%D0%BB%D1%8C%D0%BD%D0%B5%20%D0%BF%D0%BE%D1%80%D1%83%D1%87"
+        }
+       ]
+      ]
+     },
+     "link": "https://t.me/ActiveUkrainians_bot/app?startapp=household__sgr06",
+     "src": "household__sgr06",
+     "live_facts": {
+      "fuel_min": "13,49 kr (as of 2026-12-24; mini app #/household «Найнижча ціна в Данії» (Бензин 95 E10; Q8 and F24 only))"
+     }
+    }
+   }
+  }
+ ]
+}
