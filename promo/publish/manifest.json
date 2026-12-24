@@ -440,7 +440,9 @@
      },
      "link": "https://t.me/ActiveUkrainians_bot/app?startapp=guide_workpermit__sch12",
      "src": "guide_workpermit__sch12",
-     "live_facts": {}
+     "live_facts": {},
+     "caption_owner": "au-engagement (existing post on the same subject; text_html here is the fallback)",
+     "caption_must_match": "322 000 kr a year (2026 level), full-time, collective agreement, SIRI-certified company; SIRI not taking applications yet (unless re-checked)"
     },
     "telegram_group": {
      "parse_mode": "HTML",
@@ -461,7 +463,9 @@
      },
      "link": "https://t.me/ActiveUkrainians_bot/app?startapp=guide_workpermit__sgr12",
      "src": "guide_workpermit__sgr12",
-     "live_facts": {}
+     "live_facts": {},
+     "caption_owner": "au-engagement (existing post on the same subject; text_html here is the fallback)",
+     "caption_must_match": "322 000 kr a year (2026 level), full-time, collective agreement, SIRI-certified company; SIRI not taking applications yet (unless re-checked)"
     }
    }
   },
@@ -518,7 +522,9 @@
      "src": "games__sch18",
      "live_facts": {
       "games_total": "120 ігор (as of 2026-12-23; prod /api/v1/games as QA 061, 23.12 15:23: 120 games, all with covers (re-check on the day of posting))"
-     }
+     },
+     "caption_owner": "au-engagement (existing post on the same subject; text_html here is the fallback)",
+     "caption_must_match": "game count = prod /api/v1/games on the day"
     },
     "telegram_group": {
      "parse_mode": "HTML",
@@ -541,7 +547,9 @@
      "src": "games__sgr18",
      "live_facts": {
       "games_total": "120 ігор (as of 2026-12-23; prod /api/v1/games as QA 061, 23.12 15:23: 120 games, all with covers (re-check on the day of posting))"
-     }
+     },
+     "caption_owner": "au-engagement (existing post on the same subject; text_html here is the fallback)",
+     "caption_must_match": "game count = prod /api/v1/games on the day"
     }
    }
   },
@@ -596,7 +604,9 @@
      },
      "link": "https://t.me/ActiveUkrainians_bot/app?startapp=guide_kids__sch14",
      "src": "guide_kids__sch14",
-     "live_facts": {}
+     "live_facts": {},
+     "caption_owner": "au-engagement (existing post on the same subject; text_html here is the fallback)",
+     "caption_must_match": "2027: free place up to 224 400 kr household income, partial discount up to 697 099 kr, parents pay at most 21,3 % from 1.01.2027; 2026 limits 218 100 / 677 499 kr until 31.12"
     },
     "telegram_group": {
      "parse_mode": "HTML",
@@ -617,7 +627,9 @@
      },
      "link": "https://t.me/ActiveUkrainians_bot/app?startapp=guide_kids__sgr14",
      "src": "guide_kids__sgr14",
-     "live_facts": {}
+     "live_facts": {},
+     "caption_owner": "au-engagement (existing post on the same subject; text_html here is the fallback)",
+     "caption_must_match": "2027: free place up to 224 400 kr household income, partial discount up to 697 099 kr, parents pay at most 21,3 % from 1.01.2027; 2026 limits 218 100 / 677 499 kr until 31.12"
     }
    }
   },

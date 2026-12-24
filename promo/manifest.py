@@ -54,6 +54,15 @@ CAL = [
 LATER = ("Weekly after 5.01: #15 (deals, re-record first), #17 (events, not finished), #01 (jobs, HOLD), "
          "and for Telegram also 02, 03, 05, 07, 09 (Facebook had them on 22.12) with numbers refreshed.")
 
+# Telegram days where the video rides on au-engagement's existing post on the same subject (au-engagement 24.12):
+# their caption, our video/cover/button. Their numbers must match the reel (see caption_must_match).
+CARRIED = {
+    "12-workpermit": "322 000 kr a year (2026 level), full-time, collective agreement, SIRI-certified company; SIRI not taking applications yet (unless re-checked)",
+    "18-games": "game count = prod /api/v1/games on the day",
+    "14-kids": "2027: free place up to 224 400 kr household income, partial discount up to 697 099 kr, parents pay at most 21,3 % from 1.01.2027; 2026 limits 218 100 / 677 499 kr until 31.12",
+    "19-jan2027": "au-engagement's January-changes text (agreed 23.12)",
+}
+
 PLACE = {"fb": ("facebook", "sfb"), "channel": ("telegram_channel", "sch"), "group": ("telegram_group", "sgr")}
 
 
@@ -141,11 +150,14 @@ def build():
                     e["places"][name] = {"missing": "no Telegram text in posts.json"}
                     continue
                 kb = json.loads(json.dumps(p["reply_markup"]))
+                carried = CARRIED.get(reel)
                 main = kb["inline_keyboard"][0][0]
                 main["url"] = relabel(main["url"], num, label)
                 e["places"][name] = {"parse_mode": "HTML", "text_html": p["long"], "reply_markup": kb, "link": main["url"],
                                      "src": re.split(r"start(?:app)?=", main["url"])[-1],
-                                     "live_facts": {k: v["value"] + " (as of " + v["as_of"] + "; " + v["source"] + ")" for k, v in p["facts"].items()}}
+                                     "live_facts": {k: v["value"] + " (as of " + v["as_of"] + "; " + v["source"] + ")" for k, v in p["facts"].items()},
+                                     **({"caption_owner": "au-engagement (existing post on the same subject; text_html here is the fallback)",
+                                         "caption_must_match": carried} if carried else {})}
         days.append(e)
     man = {"generated_by": "promo/manifest.py (video session)", "timezone": TZ,
            "rule": "one reel a day, the same reel in every place; a 'conditional' day goes out only when its condition is confirmed by the coordinator",
