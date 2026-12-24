@@ -7,14 +7,13 @@ import base64, json, os, pathlib, sys
 import requests
 
 sys.path.insert(0, os.path.dirname(__file__))
-from tts import spend, total_spend  # noqa: E402  (also loads FableCut/.env)
+from tts import BUDGET, spend, total_spend  # noqa: E402  (also loads FableCut/.env)
 
 STYLE = ("Flat editorial vector illustration for a vertical 9:16 phone video. Clean shapes, soft paper grain, gentle light. "
          "Palette: deep navy #0b1b3a, warm yellow #ffd500, Ukrainian blue #0057b7, off-white #f6f1e7; "
          "Danish red #c8102e only as a tiny accent. Scandinavian setting (Copenhagen). Friendly, hopeful, not cartoonish. "
          "Leave the top 35% of the image calm and empty (sky/wall) for a headline. "
          "Absolutely no text, letters, numbers, signs with writing, logos or watermarks anywhere.")
-BUDGET = 5.0
 
 
 def gen(prompt, out):

@@ -40,6 +40,16 @@ ROLE = ("You are a native Ukrainian voice actor recording a short vertical video
         "Do not add, drop, translate or explain anything, and say nothing else.")
 
 
+# Owner's cap for promo reels: $10 in all (raised from $5 on 24.12 via the coordinator). Stop at $9 and tell the coordinator.
+# The ledger is per machine (air and hub): add both when reporting.
+BUDGET = 9.0
+
+
+def guard(est=0.05):
+    if total_spend() + est > BUDGET:
+        raise SystemExit(f"promo spend would pass ${BUDGET} (ledger {total_spend():.2f}): stop and tell the coordinator")
+
+
 def spend(provider, model, usd, what):
     LEDGER.parent.mkdir(parents=True, exist_ok=True)
     with open(LEDGER, "a") as f:
@@ -58,6 +68,7 @@ def _wav(pcm, out, rate=24000):
 
 
 def _speech(text, voice, out, model="gpt-4o-mini-tts-2025-12-15", style=""):
+    guard()
     r = requests.post("https://api.openai.com/v1/audio/speech",
                       headers={"Authorization": f"Bearer {os.environ['OPENAI_API_KEY']}"},
                       json={"model": model, "voice": voice, "input": text, "instructions": ROLE + " " + style,
