@@ -32,8 +32,8 @@ CAL = [
     ("2026-12-28", "16-igu-pay", ("fb", "channel", "group"), None,
      "Must go before 31.12.2026: the guide screen in the reel shows the 2026 allowance rates."),
     ("2026-12-29", "12-workpermit", ("fb", "channel", "group"),
-     "only after the coordinator's SIRI re-check at 09:41 says the 322 000 kr level and «SIRI does not take applications yet» still hold",
-     "SIRI: 322 000 kr (2026 level), applications not open yet (as of 22.12.2026) — the description says «станом на 22.12.2026»; update the date if re-checked."),
+     "only after the coordinator's SIRI re-check at 09:41 confirms 333 000 kr (2027 level) and applications from 1.01.2027 via SIRI-certified companies",
+     "SIRI: 333 000 kr (2027 level, SIRI news 14.12.2026), application pages from 1.01.2027; the description says «станом на 24.12.2026» — update the date if re-checked."),
     ("2026-12-30", "18-games", ("fb", "channel", "group"), None,
      "Telegram text: number of games (games_total, 120 on 23.12) — re-read prod /api/v1/games."),
     ("2026-12-31", "14-kids", ("fb", "channel", "group"), None,
@@ -60,7 +60,7 @@ LATER = ("Weekly from Wed 13.01: W4 (bus home) or W3 (cheap flights), whichever 
 # Telegram days where the video rides on au-engagement's existing post on the same subject (au-engagement 24.12):
 # their caption, our video/cover/button. Their numbers must match the reel (see caption_must_match).
 CARRIED = {
-    "12-workpermit": "322 000 kr a year (2026 level), full-time, collective agreement, SIRI-certified company; SIRI not taking applications yet (unless re-checked)",
+    "12-workpermit": "333 000 kr a year (2027 level, SIRI), full-time, collective agreement, SIRI-certified company; applications from 1.01.2027",
     "18-games": "game count = prod /api/v1/games on the day",
     "14-kids": "2027: free place up to 224 400 kr household income, partial discount up to 697 099 kr, parents pay at most 21,3 % from 1.01.2027; 2026 limits 218 100 / 677 499 kr until 31.12",
     "19-jan2027": "au-engagement's January-changes text (agreed 23.12)",

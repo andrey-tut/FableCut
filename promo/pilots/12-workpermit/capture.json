@@ -7,13 +7,10 @@
    "settle": 3000,
    "actions": [
     {
-     "wait": 1.0
+     "eval": "(()=>{const el=[...document.querySelectorAll('summary,h2')].find(e=>e.textContent.trim().startsWith('Умови для вас'));window.scrollTo(0,el.getBoundingClientRect().top+scrollY-70)})()"
     },
     {
-     "eval": "(()=>{const el=[...document.querySelectorAll('summary,h2')].find(e=>e.textContent.trim().startsWith('Умови для вас'));window.scrollTo({top:el.getBoundingClientRect().top+scrollY-70,behavior:'smooth'})})()"
-    },
-    {
-     "wait": 7.0
+     "wait": 6.0
     },
     {
      "eval": "(()=>{const el=[...document.querySelectorAll('summary,h2')].find(e=>e.textContent.trim().startsWith('Спецдозвіл чи робочий дозвіл'));window.scrollTo({top:el.getBoundingClientRect().top+scrollY-90,behavior:'smooth'})})()"
@@ -23,5 +20,6 @@
     }
    ]
   }
- }
+ },
+ "note": "24.12: starts straight at «Умови для вас» — the guide's «Коротко» block still says 322 000 (2026 level) on prod; the reel says 333 000 (SIRI 14.12)."
 }

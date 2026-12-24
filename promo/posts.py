@@ -221,22 +221,23 @@ POSTS = [
                    "channel": "yes, same text + video", "stories": "video + stories text"},
      "source": "coordinator-checked IGU material 22.12 (LBK 466/2026, integrationogjob.dk/igu, cabiweb a-kasse 2 weeks)"},
     {"pilot": "12-workpermit", "video": "au-12-workpermit.mp4", "section": "guide_workpermit", "button": "📄 Умови й порівняння",
-     "share_text": "З 1 січня робоча віза для українців — від 322 000 kr на рік: умови й порівняння",
+     "share_text": "З 1 січня робоча віза для українців — від 333 000 kr на рік: умови й порівняння",
      "long": (
-         "<b>З 1 січня для робочої візи українцям вистачить зарплати 322 000 kr. на рік замість 552 000.</b> "
+         "<b>З 1 січня для робочої візи українцям може вистачити зарплати 333 000 kr на рік.</b> "
          "Але не в кожній компанії.\n\n"
          "• робота має бути на повний час і за колективною угодою\n"
          "• компанія спершу отримує окремий сертифікат SIRI\n"
          "• пенсійні внески в цю суму рахуються, житло й авто — ні\n"
-         "• сума за рівнем 2026 року, на 2027-й Dansk Erhverv називає 333 000 kr.\n\n"
+         "• 333 000 kr — рівень 2027 року (SIRI); за звичайною схемою зараз — 552 000 kr\n"
+         "• заяву можна подати з 1.01.2027, коли компанія вже має сертифікат SIRI\n\n"
          "Маєте спецдозвіл? Переходити не обов'язково, його продовжують до 17.03.2028. "
          "Але роки за спецзаконом не рахуються для постійного проживання, а за робочим дозволом рахуються.\n\n"
          "Чи є у вашій компанії overenskomst?"),
-     "stories": "Робоча віза: поріг зарплати знизили. З 1.1 — від 322 000 kr на рік (рівень 2026), "
+     "stories": "Робоча віза: поріг зарплати знизили. З 1.1 — від 333 000 kr на рік (рівень 2027, SIRI), "
                 "з колективною угодою й сертифікатом SIRI. Відкрийте застосунок у @ActiveUkrainians_bot",
      "facts": {},
      "placement": {"topic": "«Робота»",
-                   "when": "coordinator go 22.12 (SIRI rechecked 22.12 16:50: still 322 000 at 2026 level, no application pages); never with «подавайте зараз». If SIRI publishes the 2027 amount or opens applications, only the text changes",
+                   "when": "29.12; 333 000 kr = SIRI news 14.12.2026 (2027 level), applications from 1.01.2027 via a SIRI-certified company (coordinator 24.12, re-voiced); never with «подавайте зараз»",
                    "channel": "yes, same text + video", "stories": "video + stories text"},
      "source": "n8n-ops 4c70fb1 docs/au/laws/IGU-AND-WORK-PERMIT.uk.md (Пост 2)"},
     {"pilot": "13-bank", "video": "au-13-bank.mp4", "section": "guide_bank", "button": "🏦 Банк у Данії",
