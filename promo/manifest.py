@@ -96,9 +96,9 @@ def relabel(url, num, label):
     if "startapp=" in url:
         return re.sub(r"startapp=([A-Za-z0-9_]+?)(?:__[A-Za-z0-9]*)?(?=$|[&\s])", lambda m: f"startapp={m.group(1)}__{label}{num}", url)
     if "start=rz_" in url:
-        # bot deep links: only the _fb suffix is known to the bot (au-together, checked 23.12); channel/group get the plain link
-        # until au-together confirms it accepts _schNN/_sgrNN.
-        return re.sub(r"start=(rz_[a-z_]+?)(?:_fb)?(?=$|[&\s])", lambda m: f"start={m.group(1)}" + ("_fb" if label == "sfb" else ""), url)
+        # bot deep links («Разом»): rz_…_s{ch|gr|fb}NN, two digits, lower case (au-together, live on prod 24.12 11:21);
+        # the old _fb still opens but is counted as plain «fb».
+        return re.sub(r"start=(rz_[a-z_]+?)(?:_fb|_s(?:ch|gr|fb)\d\d)?(?=$|[&\s])", lambda m: f"start={m.group(1)}_{label}{num}", url)
     return url
 
 

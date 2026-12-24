@@ -184,9 +184,9 @@
     "facebook": {
      "title": "З ким пограти в падел у Данії?",
      "description": "Шукаєте, з ким пограти в падел? 🎾\n\nСкажіть боту, що, коли й де. Щойно поруч хтось шукає те саме, він спитає обох. Імена відкриються, лише якщо обоє скажуть «Так». Є теніс, футбол, біг та інші види спорту.\n\nУ що граєте й у якому місті? Пишіть у коментарях, раптом партнер знайдеться просто тут 👇\n\nНадішліть тому, хто давно обіцяє піти з вами на корт.\n\n#падел #українцівданії #данія #спорт #padeldanmark",
-     "first_comment": "Знайти партнера через бота в Telegram 👉 https://t.me/ActiveUkrainians_bot?start=rz_sport_padel_fb",
-     "link": "https://t.me/ActiveUkrainians_bot?start=rz_sport_padel_fb",
-     "src": "rz_sport_padel_fb",
+     "first_comment": "Знайти партнера через бота в Telegram 👉 https://t.me/ActiveUkrainians_bot?start=rz_sport_padel_sfb08",
+     "link": "https://t.me/ActiveUkrainians_bot?start=rz_sport_padel_sfb08",
+     "src": "rz_sport_padel_sfb08",
      "note": "first comment right after publishing, then pin it"
     },
     "telegram_channel": {
@@ -197,7 +197,7 @@
        [
         {
          "text": "🎾 Знайти партнера для падела",
-         "url": "https://t.me/ActiveUkrainians_bot?start=rz_sport_padel"
+         "url": "https://t.me/ActiveUkrainians_bot?start=rz_sport_padel_sch08"
         },
         {
          "text": "📤 Поділитися",
@@ -206,8 +206,8 @@
        ]
       ]
      },
-     "link": "https://t.me/ActiveUkrainians_bot?start=rz_sport_padel",
-     "src": "rz_sport_padel",
+     "link": "https://t.me/ActiveUkrainians_bot?start=rz_sport_padel_sch08",
+     "src": "rz_sport_padel_sch08",
      "live_facts": {
       "sport_kinds": "48 (as of 2026-12-22; au-together sport catalog, counted in the full sport list (bot ?start=rz_sport); the reel links to ?start=rz_sport_padel)"
      }
@@ -220,7 +220,7 @@
        [
         {
          "text": "🎾 Знайти партнера для падела",
-         "url": "https://t.me/ActiveUkrainians_bot?start=rz_sport_padel"
+         "url": "https://t.me/ActiveUkrainians_bot?start=rz_sport_padel_sgr08"
         },
         {
          "text": "📤 Поділитися",
@@ -229,8 +229,8 @@
        ]
       ]
      },
-     "link": "https://t.me/ActiveUkrainians_bot?start=rz_sport_padel",
-     "src": "rz_sport_padel",
+     "link": "https://t.me/ActiveUkrainians_bot?start=rz_sport_padel_sgr08",
+     "src": "rz_sport_padel_sgr08",
      "live_facts": {
       "sport_kinds": "48 (as of 2026-12-22; au-together sport catalog, counted in the full sport list (bot ?start=rz_sport); the reel links to ?start=rz_sport_padel)"
      }
