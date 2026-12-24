@@ -7,9 +7,6 @@
    "settle": 3000,
    "actions": [
     {
-     "eval": "(()=>{const el=[...document.querySelectorAll('summary,h2')].find(e=>e.textContent.trim().startsWith('Умови для вас'));window.scrollTo(0,el.getBoundingClientRect().top+scrollY-70)})()"
-    },
-    {
      "wait": 6.0
     },
     {
@@ -17,6 +14,12 @@
     },
     {
      "wait": 4.8
+    }
+   ],
+   "pre": [
+    {
+     "eval": "(async()=>{let el;for(let i=0;i<80&&!(el=[...document.querySelectorAll('summary,h2')].find(e=>e.textContent.trim().startsWith('Умови для вас')));i++)await new Promise(r=>setTimeout(r,100));if(!el)throw new Error('no «Умови для вас»');window.scrollTo(0,el.getBoundingClientRect().top+scrollY-70)})()",
+     "wait": 900
     }
    ]
   }

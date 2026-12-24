@@ -13,7 +13,7 @@ actions: {"wait": s} · {"scroll": px, "dur": s} · {"tap": "css selector" | [x,
          · {"type": "text", "sel": css} · {"select": [css, value]} · {"eval": js} · {"key": k} · {"focus": [x, y]}
          · {"drag": [x0, y0, x1, y1] | "js returning [x0,y0,x1,y1] or null (evaluated in `frame`)", "frame": css, "dur": s}
            — a finger drag with mouse events; recorded as "drags" [{t, dur, x0, y0, x1, y1}] for compose's finger dot
-shot keys (prod): route, settle, css, pre, still, block (URL globs answered {"ok":true}), file (local page instead)
+shot keys (prod): route, settle, css, pre (css | {eval} | {frame,sel} | {until,…}), still, block (URL globs answered {"ok":true}), file (local page instead)
   pre items: "css" (click) · {"frame": css, "sel": css} (click inside the game iframe)
              · {"frame": css, "until": js, "retry": css, "tries": n} (click `retry` in the frame until `until` is truthy, e.g. a new deal)
 spec/shot "fullscreen": true — Telegram's full-screen mode (Bot API 8.0, ios): a test TelegramWebviewProxy answers
@@ -311,6 +311,8 @@ def main_prod(pilot, spec, only):
                         fr.locator(sel["retry"]).first.click(); page.wait_for_timeout(700)
                     else:
                         raise SystemExit(f"{name}: pre condition never met")
+                elif "eval" in sel:                  # untimed script, e.g. jump to a section before filming
+                    page.evaluate(sel["eval"])
                 else:
                     page.frame_locator(sel["frame"]).locator(sel["sel"]).first.click()
                 page.wait_for_timeout(sel.get("wait", 1200) if isinstance(sel, dict) else 1200)
