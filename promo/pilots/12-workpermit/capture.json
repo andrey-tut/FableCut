@@ -10,7 +10,7 @@
      "wait": 6.0
     },
     {
-     "eval": "(()=>{const el=[...document.querySelectorAll('summary,h2')].find(e=>e.textContent.trim().startsWith('Спецдозвіл чи робочий дозвіл'));window.scrollTo({top:el.getBoundingClientRect().top+scrollY-90,behavior:'smooth'})})()"
+     "eval": "(()=>{const el=[...document.querySelectorAll('summary,h2')].find(e=>/^(Дозвіл за спецзаконом|Спецдозвіл) чи робочий дозвіл/.test(e.textContent.trim()));window.scrollTo({top:el.getBoundingClientRect().top+scrollY-90,behavior:'smooth'})})()"
     },
     {
      "wait": 4.8
