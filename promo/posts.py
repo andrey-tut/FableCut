@@ -36,11 +36,11 @@ POSTS = [
          "Склад, прибирання та інші сфери — по всій Данії."),
      "stories": "💼 {jobs_no_danish} вакансії в Данії, де вистачить англійської. Назви — українською, найближчі — зверху. "
                 "Відкрийте застосунок у @ActiveUkrainians_bot",
-     "facts": {"jobs_no_danish": {"value": "672", "as_of": "2026-12-24",
+     "facts": {"jobs_no_danish": {"value": "642", "as_of": "2026-12-24",
                                   "source": "mini app #/jobs, chip «🇬🇧 Без данської (N)» = GET /api/v1/jobs english_total",
                                   "note": "Ukrainian plural: 2–4 → «вакансії», 5–20 → «вакансій», 21/31… → «вакансія»"}},
      "placement": {"topic": "9 «Робота, пошук»",
-                   "when": "HOLD 24.12: frame shows 83 and the voice says «десятки»; wait for au-miniapp on the jobs screen + a new voice take + a new frame. Then Tue or Wed 18:00 — not Monday, the scheduled «AU · post · jobs» already lands in this topic at 09:00",
+                   "when": "READY 24.12 (new frame from prod, voice «сотні вакансій»); day per the manifest. Tue or Wed 18:00 — not Monday, the scheduled «AU · post · jobs» already lands in this topic at 09:00",
                    "channel": "yes, same text + video", "stories": "video + stories text"}},
     {"pilot": "02-weekend", "video": "au-02-weekend.mp4", "section": "events",
      "share_text": "Усі українські події в Данії в одній Афіші",

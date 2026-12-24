@@ -7,7 +7,7 @@ Telegram HTML. Живі цифри — станом на 21–22.12.2026 (11–1
 
 ## 01-jobs — `au-01-jobs.mp4`
 
-**Куди:** топік 9 «Робота, пошук»; коли: HOLD 24.12: frame shows 83 and the voice says «десятки»; wait for au-miniapp on the jobs screen + a new voice take + a new frame. Then Tue or Wed 18:00 — not Monday, the scheduled «AU · post · jobs» already lands in this topic at 09:00. Канал: yes, same text + video. Сторіз: video + stories text.
+**Куди:** топік 9 «Робота, пошук»; коли: READY 24.12 (new frame from prod, voice «сотні вакансій»); day per the manifest. Tue or Wed 18:00 — not Monday, the scheduled «AU · post · jobs» already lands in this topic at 09:00. Канал: yes, same text + video. Сторіз: video + stories text.
 
 **Довгий (289 симв.)**
 
@@ -16,7 +16,7 @@ Telegram HTML. Живі цифри — станом на 21–22.12.2026 (11–1
 
 У застосунку є фільтр «🇬🇧 Без данської» — вакансії, де вистачить англійської.
 
-• зараз там <b>672 вакансії</b>
+• зараз там <b>642 вакансії</b>
 • кожна назва перекладена українською, поруч — оригінал
 • вкажіть свою адресу — найближчі будуть зверху
 
@@ -27,9 +27,9 @@ Telegram HTML. Живі цифри — станом на 21–22.12.2026 (11–1
 **Сторіз (135 симв.)**
 
 ```
-💼 672 вакансії в Данії, де вистачить англійської. Назви — українською, найближчі — зверху. Відкрийте застосунок у @ActiveUkrainians_bot
+💼 642 вакансії в Данії, де вистачить англійської. Назви — українською, найближчі — зверху. Відкрийте застосунок у @ActiveUkrainians_bot
 ```
-**Живі факти:** `jobs_no_danish` = 672 (mini app #/jobs, chip «🇬🇧 Без данської (N)» = GET /api/v1/jobs english_total)
+**Живі факти:** `jobs_no_danish` = 642 (mini app #/jobs, chip «🇬🇧 Без данської (N)» = GET /api/v1/jobs english_total)
 
 
 ## 02-weekend — `au-02-weekend.mp4`
