@@ -2,7 +2,7 @@
 
 Telegram HTML (b, i, a). Live facts are marked in `facts` with the value seen on 2026-12-21 and where to re-read it:
 refresh them on the publish day (au-engagement publishes; nothing is posted from here).
-Limits: long ≤ 600 visible chars, stories ≤ 200. Money always with 2 decimals.
+Limits: long ≤ 1 024 visible chars (Telegram caption; guideline 600 — shorten a bullet, never the question or a condition), stories ≤ 200. Money always with 2 decimals.
 """
 import html, json, pathlib, re, urllib.parse
 
@@ -331,7 +331,8 @@ POSTS = [
          "• вчитися можна до 5 років від дня, коли вам дозволили почати, а не від приїзду; для багатьох це весна 2027 — свою дату запитайте в комуні\n"
          "• хворіли, були в декреті або працювали щонайменше 30 годин на тиждень без løntilskud і через це не могли ходити на уроки — комуна має дати стільки ж часу додатково; попросіть про це й додайте довідку\n"
          "• не встигли — комуна може дозволити вчитися далі, але не мусить\n\n"
-         "Просіть відповідь письмово. Готові листи в комуну данською, з перекладом, — у застосунку."),
+         "Просіть відповідь письмово. Готові листи в комуну данською, з перекладом, — у застосунку.\n\n"
+         "Ви вже знаєте свою дату?"),
      "stories": "⏳ Приїхали навесні 2022? Безкоштовні уроки данської можуть скоро закінчитися. "
                 "Готові листи в комуну — у @ActiveUkrainians_bot",
      "facts": {},
@@ -403,7 +404,11 @@ def main():
                    "**Ритм:** один ролик на день, ніколи кілька за раз (координатор 23.12: 22.12 шість роликів вийшли за 21 хвилину, і кожен зібрав 2–5 с перегляду).\n"]
     for p in POSTS:
         long_, stories = fill(p["long"], p["facts"]), fill(p["stories"], p["facts"])
-        assert visible(long_) <= 600, (p["pilot"], visible(long_))
+        # Telegram's caption limit is 1 024; 600 is our guideline. Over it: shorten a bullet, never the closing
+        # question or a condition (coordinator 24.12).
+        assert visible(long_) <= 1024, (p["pilot"], visible(long_))
+        if visible(long_) > 600:
+            print(f"  note: {p['pilot']} is {visible(long_)} chars (guideline 600)")
         assert visible(stories) <= 200, (p["pilot"], visible(stories))
         assert "датськ" not in long_ + stories and "підтвердити номер" not in long_ + stories
         btn = p.get("button", "📱 Відкрити застосунок")
