@@ -7,6 +7,10 @@
 # Not 03:30–07:05. Stops if release_check.py finds a missing block.
 set -e
 cd "$(dirname "$0")"
+# hub has no system ffmpeg: use the static one in the venv (see README «Rendering on hub")
+if [ -x .venv/bin/ffmpeg ]; then
+  V=$PWD/.venv/bin; export PATH=$V:$PATH HYPERFRAMES_FFMPEG_PATH=$V/ffmpeg HYPERFRAMES_FFPROBE_PATH=$V/ffprobe
+fi
 PILOTS=${@:-"21-danish 22-lapse 19-jan2027"}
 .venv/bin/python release_check.py $PILOTS
 for p in $PILOTS; do
