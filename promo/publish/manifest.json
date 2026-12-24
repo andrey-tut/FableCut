@@ -467,82 +467,6 @@
   },
   {
    "date": "2026-12-30",
-   "reel": "14-kids",
-   "topic": "Садок",
-   "status": "go",
-   "condition": null,
-   "video": {
-    "path": "/Users/mac/Developer/FableCut/promo/pilots/14-kids/out/au-14-kids.mp4",
-    "bytes": 4726579,
-    "sha256": "ef655848853d09dd1ec9721486727c6689a124ce37a83f604994b6fc0742eeed",
-    "duration_s": 31.38
-   },
-   "cover": {
-    "path": "/Users/mac/Developer/FableCut/promo/pilots/14-kids/out/au-14-kids-cover.png",
-    "bytes": 2079806,
-    "sha256": "d7061d1e80ff5b7f8141c2a0a5d94311432fee3977e9248801b395bfcee16762"
-   },
-   "srt": {
-    "path": "/Users/mac/Developer/FableCut/promo/pilots/14-kids/out/au-14-kids.srt",
-    "bytes": 1070,
-    "sha256": "32928879ac6f0f5deab8ad9bbd4dbe51a22c1bcfefe4481671a2f2f88998d37a"
-   },
-   "recheck_on_the_day": "Daycare limits: the description says 2027 limits apply from 1.01 and 2026 limits until 31.12 — still right on 30.12.",
-   "places": {
-    "facebook": {
-     "title": "Садок у Данії може бути безкоштовним",
-     "description": "Садок у Данії може бути безкоштовним 👧\n\nЯкщо дохід родини до 224 400 kr на рік, за місце не платять. До 697 099 kr — часткова знижка. Виховуєте дитину самі? Межа вища.\n\nЗ 1 січня 2027 року батьки платитимуть не більше 21,3 % вартості місця замість 25 %, а ціну визначає комуна.\n\nКомуна має дати місце дитині з 26 тижнів, зазвичай протягом 3 місяців після заяви. Заяву на знижку (friplads) подають онлайн у своїй комуні.\n\nСкільки ви чекали на місце в садку? 👇\n\nЦе межі на 2027 рік. До 31 грудня діють межі 2026 року: 218 100 і 677 499 kr.\n\n#українцівданії #данія #садок #дітивданії #friplads",
-     "first_comment": "Садок, школа й дитяча допомога, відкривається в Telegram 👉 https://t.me/ActiveUkrainians_bot?startapp=guide_kids__sfb14",
-     "link": "https://t.me/ActiveUkrainians_bot?startapp=guide_kids__sfb14",
-     "src": "guide_kids__sfb14",
-     "note": "first comment right after publishing, then pin it"
-    },
-    "telegram_channel": {
-     "parse_mode": "HTML",
-     "text_html": "<b>Садок у Данії може бути безкоштовним.</b> Якщо дохід родини до 224 400 kr на рік, за місце не платять.\n\n• До 697 099 kr — часткова знижка\n• Виховуєте дитину самі? Межа вища\n• Місце дають з 26 тижнів, зазвичай протягом 3 місяців після заяви\n• Заяву на знижку (friplads) подають онлайн у своїй комуні\n\nЦе межі на 2027 рік. До 31 грудня діють межі 2026 року: 218 100 і 677 499 kr.\n\nСкільки ви чекали на місце в садку?",
-     "reply_markup": {
-      "inline_keyboard": [
-       [
-        {
-         "text": "👧 Діти в Данії",
-         "url": "https://t.me/ActiveUkrainians_bot/app?startapp=guide_kids__sch14"
-        },
-        {
-         "text": "📤 Поділитися",
-         "url": "https://t.me/share/url?url=https%3A%2F%2Ft.me%2FActiveUkrainians_bot%2Fapp%3Fstartapp%3Dguide_kids&text=%D0%A1%D0%B0%D0%B4%D0%BE%D0%BA%20%D1%83%20%D0%94%D0%B0%D0%BD%D1%96%D1%97%20%D0%BC%D0%BE%D0%B6%D0%B5%20%D0%B1%D1%83%D1%82%D0%B8%20%D0%B1%D0%B5%D0%B7%D0%BA%D0%BE%D1%88%D1%82%D0%BE%D0%B2%D0%BD%D0%B8%D0%BC%3A%20%D0%BC%D0%B5%D0%B6%D1%96%20%D0%B4%D0%BE%D1%85%D0%BE%D0%B4%D1%83%20%D0%B9%20%D0%B7%D0%B0%D1%8F%D0%B2%D0%B0%20%D0%BD%D0%B0%20%D0%B7%D0%BD%D0%B8%D0%B6%D0%BA%D1%83"
-        }
-       ]
-      ]
-     },
-     "link": "https://t.me/ActiveUkrainians_bot/app?startapp=guide_kids__sch14",
-     "src": "guide_kids__sch14",
-     "live_facts": {}
-    },
-    "telegram_group": {
-     "parse_mode": "HTML",
-     "text_html": "<b>Садок у Данії може бути безкоштовним.</b> Якщо дохід родини до 224 400 kr на рік, за місце не платять.\n\n• До 697 099 kr — часткова знижка\n• Виховуєте дитину самі? Межа вища\n• Місце дають з 26 тижнів, зазвичай протягом 3 місяців після заяви\n• Заяву на знижку (friplads) подають онлайн у своїй комуні\n\nЦе межі на 2027 рік. До 31 грудня діють межі 2026 року: 218 100 і 677 499 kr.\n\nСкільки ви чекали на місце в садку?",
-     "reply_markup": {
-      "inline_keyboard": [
-       [
-        {
-         "text": "👧 Діти в Данії",
-         "url": "https://t.me/ActiveUkrainians_bot/app?startapp=guide_kids__sgr14"
-        },
-        {
-         "text": "📤 Поділитися",
-         "url": "https://t.me/share/url?url=https%3A%2F%2Ft.me%2FActiveUkrainians_bot%2Fapp%3Fstartapp%3Dguide_kids&text=%D0%A1%D0%B0%D0%B4%D0%BE%D0%BA%20%D1%83%20%D0%94%D0%B0%D0%BD%D1%96%D1%97%20%D0%BC%D0%BE%D0%B6%D0%B5%20%D0%B1%D1%83%D1%82%D0%B8%20%D0%B1%D0%B5%D0%B7%D0%BA%D0%BE%D1%88%D1%82%D0%BE%D0%B2%D0%BD%D0%B8%D0%BC%3A%20%D0%BC%D0%B5%D0%B6%D1%96%20%D0%B4%D0%BE%D1%85%D0%BE%D0%B4%D1%83%20%D0%B9%20%D0%B7%D0%B0%D1%8F%D0%B2%D0%B0%20%D0%BD%D0%B0%20%D0%B7%D0%BD%D0%B8%D0%B6%D0%BA%D1%83"
-        }
-       ]
-      ]
-     },
-     "link": "https://t.me/ActiveUkrainians_bot/app?startapp=guide_kids__sgr14",
-     "src": "guide_kids__sgr14",
-     "live_facts": {}
-    }
-   }
-  },
-  {
-   "date": "2026-12-31",
    "reel": "18-games",
    "topic": "Ігри на весь екран",
    "status": "go",
@@ -618,6 +542,82 @@
      "live_facts": {
       "games_total": "120 ігор (as of 2026-12-23; prod /api/v1/games as QA 061, 23.12 15:23: 120 games, all with covers (re-check on the day of posting))"
      }
+    }
+   }
+  },
+  {
+   "date": "2026-12-31",
+   "reel": "14-kids",
+   "topic": "Садок",
+   "status": "go",
+   "condition": null,
+   "video": {
+    "path": "/Users/mac/Developer/FableCut/promo/pilots/14-kids/out/au-14-kids.mp4",
+    "bytes": 4726579,
+    "sha256": "ef655848853d09dd1ec9721486727c6689a124ce37a83f604994b6fc0742eeed",
+    "duration_s": 31.38
+   },
+   "cover": {
+    "path": "/Users/mac/Developer/FableCut/promo/pilots/14-kids/out/au-14-kids-cover.png",
+    "bytes": 2079806,
+    "sha256": "d7061d1e80ff5b7f8141c2a0a5d94311432fee3977e9248801b395bfcee16762"
+   },
+   "srt": {
+    "path": "/Users/mac/Developer/FableCut/promo/pilots/14-kids/out/au-14-kids.srt",
+    "bytes": 1070,
+    "sha256": "32928879ac6f0f5deab8ad9bbd4dbe51a22c1bcfefe4481671a2f2f88998d37a"
+   },
+   "recheck_on_the_day": "Daycare limits: the description says 2027 limits apply from 1.01 and 2026 limits until 31.12 — still right on 31.12, must not slip to 1.01.",
+   "places": {
+    "facebook": {
+     "title": "Садок у Данії може бути безкоштовним",
+     "description": "Садок у Данії може бути безкоштовним 👧\n\nЯкщо дохід родини до 224 400 kr на рік, за місце не платять. До 697 099 kr — часткова знижка. Виховуєте дитину самі? Межа вища.\n\nЗ 1 січня 2027 року батьки платитимуть не більше 21,3 % вартості місця замість 25 %, а ціну визначає комуна.\n\nКомуна має дати місце дитині з 26 тижнів, зазвичай протягом 3 місяців після заяви. Заяву на знижку (friplads) подають онлайн у своїй комуні.\n\nСкільки ви чекали на місце в садку? 👇\n\nЦе межі на 2027 рік. До 31 грудня діють межі 2026 року: 218 100 і 677 499 kr.\n\n#українцівданії #данія #садок #дітивданії #friplads",
+     "first_comment": "Садок, школа й дитяча допомога, відкривається в Telegram 👉 https://t.me/ActiveUkrainians_bot?startapp=guide_kids__sfb14",
+     "link": "https://t.me/ActiveUkrainians_bot?startapp=guide_kids__sfb14",
+     "src": "guide_kids__sfb14",
+     "note": "first comment right after publishing, then pin it"
+    },
+    "telegram_channel": {
+     "parse_mode": "HTML",
+     "text_html": "<b>Садок у Данії може бути безкоштовним.</b> Якщо дохід родини до 224 400 kr на рік, за місце не платять.\n\n• До 697 099 kr — часткова знижка\n• Виховуєте дитину самі? Межа вища\n• Місце дають з 26 тижнів, зазвичай протягом 3 місяців після заяви\n• Заяву на знижку (friplads) подають онлайн у своїй комуні\n\nЦе межі на 2027 рік. До 31 грудня діють межі 2026 року: 218 100 і 677 499 kr.\n\nСкільки ви чекали на місце в садку?",
+     "reply_markup": {
+      "inline_keyboard": [
+       [
+        {
+         "text": "👧 Діти в Данії",
+         "url": "https://t.me/ActiveUkrainians_bot/app?startapp=guide_kids__sch14"
+        },
+        {
+         "text": "📤 Поділитися",
+         "url": "https://t.me/share/url?url=https%3A%2F%2Ft.me%2FActiveUkrainians_bot%2Fapp%3Fstartapp%3Dguide_kids&text=%D0%A1%D0%B0%D0%B4%D0%BE%D0%BA%20%D1%83%20%D0%94%D0%B0%D0%BD%D1%96%D1%97%20%D0%BC%D0%BE%D0%B6%D0%B5%20%D0%B1%D1%83%D1%82%D0%B8%20%D0%B1%D0%B5%D0%B7%D0%BA%D0%BE%D1%88%D1%82%D0%BE%D0%B2%D0%BD%D0%B8%D0%BC%3A%20%D0%BC%D0%B5%D0%B6%D1%96%20%D0%B4%D0%BE%D1%85%D0%BE%D0%B4%D1%83%20%D0%B9%20%D0%B7%D0%B0%D1%8F%D0%B2%D0%B0%20%D0%BD%D0%B0%20%D0%B7%D0%BD%D0%B8%D0%B6%D0%BA%D1%83"
+        }
+       ]
+      ]
+     },
+     "link": "https://t.me/ActiveUkrainians_bot/app?startapp=guide_kids__sch14",
+     "src": "guide_kids__sch14",
+     "live_facts": {}
+    },
+    "telegram_group": {
+     "parse_mode": "HTML",
+     "text_html": "<b>Садок у Данії може бути безкоштовним.</b> Якщо дохід родини до 224 400 kr на рік, за місце не платять.\n\n• До 697 099 kr — часткова знижка\n• Виховуєте дитину самі? Межа вища\n• Місце дають з 26 тижнів, зазвичай протягом 3 місяців після заяви\n• Заяву на знижку (friplads) подають онлайн у своїй комуні\n\nЦе межі на 2027 рік. До 31 грудня діють межі 2026 року: 218 100 і 677 499 kr.\n\nСкільки ви чекали на місце в садку?",
+     "reply_markup": {
+      "inline_keyboard": [
+       [
+        {
+         "text": "👧 Діти в Данії",
+         "url": "https://t.me/ActiveUkrainians_bot/app?startapp=guide_kids__sgr14"
+        },
+        {
+         "text": "📤 Поділитися",
+         "url": "https://t.me/share/url?url=https%3A%2F%2Ft.me%2FActiveUkrainians_bot%2Fapp%3Fstartapp%3Dguide_kids&text=%D0%A1%D0%B0%D0%B4%D0%BE%D0%BA%20%D1%83%20%D0%94%D0%B0%D0%BD%D1%96%D1%97%20%D0%BC%D0%BE%D0%B6%D0%B5%20%D0%B1%D1%83%D1%82%D0%B8%20%D0%B1%D0%B5%D0%B7%D0%BA%D0%BE%D1%88%D1%82%D0%BE%D0%B2%D0%BD%D0%B8%D0%BC%3A%20%D0%BC%D0%B5%D0%B6%D1%96%20%D0%B4%D0%BE%D1%85%D0%BE%D0%B4%D1%83%20%D0%B9%20%D0%B7%D0%B0%D1%8F%D0%B2%D0%B0%20%D0%BD%D0%B0%20%D0%B7%D0%BD%D0%B8%D0%B6%D0%BA%D1%83"
+        }
+       ]
+      ]
+     },
+     "link": "https://t.me/ActiveUkrainians_bot/app?startapp=guide_kids__sgr14",
+     "src": "guide_kids__sgr14",
+     "live_facts": {}
     }
    }
   },
@@ -1069,7 +1069,7 @@
    "topic": "Садок",
    "fb_title": "Садок у Данії може бути безкоштовним",
    "section": "guide_kids",
-   "scheduled": "2026-12-30"
+   "scheduled": "2026-12-31"
   },
   {
    "reel": "15-deals",
@@ -1090,7 +1090,7 @@
    "topic": "Ігри на весь екран",
    "fb_title": "У поїзді нудно? 120 ігор просто в Telegram",
    "section": "games",
-   "scheduled": "2026-12-31"
+   "scheduled": "2026-12-30"
   },
   {
    "reel": "19-jan2027",

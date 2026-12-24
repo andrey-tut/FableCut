@@ -10,8 +10,8 @@
 | 2026-12-27 | 11-igu | facebook, telegram_channel, telegram_group | — | IGU from 1.01.2027: guide_igu unchanged on prod (open it once). |
 | 2026-12-28 | 16-igu-pay | facebook, telegram_channel, telegram_group | — | Must go before 31.12.2026: the guide screen in the reel shows the 2026 allowance rates. |
 | 2026-12-29 | 12-workpermit | facebook, telegram_channel, telegram_group | only after the coordinator's SIRI re-check at 09:41 says the 322 000 kr level and «SIRI does not take applications yet» still hold | SIRI: 322 000 kr (2026 level), applications not open yet (as of 22.12.2026) — the description says «станом на 22.12.2026»; update the date if re-checked. |
-| 2026-12-30 | 14-kids | facebook, telegram_channel, telegram_group | — | Daycare limits: the description says 2027 limits apply from 1.01 and 2026 limits until 31.12 — still right on 30.12. |
-| 2026-12-31 | 18-games | facebook, telegram_channel, telegram_group | — | Telegram text: number of games (games_total, 120 on 23.12) — re-read prod /api/v1/games. |
+| 2026-12-30 | 18-games | facebook, telegram_channel, telegram_group | — | Telegram text: number of games (games_total, 120 on 23.12) — re-read prod /api/v1/games. |
+| 2026-12-31 | 14-kids | facebook, telegram_channel, telegram_group | — | Daycare limits: the description says 2027 limits apply from 1.01 and 2026 limits until 31.12 — still right on 31.12, must not slip to 1.01. |
 | 2027-01-01 | 24-diploma | facebook, telegram_channel, telegram_group | — | No live numbers. Doctors' stop «до кінця 2027» unchanged on stps.dk. |
 | 2027-01-02 | 19-jan2027 | facebook, telegram_channel, telegram_group | only if L 64 (dental) passed — the coordinator says by 1.01; otherwise the phone frame is re-recorded first and this day moves | Telegram: no separate post — au-engagement posts its own January-changes text at 10:30 with this video (agreed 23.12). Child benefit amounts 2027. |
 | 2027-01-03 | 23-phone | facebook, telegram_channel, telegram_group | — | The operators' arrangement runs to 4.03.2027 — must be out by the end of January; take it down after the 1.03.2027 re-check. |
