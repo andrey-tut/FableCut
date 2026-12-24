@@ -61,8 +61,25 @@
    ]
   },
   {
+   "type": "phone",
+   "from": "w:47",
+   "shots": [
+    {
+     "src": "guide.mp4",
+     "at": "w:47",
+     "media_start": 0.5
+    }
+   ],
+   "labels": [
+    {
+     "at": "w:47",
+     "text": "🇺🇦 Український номер — <em>коротко</em>"
+    }
+   ]
+  },
+  {
    "type": "cta",
-   "from": "w:51",
+   "from": "w:52",
    "line": "Деталі —<br>у застосунку",
    "line_size": 64,
    "button": "📱 Телефон і SIM"

@@ -64,14 +64,23 @@
    ]
   },
   {
-   "type": "card",
+   "type": "phone",
    "from": "w:49",
-   "headline": "Як подати —\n<em>коротко</em>",
-   "items": [
+   "shots": [
     {
-     "at": "w:50",
-     "icon": "📄",
-     "text": "Заява онлайн — <em>і без MitID</em>"
+     "src": "guide.mp4",
+     "at": "w:49",
+     "media_start": 0.5
+    }
+   ],
+   "labels": [
+    {
+     "at": "w:49",
+     "text": "🎓 Як подати — <em>коротко</em>"
+    },
+    {
+     "at": "w:51",
+     "text": "📄 Заява онлайн — <em>і без MitID</em>"
     }
    ]
   },
