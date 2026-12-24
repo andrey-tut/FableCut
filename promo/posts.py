@@ -36,7 +36,7 @@ POSTS = [
          "Склад, прибирання та інші сфери — по всій Данії."),
      "stories": "💼 {jobs_no_danish} вакансії в Данії, де вистачить англійської. Назви — українською, найближчі — зверху. "
                 "Відкрийте застосунок у @ActiveUkrainians_bot",
-     "facts": {"jobs_no_danish": {"value": "83", "as_of": "2026-12-21",
+     "facts": {"jobs_no_danish": {"value": "672", "as_of": "2026-12-24",
                                   "source": "mini app #/jobs, chip «🇬🇧 Без данської (N)» = GET /api/v1/jobs english_total",
                                   "note": "Ukrainian plural: 2–4 → «вакансії», 5–20 → «вакансій», 21/31… → «вакансія»"}},
      "placement": {"topic": "9 «Робота, пошук»",
@@ -119,7 +119,7 @@ POSTS = [
          "<i>Спотова ціна біржі — без мережевих тарифів і податків; найдешевші години ті самі.</i>"),
      "stories": "💡 Коли вмикати пралку? Ціна електрики по годинах і найдешевше пальне поруч. "
                 "Відкрийте застосунок у @ActiveUkrainians_bot",
-     "facts": {"fuel_min": {"value": "13,49 kr", "as_of": "2026-12-22",
+     "facts": {"fuel_min": {"value": "13,49 kr", "as_of": "2026-12-24",
                             "source": "mini app #/household «Найнижча ціна в Данії» (Бензин 95 E10; Q8 and F24 only)"}},
      "placement": {"topic": "general chat — coordinator picks", "when": "Mon or Tue 19:00 — evening chores",
                    "channel": "yes, same text + video", "stories": "video + stories text"}},
