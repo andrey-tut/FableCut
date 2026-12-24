@@ -30,6 +30,18 @@ promo/.venv/bin/python promo/posts.py                            # Telegram text
   - 5 random words: a frame (`qa/sync-*.png`) plus a 1.6 s audio window transcribed.
   - Look at the frames: the highlighted word must be the spoken one.
 
+## Rendering on hub (set up 2026-12-24)
+
+hub has no system ffmpeg. The venv holds static `ffmpeg`/`ffprobe` 6.0 (eugeneware/ffmpeg-static b6.1.1, darwin-arm64, SHA-256 checked).
+HyperFrames ignores binaries found inside the project by name, so point it at them:
+
+```bash
+V=$PWD/promo/.venv/bin; export PATH=$V:$PATH HYPERFRAMES_FFMPEG_PATH=$V/ffmpeg HYPERFRAMES_FFPROBE_PATH=$V/ffprobe
+python promo/finish.py promo/pilots/19-jan2027      # about 1 min on hub
+```
+
+Venv packages: playwright, numpy, requests, num2words. `promo/media/` is gitignored: rsync it from air.
+
 ## Screen recordings without stand access
 
 `capture.py` serves a copy of the au-miniapp `public/` folder (never its `.env`) with `php -S` and stubs `Telegram.WebApp`. It answers `/api/v1/*`
