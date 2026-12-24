@@ -7,7 +7,7 @@ Telegram HTML. Живі цифри — станом на 21–22.12.2026 (11–1
 
 ## 01-jobs — `au-01-jobs.mp4`
 
-**Куди:** топік 9 «Робота, пошук»; коли: Tue or Wed 18:00 — not Monday, the scheduled «AU · post · jobs» already lands in this topic at 09:00. Канал: yes, same text + video. Сторіз: video + stories text.
+**Куди:** топік 9 «Робота, пошук»; коли: HOLD 24.12: frame shows 83 and the voice says «десятки»; wait for au-miniapp on the jobs screen + a new voice take + a new frame. Then Tue or Wed 18:00 — not Monday, the scheduled «AU · post · jobs» already lands in this topic at 09:00. Канал: yes, same text + video. Сторіз: video + stories text.
 
 **Довгий (289 симв.)**
 
