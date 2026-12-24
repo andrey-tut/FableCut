@@ -29,6 +29,12 @@ def parse(vo):
     return toks, spoken
 
 
+def tts_text(vo):
+    """Spoken text WITH the script's dashes and final punctuation (parse() drops bare dashes into the caption).
+    Used for the holos engine, whose front-end turns « — » into a pause; the coral path is unchanged."""
+    return re.sub(r"\s+", " ", TOK.sub(lambda m: m.group(2) if m.group(1) else m.group(0), vo)).strip()
+
+
 def key(w):
     n = norm(w)
     return n[0] if n else ""
@@ -87,10 +93,10 @@ def main(d, force=False):
     toks, spoken = parse(sc["vo"])
     vo = d / "assets" / "vo.wav"
     if force or not vo.exists():
-        r = take(spoken, vo, tries=sc.get("tries", 3), engine=sc.get("engine", "speech"), voice=sc.get("voice", DEFAULT_VOICE))
+        r = take(tts_text(sc["vo"]) if sc.get("engine") == "holos" else spoken, vo, tries=sc.get("tries", 3), engine=sc.get("engine", "speech"), voice=sc.get("voice", DEFAULT_VOICE))
         print("take", {k: r[k] for k in ("ratio_4o", "ratio_whisper", "ends_ok", "ok")}, "\n heard:", r["heard_4o"])
         (d / "vo_check.json").write_text(json.dumps(r, ensure_ascii=False, indent=1))
-    j = transcribe(vo, "whisper-1", words=True)
+    j = transcribe(vo, "local" if sc.get("engine") == "holos" else "whisper-1", words=True)
     sw = [w for t in toks for w in t["spoken"]]
     times, cov = align(sw, j["words"])
     words, k = [], 0

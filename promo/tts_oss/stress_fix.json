@@ -1,0 +1,11 @@
+{
+ "_": "Plain word (lowercase, no marks) -> correct stress. ukrainian-word-stress mistakes found in the Holos runs of 24.12 (14-kids test, 7 weekly scripts, 22 reserve lines); holos_say.py applies them to every script.",
+ "дванадцяти": "двана́дцяти",
+ "закінчитися": "закі́нчитися",
+ "самі": "самі́",
+ "нічого": "нічо́го",
+ "ігри": "і́гри",
+ "завжди": "завжди́",
+ "свята": "свя́та",
+ "договір": "догові́р"
+}

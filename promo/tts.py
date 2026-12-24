@@ -5,6 +5,9 @@ Engines (keys only from FableCut/.env):
   realtime — OpenAI gpt-realtime-2.1 / -mini over WebSocket (OpenAI's replacement; may drift from the text → ASR gate)
   gemini   — Gemini 3.8 Flash TTS via AI Studio key (free tier: a few calls/day; billing not enabled by decision)
   piper    — local Piper uk_UA (free, offline; robotic — fallback only)
+  holos    — local HolosTTS (MIT, MLX on Apple silicon, free). Forced stress: "+" after the stressed vowel (Му+дрого);
+             known front-end mistakes live in promo/tts_oss/stress_fix.json and ipa_fix.json. Venvs: promo/tts_oss/setup.sh
+             (hub). Its takes are checked by the free local whisper (promo/tts_oss/local_asr.py), not the paid API.
 
 Every take goes through asr_check(): whisper-1 + gpt-4o-transcribe vs the script; a take that drops/adds words fails.
 
@@ -121,6 +124,18 @@ def _piper(text, voice, out, **_):
                    input=text.lower().encode(), check=True, capture_output=True)
 
 
+OSS = ROOT / "promo" / "build" / "tts-oss"
+HOLOS_PY = os.environ.get("HOLOS_PY", str(OSS / "holos" / "bin" / "python"))
+ASR_PY = os.environ.get("LOCAL_ASR_PY", str(OSS / "evalenv" / "bin" / "python"))
+
+
+def _holos(text, voice, out, speed=1.0, **_):
+    r = subprocess.run([HOLOS_PY, str(ROOT / "promo" / "tts_oss" / "holos_say.py"), "--voice", voice or "Speaker_67",
+                        "--speed", str(speed), "--out", str(out)], input=text.encode(), capture_output=True)
+    if r.returncode:
+        raise RuntimeError(r.stderr.decode()[-2000:])
+
+
 def ff(*a):
     subprocess.run([FF, "-y", "-hide_banner", "-loglevel", "error", *map(str, a)], check=True)
 
@@ -136,12 +151,16 @@ def tts(text, out, engine="speech", voice="coral", model=None, style=""):
         _gemini(text, voice, raw, model or "gemini-3.8-flash-tts", style)
     elif engine == "piper":
         _piper(text, voice, raw)
+    elif engine == "holos":
+        _holos(text, voice, raw)
     else:
         raise ValueError(engine)
-    # trim both ends, cap inner pauses at ~0.3 s, -16 LUFS, 48 kHz mono
+    # trim both ends, cap inner pauses at ~0.3 s, -16 LUFS, 48 kHz mono. Holos pauses are set by holos_say.py, and the
+    # pause cap clips its quiet word endings («відкрийте» → «відкритка»), so holos skips that one step.
+    cap = "" if engine == "holos" else \
+        "silenceremove=stop_periods=-1:stop_duration=0.12:stop_threshold=-38dB:stop_silence=0.25:detection=peak,"
     ff("-i", raw, "-af", "silenceremove=start_periods=1:start_threshold=-50dB,areverse,"
-       "silenceremove=start_periods=1:start_threshold=-50dB,areverse,"
-       "silenceremove=stop_periods=-1:stop_duration=0.12:stop_threshold=-38dB:stop_silence=0.25:detection=peak,"
+       "silenceremove=start_periods=1:start_threshold=-50dB,areverse," + cap +
        "loudnorm=I=-16:TP=-1.5:LRA=11", "-ar", "48000", "-ac", "1", out)
     raw.unlink()
     return out
@@ -150,7 +169,7 @@ def tts(text, out, engine="speech", voice="coral", model=None, style=""):
 # ---------- ASR gate ----------
 def norm(s):
     from num2words import num2words
-    s = s.lower().replace("’", "'").replace("ʼ", "'").replace("ё", "е")
+    s = s.lower().replace("’", "'").replace("ʼ", "'").replace("ё", "е").replace("+", "").replace("\u0301", "")
     s = s.replace("@activeukrainians_bot", "актив юкрейніанс бот")
     s = re.sub(r"\d+", lambda m: " " + num2words(int(m.group()), lang="uk") + " ", s)
     s = s.replace("-", " ")
@@ -158,6 +177,10 @@ def norm(s):
 
 
 def transcribe(path, model="whisper-1", words=False, prompt=None):
+    if model == "local":   # free: faster-whisper on this machine
+        cmd = [ASR_PY, str(ROOT / "promo" / "tts_oss" / "local_asr.py"), str(path)] + (["--words"] if words else []) \
+              + (["--prompt", prompt] if prompt else [])
+        return json.loads(subprocess.run(cmd, capture_output=True, check=True).stdout.decode().strip().splitlines()[-1])
     data = {"model": model, "language": "uk"}
     if words:
         data.update({"response_format": "verbose_json", "timestamp_granularities[]": "word"})
@@ -173,11 +196,12 @@ def transcribe(path, model="whisper-1", words=False, prompt=None):
     return j
 
 
-def asr_check(path, text):
-    """Both models hear the script? Returns ratio = max(whisper-1, gpt-4o-transcribe) and both transcripts."""
-    a = transcribe(path, "gpt-4o-transcribe")["text"]
+def asr_check(path, text, local=False):
+    """Both models hear the script? Returns ratio = max(whisper-1, gpt-4o-transcribe) and both transcripts.
+    local=True: one free local whisper pass (ratio_4o and ratio_whisper are then the same number)."""
+    a = transcribe(path, "local" if local else "gpt-4o-transcribe")["text"]
     ra = difflib.SequenceMatcher(a=norm(text), b=norm(a), autojunk=False).ratio()
-    b = transcribe(path, "whisper-1")["text"]
+    b = a if local else transcribe(path, "whisper-1")["text"]
     rb = difflib.SequenceMatcher(a=norm(text), b=norm(b), autojunk=False).ratio()
     rn, hn = norm(text), norm(a)
     ends_ok = bool(rn and hn) and rn[0] == hn[0] and rn[-1] == hn[-1]
@@ -190,7 +214,7 @@ def take(text, out, tries=3, **kw):
     for i in range(tries):
         p = pathlib.Path(out) if i == 0 else pathlib.Path(str(out).replace(".wav", f".t{i}.wav"))
         tts(text, p, **kw)
-        c = asr_check(p, text); c["path"] = str(p)
+        c = asr_check(p, text, local=kw.get("engine") == "holos"); c["path"] = str(p)
         if not best or c["ratio_4o"] > best["ratio_4o"]:
             best = c
         if c["ok"]:
