@@ -76,7 +76,9 @@ def social_sections():
     for m in re.finditer(r"^## (\d+)\. .*?$(.*?)(?=^## |\Z)", text, re.S | re.M):
         body = m.group(2)
         blocks = re.findall(r"\*\*(Заголовок|Опис|Перший коментар)\*\*\s*```\n(.*?)\n```", body, re.S)
-        out[m.group(1).zfill(2)] = {k: v.strip() for k, v in blocks}
+        head = text[m.start():m.start() + 300].splitlines()[0]
+        out[m.group(1).zfill(2)] = {**{k: v.strip() for k, v in blocks},
+                                     "topic": re.sub(r"^## \d+\. (.*?)(?: — `.*`)?$", r"\1", head).strip()}
     return out
 
 
@@ -91,6 +93,19 @@ def relabel(url, num, label):
     return url
 
 
+def catalog(soc, posts):
+    """Every reel that exists (has an mp4), for «is there a reel on this already?»: topic = SOCIAL heading, section = app section."""
+    out = []
+    for d in sorted((PROMO / "pilots").iterdir()):
+        mp4 = d / "out" / f"au-{d.name}.mp4"
+        if not mp4.exists():
+            continue
+        num, p = d.name[:2], posts.get(d.name, {})
+        out.append({"reel": d.name, "topic": soc.get(num, {}).get("topic"), "fb_title": soc.get(num, {}).get("Заголовок"),
+                    "section": p.get("section"), "scheduled": next((c[0] for c in CAL if c[1] == d.name), None)})
+    return out
+
+
 def build():
     soc, posts = social_sections(), {p["pilot"]: p for p in json.load(open(POSTS, encoding="utf-8"))}
     days = []
@@ -98,7 +113,7 @@ def build():
         num = reel[:2]
         d = PROMO / "pilots" / reel
         qa = json.load(open(d / "qa" / "qa.json")) if (d / "qa" / "qa.json").exists() else {}
-        e = {"date": date, "reel": reel, "status": "conditional" if cond else "go", "condition": cond,
+        e = {"date": date, "reel": reel, "topic": soc.get(num, {}).get("topic"), "status": "conditional" if cond else "go", "condition": cond,
              "video": {**fileinfo(d / "out" / f"au-{reel}.mp4"), "duration_s": qa.get("duration")},
              "cover": fileinfo(d / "out" / f"au-{reel}-cover.png"),
              "srt": fileinfo(d / "out" / f"au-{reel}.srt"),
@@ -135,7 +150,8 @@ def build():
     man = {"generated_by": "promo/manifest.py (video session)", "timezone": TZ,
            "rule": "one reel a day, the same reel in every place; a 'conditional' day goes out only when its condition is confirmed by the coordinator",
            "labels": {"facebook": "__sfbNN", "telegram_channel": "__schNN", "telegram_group": "__sgrNN"},
-           "later": LATER, "days": days}
+           "later": LATER, "days": days,
+           "reels": catalog(soc, posts)}
     OUT.mkdir(exist_ok=True)
     (OUT / "manifest.json").write_text(json.dumps(man, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     md = ["# Календар публікацій (генерує promo/manifest.py; не редагувати вручну)\n",
