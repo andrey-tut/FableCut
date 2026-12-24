@@ -11,7 +11,7 @@ scenes.json: {"lead": 0.3, "tail": 2.2, "scenes": [ {type, from, ...}, ... ], "s
   types: illus {img, headline, sub?}, wall {headline, items}, chats {headline, items, stamp}, tabs {headline, tabs},
          phone {shots:[{src, at, poster?, media_start?}], taps:[{at,x,y}] (+ capture.py sidecar taps/drags → tap rings / finger dot), zooms:[{at,scale,x,y,dur?}], labels:[{at,text}], fade_below?, badge?},
          chips {img, headline, chips:[...]}, cta {line?, line_size?, button?},
-         card {headline, items:[{at,icon,text}], big?:{at,value,unit,tag,old?,old_at?}, stamp?:{at,text}, items_top?, note?:{at,text,top?}},
+         card {headline, items:[{at,icon,text}], big?:{at,value,unit,tag,old?,old_at?,also?:{at,text}}, stamp?:{at,text}, items_top?, note?:{at,text,top?}},
          illus badge? {text, t, top}: a pill fading in t s after the scene start
          week {pill?, headline, big, unit, segments:[{label,h,color}], legend_lead?, steps:[{at,icon,text}], miss?:{at,day,tag}},
          pic {img, headline, sub?, items?, tags?:[{at,x,y,label,value}], note?}
@@ -108,6 +108,8 @@ def build(d):
                 s[k]["t"] = c2.at(s[k]["at"], move=False) if "at" in s[k] else s["t0"]
                 if "old_at" in s[k]:
                     s[k]["t_old"] = c2.at(s[k]["old_at"], move=False)
+                if isinstance(s[k].get("also"), dict) and "at" in s[k]["also"]:
+                    s[k]["also"]["t"] = c2.at(s[k]["also"]["at"], move=False)
         for sh in s.get("shots", []):
             for tp in sh.get("_rec", []):
                 s.setdefault("taps", []).append({"t": round(sh["t"] + tp["t"] - sh.get("media_start", 0) + 0.18, 3),
@@ -341,7 +343,8 @@ def sc_card(sid, s, t0, dur):
         parts.append(f'<div class="big" id="{sid}-big"' + (f' style="top:{s["big_top"]}px"' if s.get("big_top") else "") + '>'
                      + (f'<div class="big-old" id="{sid}-old"><span>{big["old"]}</span><i id="{sid}-strike"></i></div>' if big.get("old") else "")
                      + f'<div class="big-v" id="{sid}-bv">{big["value"]}<small>{big.get("unit", "")}</small></div>'
-                     + (f'<div class="big-tag" id="{sid}-tag">{big["tag"]}</div>' if big.get("tag") else "") + '</div>')
+                     + (f'<div class="big-tag" id="{sid}-tag">{big["tag"]}</div>' if big.get("tag") else "")
+                     + (f'<div class="big-also" id="{sid}-also">{big["also"]["text"]}</div>' if big.get("also") else "") + '</div>')
     if st:
         parts.append(f'<div class="stamp card-stamp" id="{sid}-st"' + (f' style="top:{st["top"]}px"' if st.get("top") else "") + f'>{st["text"]}</div>')
     fcls = "fact lg" if s.get("large") else "fact"
@@ -358,6 +361,8 @@ def sc_card(sid, s, t0, dur):
         tw.append(f'tl.fromTo("#{sid}-bv", {{scale:0.4, opacity:0}}, {{scale:1, opacity:1, duration:0.45, ease:"back.out(2.2)"}}, {big["t"]});')
         if big.get("tag"):
             tw.append(f'tl.fromTo("#{sid}-tag", {{y:30, opacity:0}}, {{y:0, opacity:1, duration:0.35, ease:"power3.out"}}, {big["t"] + 0.35});')
+        if big.get("also"):                  # a second, smaller grey figure shown next to the big one, never struck out
+            tw.append(f'tl.fromTo("#{sid}-also", {{y:24, opacity:0}}, {{y:0, opacity:1, duration:0.35, ease:"power3.out"}}, {big["also"].get("t", big["t"] + 1.0)});')
         if big.get("old"):
             to = big.get("t_old", big["t"] + 1.0)
             tw.append(f'tl.fromTo("#{sid}-old", {{y:-30, opacity:0}}, {{y:0, opacity:1, duration:0.3, ease:"power3.out"}}, {to});')
@@ -576,6 +581,7 @@ html, body { width:1080px; height:1920px; overflow:hidden; background:#0b1b3a; }
 .big-old i { position:absolute; left:-12px; right:-12px; top:52%; height:12px; background:#c8102e; border-radius:6px; transform-origin:left; }
 .big-v { font-weight:800; font-size:170px; line-height:1; color:#ffd500; letter-spacing:-0.03em; }
 .big-v small { font-size:70px; color:#fff; margin-left:16px; letter-spacing:0; }
+.big-also { margin-top:30px; font-weight:700; font-size:52px; line-height:1.25; color:rgba(255,255,255,.72); }
 .big-tag { display:inline-block; margin-top:28px; font-weight:800; font-size:48px; color:#0b1b3a; background:#fff; border-radius:999px; padding:12px 34px; }
 .card-note { position:absolute; left:90px; right:90px; text-align:center; font-weight:600; font-size:48px; line-height:1.2; color:rgba(255,255,255,.9); }
 .wk-pill { position:absolute; left:0; right:0; margin:0 auto; width:max-content; top:150px; font-weight:800; font-size:48px; color:#0b1b3a; background:#ffd500; border-radius:999px; padding:10px 34px; }
