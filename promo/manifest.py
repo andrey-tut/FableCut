@@ -50,8 +50,11 @@ CAL = [
     ("2027-01-05", "06-household", ("fb", "channel", "group"),
      "re-record the guide frame on hub on 4.01 (no paid calls): the frame shows fuel prices dated «вт, 22 груд.»",
      "Telegram text: lowest petrol price in Denmark (fuel_min, 13,49 kr on 24.12)."),
+    ("2027-01-06", "01-jobs", ("fb", "channel", "group"),
+     "check on prod by 5.01 20:00 that «Без данської» still shows at least 200 and the nearest-first list looks like the frame (Aarhus, 1 km cards); under 200 → tell the coordinator, no post",
+     "Telegram: fill jobs_no_danish on the day (642 on 24.12). Group: topic 9 «Робота», never within 90 minutes of another post (6.01 also has the library post) — slot agreed with au-engagement."),
 ]
-LATER = ("Weekly after 5.01: #15 (deals, re-record first), #17 (events, not finished), #01 (jobs, HOLD), "
+LATER = ("Weekly from Wed 13.01: W4 (bus home) or W3 (cheap flights), whichever is stronger in the 7.01 topic list; then #15 (deals, re-record first), #17 (events, not finished), "
          "and for Telegram also 02, 03, 05, 07, 09 (Facebook had them on 22.12) with numbers refreshed.")
 
 # Telegram days where the video rides on au-engagement's existing post on the same subject (au-engagement 24.12):

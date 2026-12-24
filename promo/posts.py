@@ -40,7 +40,7 @@ POSTS = [
                                   "source": "mini app #/jobs, chip «🇬🇧 Без данської (N)» = GET /api/v1/jobs english_total",
                                   "note": "Ukrainian plural: 2–4 → «вакансії», 5–20 → «вакансій», 21/31… → «вакансія»"}},
      "placement": {"topic": "9 «Робота, пошук»",
-                   "when": "READY 24.12 (new frame from prod, voice «сотні вакансій»); day per the manifest. Tue or Wed 18:00 — not Monday, the scheduled «AU · post · jobs» already lands in this topic at 09:00",
+                   "when": "Wed 6.01.2027 (coordinator 24.12; conditional: ≥200 without Danish on 5.01). Topic 9, never within 90 min of another post. Not Monday, the scheduled «AU · post · jobs» already lands in this topic at 09:00",
                    "channel": "yes, same text + video", "stories": "video + stories text"}},
     {"pilot": "02-weekend", "video": "au-02-weekend.mp4", "section": "events",
      "share_text": "Усі українські події в Данії в одній Афіші",
