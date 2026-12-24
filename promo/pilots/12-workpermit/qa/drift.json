@@ -1,8 +1,8 @@
 {
  "matched": 36,
- "of": 45,
- "median_abs_lag": 0.02,
- "max_abs_lag": 0.3,
+ "of": 44,
+ "median_abs_lag": 0.04,
+ "max_abs_lag": 0.66,
  "words": [
   {
    "word": "Робоча",
@@ -12,213 +12,213 @@
   },
   {
    "word": "віза:",
-   "caption_t": 1.04,
-   "audio_t": 1.02,
-   "lag": -0.02
-  },
-  {
-   "word": "поріг",
-   "caption_t": 1.9,
-   "audio_t": 1.88,
-   "lag": -0.02
-  },
-  {
-   "word": "зарплати",
-   "caption_t": 2.1,
-   "audio_t": 2.1,
+   "caption_t": 0.94,
+   "audio_t": 0.94,
    "lag": -0.0
   },
   {
+   "word": "зарплати",
+   "caption_t": 2.18,
+   "audio_t": 1.96,
+   "lag": -0.22
+  },
+  {
    "word": "знизили.",
-   "caption_t": 2.8,
-   "audio_t": 2.82,
-   "lag": 0.02
+   "caption_t": 2.68,
+   "audio_t": 2.64,
+   "lag": -0.04
   },
   {
    "word": "З",
-   "caption_t": 3.9,
-   "audio_t": 3.9,
-   "lag": 0.0
+   "caption_t": 3.55,
+   "audio_t": 3.7,
+   "lag": 0.15
   },
   {
    "word": "січня",
-   "caption_t": 4.3,
-   "audio_t": 4.32,
+   "caption_t": 4.16,
+   "audio_t": 4.18,
    "lag": 0.02
   },
   {
    "word": "українцям",
-   "caption_t": 4.82,
-   "audio_t": 4.82,
-   "lag": 0.0
+   "caption_t": 4.7,
+   "audio_t": 4.72,
+   "lag": 0.02
   },
   {
-   "word": "вистачить",
-   "caption_t": 5.62,
-   "audio_t": 5.62,
+   "word": "може",
+   "caption_t": 5.72,
+   "audio_t": 5.72,
+   "lag": -0.0
+  },
+  {
+   "word": "вистачити",
+   "caption_t": 6.08,
+   "audio_t": 6.08,
    "lag": -0.0
   },
   {
    "word": "крон",
-   "caption_t": 8.14,
-   "audio_t": 8.14,
-   "lag": 0.0
+   "caption_t": 8.82,
+   "audio_t": 8.84,
+   "lag": 0.02
   },
   {
    "word": "на",
-   "caption_t": 8.46,
-   "audio_t": 8.46,
-   "lag": 0.0
+   "caption_t": 9.12,
+   "audio_t": 9.12,
+   "lag": -0.0
   },
   {
-   "word": "рік,",
-   "caption_t": 8.84,
-   "audio_t": 8.86,
-   "lag": 0.02
-  },
-  {
-   "word": "а",
-   "caption_t": 9.42,
-   "audio_t": 9.44,
-   "lag": 0.02
-  },
-  {
-   "word": "не",
-   "caption_t": 9.5,
+   "word": "рік.",
+   "caption_t": 9.52,
    "audio_t": 9.5,
+   "lag": -0.02
+  },
+  {
+   "word": "Зараз",
+   "caption_t": 9.83,
+   "audio_t": 10.3,
+   "lag": 0.47
+  },
+  {
+   "word": "за",
+   "caption_t": 10.66,
+   "audio_t": 10.76,
+   "lag": 0.1
+  },
+  {
+   "word": "звичайною",
+   "caption_t": 10.74,
+   "audio_t": 10.76,
+   "lag": 0.02
+  },
+  {
+   "word": "схемою —",
+   "caption_t": 11.5,
+   "audio_t": 11.5,
    "lag": 0.0
   },
   {
    "word": "Але",
-   "caption_t": 11.66,
-   "audio_t": 11.72,
-   "lag": 0.06
+   "caption_t": 14.39,
+   "audio_t": 14.7,
+   "lag": 0.31
   },
   {
    "word": "не",
-   "caption_t": 11.98,
-   "audio_t": 11.98,
-   "lag": -0.0
+   "caption_t": 14.8,
+   "audio_t": 14.8,
+   "lag": 0.0
   },
   {
    "word": "в",
-   "caption_t": 12.16,
-   "audio_t": 12.16,
-   "lag": -0.0
-  },
-  {
-   "word": "кожній",
-   "caption_t": 12.32,
-   "audio_t": 12.34,
+   "caption_t": 14.98,
+   "audio_t": 15.0,
    "lag": 0.02
   },
   {
+   "word": "кожній",
+   "caption_t": 15.1,
+   "audio_t": 15.1,
+   "lag": 0.0
+  },
+  {
    "word": "компанії:",
-   "caption_t": 12.82,
-   "audio_t": 12.82,
-   "lag": -0.0
+   "caption_t": 15.6,
+   "audio_t": 15.66,
+   "lag": 0.06
   },
   {
    "word": "повний",
-   "caption_t": 13.92,
-   "audio_t": 13.88,
-   "lag": -0.04
+   "caption_t": 15.98,
+   "audio_t": 16.64,
+   "lag": 0.66
   },
   {
    "word": "робочий",
-   "caption_t": 14.04,
-   "audio_t": 14.06,
+   "caption_t": 16.78,
+   "audio_t": 16.8,
    "lag": 0.02
   },
   {
    "word": "день,",
-   "caption_t": 14.52,
-   "audio_t": 14.52,
-   "lag": 0.0
-  },
-  {
-   "word": "колективна",
-   "caption_t": 15.26,
-   "audio_t": 15.26,
-   "lag": 0.0
-  },
-  {
-   "word": "угода,",
-   "caption_t": 15.7,
-   "audio_t": 15.76,
-   "lag": 0.06
-  },
-  {
-   "word": "а",
-   "caption_t": 16.46,
-   "audio_t": 16.48,
-   "lag": 0.02
-  },
-  {
-   "word": "в",
-   "caption_t": 16.72,
-   "audio_t": 16.68,
+   "caption_t": 17.28,
+   "audio_t": 17.24,
    "lag": -0.04
   },
   {
-   "word": "компанії —",
-   "caption_t": 16.72,
-   "audio_t": 16.84,
-   "lag": 0.12
+   "word": "колективна",
+   "caption_t": 17.83,
+   "audio_t": 18.0,
+   "lag": 0.17
   },
   {
-   "word": "окремий",
-   "caption_t": 17.24,
-   "audio_t": 17.24,
-   "lag": -0.0
+   "word": "угода",
+   "caption_t": 18.46,
+   "audio_t": 18.52,
+   "lag": 0.06
   },
   {
    "word": "сертифікат",
-   "caption_t": 18.06,
-   "audio_t": 18.08,
+   "caption_t": 19.47,
+   "audio_t": 19.36,
+   "lag": -0.11
+  },
+  {
+   "word": "SIRI",
+   "caption_t": 19.98,
+   "audio_t": 20.0,
    "lag": 0.02
   },
   {
+   "word": "у",
+   "caption_t": 20.4,
+   "audio_t": 20.42,
+   "lag": 0.02
+  },
+  {
+   "word": "компанії.",
+   "caption_t": 20.6,
+   "audio_t": 20.66,
+   "lag": 0.06
+  },
+  {
    "word": "Маєте",
-   "caption_t": 19.8,
-   "audio_t": 19.56,
-   "lag": -0.24
+   "caption_t": 21.47,
+   "audio_t": 21.86,
+   "lag": 0.39
   },
   {
    "word": "спецдозвіл?",
-   "caption_t": 19.9,
-   "audio_t": 20.0,
+   "caption_t": 21.96,
+   "audio_t": 22.06,
    "lag": 0.1
   },
   {
    "word": "Переходити",
-   "caption_t": 21.06,
-   "audio_t": 21.34,
-   "lag": 0.28
+   "caption_t": 23.2,
+   "audio_t": 23.44,
+   "lag": 0.24
   },
   {
    "word": "не",
-   "caption_t": 21.78,
-   "audio_t": 21.82,
+   "caption_t": 23.92,
+   "audio_t": 23.96,
    "lag": 0.04
   },
   {
-   "word": "Умови",
-   "caption_t": 23.54,
-   "audio_t": 23.56,
-   "lag": 0.02
-  },
-  {
-   "word": "порівняння —",
-   "caption_t": 23.94,
-   "audio_t": 23.98,
-   "lag": 0.04
+   "word": "застосунок",
+   "caption_t": 26.1,
+   "audio_t": 26.0,
+   "lag": -0.1
   },
   {
    "word": "у",
-   "caption_t": 26.54,
-   "audio_t": 26.54,
-   "lag": 0.0
+   "caption_t": 27.0,
+   "audio_t": 26.8,
+   "lag": -0.2
   }
  ]
 }
