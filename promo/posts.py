@@ -337,7 +337,7 @@ POSTS = [
                 "Деталі — у @ActiveUkrainians_bot",
      "facts": {},
      "placement": {"topic": "general chat — coordinator picks",
-                   "when": "HOLD until startapp=guide_phone works on prod and the coordinator says go; not later than January 2027; the reel expires on 4.03.2027 (recheck 1.03.2027)",
+                   "when": "READY 24.12 (frame 4 from prod, link checked); the owner posts it when the coordinator hands over 23+24; not later than January 2027; the reel expires on 4.03.2027 (recheck 1.03.2027)",
                    "channel": "yes, same text + video", "stories": "video + stories text"},
      "source": "au-product PHONE.uk.md 2e2b80f (coordinator review 23.12, 22:30): EEAS 12.01.2026, Your Europe «Mobile roaming costs», NCEC joint statement «until 4 March 2027»"},
     {"pilot": "24-diploma", "video": "au-24-diploma.mp4", "section": "guide_diploma", "button": "🎓 Визнання дипломів",
@@ -353,7 +353,7 @@ POSTS = [
      "stories": "🎓 Оцінка українського диплома в Данії — безкоштовно, зазвичай 1–2 місяці. Як подати — у @ActiveUkrainians_bot",
      "facts": {},
      "placement": {"topic": "general chat — coordinator picks",
-                   "when": "HOLD until startapp=guide_diploma works on prod, frame 4 is recorded and the coordinator says go",
+                   "when": "READY 24.12 (frame 4 from prod, link checked); the owner posts it when the coordinator hands over 23+24",
                    "channel": "yes, same text + video", "stories": "video + stories text"},
      "source": "au-product DIPLOMA.uk.md 147b17b (coordinator read against ufsn.dk and stps.dk 23.12, 22:30)"},
 ]

@@ -502,7 +502,7 @@ Telegram HTML. Живі цифри — станом на 21–22.12.2026 (11–1
 
 ## 23-phone — `au-23-phone.mp4`
 
-**Куди:** топік general chat — coordinator picks; коли: HOLD until startapp=guide_phone works on prod and the coordinator says go; not later than January 2027; the reel expires on 4.03.2027 (recheck 1.03.2027). Канал: yes, same text + video. Сторіз: video + stories text.
+**Куди:** топік general chat — coordinator picks; коли: READY 24.12 (frame 4 from prod, link checked); the owner posts it when the coordinator hands over 23+24; not later than January 2027; the reel expires on 4.03.2027 (recheck 1.03.2027). Канал: yes, same text + video. Сторіз: video + stories text.
 
 **Довгий (463 симв.)**
 
@@ -529,7 +529,7 @@ Telegram HTML. Живі цифри — станом на 21–22.12.2026 (11–1
 
 ## 24-diploma — `au-24-diploma.mp4`
 
-**Куди:** топік general chat — coordinator picks; коли: HOLD until startapp=guide_diploma works on prod, frame 4 is recorded and the coordinator says go. Канал: yes, same text + video. Сторіз: video + stories text.
+**Куди:** топік general chat — coordinator picks; коли: READY 24.12 (frame 4 from prod, link checked); the owner posts it when the coordinator hands over 23+24. Канал: yes, same text + video. Сторіз: video + stories text.
 
 **Довгий (537 симв.)**
 
