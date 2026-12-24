@@ -1005,7 +1005,7 @@
     "bytes": 869,
     "sha256": "15cb1acd5eb58e79af441f8417dbba640cc78e74e35adb6a46c997e090398571"
    },
-   "recheck_on_the_day": "Telegram: channel 13:30, group 15:30 topic 9 (au-engagement, agreed 24.12). Fill jobs_no_danish before 13:30 (642 on 24.12); never within 90 minutes of another post (6.01 also has the library post).",
+   "recheck_on_the_day": "Telegram: channel 13:30 on 6.01; the group post moved to 12.01 14:30, topic 9 (coordinator via au-engagement, 24.12), gated by config reel:ok:2027-01-12 = yes after a fresh >=200 check that morning. Fill jobs_no_danish before 13:30 (642 on 24.12); never within 90 minutes of another post (6.01 also has the library post).",
    "places": {
     "facebook": {
      "title": "Робота в Данії без данської мови",
