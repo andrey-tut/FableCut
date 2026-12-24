@@ -1005,7 +1005,7 @@
     "bytes": 869,
     "sha256": "15cb1acd5eb58e79af441f8417dbba640cc78e74e35adb6a46c997e090398571"
    },
-   "recheck_on_the_day": "Telegram: channel 13:30 on 6.01; the group post moved to 12.01 14:30, topic 9 (coordinator via au-engagement, 24.12), gated by config reel:ok:2027-01-12 = yes after a fresh >=200 check that morning. Fill jobs_no_danish before 13:30 (642 on 24.12); never within 90 minutes of another post (6.01 also has the library post).",
+   "recheck_on_the_day": "Telegram: channel 13:30 on 6.01; the group post moved to 12.01 14:30, topic 9 (coordinator via au-engagement, 24.12), gated automatically (au-engagement 24.12): on 12.01 before 14:10 au-video writes the fresh count (mini app #/jobs chip «Без данської», GET /api/v1/jobs english_total), digits only, to au_engagement_config reel:jobs_count:2027-01-12 on hub (tools/au_engagement/db.py, db.rw inside db.session(), INSERT ... ON DUPLICATE KEY UPDATE, then read back); hub oneshots.py reel0112 sets reel:ok:2027-01-12 = yes if >=200, else nothing and reel_daily skips the group post. Also update jobs_no_danish in posts.py (642 on 24.12); never within 90 minutes of another post (6.01 also has the library post).",
    "places": {
     "facebook": {
      "title": "Робота в Данії без данської мови",
