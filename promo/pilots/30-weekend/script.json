@@ -1,0 +1,7 @@
+{
+ "engine": "speech",
+ "voice": "coral",
+ "vo": "Що робимо на вихідних? У застосунку — події по всій Данії, з описом українською: концерти, свята, заняття для дітей. Увімкніть «Безкоштовно» — і подивіться, що поруч. Відкрийте застосунок у {@ActiveUkrainians_bot|Active Ukrainians bot}.",
+ "style": "Calm, warm and helpful, like a friend sharing useful news; clear and a little brisk; short natural pauses only between sentences.",
+ "note": "T2 «Заходи на вихідні» (#/events, «Ці вихідні»). «з описом українською»: many events are Danish (coordinator 24.12). Voice approved by the coordinator 24.12; recorded before the gpt-4o-mini-tts shutdown on 6.01.2027."
+}

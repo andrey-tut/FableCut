@@ -1,0 +1,7 @@
+{
+ "engine": "speech",
+ "voice": "coral",
+ "vo": "Молоко, хліб, кава — де дешевше без акцій? Застосунок порівнює звичайні ціни на полиці в різних магазинах. Дивіться ціну за кілограм чи літр — тоді велика упаковка не обдурить. Відкрийте застосунок у {@ActiveUkrainians_bot|Active Ukrainians bot}.",
+ "style": "Calm, warm and helpful, like a friend sharing useful news; clear and a little brisk; short natural pauses only between sentences.",
+ "note": "T1 «Де дешевше без акцій» (#/prices). Shop names only on screen: show only shops whose prices are at most 3 days old in the release week (coordinator 24.12). Voice approved by the coordinator 24.12; recorded before the gpt-4o-mini-tts shutdown on 6.01.2027."
+}
