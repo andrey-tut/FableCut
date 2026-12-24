@@ -5,5 +5,5 @@
  "style": "Calm, warm and helpful, like a friend sharing useful news; clear and a little brisk; short natural pauses only between sentences.",
  "note": "T5 weekly «Разом» (#/requests, 18+). Mechanics confirmed by au-together 24.12 against prod: choices are buttons (activity, part of week, city), the bot asks both «Надіслати вам контакти одне одного?», names only after both say yes; coffee and running exist next to padel (rz_sport_coffee / rz_sport_running). Text approved by the coordinator 24.12; recorded before the gpt-4o-mini-tts shutdown on 6.01.2027.",
  "vo_next": "Шукаєте компанію — пограти в падел, побігати чи випити кави? Скажіть боту, що, коли та де. Щойно хтось поруч захоче того ж — запитаємо обох. Інші учасники не бачать вашого імені, поки ви обоє не погодитеся. Відкрийте застосунок у {@ActiveUkrainians_bot|боті «Активні Українці»}.",
- "vo_next_note": "Proposed 24.12 for a re-voice with a new engine (Holos ran «на падел», «те саме», «й де» together; local ASR 0.84 -> 0.94). Not approved yet; vo.wav still matches 'vo' (coral)."
+ "vo_next_note": "Proposed 24.12 for a re-voice with a new engine (Holos ran «на падел», «те саме», «й де» together; local ASR 0.84 -> 0.94). Approved by the coordinator 24.12 (keep as vo_next until the owner picks the voice, then voice all weekly reels in one go); vo.wav still matches 'vo' (coral)."
 }
