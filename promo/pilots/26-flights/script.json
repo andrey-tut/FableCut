@@ -1,0 +1,6 @@
+{
+ "engine": "speech",
+ "voice": "coral",
+ "vo": "Куди полетіти з Данії недорого? Застосунок регулярно перевіряє {Ryanair|Райанейр} і {Wizz Air|Віз Ейр} з Копенгагена, Біллунна, Орхуса й Мальме. Календар покаже найдешевший день. Квиток купуєте напряму в авіакомпанії. Відкрийте застосунок у {@ActiveUkrainians_bot|Active Ukrainians bot}.",
+ "note": "W3 weekly. Voice has no numbers. «регулярно», not «щоранку», unless au-ingestion confirms a morning run for both airlines and all four airports (coordinator 24.12). Frame 1 names the departure airport; Malmö only if the gap stays clear after the train."
+}

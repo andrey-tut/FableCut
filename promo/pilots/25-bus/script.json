@@ -1,0 +1,6 @@
+{
+ "engine": "speech",
+ "voice": "coral",
+ "vo": "Додому автобусом — дешевше, ніж здається. У застосунку — найдешевші автобуси з Данії в Україну на найближчі тижні. Дата й пересадки — одразу видно. Квиток купуєте напряму в перевізника. Відкрийте застосунок у {@ActiveUkrainians_bot|Active Ukrainians bot}.",
+ "note": "W4 weekly. Voice has no numbers; numbers only in frame 1 and the prod capture (made on hub the day before publishing). «на найближчі тижні» until au-ingestion confirms the 30 days are filled (coordinator 24.12)."
+}

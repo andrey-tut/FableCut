@@ -1,0 +1,40 @@
+{
+ "host": "prod",
+ "qa_id": 9000000062,
+ "note": "Weekly W3: record on hub the day before publishing, never older. QA 062 lives in Aarhus, so the origin chip is set to Copenhagen first. Frame 1 = cheapest fare from a Danish airport (Malmö only if the gap stays clear after the train).",
+ "shots": {
+  "flights": {
+   "route": "/flights",
+   "settle": 3500,
+   "css": ".ai-assist__bubble,.ai-assist{display:none!important}",
+   "pre": [
+    "#fl-origin button:nth-child(1)"
+   ],
+   "actions": [
+    {
+     "wait": 1.8
+    },
+    {
+     "scroll": 260,
+     "dur": 1.4
+    },
+    {
+     "wait": 1.6
+    },
+    {
+     "tap": "[data-route]"
+    },
+    {
+     "wait": 2.6
+    },
+    {
+     "scroll": 120,
+     "dur": 0.8
+    },
+    {
+     "wait": 1.8
+    }
+   ]
+  }
+ }
+}

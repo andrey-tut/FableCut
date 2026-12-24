@@ -1,0 +1,31 @@
+{
+ "host": "prod",
+ "qa_id": 9000000062,
+ "note": "Weekly W4: record on hub the day before publishing, never older. Default view: «💰 Найдешевші», «Україна», «Усі міста». Then update frame 1 numbers in scenes.json from the first card.",
+ "shots": {
+  "travel": {
+   "route": "/travel",
+   "settle": 3500,
+   "css": ".ai-assist__bubble,.ai-assist{display:none!important}",
+   "actions": [
+    {
+     "wait": 2.0
+    },
+    {
+     "scroll": 330,
+     "dur": 1.8
+    },
+    {
+     "wait": 1.6
+    },
+    {
+     "scroll": 330,
+     "dur": 1.8
+    },
+    {
+     "wait": 2.4
+    }
+   ]
+  }
+ }
+}
