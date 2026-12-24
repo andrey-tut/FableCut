@@ -31,7 +31,8 @@ project-kesarix-backup-rev197.json
 # AU promo pipeline
 promo/.venv/
 promo/build/
-promo/media/
+promo/media/*
+!promo/media/vo-reserve/
 promo/pilots/*/hf/
 promo/pilots/*/out/audio.wav
 promo/pilots/*/out/video.mp4
