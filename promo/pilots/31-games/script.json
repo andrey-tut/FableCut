@@ -3,5 +3,7 @@
  "voice": "coral",
  "vo": "Кілька вільних хвилин? Шахи, пасьянс, слова й головоломки — просто в {Telegram|Телеграм}, нічого не завантажувати. Зібралися компанією — є гра-шоу з ведучим українською, на телевізорі чи телефонах. Відкрийте застосунок у {@ActiveUkrainians_bot|Active Ukrainians bot}.",
  "style": "Calm, warm and helpful, like a friend sharing useful news; clear and a little brisk; short natural pauses only between sentences.",
- "note": "T4 «Ігри» (#/games). Frame 1 «<N> ігор у Telegram» from /api/v1/games on the capture day. Voice approved by the coordinator 24.12; recorded before the gpt-4o-mini-tts shutdown on 6.01.2027."
+ "note": "T4 «Ігри» (#/games). Frame 1 «<N> ігор у Telegram» from /api/v1/games on the capture day. Voice approved by the coordinator 24.12; recorded before the gpt-4o-mini-tts shutdown on 6.01.2027.",
+ "vo_next": "Кілька вільних хвилин? Шахи, «Косинка», слова й головоломки — просто в {Telegram|Телеграм}, нічого не завантажувати. Зібралися компанією — є гра-шоу з ведучим українською, на телевізорі чи телефонах. Відкрийте застосунок у {@ActiveUkrainians_bot|боті «Активні Українці»}.",
+ "vo_next_note": "Proposed 24.12: «Косинка» is the app's own solitaire (in the catalog, filmed in reel 18); Holos read «пасьянс» as «паціянс». Capture would add the Косинка tile. Not approved yet; vo.wav still matches 'vo' (coral)."
 }

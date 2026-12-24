@@ -129,8 +129,12 @@ HOLOS_PY = os.environ.get("HOLOS_PY", str(OSS / "holos" / "bin" / "python"))
 ASR_PY = os.environ.get("LOCAL_ASR_PY", str(OSS / "evalenv" / "bin" / "python"))
 
 
+HOLOS_VOICE = "Speaker_67"   # female preset picked on 24.12 (ASR 1.0 on the sweep, closest pace to coral)
+
+
 def _holos(text, voice, out, speed=1.0, **_):
-    r = subprocess.run([HOLOS_PY, str(ROOT / "promo" / "tts_oss" / "holos_say.py"), "--voice", voice or "Speaker_67",
+    voice = HOLOS_VOICE if voice in (None, "", DEFAULT_VOICE) else voice   # "coral" is an OpenAI name
+    r = subprocess.run([HOLOS_PY, str(ROOT / "promo" / "tts_oss" / "holos_say.py"), "--voice", voice,
                         "--speed", str(speed), "--out", str(out)], input=text.encode(), capture_output=True)
     if r.returncode:
         raise RuntimeError(r.stderr.decode()[-2000:])
