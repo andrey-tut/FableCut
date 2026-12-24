@@ -58,6 +58,12 @@ OVERLAP_JS = """(sels) => {
 }"""
 
 
+# Apple's calendar emoji draw a date of their own (📅 📆 «JUL 17», 🗓 «JUL»): never next to a different date.
+CAL_JS = """() => [...document.querySelectorAll('.fact, .label span, .phbadge span, .wk-pill, .pic-tag, .cta-btn, .card-note')]
+  .filter(el => /[📅📆🗓]/u.test(el.textContent) && /\\d/.test(el.textContent.replace(/[📅📆🗓]/gu, '')))
+  .map(el => ({ sel: 'calendar emoji', id: el.id || '', text: el.textContent.trim().slice(0, 60), bad: ['calendar emoji beside a date: use ⏳'] }))"""
+
+
 def check(d):
     page_path = pathlib.Path(d).resolve() / "hf" / "index.html"
     with sync_playwright() as p:
@@ -65,7 +71,7 @@ def check(d):
         pg = br.new_page(viewport={"width": 1080, "height": 1920})
         pg.goto(page_path.as_uri()); pg.wait_for_timeout(800)
         pg.evaluate("document.fonts.ready.then(()=>1)"); pg.wait_for_timeout(400)
-        res = pg.evaluate(JS, BOXES) + pg.evaluate(OVERLAP_JS, PARTS)
+        res = pg.evaluate(JS, BOXES) + pg.evaluate(OVERLAP_JS, PARTS) + pg.evaluate(CAL_JS)
         br.close()
     return res
 
