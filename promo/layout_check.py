@@ -6,7 +6,8 @@ Opens <pilot>/hf/index.html in Chromium (fonts loaded) and, for every text box i
 the bounding rect of its text (a Range over its contents) with the box's own rect. Text cut at the top or
 bottom, or running past the left/right edge, is reported with the element id/class and its text.
 finish.py runs this right after compose and stops before rendering if anything overflows.
-Minimum font size (48 px) is checked separately in compose.py.
+It also fails when blocks of one scene overlap (headline, sub line, badge, fact pills; > 30 px, to allow
+headline leading). Minimum font size (48 px) is checked separately in compose.py.
 """
 import pathlib, sys
 from playwright.sync_api import sync_playwright
@@ -35,6 +36,28 @@ JS = """(sels) => {
 }"""
 
 
+# Blocks of one scene that must not overlap each other (headline, sub line, badge, fact pills).
+PARTS = [".hl", ".sub", ".pic-sub", ".ilbadge span", ".fact"]
+
+OVERLAP_JS = """(sels) => {
+  const out = [];
+  for (const sc of document.querySelectorAll('.scene')) {
+    const els = sels.flatMap(sel => [...sc.querySelectorAll(sel)].map(el => ({ sel, el })));
+    const rect = el => { const r = document.createRange(); r.selectNodeContents(el); return r.getBoundingClientRect(); };
+    for (let i = 0; i < els.length; i++) for (let j = i + 1; j < els.length; j++) {
+      const a = els[i], b = els[j];
+      if (a.el.contains(b.el) || b.el.contains(a.el)) continue;
+      if (a.sel === '.fact' && b.sel === '.fact') continue;   // pills are stacked by design and checked by their own box; dy > 30: headline line boxes include ~25 px of leading (21 frame 3 measures 27 px and looks clean)
+      const p = rect(a.el), q = rect(b.el);
+      if (!p.width || !q.width) continue;
+      const dx = Math.min(p.right, q.right) - Math.max(p.left, q.left), dy = Math.min(p.bottom, q.bottom) - Math.max(p.top, q.top);
+      if (dx > 2 && dy > 30) out.push({ sel: a.sel + ' × ' + b.sel, id: sc.id, text: (a.el.textContent.trim().slice(0, 30) + ' | ' + b.el.textContent.trim().slice(0, 30)), bad: ['overlap ' + Math.round(dy) + 'px'] });
+    }
+  }
+  return out;
+}"""
+
+
 def check(d):
     page_path = pathlib.Path(d).resolve() / "hf" / "index.html"
     with sync_playwright() as p:
@@ -42,7 +65,7 @@ def check(d):
         pg = br.new_page(viewport={"width": 1080, "height": 1920})
         pg.goto(page_path.as_uri()); pg.wait_for_timeout(800)
         pg.evaluate("document.fonts.ready.then(()=>1)"); pg.wait_for_timeout(400)
-        res = pg.evaluate(JS, BOXES)
+        res = pg.evaluate(JS, BOXES) + pg.evaluate(OVERLAP_JS, PARTS)
         br.close()
     return res
 

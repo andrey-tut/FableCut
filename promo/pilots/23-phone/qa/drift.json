@@ -1,0 +1,320 @@
+{
+ "matched": 52,
+ "of": 56,
+ "median_abs_lag": 0.0,
+ "max_abs_lag": 0.4,
+ "words": [
+  {
+   "word": "Живете",
+   "caption_t": 0.3,
+   "audio_t": 0.0,
+   "lag": -0.3
+  },
+  {
+   "word": "в",
+   "caption_t": 0.84,
+   "audio_t": 0.84,
+   "lag": -0.0
+  },
+  {
+   "word": "Данії",
+   "caption_t": 1.18,
+   "audio_t": 1.06,
+   "lag": -0.12
+  },
+  {
+   "word": "з",
+   "caption_t": 1.38,
+   "audio_t": 1.36,
+   "lag": -0.02
+  },
+  {
+   "word": "українським",
+   "caption_t": 1.78,
+   "audio_t": 1.78,
+   "lag": -0.0
+  },
+  {
+   "word": "номером —",
+   "caption_t": 2.38,
+   "audio_t": 2.38,
+   "lag": 0.0
+  },
+  {
+   "word": "чи",
+   "caption_t": 3.34,
+   "audio_t": 3.28,
+   "lag": -0.06
+  },
+  {
+   "word": "буде",
+   "caption_t": 3.4,
+   "audio_t": 3.4,
+   "lag": 0.0
+  },
+  {
+   "word": "доплата?",
+   "caption_t": 3.66,
+   "audio_t": 3.66,
+   "lag": 0.0
+  },
+  {
+   "word": "Ціни",
+   "caption_t": 4.82,
+   "audio_t": 4.84,
+   "lag": 0.02
+  },
+  {
+   "word": "як",
+   "caption_t": 5.16,
+   "audio_t": 5.34,
+   "lag": 0.18
+  },
+  {
+   "word": "це",
+   "caption_t": 6.22,
+   "audio_t": 5.9,
+   "lag": -0.32
+  },
+  {
+   "word": "правило",
+   "caption_t": 6.58,
+   "audio_t": 6.4,
+   "lag": -0.18
+  },
+  {
+   "word": "для",
+   "caption_t": 6.72,
+   "audio_t": 6.72,
+   "lag": -0.0
+  },
+  {
+   "word": "поїздок.",
+   "caption_t": 6.98,
+   "audio_t": 6.98,
+   "lag": 0.0
+  },
+  {
+   "word": "З",
+   "caption_t": 7.92,
+   "audio_t": 7.92,
+   "lag": 0.0
+  },
+  {
+   "word": "тих,",
+   "caption_t": 7.96,
+   "audio_t": 7.96,
+   "lag": 0.0
+  },
+  {
+   "word": "хто",
+   "caption_t": 8.36,
+   "audio_t": 8.36,
+   "lag": -0.0
+  },
+  {
+   "word": "живе",
+   "caption_t": 8.48,
+   "audio_t": 8.36,
+   "lag": -0.12
+  },
+  {
+   "word": "тут",
+   "caption_t": 8.64,
+   "audio_t": 8.66,
+   "lag": 0.02
+  },
+  {
+   "word": "постійно,",
+   "caption_t": 8.88,
+   "audio_t": 9.02,
+   "lag": 0.14
+  },
+  {
+   "word": "оператор",
+   "caption_t": 10.02,
+   "audio_t": 10.02,
+   "lag": 0.0
+  },
+  {
+   "word": "може",
+   "caption_t": 10.3,
+   "audio_t": 10.3,
+   "lag": 0.0
+  },
+  {
+   "word": "після",
+   "caption_t": 10.62,
+   "audio_t": 10.64,
+   "lag": 0.02
+  },
+  {
+   "word": "попередження",
+   "caption_t": 10.94,
+   "audio_t": 10.94,
+   "lag": -0.0
+  },
+  {
+   "word": "брати",
+   "caption_t": 11.6,
+   "audio_t": 11.6,
+   "lag": 0.0
+  },
+  {
+   "word": "доплату.",
+   "caption_t": 12.24,
+   "audio_t": 12.26,
+   "lag": 0.02
+  },
+  {
+   "word": "Але",
+   "caption_t": 13.18,
+   "audio_t": 13.18,
+   "lag": 0.0
+  },
+  {
+   "word": "для",
+   "caption_t": 13.32,
+   "audio_t": 13.34,
+   "lag": 0.02
+  },
+  {
+   "word": "українців,",
+   "caption_t": 13.5,
+   "audio_t": 13.5,
+   "lag": 0.0
+  },
+  {
+   "word": "які",
+   "caption_t": 14.62,
+   "audio_t": 14.62,
+   "lag": -0.0
+  },
+  {
+   "word": "за",
+   "caption_t": 14.74,
+   "audio_t": 14.62,
+   "lag": -0.12
+  },
+  {
+   "word": "кордоном",
+   "caption_t": 14.84,
+   "audio_t": 14.84,
+   "lag": 0.0
+  },
+  {
+   "word": "через",
+   "caption_t": 15.2,
+   "audio_t": 15.2,
+   "lag": -0.0
+  },
+  {
+   "word": "війну,",
+   "caption_t": 15.54,
+   "audio_t": 15.54,
+   "lag": -0.0
+  },
+  {
+   "word": "оператори",
+   "caption_t": 16.5,
+   "audio_t": 16.48,
+   "lag": -0.02
+  },
+  {
+   "word": "домовилися",
+   "caption_t": 16.9,
+   "audio_t": 16.9,
+   "lag": -0.0
+  },
+  {
+   "word": "про",
+   "caption_t": 17.54,
+   "audio_t": 17.56,
+   "lag": 0.02
+  },
+  {
+   "word": "пільгу",
+   "caption_t": 17.74,
+   "audio_t": 17.74,
+   "lag": -0.0
+  },
+  {
+   "word": "до",
+   "caption_t": 18.1,
+   "audio_t": 18.1,
+   "lag": 0.0
+  },
+  {
+   "word": "березня",
+   "caption_t": 19.18,
+   "audio_t": 19.2,
+   "lag": 0.02
+  },
+  {
+   "word": "Участь",
+   "caption_t": 21.34,
+   "audio_t": 21.34,
+   "lag": 0.0
+  },
+  {
+   "word": "добровільна —",
+   "caption_t": 21.48,
+   "audio_t": 21.48,
+   "lag": -0.0
+  },
+  {
+   "word": "уточніть",
+   "caption_t": 22.66,
+   "audio_t": 22.66,
+   "lag": -0.0
+  },
+  {
+   "word": "у",
+   "caption_t": 23.02,
+   "audio_t": 23.02,
+   "lag": 0.0
+  },
+  {
+   "word": "свого",
+   "caption_t": 23.24,
+   "audio_t": 23.22,
+   "lag": -0.02
+  },
+  {
+   "word": "оператора.",
+   "caption_t": 23.54,
+   "audio_t": 23.54,
+   "lag": 0.0
+  },
+  {
+   "word": "Деталі —",
+   "caption_t": 24.6,
+   "audio_t": 24.62,
+   "lag": 0.02
+  },
+  {
+   "word": "у",
+   "caption_t": 25.3,
+   "audio_t": 24.9,
+   "lag": -0.4
+  },
+  {
+   "word": "застосунку",
+   "caption_t": 25.38,
+   "audio_t": 25.34,
+   "lag": -0.04
+  },
+  {
+   "word": "«Активні",
+   "caption_t": 26.02,
+   "audio_t": 26.02,
+   "lag": 0.0
+  },
+  {
+   "word": "Українці».",
+   "caption_t": 26.88,
+   "audio_t": 26.88,
+   "lag": -0.0
+  }
+ ]
+}
