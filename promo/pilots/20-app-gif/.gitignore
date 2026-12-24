@@ -1,0 +1,3 @@
+# rendered outputs stay out of git, like every pilot's out/ (copies on air and hub)
+*.mp4
+*.gif

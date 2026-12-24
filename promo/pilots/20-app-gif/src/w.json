@@ -1,0 +1,8 @@
+[{"persona":"member","uid":9000000061,"start":"housing_cheap","steps":["wait:3500","shot:housing"]},
+{"persona":"member","uid":9000000061,"start":"jobs_nodanish","steps":["wait:3000","shot:jobs"]},
+{"persona":"member","uid":9000000061,"start":"free","steps":["wait:4000","shot:free"]},
+{"persona":"member","uid":9000000061,"start":"deals_top","steps":["wait:4000","shot:deals"]},
+{"persona":"member","uid":9000000061,"start":"guide_l43","steps":["wait:2500","shot:law"]},
+{"persona":"member","uid":9000000061,"start":"travel","steps":["wait:3000","shot:bus"]},
+{"persona":"member","uid":9000000061,"start":"events","steps":["wait:4000","shot:events"]},
+{"persona":"member","uid":9000000061,"start":"games","steps":["wait:4000","shot:games"]}]
