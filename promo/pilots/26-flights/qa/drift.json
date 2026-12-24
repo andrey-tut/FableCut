@@ -1,0 +1,158 @@
+{
+ "matched": 25,
+ "of": 30,
+ "median_abs_lag": 0.0,
+ "max_abs_lag": 0.3,
+ "words": [
+  {
+   "word": "Куди",
+   "caption_t": 0.3,
+   "audio_t": 0.0,
+   "lag": -0.3
+  },
+  {
+   "word": "полетіти",
+   "caption_t": 0.68,
+   "audio_t": 0.7,
+   "lag": 0.02
+  },
+  {
+   "word": "з",
+   "caption_t": 1.36,
+   "audio_t": 1.36,
+   "lag": 0.0
+  },
+  {
+   "word": "Данії",
+   "caption_t": 1.68,
+   "audio_t": 1.68,
+   "lag": -0.0
+  },
+  {
+   "word": "недорого?",
+   "caption_t": 2.1,
+   "audio_t": 2.1,
+   "lag": -0.0
+  },
+  {
+   "word": "Застосунок",
+   "caption_t": 3.68,
+   "audio_t": 3.68,
+   "lag": 0.0
+  },
+  {
+   "word": "регулярно",
+   "caption_t": 4.24,
+   "audio_t": 4.24,
+   "lag": -0.0
+  },
+  {
+   "word": "перевіряє",
+   "caption_t": 4.98,
+   "audio_t": 4.98,
+   "lag": 0.0
+  },
+  {
+   "word": "Ryanair",
+   "caption_t": 5.6,
+   "audio_t": 5.6,
+   "lag": -0.0
+  },
+  {
+   "word": "і",
+   "caption_t": 6.38,
+   "audio_t": 6.38,
+   "lag": 0.0
+  },
+  {
+   "word": "з",
+   "caption_t": 7.3,
+   "audio_t": 7.32,
+   "lag": 0.02
+  },
+  {
+   "word": "Копенгагена,",
+   "caption_t": 7.78,
+   "audio_t": 7.78,
+   "lag": 0.0
+  },
+  {
+   "word": "Мальме.",
+   "caption_t": 10.74,
+   "audio_t": 10.74,
+   "lag": -0.0
+  },
+  {
+   "word": "Календар",
+   "caption_t": 11.6,
+   "audio_t": 11.6,
+   "lag": 0.0
+  },
+  {
+   "word": "покаже",
+   "caption_t": 12.05,
+   "audio_t": 12.02,
+   "lag": -0.03
+  },
+  {
+   "word": "найдешевший",
+   "caption_t": 12.52,
+   "audio_t": 12.52,
+   "lag": 0.0
+  },
+  {
+   "word": "день.",
+   "caption_t": 13.4,
+   "audio_t": 13.38,
+   "lag": -0.02
+  },
+  {
+   "word": "Квиток",
+   "caption_t": 14.1,
+   "audio_t": 14.22,
+   "lag": 0.12
+  },
+  {
+   "word": "купуєте",
+   "caption_t": 14.56,
+   "audio_t": 14.56,
+   "lag": 0.0
+  },
+  {
+   "word": "напряму",
+   "caption_t": 15.3,
+   "audio_t": 15.3,
+   "lag": 0.0
+  },
+  {
+   "word": "в",
+   "caption_t": 16.0,
+   "audio_t": 16.02,
+   "lag": 0.02
+  },
+  {
+   "word": "авіакомпанії.",
+   "caption_t": 16.2,
+   "audio_t": 16.22,
+   "lag": 0.02
+  },
+  {
+   "word": "Відкрийте",
+   "caption_t": 17.64,
+   "audio_t": 17.66,
+   "lag": 0.02
+  },
+  {
+   "word": "застосунок",
+   "caption_t": 18.02,
+   "audio_t": 18.14,
+   "lag": 0.12
+  },
+  {
+   "word": "у",
+   "caption_t": 18.84,
+   "audio_t": 18.84,
+   "lag": 0.0
+  }
+ ]
+}

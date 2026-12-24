@@ -1,0 +1,52 @@
+{
+ "file": "au-26-flights.mp4",
+ "size_mb": 5.1,
+ "duration": 22.84,
+ "asr_final_4o": "Куди полетіти з Данії недорого? Застосунок регулярно перевіряє Ryanair і Wizz Air з Копенгагена, Біллунна, Орхуса і Мальме. Календар покаже найдешевший день. Квиток купуєте напряму в авіакомпанії. Відкрийте застосунок у Active Ukrainians Bot.",
+ "asr_ratio": 0.879,
+ "vo_silences_over_0.6s": 0,
+ "loudness_lufs": -14.44,
+ "true_peak_db": -1.34,
+ "sync_check": [
+  {
+   "word": "полетіти",
+   "t": 1.02,
+   "frame": "sync-w1-1.02.png",
+   "audio_window": "0.12-1.72",
+   "heard": "Kudi policisë.",
+   "word_heard_in_window": false
+  },
+  {
+   "word": "Застосунок",
+   "t": 3.96,
+   "frame": "sync-w5-3.96.png",
+   "audio_window": "3.06-4.66",
+   "heard": "Zastosunok rewulja.",
+   "word_heard_in_window": true
+  },
+  {
+   "word": "Біллунна,",
+   "t": 9.26,
+   "frame": "sync-w13-9.26.png",
+   "audio_window": "8.36-9.96",
+   "heard": "Na bilonna orf.",
+   "word_heard_in_window": true
+  },
+  {
+   "word": "Мальме.",
+   "t": 10.91,
+   "frame": "sync-w16-10.91.png",
+   "audio_window": "10.01-11.61",
+   "heard": "Helsa i Malmö.",
+   "word_heard_in_window": true
+  },
+  {
+   "word": "авіакомпанії.",
+   "t": 16.72,
+   "frame": "sync-w25-16.72.png",
+   "audio_window": "15.82-17.42",
+   "heard": "Varia compagni.",
+   "word_heard_in_window": false
+  }
+ ]
+}

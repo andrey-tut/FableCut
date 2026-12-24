@@ -1,0 +1,52 @@
+{
+ "file": "au-25-bus.mp4",
+ "size_mb": 4.78,
+ "duration": 21.1,
+ "asr_final_4o": "Додому автобусом дешевше, ніж здається. У застосунку найдешевші автобуси з Данії в Україну на найближчі тижні. Дата і пересадки одразу видно. Квиток купуєте напряму в перевізника. Відкрийте застосунок у Active Ukrainians Bot.",
+ "asr_ratio": 0.969,
+ "vo_silences_over_0.6s": 0,
+ "loudness_lufs": -14.25,
+ "true_peak_db": -1.35,
+ "sync_check": [
+  {
+   "word": "автобусом —",
+   "t": 1.71,
+   "frame": "sync-w1-1.71.png",
+   "audio_window": "0.81-2.41",
+   "heard": "αυτόμποσον δεχτή.",
+   "word_heard_in_window": false
+  },
+  {
+   "word": "застосунку —",
+   "t": 4.42,
+   "frame": "sync-w6-4.42.png",
+   "audio_window": "3.52-5.12",
+   "heard": "Uza stosunku.",
+   "word_heard_in_window": true
+  },
+  {
+   "word": "тижні.",
+   "t": 9.17,
+   "frame": "sync-w15-9.17.png",
+   "audio_window": "8.27-9.87",
+   "heard": "W najbliższe tygodnie",
+   "word_heard_in_window": false
+  },
+  {
+   "word": "одразу",
+   "t": 11.88,
+   "frame": "sync-w19-11.88.png",
+   "audio_window": "10.97-12.57",
+   "heard": "Odrazu vidno.",
+   "word_heard_in_window": true
+  },
+  {
+   "word": "напряму",
+   "t": 14.23,
+   "frame": "sync-w23-14.23.png",
+   "audio_window": "13.33-14.93",
+   "heard": "Kupujete na premud previz.",
+   "word_heard_in_window": false
+  }
+ ]
+}

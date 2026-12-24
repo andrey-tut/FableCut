@@ -1,0 +1,176 @@
+{
+ "matched": 28,
+ "of": 30,
+ "median_abs_lag": 0.01,
+ "max_abs_lag": 0.3,
+ "words": [
+  {
+   "word": "Додому",
+   "caption_t": 0.3,
+   "audio_t": 0.0,
+   "lag": -0.3
+  },
+  {
+   "word": "автобусом —",
+   "caption_t": 1.24,
+   "audio_t": 0.98,
+   "lag": -0.26
+  },
+  {
+   "word": "дешевше,",
+   "caption_t": 2.18,
+   "audio_t": 2.18,
+   "lag": 0.0
+  },
+  {
+   "word": "ніж",
+   "caption_t": 2.96,
+   "audio_t": 2.96,
+   "lag": 0.0
+  },
+  {
+   "word": "здається.",
+   "caption_t": 3.08,
+   "audio_t": 2.96,
+   "lag": -0.12
+  },
+  {
+   "word": "У",
+   "caption_t": 3.98,
+   "audio_t": 4.0,
+   "lag": 0.02
+  },
+  {
+   "word": "застосунку —",
+   "caption_t": 4.04,
+   "audio_t": 4.06,
+   "lag": 0.02
+  },
+  {
+   "word": "найдешевші",
+   "caption_t": 5.35,
+   "audio_t": 5.38,
+   "lag": 0.03
+  },
+  {
+   "word": "автобуси",
+   "caption_t": 6.1,
+   "audio_t": 6.1,
+   "lag": -0.0
+  },
+  {
+   "word": "з",
+   "caption_t": 6.78,
+   "audio_t": 6.78,
+   "lag": 0.0
+  },
+  {
+   "word": "Данії",
+   "caption_t": 6.98,
+   "audio_t": 7.0,
+   "lag": 0.02
+  },
+  {
+   "word": "в",
+   "caption_t": 7.24,
+   "audio_t": 7.24,
+   "lag": -0.0
+  },
+  {
+   "word": "Україну",
+   "caption_t": 7.4,
+   "audio_t": 7.42,
+   "lag": 0.02
+  },
+  {
+   "word": "на",
+   "caption_t": 7.9,
+   "audio_t": 7.9,
+   "lag": 0.0
+  },
+  {
+   "word": "найближчі",
+   "caption_t": 8.38,
+   "audio_t": 8.4,
+   "lag": 0.02
+  },
+  {
+   "word": "тижні.",
+   "caption_t": 8.96,
+   "audio_t": 8.96,
+   "lag": 0.0
+  },
+  {
+   "word": "Дата",
+   "caption_t": 10.08,
+   "audio_t": 10.08,
+   "lag": -0.0
+  },
+  {
+   "word": "пересадки —",
+   "caption_t": 10.62,
+   "audio_t": 10.6,
+   "lag": -0.02
+  },
+  {
+   "word": "одразу",
+   "caption_t": 11.61,
+   "audio_t": 11.82,
+   "lag": 0.21
+  },
+  {
+   "word": "видно.",
+   "caption_t": 12.14,
+   "audio_t": 12.14,
+   "lag": 0.0
+  },
+  {
+   "word": "Квиток",
+   "caption_t": 13.22,
+   "audio_t": 13.22,
+   "lag": 0.0
+  },
+  {
+   "word": "купуєте",
+   "caption_t": 13.38,
+   "audio_t": 13.38,
+   "lag": 0.0
+  },
+  {
+   "word": "напряму",
+   "caption_t": 13.98,
+   "audio_t": 13.98,
+   "lag": -0.0
+  },
+  {
+   "word": "в",
+   "caption_t": 14.48,
+   "audio_t": 14.48,
+   "lag": -0.0
+  },
+  {
+   "word": "перевізника.",
+   "caption_t": 14.64,
+   "audio_t": 14.64,
+   "lag": 0.0
+  },
+  {
+   "word": "Відкрийте",
+   "caption_t": 15.84,
+   "audio_t": 15.86,
+   "lag": 0.02
+  },
+  {
+   "word": "застосунок",
+   "caption_t": 16.2,
+   "audio_t": 16.3,
+   "lag": 0.1
+  },
+  {
+   "word": "у",
+   "caption_t": 17.0,
+   "audio_t": 16.98,
+   "lag": -0.02
+  }
+ ]
+}
