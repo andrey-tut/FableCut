@@ -1,27 +1,43 @@
 {
  "host": "prod",
  "qa_id": 9000000062,
- "note": "W6: capture 26.12 13:30-15:30 (coordinator), tell au-journeys the minutes. QA 062 = au-journeys' Aarhus person: open/search only, never save, never change its place, never tap «Поділитися» (opens Telegram share). Selectors to be confirmed with a DOM look at the start of the walk.",
+ "note": "W6: capture 26.12 13:30-15:30 (coordinator), tell au-journeys the minutes. QA 062 = au-journeys' Aarhus person: open/search only, never save, never change its place, never tap «Поділитися» (opens Telegram share). Selectors to be confirmed with a DOM look at the start of the walk. Order: find (search «Віборг» → 1 697) at «Знайдіть», then stats top (Ваша комуна · Орхус) at «скільки нас там», scroll to «Скільки нам років» by «яких ми років», source line FOLK2 visible at «Офіційні».",
  "shots": {
+  "find": {
+   "route": "/stats",
+   "settle": 3500,
+   "pre": [
+    {
+     "eval": "TODO scroll to the kommune search"
+    }
+   ],
+   "actions": [
+    {
+     "wait": 0.8
+    },
+    {
+     "type": "Віборг",
+     "sel": "TODO kommune search input"
+    },
+    {
+     "wait": 2.6
+    }
+   ]
+  },
   "stats": {
    "route": "/stats",
    "settle": 3500,
    "actions": [
-    {"wait": 2.6},
-    {"scroll": 520, "dur": 1.6},
-    {"wait": 2.0},
-    {"scroll": 900, "dur": 1.8},
-    {"wait": 1.6}
-   ]
-  },
-  "find": {
-   "route": "/stats",
-   "settle": 3500,
-   "pre": [{"eval": "TODO scroll to the kommune search"}],
-   "actions": [
-    {"wait": 0.8},
-    {"type": "Віборг", "sel": "TODO kommune search input"},
-    {"wait": 2.6}
+    {
+     "wait": 1.4
+    },
+    {
+     "scroll": 700,
+     "dur": 1.4
+    },
+    {
+     "wait": 4.2
+    }
    ]
   }
  }

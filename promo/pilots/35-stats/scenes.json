@@ -4,26 +4,66 @@
  "pre": 0.12,
  "cover": 1.4,
  "nocap_before": 0,
- "weekly": {"as_of": "2026-10-01", "how": "9 of 10 = 1 - Copenhagen kommune / all (FOLK1C); re-check after the ~11.02.2027 update"},
+ "weekly": {
+  "as_of": "2026-10-01",
+  "how": "9 of 10 = 1 - Copenhagen kommune / all (FOLK1C); re-check after the ~11.02.2027 update"
+ },
  "scenes": [
   {
    "type": "card",
    "from": "0",
    "headline": "Думаєте, всі —\nу <em>Копенгагені</em>?",
-   "big": {"at": "w:8", "value": "9 з 10", "unit": "", "tag": "живуть в інших комунах"},
+   "big": {
+    "at": "w:9",
+    "value": "9 з 10",
+    "unit": "",
+    "tag": "живуть в інших комунах"
+   },
    "big_top": 700,
-   "note": {"at": "w:8", "text": "люди з походженням з України · Статистика Данії · 1.10.2026", "top": 1080}
+   "note": {
+    "at": "w:9",
+    "text": "люди з походженням з України · Статистика Данії · 1.10.2026",
+    "top": 1080
+   }
   },
   {
    "type": "phone",
-   "from": "TODO Знайдіть",
-   "shots": [{"src": "stats.mp4", "at": "TODO"}, {"src": "find.mp4", "at": "TODO"}],
+   "from": "w:16",
+   "shots": [
+    {
+     "src": "find.mp4",
+     "at": "w:16",
+     "media_start": 0.4
+    },
+    {
+     "src": "stats.mp4",
+     "at": "w:21",
+     "media_start": 0.3
+    }
+   ],
    "labels": [
-    {"at": "TODO Знайдіть", "text": "{i:map-pin-house}Ваша комуна — <em>одразу зверху</em>"},
-    {"at": "TODO яких", "text": "{i:users}Скільки нам <em>років</em>"},
-    {"at": "TODO Офіційні", "text": "{i:search}Будь-яка з <em>98 комун</em>"}
+    {
+     "at": "w:16",
+     "text": "{i:search}Знайдіть <em>свою комуну</em>"
+    },
+    {
+     "at": "w:21",
+     "text": "{i:map-pin-house}Скільки нас <em>у комуні</em>"
+    },
+    {
+     "at": "w:25",
+     "text": "{i:users}Скільки нам <em>років</em>"
+    },
+    {
+     "at": "w:28",
+     "text": "{i:calendar}Статистика Данії — <em>з датою</em>"
+    }
    ]
   },
-  {"type": "cta", "from": "TODO застосунок", "line": "Відкрийте застосунок у"}
+  {
+   "type": "cta",
+   "from": "w:35",
+   "line": "Відкрийте застосунок у"
+  }
  ]
 }
