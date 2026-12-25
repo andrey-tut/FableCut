@@ -1,0 +1,33 @@
+{
+ "host": "prod",
+ "qa_id": 9000000062,
+ "note": "W5 weekly: record on hub the day before publishing (as an authorised member: contacts show to members only). Search words: pick ones that give good results that day (25.12: «прибирання Копенгаген» first card < 1 km with «Подзвонити»; «сантехнік» has no Ukrainian firm near → «Усі фірми Данії: N поруч»). Never tap «Подзвонити» (it is a tel: link); no private phone may be readable in the frame. Update frame 1 (scenes.json big value + date) from «Знайдено N з <total>».",
+ "shots": {
+  "search": {
+   "route": "/ukrbiz",
+   "settle": 3500,
+   "actions": [
+    {"wait": 1.2},
+    {"tap": "input >> nth=0"},
+    {"type": "прибирання Копенгаген", "sel": "input >> nth=0"},
+    {"key": "Enter"},
+    {"wait": 3.6},
+    {"scroll": 260, "dur": 1.4},
+    {"wait": 2.2}
+   ]
+  },
+  "elsewhere": {
+   "route": "/ukrbiz",
+   "settle": 3500,
+   "actions": [
+    {"wait": 0.6},
+    {"tap": "input >> nth=0"},
+    {"type": "сантехнік", "sel": "input >> nth=0"},
+    {"key": "Enter"},
+    {"wait": 3.0},
+    {"tap": "text=/Усі фірми Данії: \\d+ поруч/"},
+    {"wait": 3.6}
+   ]
+  }
+ }
+}

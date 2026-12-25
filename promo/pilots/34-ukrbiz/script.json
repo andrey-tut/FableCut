@@ -1,0 +1,6 @@
+{
+ "engine": "holos",
+ "voice": "Speaker_67",
+ "vo": "Шукаєте українського майстра в Данії? Напишіть, що треба, — прибирання, ремонт, авто — і своє місто. Українські фірми поруч із вами будуть зверху. Після авторизації дзвоните просто з картки. Немає української поруч — відкрийте «Усі фірми Данії». Відкрийте застосунок у {@ActiveUkrainians_bot|боті «Активні Українці»}.",
+ "note": "W5 weekly (coordinator 25.12). SILENT CUT: the Holos take only sets the caption clock (free, local); finish.py --silent mutes it. When the owner picks the January voice: re-voice with vo.py --force (that engine), re-render without --silent. Voice has no numbers; «Після авторизації» on the coordinator's word; nothing about language."
+}
