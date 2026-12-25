@@ -1,0 +1,6 @@
+{
+ "engine": "holos",
+ "voice": "Speaker_67",
+ "vo": "Думаєте, майже всі українці в Данії — у Копенгагені? Насправді дев'ять із десяти живуть в інших комунах. Знайдіть свою комуну — і побачите, скільки нас там і яких ми років. Офіційні цифри Статистики Данії, з датою. Відкрийте застосунок у {@ActiveUkrainians_bot|боті «Активні Українці»}.",
+ "note": "W6 weekly (coordinator 25.12). SILENT CUT: the Holos take only sets the caption clock; finish.py --silent mutes it. Hook number: 9 of 10 live outside Copenhagen kommune (6 230 of 64 256 = 9.7 %, FOLK1C 1.10.2026). In frames: «походження з України», never «громадянство»; no pay figures; icons, not emoji. Figures change ~11.02.2027 (re-check the 9 of 10 then; the voice has no other number)."
+}
