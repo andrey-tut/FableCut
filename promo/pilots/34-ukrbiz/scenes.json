@@ -1,0 +1,40 @@
+{
+ "lead": 0.3,
+ "tail": 2.2,
+ "pre": 0.12,
+ "cover": 1.4,
+ "nocap_before": 0,
+ "weekly": {
+  "as_of": "2026-12-25",
+  "total": "514",
+  "how": "frame 1 = the total in «Знайдено N з <total>» / «У списку <total> фірм» of #/ukrbiz on the capture day; update big.value and big.tag date"
+ },
+ "scenes": [
+  {
+   "type": "card",
+   "from": "0",
+   "headline": "Шукаєте\nукраїнського\n<em>майстра</em> в Данії?",
+   "big": {"at": "w:1", "value": "514", "unit": "фірм", "tag": "українські фірми в застосунку · 25.12"},
+   "big_top": 760
+  },
+  {
+   "type": "phone",
+   "from": "w:5",
+   "shots": [
+    {"src": "search.mp4", "at": "w:5", "media_start": 1.0},
+    {"src": "elsewhere.mp4", "at": "w:27", "media_start": 2.8}
+   ],
+   "labels": [
+    {"at": "w:5", "text": "🔎 Що треба + <em>ваше місто</em>"},
+    {"at": "w:14", "text": "📍 Найближчі — <em>зверху</em>"},
+    {"at": "w:21", "text": "📞 Після авторизації — <em>«Подзвонити»</em>"},
+    {"at": "w:27", "text": "Немає поруч? <em>Усі фірми Данії</em>"}
+   ]
+  },
+  {
+   "type": "cta",
+   "from": "w:34",
+   "line": "Відкрийте застосунок у"
+  }
+ ]
+}

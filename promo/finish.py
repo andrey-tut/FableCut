@@ -1,6 +1,9 @@
 """Mix → render → mux → SRT → cover → QA, for one pilot.
 
-  promo/.venv/bin/python promo/finish.py promo/pilots/01-jobs [--skip-render] [--draft]
+  promo/.venv/bin/python promo/finish.py promo/pilots/01-jobs [--skip-render] [--draft] [--silent]
+
+--silent: a cut without voice (music + SFX + captions). The take in assets/vo.wav only sets the caption clock (e.g. a free
+local Holos take); it is muted, the music is not ducked, and QA skips every ASR step (no paid calls).
 
 Audio (lessons 2026-11-04 / 11-05): the voice is one continuous take; the music is ducked with the voice fed TWICE as
 separate inputs (no asplit); the final WAV is rendered first and its length is asserted == the video length.
@@ -27,7 +30,7 @@ def dur(p):
                                 capture_output=True, text=True).stdout)
 
 
-def mix(d, tl, out, music_db=-20.0):
+def mix(d, tl, out, music_db=-20.0, silent=False):
     vo, total, lead = d / "assets" / "vo.wav", tl["total"], tl["lead"]
     L = int(lead * 1000)
     vd = dur(vo)
@@ -36,6 +39,9 @@ def mix(d, tl, out, music_db=-20.0):
           f"[1:a]aresample=48000,adelay={L}|{L},apad,atrim=0:{total:.3f}[key]",
           f"[2:a]aresample=48000,atrim=0:{total:.3f},volume={music_db}dB,afade=t=in:d=0.8,afade=t=out:st={max(0, total - 1.6):.3f}:d=1.6[mu]",
           "[mu][key]sidechaincompress=threshold=0.03:ratio=6:attack=20:release=450[duck]"]
+    if silent:   # voice muted, music not ducked
+        fc[0] = fc[0].replace("[vo]", ",volume=0[vo]")
+        fc[3] = "[mu]anull[duck];[key]anullsink"
     labels = ["[vo]", "[duck]"]
     for i, e in enumerate(tl["sfx"]):
         ins += ["-i", SFX / f"{e['name']}.wav"]
@@ -84,6 +90,24 @@ def cyr(word):
     return word
 
 
+def qa_silent(d, mp4, tl):
+    rep = {"file": mp4.name, "size_mb": round(mp4.stat().st_size / 1e6, 2), "duration": round(dur(mp4), 2), "silent": True}
+    ln = subprocess.run(["ffmpeg", "-hide_banner", "-i", str(mp4), "-af", "loudnorm=print_format=json", "-f", "null", "-"],
+                        capture_output=True, text=True).stderr
+    m = json.loads(ln[ln.rfind("{"): ln.rfind("}") + 1])
+    rep["loudness_lufs"], rep["true_peak_db"] = float(m["input_i"]), float(m["input_tp"])
+    w = json.loads((d / "words.json").read_text())["words"]
+    snapdir = d / "qa"; snapdir.mkdir(exist_ok=True)
+    rep["caption_frames"] = []
+    for i in sorted(random.Random(7).sample(range(len(w)), min(5, len(w)))):
+        t = tl["lead"] + (w[i]["s"] + w[i]["e"]) / 2
+        png = snapdir / f"sync-w{i}-{t:.2f}.png"
+        run("ffmpeg", "-y", "-loglevel", "error", "-ss", f"{t:.3f}", "-i", mp4, "-frames:v", "1", "-vf", "scale=540:-1", png)
+        rep["caption_frames"].append({"word": w[i]["w"], "t": round(t, 2), "frame": png.name})
+    (d / "qa" / "qa.json").write_text(json.dumps(rep, ensure_ascii=False, indent=1))
+    return rep
+
+
 def qa(d, mp4, tl):
     rep = {"file": mp4.name, "size_mb": round(mp4.stat().st_size / 1e6, 2), "duration": round(dur(mp4), 2)}
     sc = json.loads((d / "script.json").read_text())
@@ -129,13 +153,13 @@ def qa(d, mp4, tl):
     return rep
 
 
-def main(d, skip_render=False, draft=False):
+def main(d, skip_render=False, draft=False, silent=False):
     d = pathlib.Path(d).resolve()
     run(sys.executable, ROOT / "compose.py", d)
     run(sys.executable, ROOT / "layout_check.py", d)   # stops here if any text sticks out of its box
     tl = json.loads((d / "timeline.json").read_text())
     outdir = d / "out"; outdir.mkdir(exist_ok=True)
-    audio = mix(d, tl, outdir / "audio.wav")
+    audio = mix(d, tl, outdir / "audio.wav", silent=silent)
     silent = outdir / "video.mp4"
     if not skip_render:
         run(*HF, "render", "-o", silent, "-q", "draft" if draft else "delivery", "--video-frame-format", "png", "--quiet",
@@ -147,9 +171,9 @@ def main(d, skip_render=False, draft=False):
         "-maxrate", "6M", "-bufsize", "12M", "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart", "-shortest", final)
     srt(d, tl["lead"], outdir / f"au-{name}.srt")
     run("ffmpeg", "-y", "-loglevel", "error", "-ss", str(json.loads((d / "scenes.json").read_text()).get("cover", 0.6)), "-i", silent, "-frames:v", "1", outdir / f"au-{name}-cover.png")
-    rep = qa(d, final, tl)
+    rep = qa_silent(d, final, tl) if silent else qa(d, final, tl)
     print(json.dumps({k: v for k, v in rep.items() if k != "asr_final_4o"}, ensure_ascii=False, indent=1))
 
 
 if __name__ == "__main__":
-    main(sys.argv[1], "--skip-render" in sys.argv, "--draft" in sys.argv)
+    main(sys.argv[1], "--skip-render" in sys.argv, "--draft" in sys.argv, "--silent" in sys.argv)
