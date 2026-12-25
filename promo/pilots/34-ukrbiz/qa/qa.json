@@ -1,0 +1,35 @@
+{
+ "file": "au-34-ukrbiz.mp4",
+ "size_mb": 3.0,
+ "duration": 23.48,
+ "silent": true,
+ "loudness_lufs": -14.81,
+ "true_peak_db": -1.2,
+ "caption_frames": [
+  {
+   "word": "в",
+   "t": 2.11,
+   "frame": "sync-w3-2.11.png"
+  },
+  {
+   "word": "Данії?",
+   "t": 2.39,
+   "frame": "sync-w4-2.39.png"
+  },
+  {
+   "word": "ремонт,",
+   "t": 5.17,
+   "frame": "sync-w9-5.17.png"
+  },
+  {
+   "word": "зверху.",
+   "t": 10.16,
+   "frame": "sync-w20-10.16.png"
+  },
+  {
+   "word": "з",
+   "t": 12.98,
+   "frame": "sync-w25-12.98.png"
+  }
+ ]
+}
