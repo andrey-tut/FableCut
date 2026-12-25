@@ -112,9 +112,13 @@ def build(d):
                     s[k]["also"]["t"] = c2.at(s[k]["also"]["at"], move=False)
         for sh in s.get("shots", []):
             for tp in sh.get("_rec", []):
+                if tp["t"] < sh.get("media_start", 0):   # tapped before the part of the clip that is shown
+                    continue
                 s.setdefault("taps", []).append({"t": round(sh["t"] + tp["t"] - sh.get("media_start", 0) + 0.18, 3),
                                                  "x": tp["x"], "y": tp["y"], "rec": True})
             for dg in sh.get("_drags", []):   # recorded finger drags → a finger dot that follows the card
+                if dg["t"] < sh.get("media_start", 0):
+                    continue
                 t = round(sh["t"] + dg["t"] - sh.get("media_start", 0) + 0.18, 3)
                 if t >= sh["t"]:
                     s.setdefault("drags", []).append({**dg, "t": t})
