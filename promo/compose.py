@@ -64,6 +64,19 @@ def headline_html(h, cls="hl"):
 
 TOTAL_CAP = [1e9]
 
+# The app's own icons (Lucide + au-design drawings, same set as the mini app): write {i:key} in label / item text.
+ICONS = json.loads((pathlib.Path(__file__).resolve().parent / "lucide_icons.json").read_text())
+
+
+def icons(text):
+    def svg(m):
+        d = ICONS.get(m.group(1))
+        if not d:
+            raise SystemExit(f"unknown icon {m.group(1)!r} (see promo/lucide_icons.json)")
+        return ('<svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" '
+                f'stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">{d}</svg>')
+    return re.sub(r"\{i:([a-z0-9-]+)\}", svg, text)
+
 
 MIN_FONT = 48   # px on the 1080-wide frame = 16.7 px at 375 px phone width (coordinator, 23.12); .tab = decorative mock tab bar, exempt
 
@@ -302,7 +315,7 @@ def sc_phone(sid, s, t0, dur):
                    for i, tp in enumerate(s.get("taps", [])))
     taps += "".join(f'<div class="finger" id="{sid}-fg{i}" style="left:{dg["x0"] * PHONE_SCALE - 38}px;top:{dg["y0"] * PHONE_SCALE - 38}px"></div>'
                     for i, dg in enumerate(s.get("drags", [])))
-    labels = "".join(f'<div class="label" id="{sid}-lb{i}"><span>{lb["text"]}</span></div>' for i, lb in enumerate(s.get("labels", [])))
+    labels = "".join(f'<div class="label" id="{sid}-lb{i}"><span>{icons(lb["text"])}</span></div>' for i, lb in enumerate(s.get("labels", [])))
     # fade_below: hide the screen below this viewport y (css px) — keeps chosen page lines out of frame
     fade = (f'<div class="phfade" style="top:{round(18 + s["fade_below"] * PHONE_SCALE)}px"></div>' if s.get("fade_below") else "")
     inner = (f'<div class="fill navy grad"></div>'
@@ -353,7 +366,7 @@ def sc_card(sid, s, t0, dur):
         parts.append(f'<div class="stamp card-stamp" id="{sid}-st"' + (f' style="top:{st["top"]}px"' if st.get("top") else "") + f'>{st["text"]}</div>')
     fcls = "fact lg" if s.get("large") else "fact"
     for i, it in enumerate(s.get("items", [])):
-        parts.append(f'<div class="{fcls}" id="{sid}-f{i}" style="top:{top + i * s.get("items_gap", 158)}px"><b>{it.get("icon", "")}</b><span>{it["text"]}</span></div>')
+        parts.append(f'<div class="{fcls}" id="{sid}-f{i}" style="top:{top + i * s.get("items_gap", 158)}px"><b>{icons(it.get("icon", ""))}</b><span>{icons(it["text"])}</span></div>')
     nt = s.get("note")                       # a small line under the items (e.g. «для родин, які мають на неї право · skat.dk»)
     if nt:
         parts.append(f'<div class="card-note" id="{sid}-nt" style="top:{nt.get("top", top + len(s.get("items", [])) * s.get("items_gap", 158) + 10)}px">{nt["text"]}</div>')
@@ -441,7 +454,7 @@ def sc_pic(sid, s, t0, dur):
         parts.append(f'<div class="pic-sub" id="{sid}-sub"' + (f' style="top:{s["sub_top"]}px"' if s.get("sub_top") else "") + f'>{s["sub"]}</div>')
     top = s.get("items_top", 640)
     for i, it in enumerate(s.get("items", [])):
-        parts.append(f'<div class="fact" id="{sid}-f{i}" style="top:{top + i * s.get("items_gap", 158)}px"><b>{it.get("icon", "")}</b><span>{it["text"]}</span></div>')
+        parts.append(f'<div class="fact" id="{sid}-f{i}" style="top:{top + i * s.get("items_gap", 158)}px"><b>{icons(it.get("icon", ""))}</b><span>{icons(it["text"])}</span></div>')
     for i, tg in enumerate(s.get("tags", [])):     # {"at","x","y","label","value"}: a price tag pointing down at (x, y)
         parts.append(f'<div class="pic-tag" id="{sid}-t{i}" style="left:{tg["x"] - 170}px;top:{tg["y"]}px">'
                      f'<small>{tg["label"]}</small><b>{tg["value"]}</b><i></i></div>')
@@ -571,6 +584,7 @@ html, body { width:1080px; height:1920px; overflow:hidden; background:#0b1b3a; }
 .label { position:absolute; left:0; right:0; text-align:center; opacity:0; }
 .label span { display:inline-block; font-weight:800; font-size:70px; line-height:1.08; color:#fff; background:#0b1b3a; border-radius:26px; padding:16px 34px; box-shadow:0 14px 34px rgba(0,0,0,.45); max-width:780px; }
 .label em { font-style:normal; color:#ffd500; }
+.ico { width:0.9em; height:0.9em; vertical-align:-0.1em; margin-right:0.22em; }
 .scene-week .hl-line span { color:#fff; font-size:72px; } .scene-week .hl em { color:#ffd500; }
 .scene-pic .hl { top:150px; left:60px; right:60px; } .scene-pic .hl-line span { font-size:78px; }
 .scene-card .hl { top:250px; } .scene-card .hl-line span { color:#fff; font-size:80px; } .scene-card .hl em { color:#ffd500; }
