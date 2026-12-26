@@ -12,9 +12,9 @@ kind = sys.argv[1]
 H = 1920 if kind == "story" else 1350
 CSS = ("html,body{height:%dpx!important}#bar{top:250px!important}.h{top:300px!important}"
        ".ph{top:830px!important;height:1100px!important}#end .h{top:330px!important}#btn{bottom:auto!important;top:1290px!important}" % H) if kind == "story" else ""
-BTN = "Тисніть на посилання 👇" if kind == "story" else "Посилання в описі 👇"
+BTN = "Тисніть на посилання" if kind == "story" else "Посилання в описі"
 JS = """([css,btn])=>{const s=document.createElement('style');s.textContent=css;document.head.append(s);
-const b=document.getElementById('btn');b.textContent=btn;b.style.left='110px';b.style.right='110px';}"""
+const b=document.getElementById('btn');b.innerHTML=btn+' '+ic('chevron-down');b.style.left='110px';b.style.right='110px';}"""
 fr = OUT / f"frames-{kind}"; shutil.rmtree(fr, ignore_errors=True); fr.mkdir(parents=True)
 with sync_playwright() as p:
     b = p.chromium.launch(); pg = b.new_page(viewport={"width": 1080, "height": H})
