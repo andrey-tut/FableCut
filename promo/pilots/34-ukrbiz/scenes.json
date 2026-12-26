@@ -6,7 +6,7 @@
  "nocap_before": 0,
  "weekly": {
   "as_of": "2026-12-25",
-  "total": "514",
+  "total": "513",
   "how": "frame 1 = the total in «Знайдено N з <total>» / «У списку <total> фірм» of #/ukrbiz on the capture day; update big.value and big.tag date"
  },
  "scenes": [
@@ -16,9 +16,9 @@
    "headline": "Шукаєте\nукраїнського\n<em>майстра</em> в Данії?",
    "big": {
     "at": "w:1",
-    "value": "514",
+    "value": "513",
     "unit": "фірм",
-    "tag": "українські фірми в застосунку · 25.12"
+    "tag": "українські фірми в застосунку · 26.12"
    },
    "big_top": 760
   },
