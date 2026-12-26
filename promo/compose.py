@@ -367,7 +367,7 @@ def sc_card(sid, s, t0, dur):
         n, lit = pp.get("count", 10), pp.get("lit", 0)
         figs = "".join(f'<i id="{sid}-p{i}">{icons("{i:user}")}</i>' for i in range(n))
         parts.append(f'<div class="ppl" id="{sid}-ppl" style="top:{pp.get("top", 560)}px">{figs}</div>'
-                     + (f'<div class="ppl-lab" id="{sid}-pl" style="top:{pp.get("top", 560) + 2 * 190 + 10}px">{pp["label"]}</div>' if pp.get("label") else ""))
+                     + (f'<div class="ppl-lab" id="{sid}-pl" style="top:{pp.get("top", 560) + 2 * 190 - 20}px">{pp["label"]}</div>' if pp.get("label") else ""))
     if st:
         parts.append(f'<div class="stamp card-stamp" id="{sid}-st"' + (f' style="top:{st["top"]}px"' if st.get("top") else "") + f'>{st["text"]}</div>')
     fcls = "fact lg" if s.get("large") else "fact"
@@ -615,9 +615,9 @@ html, body { width:1080px; height:1920px; overflow:hidden; background:#0b1b3a; }
 .big-v small { font-size:70px; color:#fff; margin-left:16px; letter-spacing:0; }
 .big-also { margin-top:30px; font-weight:700; font-size:52px; line-height:1.25; color:rgba(255,255,255,.72); }
 .big-tag { display:inline-block; margin-top:28px; font-weight:800; font-size:48px; color:#0b1b3a; background:#fff; border-radius:999px; padding:12px 34px; }
-.ppl { position:absolute; left:105px; right:105px; display:flex; flex-wrap:wrap; justify-content:center; gap:30px 34px; }
-.ppl i { display:block; width:150px; height:160px; color:rgba(255,255,255,.34); }
-.ppl i svg { width:150px; height:160px; stroke-width:2.2; }
+.ppl { position:absolute; left:120px; right:120px; display:flex; flex-wrap:wrap; justify-content:center; gap:30px 30px; }
+.ppl i { display:block; width:140px; height:160px; color:rgba(255,255,255,.34); }
+.ppl i svg { width:140px; height:160px; stroke-width:2.2; }
 .ppl-lab { position:absolute; left:0; right:0; text-align:center; font-weight:700; font-size:48px; color:rgba(255,255,255,.75); }
 .card-note { position:absolute; left:90px; right:90px; text-align:center; font-weight:600; font-size:48px; line-height:1.2; color:rgba(255,255,255,.9); }
 .wk-pill { position:absolute; left:0; right:0; margin:0 auto; width:max-content; top:150px; font-weight:800; font-size:48px; color:#0b1b3a; background:#ffd500; border-radius:999px; padding:10px 34px; }
