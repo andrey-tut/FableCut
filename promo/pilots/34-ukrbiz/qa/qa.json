@@ -1,35 +1,52 @@
 {
  "file": "au-34-ukrbiz.mp4",
- "size_mb": 2.9,
+ "size_mb": 2.91,
  "duration": 20.84,
- "silent": true,
+ "asr_final_4o": "Шукаєте українського майстра в Данії? Напишіть що треба: прибирання, ремонт авто і своє місто. Українські фірми поруч із вами будуть зверху. Після авторизації дзвоните просто з карти. Немає української поруч? Відкрийте усі фірми Данії. Відкрийте застосунок у боті \"Активні українці\".",
+ "asr_ratio": 0.975,
+ "vo_silences_over_0.6s": 0,
  "loudness_lufs": -14.46,
  "true_peak_db": -1.36,
- "caption_frames": [
+ "sync_check": [
   {
-   "word": "в",
-   "t": 1.87,
-   "frame": "sync-w3-1.87.png"
+   "word": "українського",
+   "t": 1.07,
+   "frame": "sync-w1-1.07.png",
+   "audio_window": "0.17-1.77",
+   "heard": "Шукаєте українського майстра?",
+   "word_heard_in_window": true
   },
   {
-   "word": "Данії?",
-   "t": 2.15,
-   "frame": "sync-w4-2.15.png"
+   "word": "Напишіть,",
+   "t": 2.87,
+   "frame": "sync-w5-2.87.png",
+   "audio_window": "1.97-3.57",
+   "heard": "Дані. Напишіть четвер.",
+   "word_heard_in_window": true
   },
   {
-   "word": "ремонт,",
-   "t": 5.01,
-   "frame": "sync-w9-5.01.png"
+   "word": "місто.",
+   "t": 6.61,
+   "frame": "sync-w13-6.61.png",
+   "audio_window": "5.71-7.31",
+   "heard": "і своє місто.",
+   "word_heard_in_window": true
   },
   {
-   "word": "зверху.",
-   "t": 9.51,
-   "frame": "sync-w20-9.51.png"
+   "word": "фірми",
+   "t": 8.0,
+   "frame": "sync-w15-8.00.png",
+   "audio_window": "7.10-8.70",
+   "heard": "Українські фірми поруч із",
+   "word_heard_in_window": true
   },
   {
-   "word": "з",
-   "t": 12.29,
-   "frame": "sync-w25-12.29.png"
+   "word": "картки.",
+   "t": 12.49,
+   "frame": "sync-w26-12.49.png",
+   "audio_window": "11.59-13.19",
+   "heard": "Дзвоне - це просто скарги",
+   "word_heard_in_window": false
   }
  ]
 }
