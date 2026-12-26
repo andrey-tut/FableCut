@@ -266,6 +266,13 @@ def record(page, cdp, shot, out_mp4):
     print(f"{out_mp4.name}: {n / FPS:.1f}s, {len(frames)} captured frames, taps {taps}, drags {drags}")
 
 
+# Every firm/employer name the filmed page shows, sampled while recording (card titles and data-check-co).
+NAME_WATCH = """(() => { const s = window.__auNames = new Set();
+  const grab = () => document.querySelectorAll('.ct-card__title, [data-check-co]').forEach(e => {
+    const t = (e.getAttribute('data-check-co') || e.textContent || '').trim(); if (t) s.add(t); });
+  grab(); setInterval(grab, 250); })()"""
+
+
 def main_prod(pilot, spec, only):
     """Record the LIVE mini app as a prod QA user (au-miniapp's signing helper on hostbc; the bot token never leaves it).
     No mocks: what is filmed is what members see. Hide/blur member data with each shot's `css`."""
@@ -318,8 +325,12 @@ def main_prod(pilot, spec, only):
                 page.wait_for_timeout(sel.get("wait", 1200) if isinstance(sel, dict) else 1200)
             if shot.get("still"):
                 page.screenshot(path=str(out_dir / f"{name}.png"))
+            page.evaluate(NAME_WATCH)            # firm names on screen, for name_check.py's OCR test
             cdp = ctx.new_cdp_session(page)
             record(page, cdp, shot, out_dir / f"{name}.mp4")
+            meta = out_dir / f"{name}.json"
+            m = json.loads(meta.read_text()); m["names"] = page.evaluate("[...(window.__auNames || [])]")
+            meta.write_text(json.dumps(m, ensure_ascii=False))
             ctx.close()
         br.close()
 

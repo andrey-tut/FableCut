@@ -1,7 +1,7 @@
 {
  "host": "prod",
  "qa_id": 9000000062,
- "note": "W5 weekly: record on hub the day before publishing (as an authorised member: contacts show to members only). Search words: pick ones that give good results that day (25.12: «прибирання Копенгаген» first card < 1 km with «Подзвонити»; «сантехнік» has no Ukrainian firm near → «Усі фірми Данії: N поруч»). Never tap «Подзвонити» (it is a tel: link); no private phone may be readable in the frame. Update frame 1 (scenes.json big value + date) from «Знайдено N з <total>». Firm names on Ukrainian cards (badge «За іменем власника в реєстрі» / «Підтвердив власник») are blurred softly in the recording browser only (shot css, coordinator 25.12: a public reel is promotion, the cards say «Не для реклами»); LynBro (46321499) and Best Choice stay readable — add Best Choice's data-firm to :not() if it ever appears. Town, service and buttons stay readable.",
+ "note": "W5 weekly: record on hub the day before publishing (as an authorised member: contacts show to members only). Search words: pick ones that give good results that day (25.12: «прибирання Копенгаген» first card < 1 km with «Подзвонити»; «сантехнік» has no Ukrainian firm near → «Усі фірми Данії: N поруч»). Never tap «Подзвонити» (it is a tel: link); no private phone may be readable in the frame. Update frame 1 (scenes.json big value + date) from «Знайдено N з <total>». EVERY third-party firm name, in both lists («Українські» and «Усі фірми Данії»), is blurred softly in the recording browser only (shot css; coordinator 25.12/26.12: a public reel is promotion, the cards say «Не для реклами»); finish.py runs name_check.py (OCR, 1 frame/s, against the names capture.py saw) and stops on a readable one; LynBro (46321499) and Best Choice stay readable — add Best Choice's data-firm to :not() if it ever appears. Town, service and buttons stay readable.",
  "shots": {
   "search": {
    "route": "/ukrbiz",
@@ -31,7 +31,7 @@
      "wait": 2.2
     }
    ],
-   "css": ".ub-card:is(:has(.ub-basis),:has(.ub-sure)):not([data-firm=\"46321499\"]) .ct-card__title{filter:blur(5px)!important}"
+   "css": ".ct-card:not([data-firm=\"46321499\"]) .ct-card__title,[data-check-co]{filter:blur(5px)!important}"
   },
   "elsewhere": {
    "route": "/ukrbiz",
@@ -60,7 +60,7 @@
      "wait": 3.6
     }
    ],
-   "css": ".ub-card:is(:has(.ub-basis),:has(.ub-sure)):not([data-firm=\"46321499\"]) .ct-card__title{filter:blur(5px)!important}"
+   "css": ".ct-card:not([data-firm=\"46321499\"]) .ct-card__title,[data-check-co]{filter:blur(5px)!important}"
   }
  }
 }

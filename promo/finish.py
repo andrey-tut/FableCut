@@ -164,6 +164,8 @@ def main(d, skip_render=False, draft=False, silent=False):
     if not skip_render:
         run(*HF, "render", "-o", vid, "-q", "draft" if draft else "delivery", "--video-frame-format", "png", "--quiet",
             cwd=d / "hf")
+    if (d / "capture.json").exists() and json.loads((d / "capture.json").read_text()).get("host") == "prod":
+        run(sys.executable, ROOT / "name_check.py", d, vid)   # stops on any readable third-party firm name (OCR)
     name = d.name
     final = outdir / f"au-{name}.mp4"
     run("ffmpeg", "-y", "-loglevel", "error", "-i", vid, "-i", audio, "-map", "0:v:0", "-map", "1:a:0",
