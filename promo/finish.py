@@ -160,17 +160,17 @@ def main(d, skip_render=False, draft=False, silent=False):
     tl = json.loads((d / "timeline.json").read_text())
     outdir = d / "out"; outdir.mkdir(exist_ok=True)
     audio = mix(d, tl, outdir / "audio.wav", silent=silent)
-    silent = outdir / "video.mp4"
+    vid = outdir / "video.mp4"   # not «silent»: that name is the mode flag
     if not skip_render:
-        run(*HF, "render", "-o", silent, "-q", "draft" if draft else "delivery", "--video-frame-format", "png", "--quiet",
+        run(*HF, "render", "-o", vid, "-q", "draft" if draft else "delivery", "--video-frame-format", "png", "--quiet",
             cwd=d / "hf")
     name = d.name
     final = outdir / f"au-{name}.mp4"
-    run("ffmpeg", "-y", "-loglevel", "error", "-i", silent, "-i", audio, "-map", "0:v:0", "-map", "1:a:0",
+    run("ffmpeg", "-y", "-loglevel", "error", "-i", vid, "-i", audio, "-map", "0:v:0", "-map", "1:a:0",
         "-c:v", "libx264", "-preset", "slow", "-crf", "21", "-pix_fmt", "yuv420p", "-profile:v", "high", "-level", "4.1",
         "-maxrate", "6M", "-bufsize", "12M", "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart", "-shortest", final)
     srt(d, tl["lead"], outdir / f"au-{name}.srt")
-    run("ffmpeg", "-y", "-loglevel", "error", "-ss", str(json.loads((d / "scenes.json").read_text()).get("cover", 0.6)), "-i", silent, "-frames:v", "1", outdir / f"au-{name}-cover.png")
+    run("ffmpeg", "-y", "-loglevel", "error", "-ss", str(json.loads((d / "scenes.json").read_text()).get("cover", 0.6)), "-i", vid, "-frames:v", "1", outdir / f"au-{name}-cover.png")
     rep = qa_silent(d, final, tl) if silent else qa(d, final, tl)
     print(json.dumps({k: v for k, v in rep.items() if k != "asr_final_4o"}, ensure_ascii=False, indent=1))
 
