@@ -52,6 +52,7 @@ def match_case(src, fixed):
 
 def stress_sentence(st, s):
     s = re.sub(r"\s+[—–-]\s+", ": ", s.strip())
+    s = re.sub(r"[,;]\s*:", ":", s)   # «що треба, — прибирання» → one pause, not «,:»
     pinned = {plain(w): forced(w) for w in WORD.findall(s) if "+" in w or ACUTE in w}
     out = st(s.replace("+", ""))  # the stressifier never sees our marks; pinned words are put back below
 

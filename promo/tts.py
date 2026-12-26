@@ -159,10 +159,11 @@ def tts(text, out, engine="speech", voice="coral", model=None, style=""):
         _holos(text, voice, raw)
     else:
         raise ValueError(engine)
-    # trim both ends, cap inner pauses at ~0.3 s, -16 LUFS, 48 kHz mono. Holos pauses are set by holos_say.py, and the
-    # pause cap clips its quiet word endings («відкрийте» → «відкритка»), so holos skips that one step.
-    cap = "" if engine == "holos" else \
-        "silenceremove=stop_periods=-1:stop_duration=0.12:stop_threshold=-38dB:stop_silence=0.25:detection=peak,"
+    # trim both ends, cap inner pauses at ~0.3 s, -16 LUFS, 48 kHz mono. Holos pauses: holos_say.py sets them; the coral cap clipped its quiet
+    # word endings («відкрийте» → «відкритка»), so holos gets a gentler one (only gaps over 0.45 s, kept at 0.4 s).
+    cap = ("silenceremove=stop_periods=-1:stop_duration=0.45:stop_threshold=-50dB:stop_silence=0.4:detection=peak,"
+           if engine == "holos" else   # Holos: only pauses over 0.45 s shrink to 0.4 s, quiet word endings stay whole
+           "silenceremove=stop_periods=-1:stop_duration=0.12:stop_threshold=-38dB:stop_silence=0.25:detection=peak,")
     ff("-i", raw, "-af", "silenceremove=start_periods=1:start_threshold=-50dB,areverse,"
        "silenceremove=start_periods=1:start_threshold=-50dB,areverse," + cap +
        "loudnorm=I=-16:TP=-1.5:LRA=11", "-ar", "48000", "-ac", "1", out)
