@@ -991,16 +991,16 @@
    "recheck_on_the_day": "Telegram: channel 13:30 on 6.01; the group post moved to 12.01 14:30, topic 9 (coordinator via au-engagement, 24.12), gated automatically (au-engagement 24.12): on 12.01 before 14:10 au-video writes the fresh count (mini app #/jobs chip «Без данської», GET /api/v1/jobs english_total), digits only, to au_engagement_config reel:jobs_count:2027-01-12 on hub (tools/au_engagement/db.py, db.rw inside db.session(), INSERT ... ON DUPLICATE KEY UPDATE, then read back); hub oneshots.py reel0112 sets reel:ok:2027-01-12 = yes if >=200, else nothing and reel_daily skips the group post. Also update jobs_no_danish in posts.py (642 on 24.12); never within 90 minutes of another post (6.01 also has the library post).",
    "places": {
     "facebook": {
-     "title": "Робота в Данії без данської мови",
-     "description": "Шукаєте роботу в Данії, але данської ще немає? 💼\n\nЄ фільтр «Без данської»: лишаються вакансії, де вистачить англійської. Назви українською, найближчі до вас зверху.\n\nКим ви працюєте в Данії? І чи питали у вас данську на співбесіді? 👇\n\nЗбережіть або надішліть тому, хто зараз шукає роботу.\n\n#роботавданії #українцівданії #данія #вакансії #jobidanmark",
-     "first_comment": "Вакансії без данської, відкривається в Telegram 👉 https://t.me/ActiveUkrainians_bot?startapp=jobs_nodanish__sfb01",
+     "title": "Робота в Данії: вакансії англійською",
+     "description": "Шукаєте роботу в Данії, але данської ще немає? 💼\n\nУ застосунку сотні вакансій, написаних англійською (фільтр «Без данської»). Назви перекладені українською, найближчі до вас зверху.\n\nКим ви працюєте в Данії? І чи питали у вас данську на співбесіді? 👇\n\nЗбережіть або надішліть тому, хто зараз шукає роботу.\n\n#роботавданії #українцівданії #данія #вакансії #jobidanmark",
+     "first_comment": "Вакансії англійською, відкривається в Telegram 👉 https://t.me/ActiveUkrainians_bot?startapp=jobs_nodanish__sfb01",
      "link": "https://t.me/ActiveUkrainians_bot?startapp=jobs_nodanish__sfb01",
      "src": "jobs_nodanish__sfb01",
      "note": "first comment right after publishing, then pin it"
     },
     "telegram_channel": {
      "parse_mode": "HTML",
-     "text_html": "💼 <b>Шукаєте роботу без данської?</b>\n\nУ застосунку є фільтр «🇬🇧 Без данської» — вакансії, де вистачить англійської.\n\n• зараз там <b>642 вакансії</b>\n• кожна назва перекладена українською, поруч — оригінал\n• вкажіть свою адресу — найближчі будуть зверху\n\nСклад, прибирання та інші сфери — по всій Данії.",
+     "text_html": "💼 <b>Шукаєте роботу без данської?</b>\n\nУ застосунку є фільтр «🇬🇧 Без данської» — вакансії, написані англійською.\n\n• зараз там <b>642 вакансії</b>\n• кожна назва перекладена українською, поруч — оригінал\n• вкажіть свою адресу — найближчі будуть зверху\n\nОфіс, виробництво, IT, склад, кухня — по всій Данії.",
      "reply_markup": {
       "inline_keyboard": [
        [
@@ -1010,7 +1010,7 @@
         },
         {
          "text": "📤 Поділитися",
-         "url": "https://t.me/share/url?url=https%3A%2F%2Ft.me%2FActiveUkrainians_bot%2Fapp%3Fstartapp%3Djobs&text=%D0%A0%D0%BE%D0%B1%D0%BE%D1%82%D0%B0%20%D0%B2%20%D0%94%D0%B0%D0%BD%D1%96%D1%97%2C%20%D0%B4%D0%B5%20%D0%B2%D0%B8%D1%81%D1%82%D0%B0%D1%87%D0%B8%D1%82%D1%8C%20%D0%B0%D0%BD%D0%B3%D0%BB%D1%96%D0%B9%D1%81%D1%8C%D0%BA%D0%BE%D1%97%20%E2%80%94%20%D0%BD%D0%B0%D0%B7%D0%B2%D0%B8%20%D1%83%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%BE%D1%8E"
+         "url": "https://t.me/share/url?url=https%3A%2F%2Ft.me%2FActiveUkrainians_bot%2Fapp%3Fstartapp%3Djobs&text=%D0%92%D0%B0%D0%BA%D0%B0%D0%BD%D1%81%D1%96%D1%97%20%D0%B2%20%D0%94%D0%B0%D0%BD%D1%96%D1%97%20%D0%B0%D0%BD%D0%B3%D0%BB%D1%96%D0%B9%D1%81%D1%8C%D0%BA%D0%BE%D1%8E%20%E2%80%94%20%D0%BD%D0%B0%D0%B7%D0%B2%D0%B8%20%D1%83%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%BE%D1%8E"
         }
        ]
       ]
@@ -1023,7 +1023,7 @@
     },
     "telegram_group": {
      "parse_mode": "HTML",
-     "text_html": "💼 <b>Шукаєте роботу без данської?</b>\n\nУ застосунку є фільтр «🇬🇧 Без данської» — вакансії, де вистачить англійської.\n\n• зараз там <b>642 вакансії</b>\n• кожна назва перекладена українською, поруч — оригінал\n• вкажіть свою адресу — найближчі будуть зверху\n\nСклад, прибирання та інші сфери — по всій Данії.",
+     "text_html": "💼 <b>Шукаєте роботу без данської?</b>\n\nУ застосунку є фільтр «🇬🇧 Без данської» — вакансії, написані англійською.\n\n• зараз там <b>642 вакансії</b>\n• кожна назва перекладена українською, поруч — оригінал\n• вкажіть свою адресу — найближчі будуть зверху\n\nОфіс, виробництво, IT, склад, кухня — по всій Данії.",
      "reply_markup": {
       "inline_keyboard": [
        [
@@ -1033,7 +1033,7 @@
         },
         {
          "text": "📤 Поділитися",
-         "url": "https://t.me/share/url?url=https%3A%2F%2Ft.me%2FActiveUkrainians_bot%2Fapp%3Fstartapp%3Djobs&text=%D0%A0%D0%BE%D0%B1%D0%BE%D1%82%D0%B0%20%D0%B2%20%D0%94%D0%B0%D0%BD%D1%96%D1%97%2C%20%D0%B4%D0%B5%20%D0%B2%D0%B8%D1%81%D1%82%D0%B0%D1%87%D0%B8%D1%82%D1%8C%20%D0%B0%D0%BD%D0%B3%D0%BB%D1%96%D0%B9%D1%81%D1%8C%D0%BA%D0%BE%D1%97%20%E2%80%94%20%D0%BD%D0%B0%D0%B7%D0%B2%D0%B8%20%D1%83%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%BE%D1%8E"
+         "url": "https://t.me/share/url?url=https%3A%2F%2Ft.me%2FActiveUkrainians_bot%2Fapp%3Fstartapp%3Djobs&text=%D0%92%D0%B0%D0%BA%D0%B0%D0%BD%D1%81%D1%96%D1%97%20%D0%B2%20%D0%94%D0%B0%D0%BD%D1%96%D1%97%20%D0%B0%D0%BD%D0%B3%D0%BB%D1%96%D0%B9%D1%81%D1%8C%D0%BA%D0%BE%D1%8E%20%E2%80%94%20%D0%BD%D0%B0%D0%B7%D0%B2%D0%B8%20%D1%83%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%BE%D1%8E"
         }
        ]
       ]
@@ -1051,7 +1051,7 @@
   {
    "reel": "01-jobs",
    "topic": "Робота",
-   "fb_title": "Робота в Данії без данської мови",
+   "fb_title": "Робота в Данії: вакансії англійською",
    "section": "jobs",
    "scheduled": "2027-01-06"
   },
@@ -1211,6 +1211,13 @@
   },
   {
    "reel": "26-flights",
+   "topic": null,
+   "fb_title": null,
+   "section": null,
+   "scheduled": null
+  },
+  {
+   "reel": "34-ukrbiz",
    "topic": null,
    "fb_title": null,
    "section": null,
