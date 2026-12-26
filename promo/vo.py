@@ -95,7 +95,8 @@ def main(d, force=False):
     if force or not vo.exists():
         said = tts_text(sc["vo"]) if sc.get("engine") == "holos" else spoken
         if re.search(r"\d", said):   # Holos silently skips digits, realtime says «кр»: numbers go in words via {caption|spoken}
-            raise SystemExit(f"digits in the spoken text of {d.name}: {re.findall(r'\S*\d\S*', said)} — write them as words ({{519 kr|п'ятсот дев'ятнадцять крон}})")
+            bad = re.findall(r"\S*\d\S*", said)
+            raise SystemExit(f"digits in the spoken text of {d.name}: {bad} — write them as words ({{519 kr|п'ятсот дев'ятнадцять крон}})")
         r = take(tts_text(sc["vo"]) if sc.get("engine") == "holos" else spoken, vo, tries=sc.get("tries", 3), engine=sc.get("engine", "speech"), voice=sc.get("voice", DEFAULT_VOICE))
         print("take", {k: r[k] for k in ("ratio_4o", "ratio_whisper", "ends_ok", "ok")}, "\n heard:", r["heard_4o"])
         (d / "vo_check.json").write_text(json.dumps(r, ensure_ascii=False, indent=1))
