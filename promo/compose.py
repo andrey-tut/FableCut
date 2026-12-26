@@ -11,7 +11,7 @@ scenes.json: {"lead": 0.3, "tail": 2.2, "scenes": [ {type, from, ...}, ... ], "s
   types: illus {img, headline, sub?}, wall {headline, items}, chats {headline, items, stamp}, tabs {headline, tabs},
          phone {shots:[{src, at, poster?, media_start?}], taps:[{at,x,y}] (+ capture.py sidecar taps/drags → tap rings / finger dot), zooms:[{at,scale,x,y,dur?}], labels:[{at,text}], fade_below?, badge?},
          chips {img, headline, chips:[...]}, cta {line?, line_size?, button?},
-         card {headline, items:[{at,icon,text}], big?:{at,value,unit,tag,old?,old_at?,also?:{at,text}}, stamp?:{at,text}, items_top?, note?:{at,text,top?}},
+         card {headline, items:[{at,icon,text}], people?:{count,lit,at,top?,label?} (person icons from frame 0, `lit` light up at `at`), big?:{at,value,unit,tag,old?,old_at?,also?:{at,text}}, stamp?:{at,text}, items_top?, note?:{at,text,top?}},
          illus badge? {text, t, top}: a pill fading in t s after the scene start
          week {pill?, headline, big, unit, segments:[{label,h,color}], legend_lead?, steps:[{at,icon,text}], miss?:{at,day,tag}},
          pic {img, headline, sub?, items?, tags?:[{at,x,y,label,value}], note?}
@@ -116,7 +116,7 @@ def build(d):
         for k in ("shots", "taps", "zooms", "labels", "chips_at", "items", "tags", "steps"):
             for it in s.get(k, []):
                 it["t"] = c2.at(it["at"], move=False) if "at" in it else s["t0"]
-        for k in ("big", "stamp", "note", "miss"):
+        for k in ("big", "stamp", "note", "miss", "people"):
             if isinstance(s.get(k), dict):
                 s[k]["t"] = c2.at(s[k]["at"], move=False) if "at" in s[k] else s["t0"]
                 if "old_at" in s[k]:
@@ -362,6 +362,12 @@ def sc_card(sid, s, t0, dur):
                      + f'<div class="big-v" id="{sid}-bv">{big["value"]}<small>{big.get("unit", "")}</small></div>'
                      + (f'<div class="big-tag" id="{sid}-tag">{big["tag"]}</div>' if big.get("tag") else "")
                      + (f'<div class="big-also" id="{sid}-also">{big["also"]["text"]}</div>' if big.get("also") else "") + '</div>')
+    pp = s.get("people")                     # a row of person icons from frame 0; `lit` of them light up at `at`
+    if pp:
+        n, lit = pp.get("count", 10), pp.get("lit", 0)
+        figs = "".join(f'<i id="{sid}-p{i}">{icons("{i:user}")}</i>' for i in range(n))
+        parts.append(f'<div class="ppl" id="{sid}-ppl" style="top:{pp.get("top", 560)}px">{figs}</div>'
+                     + (f'<div class="ppl-lab" id="{sid}-pl" style="top:{pp.get("top", 560) + 2 * 190 + 10}px">{pp["label"]}</div>' if pp.get("label") else ""))
     if st:
         parts.append(f'<div class="stamp card-stamp" id="{sid}-st"' + (f' style="top:{st["top"]}px"' if st.get("top") else "") + f'>{st["text"]}</div>')
     fcls = "fact lg" if s.get("large") else "fact"
@@ -372,6 +378,14 @@ def sc_card(sid, s, t0, dur):
         parts.append(f'<div class="card-note" id="{sid}-nt" style="top:{nt.get("top", top + len(s.get("items", [])) * s.get("items_gap", 158) + 10)}px">{nt["text"]}</div>')
     inner = f'<div id="{sid}-in" class="fill navy grad">{"".join(parts)}</div>'
     tw = hl_tweens(f"#{sid}-hl", t0)
+    if pp:
+        for i in range(n):                   # all figures pop in from the first frames (grey), then light up one by one
+            tw.append(f'tl.fromTo("#{sid}-p{i}", {{scale:0.3, opacity:0}}, {{scale:1, opacity:1, duration:0.35, ease:"back.out(2)"}}, {t0 + 0.05 + i * 0.07});')
+        for i in range(lit):
+            tw.append(f'tl.to("#{sid}-p{i}", {{color:"{YELLOW}", scale:1.12, duration:0.18, ease:"power2.out"}}, {pp["t"] + i * 0.11});')
+            tw.append(f'tl.to("#{sid}-p{i}", {{scale:1, duration:0.2}}, {pp["t"] + i * 0.11 + 0.18});')
+        if pp.get("label"):
+            tw.append(f'tl.fromTo("#{sid}-pl", {{opacity:0}}, {{opacity:1, duration:0.35}}, {pp["t"] + lit * 0.11 + 0.1});')
     if nt:
         tw.append(f'tl.fromTo("#{sid}-nt", {{opacity:0}}, {{opacity:1, duration:0.4}}, {nt["t"]});')
     if big:
@@ -601,6 +615,10 @@ html, body { width:1080px; height:1920px; overflow:hidden; background:#0b1b3a; }
 .big-v small { font-size:70px; color:#fff; margin-left:16px; letter-spacing:0; }
 .big-also { margin-top:30px; font-weight:700; font-size:52px; line-height:1.25; color:rgba(255,255,255,.72); }
 .big-tag { display:inline-block; margin-top:28px; font-weight:800; font-size:48px; color:#0b1b3a; background:#fff; border-radius:999px; padding:12px 34px; }
+.ppl { position:absolute; left:105px; right:105px; display:flex; flex-wrap:wrap; justify-content:center; gap:30px 34px; }
+.ppl i { display:block; width:150px; height:160px; color:rgba(255,255,255,.34); }
+.ppl i svg { width:150px; height:160px; stroke-width:2.2; }
+.ppl-lab { position:absolute; left:0; right:0; text-align:center; font-weight:700; font-size:48px; color:rgba(255,255,255,.75); }
 .card-note { position:absolute; left:90px; right:90px; text-align:center; font-weight:600; font-size:48px; line-height:1.2; color:rgba(255,255,255,.9); }
 .wk-pill { position:absolute; left:0; right:0; margin:0 auto; width:max-content; top:150px; font-weight:800; font-size:48px; color:#0b1b3a; background:#ffd500; border-radius:999px; padding:10px 34px; }
 .wk-hl { top:250px; left:60px; right:60px; }
