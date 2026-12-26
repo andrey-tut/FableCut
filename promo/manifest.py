@@ -61,7 +61,7 @@ LATER = ("Weekly from Wed 13.01: W4 (bus home) or W3 (cheap flights), whichever 
 # their caption, our video/cover/button. Their numbers must match the reel (see caption_must_match).
 CARRIED = {
     "12-workpermit": "333 000,00 kr a year (2027 level, SIRI), full-time, collective agreement, SIRI-certified company; applications from 1.01.2027",
-    "18-games": "game count = prod /api/v1/games on the day",
+    # 18-games: no longer carried by au-engagement's games post (not sent on 30.12) — an ordinary reel with its own caption (au-engagement 26.12)
     "14-kids": "2027: free place up to 224 400,00 kr household income, partial discount up to 697 099,00 kr, parents pay at most 21,3 % from 1.01.2027; 2026 limits 218 100,00 / 677 499,00 kr until 31.12",
     "19-jan2027": "au-engagement's January-changes text (agreed 23.12)",
 }

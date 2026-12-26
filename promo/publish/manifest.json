@@ -366,9 +366,7 @@
      "src": "games__sch18",
      "live_facts": {
       "games_total": "120 ігор (as of 2026-12-23; prod /api/v1/games as QA 061, 23.12 15:23: 120 games, all with covers (re-check on the day of posting))"
-     },
-     "caption_owner": "au-engagement (existing post on the same subject; text_html here is the fallback)",
-     "caption_must_match": "game count = prod /api/v1/games on the day"
+     }
     },
     "telegram_group": {
      "parse_mode": "HTML",
@@ -391,9 +389,7 @@
      "src": "games__sgr18",
      "live_facts": {
       "games_total": "120 ігор (as of 2026-12-23; prod /api/v1/games as QA 061, 23.12 15:23: 120 games, all with covers (re-check on the day of posting))"
-     },
-     "caption_owner": "au-engagement (existing post on the same subject; text_html here is the fallback)",
-     "caption_must_match": "game count = prod /api/v1/games on the day"
+     }
     }
    }
   },
