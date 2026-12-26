@@ -1,14 +1,15 @@
 {
  "host": "prod",
  "qa_id": 9000000062,
- "note": "W6: capture 26.12 13:30-15:30 (coordinator), tell au-journeys the minutes. QA 062 = au-journeys' Aarhus person: open/search only, never save, never change its place, never tap «Поділитися» (opens Telegram share). Selectors to be confirmed with a DOM look at the start of the walk. Order: find (search «Віборг» → 1 697) at «Знайдіть», then stats top (Ваша комуна · Орхус) at «скільки нас там», scroll to «Скільки нам років» by «яких ми років», source line FOLK2 visible at «Офіційні».",
+ "note": "W6: capture 26.12 13:30-15:30 (coordinator), tell au-journeys the minutes. QA 062 = au-journeys' Aarhus person: open/search only, never save, never change its place, never tap «Поділитися» (opens Telegram share). Selectors to be confirmed with a DOM look at the start of the walk. Order: find (search «Віборг» → 1 697) at «Знайдіть», then stats top (Ваша комуна · Орхус) at «скільки нас там», scroll to «Скільки нам років» by «яких ми років», source line FOLK2 visible at «Офіційні». DOM 26.12: kommune search = #st-q (y≈2441 of 5305); «Скільки нам років» h2 y≈1137, its FOLK2 source line y≈1582 → scroll 860 shows both.",
  "shots": {
   "find": {
    "route": "/stats",
    "settle": 3500,
    "pre": [
     {
-     "eval": "TODO scroll to the kommune search"
+     "eval": "(()=>{const e=document.getElementById('st-q'); scrollTo(0, e.getBoundingClientRect().top+scrollY-150)})()",
+     "wait": 1500
     }
    ],
    "actions": [
@@ -16,8 +17,11 @@
      "wait": 0.8
     },
     {
+     "tap": "#st-q"
+    },
+    {
      "type": "Віборг",
-     "sel": "TODO kommune search input"
+     "sel": "#st-q"
     },
     {
      "wait": 2.6
@@ -32,7 +36,7 @@
      "wait": 1.4
     },
     {
-     "scroll": 700,
+     "scroll": 860,
      "dur": 1.4
     },
     {
