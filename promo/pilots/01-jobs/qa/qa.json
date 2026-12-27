@@ -1,19 +1,27 @@
 {
  "file": "au-01-jobs.mp4",
- "size_mb": 3.27,
- "duration": 21.3,
- "asr_final_4o": "Шукаєте роботу без данської? У застосунку є фільтр без данської. Сотні вакансій, де вистачить англійської. Кожна назва українською, поруч оригінал. Вкажіть свою адресу, і найближчі будуть зверху. Відкрийте застосунок у @activeukrainiansbot.",
- "asr_ratio": 0.938,
+ "size_mb": 3.17,
+ "duration": 19.57,
+ "asr_final_4o": "Шукаєте роботу без данської? У застосунку є фільтр без данської. Сотні вакансій, кожна назва українською, поруч оригінал. Вкажіть свою адресу і найближчі будуть зверху. Відкрийте застосунок у Active Ukrainians Bot.",
+ "asr_ratio": 1.0,
  "vo_silences_over_0.6s": 0,
- "loudness_lufs": -14.43,
- "true_peak_db": -1.42,
+ "loudness_lufs": -14.45,
+ "true_peak_db": -1.4,
  "sync_check": [
   {
    "word": "роботу",
    "t": 1.23,
    "frame": "sync-w1-1.23.png",
    "audio_window": "0.33-1.93",
-   "heard": "Шукаєте роботу без да?",
+   "heard": "Шукаєте роботу без да",
+   "word_heard_in_window": true
+  },
+  {
+   "word": "без",
+   "t": 1.7,
+   "frame": "sync-w2-1.70.png",
+   "audio_window": "0.80-2.40",
+   "heard": "Jete robotu bez danski?",
    "word_heard_in_window": true
   },
   {
@@ -21,31 +29,23 @@
    "t": 3.33,
    "frame": "sync-w5-3.33.png",
    "audio_window": "2.43-4.03",
-   "heard": "У застосунку є.",
+   "heard": "У застосунку є",
    "word_heard_in_window": true
   },
   {
-   "word": "англійської.",
-   "t": 8.32,
-   "frame": "sync-w14-8.32.png",
-   "audio_window": "7.42-9.02",
-   "heard": "Wystarczy ć anghijskoj.",
+   "word": "назва —",
+   "t": 7.98,
+   "frame": "sync-w13-7.98.png",
+   "audio_window": "7.08-8.68",
+   "heard": "Кожна назва Україна",
    "word_heard_in_window": true
   },
   {
-   "word": "українською,",
-   "t": 10.51,
-   "frame": "sync-w17-10.51.png",
-   "audio_window": "9.61-11.21",
-   "heard": "Назва українською.",
-   "word_heard_in_window": true
-  },
-  {
-   "word": "Відкрийте",
-   "t": 16.42,
-   "frame": "sync-w27-16.42.png",
-   "audio_window": "15.52-17.12",
-   "heard": "Відкрийте застосунок",
+   "word": "поруч",
+   "t": 9.69,
+   "frame": "sync-w15-9.69.png",
+   "audio_window": "8.79-10.39",
+   "heard": "Poruč originál.",
    "word_heard_in_window": true
   }
  ]

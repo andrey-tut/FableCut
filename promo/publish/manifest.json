@@ -970,9 +970,9 @@
    "condition": "check on prod by 5.01 20:00 that «Без данської» still shows at least 200 and the nearest-first list looks like the frame (Aarhus, 1 km cards); under 200 → tell the coordinator, no post",
    "video": {
     "path": "/Users/mac/Developer/FableCut/promo/pilots/01-jobs/out/au-01-jobs.mp4",
-    "bytes": 3274853,
-    "sha256": "ca9fcb2a52abb78f49f2275c1274fdeff8d0f43de2baa445701887061f3d3832",
-    "duration_s": 21.3
+    "bytes": 3167838,
+    "sha256": "b462782416ee5d86687d64a235d2d4c9640778aa3c660b3fceb812f863dcfed6",
+    "duration_s": 19.57
    },
    "cover": {
     "path": "/Users/mac/Developer/FableCut/promo/pilots/01-jobs/out/au-01-jobs-cover.png",
@@ -981,8 +981,8 @@
    },
    "srt": {
     "path": "/Users/mac/Developer/FableCut/promo/pilots/01-jobs/out/au-01-jobs.srt",
-    "bytes": 869,
-    "sha256": "15cb1acd5eb58e79af441f8417dbba640cc78e74e35adb6a46c997e090398571"
+    "bytes": 787,
+    "sha256": "d173a74372b0742593651283c6f7ad034752747d85cf98fbcd21311240b67ad1"
    },
    "recheck_on_the_day": "Telegram: channel 13:30 on 6.01; the group post moved to 12.01 14:30, topic 9 (coordinator via au-engagement, 24.12), gated automatically (au-engagement 24.12): on 12.01 before 14:10 au-video writes the fresh count (mini app #/jobs chip «Без данської», GET /api/v1/jobs english_total), digits only, to au_engagement_config reel:jobs_count:2027-01-12 on hub (tools/au_engagement/db.py, db.rw inside db.session(), INSERT ... ON DUPLICATE KEY UPDATE, then read back); hub oneshots.py reel0112 sets reel:ok:2027-01-12 = yes if >=200, else nothing and reel_daily skips the group post. Also update jobs_no_danish in posts.py (642 on 24.12); never within 90 minutes of another post (6.01 also has the library post).",
    "places": {
