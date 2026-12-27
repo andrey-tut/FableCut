@@ -7,22 +7,28 @@
    "settle": 3000,
    "actions": [
     {
-     "wait": 6.0
+     "wait": 1.4
+    },
+    {
+     "eval": "(()=>{const el=[...document.querySelectorAll('summary,h2')].find(e=>/^Умови для вас/.test(e.textContent.trim()));window.scrollTo({top:el.getBoundingClientRect().top+scrollY-70,behavior:'smooth'})})()"
+    },
+    {
+     "wait": 5.2
     },
     {
      "eval": "(()=>{const el=[...document.querySelectorAll('summary,h2')].find(e=>/^(Дозвіл за спецзаконом|Спецдозвіл) чи робочий дозвіл/.test(e.textContent.trim()));window.scrollTo({top:el.getBoundingClientRect().top+scrollY-90,behavior:'smooth'})})()"
     },
     {
-     "wait": 4.8
+     "wait": 4.4
     }
    ],
    "pre": [
     {
-     "eval": "(async()=>{let el;for(let i=0;i<80&&!(el=[...document.querySelectorAll('summary,h2')].find(e=>e.textContent.trim().startsWith('Умови для вас')));i++)await new Promise(r=>setTimeout(r,100));if(!el)throw new Error('no «Умови для вас»');window.scrollTo(0,el.getBoundingClientRect().top+scrollY-70)})()",
+     "eval": "(async()=>{let el;for(let i=0;i<80&&!(el=[...document.querySelectorAll('summary,h2')].find(e=>/^Умови для вас/.test(e.textContent.trim())));i++)await new Promise(r=>setTimeout(r,100));if(!el)throw new Error('no «Умови для вас»');window.scrollTo(0,0)})()",
      "wait": 900
     }
    ]
   }
  },
- "note": "24.12: starts straight at «Умови для вас» — the guide's «Коротко» block still says 322 000 (2026 level) on prod; the reel says 333 000 (SIRI 14.12)."
+ "note": "27.12: starts at the top — «Коротко» now says 333 000 kr на рік on prod (au-product: final text until 31.12); 1.4 s on it, then «Умови для вас» (the three conditions), then the comparison. «Коли подавати» only passes in the scroll: its «станом на 22.12» line expires on 1.01."
 }
