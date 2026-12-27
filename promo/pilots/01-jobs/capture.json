@@ -1,0 +1,31 @@
+{
+ "host": "prod",
+ "qa_id": 9000000062,
+ "sp": "jobs_nodanish",
+ "note": "Reel #01 jobs (publishes 6.01; 5.01 recheck). QA 062 (Aarhus) lands on the jobs list with the «Без данської» filter via start_param jobs_nodanish; open/scroll only — never save, never change its place, never tap «Поділитися»/«Подзвонити»; tell au-journeys the minutes. The still is scrolled to «Уся Данія» −14 px (same frame geometry as the old jobs-list.jpg, so the scene's zooms keep pointing at the location row and the first card). Badges must be what prod shows (honest «данську не згадують» / «англійською»). EVERY employer name inside the job cards is wrap-blurred (blur 11px + grayscale + faded, coordinator 26.12; 5 px could be guessed): the card's data-check-co name, it without company form, and its first word; add brand names that appear in a title/subtitle to window.__auExtraNames in pre if a frame shows one. Wrapped spans carry data-au-blur, so NAME_WATCH records them and name_check.py OCR-tests them.",
+ "shots": {
+  "jobs": {
+   "settle": 7000,
+   "still": true,
+   "pre": [
+    {
+     "eval": "window.__auExtraNames=['Roberta’s Society','Roberta\\'s Society']",
+     "wait": 100
+    },
+    {
+     "eval": "(()=>{const F='blur(11px) grayscale(1) opacity(.55)';\nconst run=()=>{for(const a of document.querySelectorAll('article.ct-job')){const el=a.querySelector('[data-check-co]');const co=el&&el.dataset.checkCo;if(!co)continue;\nconst names=new Set([co,co.replace(/\\s+(ApS|A\\/S|IVS|P\\/S|K\\/S|I\\/S|AB|AS|GmbH|Ltd\\.?)$/i,'')]);const first=co.split(/\\s+/)[0];if(first.length>3)names.add(first);\n(window.__auExtraNames||[]).forEach(n=>names.add(n));\nconst w=document.createTreeWalker(a,NodeFilter.SHOW_TEXT);const ts=[];while(w.nextNode())ts.push(w.currentNode);\nfor(const t of ts){if(t.parentElement.closest('button,[data-au-blur]'))continue;const s=t.nodeValue;let hit=null;\nfor(const nm of [...names].sort((x,y)=>y.length-x.length)){const i=s.toLowerCase().indexOf(nm.toLowerCase());if(i>=0){hit=[i,nm.length];break;}}\nif(!hit)continue;const r=document.createRange();r.setStart(t,hit[0]);r.setEnd(t,hit[0]+hit[1]);const sp=document.createElement('span');sp.dataset.auBlur='1';sp.style.filter=F;r.surroundContents(sp);}}};\nrun();window.__auBlurTimer=window.__auBlurTimer||setInterval(run,200);return true})()",
+     "wait": 800
+    },
+    {
+     "eval": "(()=>{const e=[...document.querySelectorAll('button,a,div,span')].find(e=>e.children.length<4&&/^Уся Данія$/.test((e.innerText||'').trim()));if(!e)return false;window.scrollTo(0,Math.round(e.getBoundingClientRect().top+scrollY)-14);return true})()",
+     "wait": 1500
+    }
+   ],
+   "actions": [
+    {
+     "wait": 2.0
+    }
+   ]
+  }
+ }
+}

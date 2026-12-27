@@ -266,9 +266,11 @@ def record(page, cdp, shot, out_mp4):
     print(f"{out_mp4.name}: {n / FPS:.1f}s, {len(frames)} captured frames, taps {taps}, drags {drags}")
 
 
-# Every firm/employer name the filmed page shows, sampled while recording (card titles and data-check-co).
+# Every firm/employer name the filmed page shows, sampled while recording (firm card titles, data-check-co, and any
+# text a shot's wrap-blur marked with data-au-blur — e.g. employer names inside job cards).
 NAME_WATCH = """(() => { const s = window.__auNames = new Set();
-  const grab = () => document.querySelectorAll('.ct-card__title, [data-check-co]').forEach(e => {
+  const grab = () => document.querySelectorAll('.ct-card__title, [data-check-co], [data-au-blur]').forEach(e => {
+    if (e.matches('.ct-job .ct-card__title')) return;   // a job card's title is the job, not a firm
     const t = (e.getAttribute('data-check-co') || e.textContent || '').trim(); if (t) s.add(t); });
   grab(); setInterval(grab, 250); })()"""
 
@@ -278,7 +280,7 @@ def main_prod(pilot, spec, only):
     No mocks: what is filmed is what members see. Hide/blur member data with each shot's `css`."""
     sys.path.insert(0, str(pathlib.Path(__file__).parent))
     from prod_shots import signed_url
-    url = signed_url(spec.get("qa_id", 9000000062), spec.get("env", "prod"))
+    url = signed_url(spec.get("qa_id", 9000000062), spec.get("env", "prod"), sp=spec.get("sp"))   # sp: start_param deep link
     fs_url = url.replace("tgWebAppPlatform=unknown", "tgWebAppPlatform=ios")
     base = url.split("#")[0].split("?")[0].rstrip("/")
     out_dir = pilot / "assets" / "screens"
@@ -305,7 +307,8 @@ def main_prod(pilot, spec, only):
                 page.goto(fs_url if fs else url, wait_until="commit")   # "load" can hang on the live app
                 page.wait_for_timeout(5000)
                 page.add_style_tag(content=".ai-assist__bubble{display:none!important}" + shot.get("css", ""))
-                page.evaluate(f"location.hash = {json.dumps('#' + shot['route'])}")
+                if shot.get("route"):                # no route: stay where the start_param (spec "sp") landed
+                    page.evaluate(f"location.hash = {json.dumps('#' + shot['route'])}")
                 page.wait_for_timeout(shot.get("settle", 2500))
             for sel in shot.get("pre", []):          # untimed setup clicks before filming
                 if isinstance(sel, str):
