@@ -1,0 +1,23 @@
+{
+ "lead": 0.3,
+ "tail": 1.6,
+ "pre": 0.12,
+ "cover": 1.6,
+ "nocap_before": 0,
+ "scenes": [
+  {"type": "illus", "from": "0", "img": "alone",
+   "headline": "Нема з ким\n<em>пограти в падел</em>?"},
+  {"type": "phone", "from": "спортивні",
+   "shots": [{"src": "sport.mp4", "at": "спортивні"}],
+   "labels": [
+    {"at": "спортивні", "text": "{i:trophy} Фільтр <em>«Спорт»</em>"},
+    {"at": "паркран", "text": "{i:map-pin} Заходи <em>поруч з вами</em>"},
+    {"at": "Прийдіть", "text": "{i:users} Знайомтеся <em>на місці</em>"}]},
+  {"type": "phone", "from": "ігри",
+   "shots": [{"src": "games.mp4", "at": "ігри"}],
+   "labels": [
+    {"at": "ігри", "text": "{i:gamepad-2} Ігри <em>компанією</em>"},
+    {"at": "дванадцяти", "text": "{i:smartphone} До <em>12 гравців</em>"}]},
+  {"type": "cta", "from": "Відкрийте", "line": "Відкрийте застосунок у", "button": "Знайти заходи"}
+ ]
+}

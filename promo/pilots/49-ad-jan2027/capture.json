@@ -1,0 +1,31 @@
+{
+ "host": "prod",
+ "qa_id": 9000000061,
+ "note": "Ad reel 28.12: «Календар змін» of the laws section.",
+ "shots": {
+  "calendar": {
+   "route": "/laws/calendar",
+   "settle": 3500,
+   "css": ".ai-assist__bubble,.ai-assist{display:none!important}",
+   "actions": [
+    {
+     "wait": 1.6
+    },
+    {
+     "scroll": 360,
+     "dur": 1.8
+    },
+    {
+     "wait": 1.4
+    },
+    {
+     "scroll": 420,
+     "dur": 1.8
+    },
+    {
+     "wait": 3.0
+    }
+   ]
+  }
+ }
+}

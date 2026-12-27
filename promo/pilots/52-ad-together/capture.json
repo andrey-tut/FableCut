@@ -1,0 +1,49 @@
+{
+ "host": "prod",
+ "qa_id": 9000000061,
+ "note": "Ad reel 28.12: афіша filtered by «Спорт», then the games catalog (no game started, scores blocked).",
+ "shots": {
+  "sport": {
+   "route": "/events",
+   "settle": 4500,
+   "css": ".ai-assist__bubble,.ai-assist{display:none!important}",
+   "pre": [
+    "#ev-chips [data-p='sport']"
+   ],
+   "actions": [
+    {
+     "wait": 2.0
+    },
+    {
+     "scroll": 380,
+     "dur": 1.8
+    },
+    {
+     "wait": 2.4
+    }
+   ]
+  },
+  "games": {
+   "route": "/games",
+   "settle": 4500,
+   "css": ".ai-assist__bubble,.ai-assist{display:none!important}",
+   "block": [
+    "**/api/v1/games/score",
+    "**/api/v1/games/*/play",
+    "**/api/v1/games/me"
+   ],
+   "actions": [
+    {
+     "wait": 1.8
+    },
+    {
+     "scroll": 420,
+     "dur": 2.0
+    },
+    {
+     "wait": 2.4
+    }
+   ]
+  }
+ }
+}

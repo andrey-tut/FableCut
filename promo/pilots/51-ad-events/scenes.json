@@ -1,0 +1,53 @@
+{
+ "lead": 0.3,
+ "tail": 1.6,
+ "pre": 0.12,
+ "cover": 1.6,
+ "nocap_before": 0,
+ "scenes": [
+  {
+   "type": "illus",
+   "from": "0",
+   "img": "hook",
+   "headline": "Куди піти\n<em>на вихідних</em>?"
+  },
+  {
+   "type": "phone",
+   "from": "понад",
+   "shots": [
+    {
+     "src": "events.mp4",
+     "at": "понад"
+    }
+   ],
+   "labels": [
+    {
+     "at": "понад",
+     "text": "{i:calendar-days} <em>Понад 400</em> заходів · на 28.12"
+    },
+    {
+     "at": "Для",
+     "text": "{i:party-popper} Діти · спорт · <em>музика</em>"
+    },
+    {
+     "at": "безкоштовні",
+     "text": "{i:gift} <em>Понад 200</em> — безкоштовно"
+    },
+    {
+     "at": "Угорі",
+     "text": "{i:map-pin} Що <em>поруч з вами</em>"
+    },
+    {
+     "at": "фільтр",
+     "text": "{i:calendar-check} Фільтр <em>«Ці вихідні»</em>"
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "from": "Відкрийте",
+   "line": "Відкрийте застосунок у",
+   "button": "Дивитися афішу"
+  }
+ ]
+}

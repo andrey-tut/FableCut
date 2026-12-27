@@ -1,0 +1,31 @@
+{
+ "host": "prod",
+ "qa_id": 9000000061,
+ "note": "Ad reel 28.12: афіша with its type chips and the count «Знайдено N» on the capture day.",
+ "shots": {
+  "events": {
+   "route": "/events",
+   "settle": 4500,
+   "css": ".ai-assist__bubble,.ai-assist{display:none!important}",
+   "actions": [
+    {
+     "wait": 2.2
+    },
+    {
+     "scroll": 380,
+     "dur": 1.8
+    },
+    {
+     "wait": 1.6
+    },
+    {
+     "scroll": 420,
+     "dur": 1.8
+    },
+    {
+     "wait": 2.2
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "lead": 0.3,
+ "tail": 1.6,
+ "pre": 0.12,
+ "cover": 1.6,
+ "nocap_before": 0,
+ "scenes": [
+  {"type": "illus", "from": "0", "img": "months",
+   "headline": "Дізналися про зміни\n<em>запізно</em>?"},
+  {"type": "phone", "from": "календар",
+   "shots": [{"src": "calendar.mp4", "at": "календар"}],
+   "labels": [
+    {"at": "календар", "text": "{i:calendar-range} <em>Календар змін</em>"},
+    {"at": "далі", "text": "{i:calendar-days} Що діє — і <em>що далі</em>"}]},
+  {"type": "phone", "from": "Натисніть",
+   "shots": [{"src": "card.mp4", "at": "Натисніть"}],
+   "labels": [
+    {"at": "Натисніть", "text": "{i:file-text} Що це означає <em>для вас</em>"},
+    {"at": "кнопка", "text": "{i:calendar-check} Кнопка <em>«У календар»</em>"},
+    {"at": "телефону", "text": "{i:smartphone} Дата — у <em>вашому телефоні</em>"}]},
+  {"type": "cta", "from": "Відкрийте", "line": "Відкрийте застосунок у", "button": "Календар змін"}
+ ]
+}

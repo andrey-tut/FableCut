@@ -1,0 +1,31 @@
+{
+ "host": "prod",
+ "qa_id": 9000000062,
+ "note": "Ad reel 28.12: default view «Найдешевші», «Україна», «Усі міста». Headline numbers = the Копенгаген → Київ card on the capture day.",
+ "shots": {
+  "travel": {
+   "route": "/travel",
+   "settle": 3500,
+   "css": ".ai-assist__bubble,.ai-assist{display:none!important}",
+   "actions": [
+    {
+     "wait": 2.0
+    },
+    {
+     "scroll": 330,
+     "dur": 1.8
+    },
+    {
+     "wait": 1.6
+    },
+    {
+     "scroll": 330,
+     "dur": 1.8
+    },
+    {
+     "wait": 2.4
+    }
+   ]
+  }
+ }
+}
