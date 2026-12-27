@@ -401,8 +401,8 @@
    "condition": "only after the coordinator's SIRI re-check at 09:41 confirms 333 000 kr (2027 level) and applications from 1.01.2027 via SIRI-certified companies",
    "video": {
     "path": "/Users/mac/Developer/FableCut/promo/pilots/12-workpermit/out/au-12-workpermit.mp4",
-    "bytes": 3824397,
-    "sha256": "2e62c989466cd0781e821ea8662f2174070081ca5e7de10a6d5e800e9d0df6bd",
+    "bytes": 4197314,
+    "sha256": "ffd2f59324efe100919824539a7a65a23a198b3df6b8f07ce74ac018c8c2b858",
     "duration_s": 30.8
    },
    "cover": {
