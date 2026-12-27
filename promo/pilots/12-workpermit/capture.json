@@ -10,13 +10,13 @@
      "wait": 1.4
     },
     {
-     "eval": "(()=>{const el=[...document.querySelectorAll('summary,h2')].find(e=>/^Умови для вас/.test(e.textContent.trim()));window.scrollTo({top:el.getBoundingClientRect().top+scrollY-70,behavior:'smooth'})})()"
+     "eval": "(()=>{const H=(re)=>[...document.querySelectorAll('summary,h2')].find(e=>re.test(e.textContent.trim()));const S=()=>{const c=[...document.querySelectorAll('p,li,div,span')].filter(e=>/ще не відкрил/.test(e.textContent));return c.find(e=>!c.some(o=>o!==e&&e.contains(o)))};const u=H(/^Умови для вас/),s=S();if(!u)throw new Error('no Умови');let top=u.getBoundingClientRect().top+scrollY-70;if(s){const st=s.getBoundingClientRect().top+scrollY;top=Math.min(top,st-772);}window.__wp={top,uy:u.getBoundingClientRect().top+scrollY-top,sy:s?s.getBoundingClientRect().top+scrollY-top:null};window.scrollTo({top,behavior:'smooth'})})()"
     },
     {
      "wait": 5.2
     },
     {
-     "eval": "(()=>{const el=[...document.querySelectorAll('summary,h2')].find(e=>/^(Дозвіл за спецзаконом|Спецдозвіл) чи робочий дозвіл/.test(e.textContent.trim()));window.scrollTo({top:el.getBoundingClientRect().top+scrollY-90,behavior:'smooth'})})()"
+     "eval": "(()=>{const H=(re)=>[...document.querySelectorAll('summary,h2')].find(e=>re.test(e.textContent.trim()));const el=H(/^(Дозвіл за спецзаконом|Спецдозвіл) чи робочий дозвіл/);if(!el)throw new Error('no table');window.scrollTo({top:el.getBoundingClientRect().top+scrollY-12,behavior:'instant'})})()"
     },
     {
      "wait": 4.4
@@ -30,5 +30,5 @@
    ]
   }
  },
- "note": "27.12: starts at the top — «Коротко» now says 333 000 kr на рік on prod (au-product: final text until 31.12); 1.4 s on it, then «Умови для вас» (the three conditions), then the comparison. «Коли подавати» only passes in the scroll: its «станом на 22.12» line expires on 1.01."
+ "note": "27.12 (2nd, coordinator): starts at the top on «Коротко» (333 000 kr на рік, SIRI certification line), 1.4 s; then «Умови для вас» placed so the «Коли подавати» sentence («ще не відкрила, станом на 22.12» — wrong from 1.01) stays below css y 772 (the reel shows only the top 758 css px of the screen: PHONE_TOP 560, scale 1.795); then an instant jump to the comparison table, so that sentence is never in frame."
 }
