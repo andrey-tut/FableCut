@@ -1,0 +1,108 @@
+{
+ "lead": 0.3,
+ "tail": 1.6,
+ "pre": 0.12,
+ "cover": 1.6,
+ "nocap_before": 0,
+ "scenes": [
+  {
+   "type": "illus",
+   "from": "0",
+   "img": "hook",
+   "headline": "2 кімнати —\n<em>близько 3 000 kr</em>",
+   "sub": "на місяць, без комунальних",
+   "sub_top": 515,
+   "badge": {
+    "text": "🏠 BoligPortal · ціни на 27.12<br>можуть змінитися",
+    "t": 1.3,
+    "top": 880
+   }
+  },
+  {
+   "type": "card",
+   "from": "w:8",
+   "headline": "Де? <em>Не в Копенгагені</em>",
+   "items": [
+    {
+     "at": "w:13",
+     "icon": "<em>{i:map-pin}</em>",
+     "text": "Горсенс — <em>2 960 kr</em>"
+    },
+    {
+     "at": "w:14",
+     "icon": "<em>{i:map-pin}</em>",
+     "text": "Фредеріксгавн — <em>3 100 kr</em>"
+    },
+    {
+     "at": "w:15",
+     "icon": "<em>{i:map-pin}</em>",
+     "text": "Раннерс — <em>3 200 kr</em>"
+    }
+   ],
+   "items_gap": 190,
+   "note": {
+    "at": "w:15",
+    "text": "2 кімнати, 55–66 м², без комунальних<br>BoligPortal, 27.12.2026"
+   }
+  },
+  {
+   "type": "card",
+   "from": "w:16",
+   "headline": "Усе видно <em>одразу</em>",
+   "items": [
+    {
+     "at": "w:16",
+     "icon": "<em>{i:banknote}</em>",
+     "text": "Оренда — <em>2 960 kr</em>"
+    },
+    {
+     "at": "w:17",
+     "icon": "<em>{i:wallet}</em>",
+     "text": "Депозит — <em>8 880 kr</em>"
+    },
+    {
+     "at": "w:19",
+     "icon": "<em>{i:receipt-text}</em>",
+     "text": "Комунальні — <em>885 kr</em>"
+    }
+   ],
+   "note": {
+    "at": "w:20",
+    "text": "приклад: Горсенс, 57 м² · 27.12.2026"
+   }
+  },
+  {
+   "type": "illus",
+   "from": "w:22",
+   "img": "hall",
+   "headline": "Не платіть, поки\n<em>не побачили</em>",
+   "sub": "житло й не підписали договір",
+   "sub_top": 600
+  },
+  {
+   "type": "card",
+   "from": "w:32",
+   "headline": "Кнопка\n<em>під оголошенням</em>",
+   "large": true,
+   "items_gap": 260,
+   "items": [
+    {
+     "at": "w:33",
+     "icon": "<em>{i:shield-check}</em>",
+     "text": "<em>Як не втратити гроші</em>"
+    },
+    {
+     "at": "w:38",
+     "icon": "<em>{i:circle-check}</em>",
+     "text": "Підкаже, <em>на що дивитися</em>"
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "from": "w:42",
+   "line": "Відкрийте застосунок у",
+   "button": "Шукати житло"
+  }
+ ]
+}

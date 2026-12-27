@@ -1,0 +1,65 @@
+{
+ "lead": 0.3,
+ "tail": 1.6,
+ "pre": 0.12,
+ "cover": 1.6,
+ "nocap_before": 0,
+ "scenes": [
+  {
+   "type": "illus",
+   "from": "0",
+   "img": "alone",
+   "headline": "Нема з ким\n<em>пограти в падел</em>?"
+  },
+  {
+   "type": "illus",
+   "from": "w:6",
+   "img": "padel",
+   "headline": "Пробіжка?\n<em>Кава?</em>"
+  },
+  {
+   "type": "phone",
+   "from": "w:14",
+   "shots": [
+    {
+     "src": "chat.mp4",
+     "at": "w:14",
+     "media_start": 1.0
+    },
+    {
+     "src": "chat.mp4",
+     "at": "w:20",
+     "media_start": 6.1
+    }
+   ],
+   "labels": [
+    {
+     "at": "w:14",
+     "text": "Що · коли · де"
+    },
+    {
+     "at": "w:20",
+     "text": "Бот спитає <em>обох</em>"
+    },
+    {
+     "at": "w:29",
+     "text": "Імена — лише за <em>згодою обох</em>"
+    }
+   ]
+  },
+  {
+   "type": "illus",
+   "from": "w:38",
+   "img": "event",
+   "headline": "Події поруч —\n<em>нові знайомства</em>",
+   "sub": "і корисні контакти",
+   "sub_top": 600
+  },
+  {
+   "type": "cta",
+   "from": "w:47",
+   "line": "Напишіть боту",
+   "button": "Знайти своїх"
+  }
+ ]
+}

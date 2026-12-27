@@ -1,0 +1,52 @@
+{
+ "file": "au-46-ad-stats.mp4",
+ "size_mb": 3.22,
+ "duration": 30.9,
+ "asr_final_4o": "Скільки нас у Данії? 64 256. Понад 31 000 працюють за наймом. 553 малюки народилися тут за один рік. І 9 із 10 живуть не в Копенгагені. А скільки нас у вашій комуні? І скільки нам років? Офіційні цифри вже є в застосунку. Тисніть кнопку і знайдіть свою комуну.",
+ "asr_ratio": 0.937,
+ "vo_silences_over_0.6s": 0,
+ "loudness_lufs": -14.14,
+ "true_peak_db": -1.27,
+ "sync_check": [
+  {
+   "word": "нас",
+   "t": 1.17,
+   "frame": "sync-w1-1.17.png",
+   "audio_window": "0.27-1.87",
+   "heard": "Skirkim nas uda",
+   "word_heard_in_window": true
+  },
+  {
+   "word": "31 тисяча",
+   "t": 8.17,
+   "frame": "sync-w6-8.17.png",
+   "audio_window": "7.27-8.87",
+   "heard": "Ona trícaťodna tisaća.",
+   "word_heard_in_window": false
+  },
+  {
+   "word": "один",
+   "t": 14.46,
+   "frame": "sync-w15-14.46.png",
+   "audio_window": "13.56-15.16",
+   "heard": "Tūt zaudīn rīk.",
+   "word_heard_in_window": false
+  },
+  {
+   "word": "десяти",
+   "t": 16.61,
+   "frame": "sync-w20-16.61.png",
+   "audio_window": "15.71-17.31",
+   "heard": "Servietis desatīšu.",
+   "word_heard_in_window": false
+  },
+  {
+   "word": "Офіційні",
+   "t": 23.93,
+   "frame": "sync-w35-23.93.png",
+   "audio_window": "23.03-24.63",
+   "heard": "Oficini civile.",
+   "word_heard_in_window": true
+  }
+ ]
+}

@@ -1,0 +1,9 @@
+{
+ "engine": "speech",
+ "voice": "coral",
+ "vo": "Париж. Рим. Лондон. Варшава. Кожен — від {112 крон|ста дванадцяти крон}. І це не помилка: квиток в один бік із Копенгагена. Застосунок регулярно перевіряє {Ryanair|Райанейр} і {Wizz Air|Візз Ейр} та показує найдешевший день. Квиток купуєте напряму в авіакомпанії. Тисніть кнопку — і дивіться, куди можна полетіти.",
+ "style": "Calm, warm and helpful, like a friend sharing useful news; clear and a little brisk; short natural pauses only between sentences.",
+ "tries": 5,
+ "tempo": 1.06,
+ "note": "paid ad, au-ads 27.12.2026"
+}

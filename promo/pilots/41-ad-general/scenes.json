@@ -1,0 +1,129 @@
+{
+ "lead": 0.3,
+ "tail": 1.6,
+ "pre": 0.12,
+ "cover": 1.6,
+ "nocap_before": 0,
+ "scenes": [
+  {
+   "type": "illus",
+   "from": "0",
+   "img": "hook",
+   "headline": "До Парижа\nза <em>112 kr</em>?",
+   "sub": "в один бік із Копенгагена",
+   "sub_top": 720,
+   "badge": {
+    "text": "✈️ Ryanair до Бове · ціна на 27.12<br>може змінитися",
+    "t": 1.3,
+    "top": 880
+   }
+  },
+  {
+   "type": "phone",
+   "from": "w:6",
+   "shots": [
+    {
+     "src": "jobs-list.jpg",
+     "at": "w:6"
+    }
+   ],
+   "labels": [
+    {
+     "at": "w:6",
+     "text": "<em>800+</em> вакансій<br>без данської"
+    }
+   ],
+   "zooms": [
+    {
+     "at": "w:9",
+     "scale": 1.3,
+     "x": 195,
+     "y": 207,
+     "ty": 1010
+    }
+   ]
+  },
+  {
+   "type": "illus",
+   "from": "w:11",
+   "img": "house",
+   "headline": "2 кімнати —\n<em>близько 3 000 kr</em>",
+   "sub": "на місяць + комунальні",
+   "sub_top": 590,
+   "badge": {
+    "text": "🏠 Горсенс, Раннерс · BoligPortal<br>ціни на 27.12",
+    "t": 9.6,
+    "top": 880
+   }
+  },
+  {
+   "type": "illus",
+   "from": "w:17",
+   "img": "lessons",
+   "headline": "Безкоштовна данська —\nдо <em>весни 2027</em>?",
+   "sub": "для багатьох — так",
+   "sub_top": 760
+  },
+  {
+   "type": "illus",
+   "from": "w:26",
+   "img": "people",
+   "headline": "Компанія на падел,\nпробіжку чи <em>каву</em>"
+  },
+  {
+   "type": "phone",
+   "from": "w:32",
+   "shots": [
+    {
+     "src": "stats.mp4",
+     "at": "w:32",
+     "media_start": 0.6
+    }
+   ],
+   "labels": [
+    {
+     "at": "w:32",
+     "text": "{i:users}Скільки нас <em>у комуні</em>"
+    }
+   ]
+  },
+  {
+   "type": "card",
+   "from": "w:38",
+   "headline": "Усе — <em>в одному</em>\nзастосунку",
+   "items": [
+    {
+     "at": "w:38",
+     "icon": "<em>{i:plane}</em>",
+     "text": "Дешеві <em>рейси</em>"
+    },
+    {
+     "at": "w:39",
+     "icon": "<em>{i:briefcase}</em>",
+     "text": "Робота <em>без данської</em>"
+    },
+    {
+     "at": "w:41",
+     "icon": "<em>{i:house}</em>",
+     "text": "Житло <em>з цінами</em>"
+    },
+    {
+     "at": "w:42",
+     "icon": "<em>{i:languages}</em>",
+     "text": "Данська <em>й закони</em>"
+    },
+    {
+     "at": "w:43",
+     "icon": "<em>{i:users}</em>",
+     "text": "Люди <em>та події</em>"
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "from": "w:46",
+   "line": "Відкрийте застосунок у",
+   "button": "Дивитися самі"
+  }
+ ]
+}

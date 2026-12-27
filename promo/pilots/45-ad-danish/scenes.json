@@ -1,0 +1,91 @@
+{
+ "lead": 0.3,
+ "tail": 1.6,
+ "pre": 0.12,
+ "cover": 1.6,
+ "nocap_before": 0,
+ "scenes": [
+  {
+   "type": "illus",
+   "from": "0",
+   "img": "hook",
+   "headline": "Безкоштовна данська —\n<em>не назавжди</em>"
+  },
+  {
+   "type": "pic",
+   "from": "w:4",
+   "img": "lessons",
+   "headline": "5 років — <em>і все</em>?",
+   "cap": "mid",
+   "cap_dy": 120,
+   "items_top": 520,
+   "items_gap": 152,
+   "items": [
+    {
+     "at": "w:7",
+     "icon": "<em>{i:calendar}</em>",
+     "text": "Рахують від дня, коли <em>дозволили почати</em>"
+    },
+    {
+     "at": "w:11",
+     "icon": "<em>{i:hourglass}</em>",
+     "text": "Почали навесні 2022 — для багатьох <em>до весни 2027</em>"
+    }
+   ]
+  },
+  {
+   "type": "pic",
+   "from": "w:21",
+   "img": "time",
+   "headline": "Цей час <em>можна повернути</em>",
+   "cap": "mid",
+   "cap_dy": 120,
+   "items_top": 520,
+   "items_gap": 140,
+   "items": [
+    {
+     "at": "w:22",
+     "icon": "<em>{i:heart-pulse}</em>",
+     "text": "Хвороба"
+    },
+    {
+     "at": "w:23",
+     "icon": "<em>{i:baby}</em>",
+     "text": "Декрет"
+    },
+    {
+     "at": "w:25",
+     "icon": "<em>{i:briefcase}</em>",
+     "text": "Робота від 30 годин, <em>без løntilskud</em>"
+    }
+   ]
+  },
+  {
+   "type": "phone",
+   "from": "w:37",
+   "shots": [
+    {
+     "src": "guide.mp4",
+     "at": "w:37",
+     "media_start": 1.6
+    }
+   ],
+   "labels": [
+    {
+     "at": "w:37",
+     "text": "{i:mail}Готовий лист <em>данською</em>"
+    },
+    {
+     "at": "w:42",
+     "text": "<em>Скопіювати</em> — і надіслати"
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "from": "w:45",
+   "line": "Відкрийте застосунок у",
+   "button": "Перевірити зараз"
+  }
+ ]
+}

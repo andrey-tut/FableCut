@@ -1,0 +1,9 @@
+{
+ "engine": "speech",
+ "voice": "coral",
+ "vo": "Нема з ким пограти в падел? Або вийти на пробіжку? Чи просто на каву? Напишіть боту, що, коли й де. Щойно поруч хтось шукає те саме — він запитає обох. Імен ніхто не бачить, поки обоє не скажуть «Так». А ще — події поруч: нові знайомства та корисні контакти. Тисніть кнопку — і знаходьте своїх.",
+ "style": "Calm, warm and helpful, like a friend sharing useful news; clear and a little brisk; short natural pauses only between sentences.",
+ "tries": 5,
+ "tempo": 1.06,
+ "note": "paid ad, au-ads 27.12.2026"
+}

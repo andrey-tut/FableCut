@@ -1,0 +1,93 @@
+{
+ "lead": 0.3,
+ "tail": 1.6,
+ "pre": 0.12,
+ "cover": 1.6,
+ "nocap_before": 0,
+ "scenes": [
+  {
+   "type": "illus",
+   "from": "0",
+   "img": "hook",
+   "headline": "Париж · Рим\nЛондон · Варшава\n<em>від 112 kr</em>",
+   "sub": "в один бік із Копенгагена",
+   "sub_top": 800,
+   "badge": {
+    "text": "✈️ Ryanair · ціни на 27.12<br>можуть змінитися",
+    "t": 1.3,
+    "top": 950
+   }
+  },
+  {
+   "type": "card",
+   "from": "w:7",
+   "headline": "Це <em>не помилка</em>",
+   "items": [
+    {
+     "at": "w:7",
+     "icon": "<em>{i:plane}</em>",
+     "text": "Париж (Бове) — <em>112 kr</em>"
+    },
+    {
+     "at": "w:9",
+     "icon": "<em>{i:plane}</em>",
+     "text": "Рим — <em>112 kr</em>"
+    },
+    {
+     "at": "w:11",
+     "icon": "<em>{i:plane}</em>",
+     "text": "Лондон — <em>112 kr</em>"
+    },
+    {
+     "at": "w:13",
+     "icon": "<em>{i:plane}</em>",
+     "text": "Варшава — <em>112 kr</em>"
+    }
+   ],
+   "note": {
+    "at": "w:14",
+    "text": "в один бік · найдешевші дні · Ryanair, 27.12.2026"
+   }
+  },
+  {
+   "type": "phone",
+   "from": "w:17",
+   "shots": [
+    {
+     "src": "flights.mp4",
+     "at": "w:17",
+     "media_start": 1.3
+    },
+    {
+     "src": "flights.mp4",
+     "at": "w:25",
+     "media_start": 7.4
+    }
+   ],
+   "labels": [
+    {
+     "at": "w:17",
+     "text": "Перевіряє <em>регулярно</em>"
+    },
+    {
+     "at": "w:20",
+     "text": "<em>Ryanair</em> і <em>Wizz Air</em>"
+    },
+    {
+     "at": "w:25",
+     "text": "Найдешевший <em>день</em>"
+    },
+    {
+     "at": "w:27",
+     "text": "Квиток — <em>напряму</em>"
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "from": "w:32",
+   "line": "Відкрийте застосунок у",
+   "button": "Куди полетіти?"
+  }
+ ]
+}

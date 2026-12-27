@@ -1,0 +1,52 @@
+{
+ "file": "au-43-ad-jobs.mp4",
+ "size_mb": 6.8,
+ "duration": 28.44,
+ "asr_final_4o": "Без данської роботи не знайти? У застосунку понад вісімсот вакансій із фільтром без данської. Склад, кухня, прибирання, виробництво. І навіть офіс та айті. Назва кожної українською, поруч оригінал. Скажіть своє місто і найближчі будуть зверху. Не чекайте, поки вивчите мову. Тисніть кнопку і дивіться вакансії.",
+ "asr_ratio": 0.945,
+ "vo_silences_over_0.6s": 3,
+ "loudness_lufs": -14.4,
+ "true_peak_db": -1.28,
+ "sync_check": [
+  {
+   "word": "знайти?",
+   "t": 2.53,
+   "frame": "sync-w4-2.53.png",
+   "audio_window": "1.63-3.23",
+   "heard": "Děkuju.",
+   "word_heard_in_window": false
+  },
+  {
+   "word": "застосунку —",
+   "t": 3.67,
+   "frame": "sync-w6-3.67.png",
+   "audio_window": "2.77-4.37",
+   "heard": "Uza stosunku!",
+   "word_heard_in_window": true
+  },
+  {
+   "word": "«Без",
+   "t": 7.17,
+   "frame": "sync-w12-7.17.png",
+   "audio_window": "6.26-7.87",
+   "heard": "Фільтром без данської.",
+   "word_heard_in_window": true
+  },
+  {
+   "word": "Вкажіть",
+   "t": 18.11,
+   "frame": "sync-w28-18.11.png",
+   "audio_window": "17.21-18.81",
+   "heard": "Скажіть своємі",
+   "word_heard_in_window": true
+  },
+  {
+   "word": "зверху.",
+   "t": 20.77,
+   "frame": "sync-w34-20.77.png",
+   "audio_window": "19.87-21.47",
+   "heard": "Ісці будуць зверху.",
+   "word_heard_in_window": true
+  }
+ ]
+}

@@ -1,0 +1,52 @@
+{
+ "file": "au-47-ad-people.mp4",
+ "size_mb": 6.67,
+ "duration": 26.03,
+ "asr_final_4o": "Нема з ким побрати в падел? Або вийти на пробіжку? Чи просто на каву? Напишіть боту що, коли, де? Щойно поруч хтось шукає те саме, він запитає обох. Імень ніхто не бачить, поки обоє не скажуть так. А ще події поруч, нові знайомства та корисні контакти. Тисніть кнопку і знаходьте своїх!",
+ "asr_ratio": 0.951,
+ "vo_silences_over_0.6s": 4,
+ "loudness_lufs": -14.28,
+ "true_peak_db": -1.33,
+ "sync_check": [
+  {
+   "word": "пограти",
+   "t": 1.56,
+   "frame": "sync-w3-1.56.png",
+   "audio_window": "0.66-2.26",
+   "heard": "Ma s kým po fratev padeł?",
+   "word_heard_in_window": false
+  },
+  {
+   "word": "пробіжку?",
+   "t": 4.16,
+   "frame": "sync-w9-4.16.png",
+   "audio_window": "3.26-4.86",
+   "heard": "Witaj na probiżku?",
+   "word_heard_in_window": true
+  },
+  {
+   "word": "Щойно",
+   "t": 9.63,
+   "frame": "sync-w20-9.63.png",
+   "audio_window": "8.73-10.33",
+   "heard": "შოინო პოროჭხთო.",
+   "word_heard_in_window": false
+  },
+  {
+   "word": "хтось",
+   "t": 10.32,
+   "frame": "sync-w22-10.32.png",
+   "audio_window": "9.42-11.02",
+   "heard": "Якої наполучхтось шукаєте?",
+   "word_heard_in_window": false
+  },
+  {
+   "word": "події",
+   "t": 17.78,
+   "frame": "sync-w40-17.78.png",
+   "audio_window": "16.88-18.48",
+   "heard": "А ще події пору.",
+   "word_heard_in_window": true
+  }
+ ]
+}

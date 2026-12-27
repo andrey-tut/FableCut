@@ -1,0 +1,9 @@
+{
+ "engine": "speech",
+ "voice": "coral",
+ "vo": "Двокімнатне житло — близько {3 000 крон|трьох тисяч крон} на місяць. У Данії. Де? Підказка: не в Копенгагені. Горсенс, Фредеріксгавн, Раннерс. Ціна, депозит і комунальні — одразу видно. Не платіть, поки не побачили житло й не підписали договір. А кнопка «Як не втратити гроші» підкаже, на що дивитися. Тисніть — і шукайте своє.",
+ "style": "Calm, warm and helpful, like a friend sharing useful news; clear and a little brisk; short natural pauses only between sentences.",
+ "tries": 5,
+ "tempo": 1.06,
+ "note": "paid ad, au-ads 27.12.2026"
+}

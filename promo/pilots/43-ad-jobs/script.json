@@ -1,0 +1,9 @@
+{
+ "engine": "speech",
+ "voice": "coral",
+ "vo": "Без данської роботи не знайти? У застосунку — понад {800|вісімсот} вакансій із фільтром «Без данської». Склад, кухня, прибирання, виробництво. І навіть офіс та {IT|ай-ті}. Назва кожної — українською, поруч оригінал. Вкажіть своє місто — і найближчі будуть зверху. Не чекайте, поки вивчите мову. Тисніть кнопку — і дивіться вакансії.",
+ "style": "Calm, warm and helpful, like a friend sharing useful news; clear and a little brisk; short natural pauses only between sentences.",
+ "tries": 5,
+ "tempo": 1.06,
+ "note": "paid ad, au-ads 27.12.2026"
+}

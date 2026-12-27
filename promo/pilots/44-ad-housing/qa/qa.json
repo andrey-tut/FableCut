@@ -1,0 +1,52 @@
+{
+ "file": "au-44-ad-housing.mp4",
+ "size_mb": 5.6,
+ "duration": 26.77,
+ "asr_final_4o": "Двокімнатне житло – близько трьох тисяч крон на місяць. У Данії. Де? Підказка. Не в Копенгагені. Горсенс, Фредеріксгавн, Рандерс. Ціна, депозит і комунальні – одразу видно. Не платіть, поки не побачили житло, не підписали договір. А кнопка «Як не втратити гроші» підкаже, на що дивитися. Тисніть і шукайте своє!",
+ "asr_ratio": 0.968,
+ "vo_silences_over_0.6s": 0,
+ "loudness_lufs": -14.46,
+ "true_peak_db": -1.38,
+ "sync_check": [
+  {
+   "word": "житло —",
+   "t": 1.89,
+   "frame": "sync-w1-1.89.png",
+   "audio_window": "0.99-2.59",
+   "heard": "Kim ma dneš žitlo?",
+   "word_heard_in_window": false
+  },
+  {
+   "word": "місяць.",
+   "t": 4.61,
+   "frame": "sync-w5-4.61.png",
+   "audio_window": "3.71-5.31",
+   "heard": "več kor one mesece.",
+   "word_heard_in_window": false
+  },
+  {
+   "word": "комунальні —",
+   "t": 13.22,
+   "frame": "sync-w19-13.22.png",
+   "audio_window": "12.32-13.92",
+   "heard": "Depozyt i komunalnie.",
+   "word_heard_in_window": true
+  },
+  {
+   "word": "видно.",
+   "t": 14.38,
+   "frame": "sync-w21-14.38.png",
+   "audio_window": "13.48-15.08",
+   "heard": "Одразу видно,",
+   "word_heard_in_window": true
+  },
+  {
+   "word": "втратити",
+   "t": 20.56,
+   "frame": "sync-w36-20.56.png",
+   "audio_window": "19.66-21.26",
+   "heard": "Як не втратити гроші?",
+   "word_heard_in_window": true
+  }
+ ]
+}

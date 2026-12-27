@@ -1,0 +1,110 @@
+{
+ "lead": 0.3,
+ "tail": 1.6,
+ "pre": 0.12,
+ "cover": 1.6,
+ "nocap_before": 0,
+ "scenes": [
+  {
+   "type": "card",
+   "from": "0",
+   "headline": "Скільки нас\n<em>у Данії</em>?",
+   "people": {
+    "count": 10,
+    "lit": 10,
+    "at": "w:2",
+    "top": 560
+   },
+   "big_top": 1050,
+   "big": {
+    "at": "w:4",
+    "value": "64 256",
+    "unit": "",
+    "tag": "людей із походженням з України"
+   },
+   "note": {
+    "at": "w:4",
+    "text": "Статистика Данії · 1.10.2026",
+    "top": 1370
+   }
+  },
+  {
+   "type": "card",
+   "from": "w:5",
+   "headline": "Ми <em>працюємо</em>\nі <em>ростемо</em>",
+   "large": true,
+   "items_gap": 260,
+   "items": [
+    {
+     "at": "w:6",
+     "icon": "<em>{i:briefcase}</em>",
+     "text": "<em>31 483</em> працюють за наймом"
+    },
+    {
+     "at": "w:10",
+     "icon": "<em>{i:baby}</em>",
+     "text": "<em>553</em> малюки народилися за рік"
+    }
+   ],
+   "note": {
+    "at": "w:14",
+    "text": "Статистика Данії · ІІІ кв. 2026 · народжені у 2025"
+   }
+  },
+  {
+   "type": "card",
+   "from": "w:17",
+   "headline": "Де ми <em>живемо</em>?",
+   "people": {
+    "count": 10,
+    "lit": 9,
+    "at": "w:18",
+    "top": 560,
+    "label": "1 з 10 — Копенгаген"
+   },
+   "big_top": 1050,
+   "big": {
+    "at": "w:18",
+    "value": "9 з 10",
+    "unit": "",
+    "tag": "живуть поза комуною Копенгаген"
+   }
+  },
+  {
+   "type": "phone",
+   "from": "w:25",
+   "shots": [
+    {
+     "src": "find.mp4",
+     "at": "w:25",
+     "media_start": 0.4
+    },
+    {
+     "src": "stats.mp4",
+     "at": "w:31",
+     "media_start": 2.9
+    }
+   ],
+   "labels": [
+    {
+     "at": "w:25",
+     "text": "{i:map-pin-house}А скільки <em>у вашій комуні</em>?"
+    },
+    {
+     "at": "w:31",
+     "text": "{i:users}Скільки нам <em>років</em>"
+    },
+    {
+     "at": "w:35",
+     "text": "{i:chart-column}Офіційні цифри <em>з датою</em>"
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "from": "w:41",
+   "line": "Відкрийте застосунок у",
+   "button": "Знайти свою комуну"
+  }
+ ]
+}
