@@ -1,12 +1,12 @@
 {
  "host": "prod",
  "qa_id": 9000000061,
- "note": "Ad reel 28.12: «Календар змін» of the laws section.",
+ "note": "Ad reel 28.12: «Календар змін» of the laws section. Re-captured 28.12 ~01:25: settle 6 s (the 1st take opened on a blank white page); the 01.01 dental item (law 17, L 64 not yet in Lovtidende) is hidden by css — coordinator: no dental line until it is published.",
  "shots": {
   "calendar": {
    "route": "/laws/calendar",
-   "settle": 3500,
-   "css": ".ai-assist__bubble,.ai-assist{display:none!important}",
+   "settle": 6000,
+   "css": ".ai-assist__bubble,.ai-assist{display:none!important}button[data-law=\"17\"]{display:none!important}",
    "actions": [
     {
      "wait": 1.6

@@ -1,9 +1,9 @@
 {
  "engine": "speech",
  "voice": "coral",
- "vo": "Шукаєте українське кафе, манікюр чи автосервіс у Данії? Напишіть, що треба, і своє місто. Найближчі українські фірми будуть зверху. Після авторизації дзвоніть або пишіть просто з картки. Немає української фірми поруч? Застосунок покаже всі фірми поруч. Тисніть кнопку — і знайдіть свою фірму.",
+ "vo": "Шукаєте українську їжу, кав'ярню, майстра б'юті чи автомеханіка? Напишіть, що треба, і своє місто. Найближчі українські фірми будуть зверху. Після авторизації дзвоніть або пишіть просто з картки. Немає української фірми поруч? Застосунок покаже всі фірми поруч. Тисніть кнопку — і знайдіть свою фірму.",
  "style": "Calm, warm and helpful, like a friend sharing useful news; clear and a little brisk; short natural pauses only between sentences.",
  "tries": 5,
  "tempo": 1.06,
- "note": "Paid ad version of 34-ukrbiz (coordinator 28.12, owner: «украінські компанії - теж реклама, окремий рілс»). Sound as 43–46 (coral, tempo 1.06, tries 5), bot handle only on screen. Categories named in the hook were checked on prod 28.12 00:43 as QA 062: кафе/ресторан 7, манікюр 23, автосервіс 21 Ukrainian firms; total 513."
+ "note": "Paid ad version of 34-ukrbiz (coordinator 28.12, owner: «украінські компанії - теж реклама, окремий рілс»). Sound as 43–46 (coral, tempo 1.06, tries 5), bot handle only on screen. Categories named in the hook were checked on prod 28.12 00:43 as QA 062: кафе/ресторан 7, манікюр 23, автосервіс 21 Ukrainian firms; total 513. 28.12 ~01:25: hook set by the coordinator word for word; re-checked as QA 062 01:17–01:19: «кав'ярня Орхус» 2 Ukrainian firms (ресторан і кафе), «їжа Орхус» 1 (продукти), «манікюр Орхус» 4 (category Краса 122), «автомеханік» 21; total 513."
 }

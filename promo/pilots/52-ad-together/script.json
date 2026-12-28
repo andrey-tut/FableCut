@@ -1,9 +1,9 @@
 {
  "engine": "speech",
  "voice": "coral",
- "vo": "Нема з ким пограти в падел? Чи просто побігати? У застосунку — спортивні заходи поруч: паркран, ковзанка, сквош. Прийдіть — і познайомтеся на місці. А вдома — ігри компанією: телефон замість пульта, до дванадцяти гравців. Тисніть кнопку — і знайдіть компанію.",
+ "vo": "Нема з ким покататися на ковзанах? Чи просто побігати? У застосунку — спортивні заходи: ковзанка, паркран, сквош. Прийдіть — і познайомтеся на місці. А вдома — ігри компанією: телефон замість пульта, до дванадцяти гравців. Тисніть кнопку — і знайдіть компанію.",
  "style": "Warm, lively and friendly, a little brisk; short natural pauses only between sentences.",
- "note": "Ad reel (coordinator 27.12): rework of 47-ad-people without the bot private-chat flow. Shows only what was live on prod 28.12 for QA 061: /events with the «Спорт» chip (24, «Поруч з вами 8»: parkrun, squash in Kolding, ice disco in Aarhus) and /games («Грайте компанією: телефон замість пульта … до 12 гравців»). «Люди поруч» left out: behind the 18+ sheet for QA 061, answering it is a write, so it could not be verified. Re-voiced 28.12 with coral (coordinator: sound as 43–46, bot handle only on screen, end on a full spoken sentence).",
+ "note": "Ad reel (coordinator 27.12): rework of 47-ad-people without the bot private-chat flow. Shows only what was live on prod 28.12 for QA 061: /events with the «Спорт» chip (24, «Поруч з вами 8»: parkrun, squash in Kolding, ice disco in Aarhus) and /games («Грайте компанією: телефон замість пульта … до 12 гравців»). «Люди поруч» left out: behind the 18+ sheet for QA 061, answering it is a write, so it could not be verified. Re-voiced 28.12 with coral (coordinator: sound as 43–46, bot handle only on screen, end on a full spoken sentence). 28.12 ~01:25 (coordinator): the hook names only what the screen shows (ice disco Aarhus 3,6 km first in «Спорт»), no padel; «поруч» dropped because parkrun Herning is 77 km and squash Kolding 88 km from QA 061; sport.mp4 re-captured 28.12 01:21 (Спорт 26).",
  "tries": 5,
  "tempo": 1.06
 }

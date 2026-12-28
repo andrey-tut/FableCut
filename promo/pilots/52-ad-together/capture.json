@@ -1,7 +1,7 @@
 {
  "host": "prod",
  "qa_id": 9000000061,
- "note": "Ad reel 28.12: афіша filtered by «Спорт», then the games catalog (no game started, scores blocked).",
+ "note": "Ad reel 28.12: афіша filtered by «Спорт», then the games catalog (no game started, scores blocked). Probe 28.12 01:15: Спорт 26 — ice disco Aarhus 3,6 km, parkrun Herning 77 km, squash Kolding 88 km, parkrun Nibe 99 km; copy names what is shown and does not say «поруч».",
  "shots": {
   "sport": {
    "route": "/events",

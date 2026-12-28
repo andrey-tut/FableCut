@@ -1,7 +1,7 @@
 {
  "host": "prod",
  "qa_id": 9000000061,
- "note": "Ad reel 28.12: афіша with its type chips and the count «Знайдено N» on the capture day.",
+ "note": "Ad reel 28.12: афіша filtered by «Ці вихідні» (coordinator: no Christmas «Сьогодні»/«Завтра» items). Probe 28.12 01:15 (QA 061): all 470 (chips: Безкоштовно 214, Для дітей 284, Українською 33); «Ці вихідні» 15 — all on 2–3 January.",
  "shots": {
   "events": {
    "route": "/events",
@@ -25,6 +25,9 @@
     {
      "wait": 2.2
     }
+   ],
+   "pre": [
+    "#ev-chips [data-p='weekend']"
    ]
   }
  }

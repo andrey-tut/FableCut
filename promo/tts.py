@@ -43,14 +43,20 @@ ROLE = ("You are a native Ukrainian voice actor recording a short vertical video
         "Do not add, drop, translate or explain anything, and say nothing else.")
 
 
-# Owner's cap for promo reels: $10 in all (raised from $5 on 24.12 via the coordinator). Stop at $9 and tell the coordinator.
-# The ledger is per machine (air and hub): add both when reporting.
+# Owner's cap for promo reels: $10 in all (raised from $5 on 24.12 via the coordinator). Stop at $9 COMBINED and tell
+# the coordinator; never raise it. Each machine (air, hub) keeps its own ledger; their first rows are shared (the file
+# was copied once), so the combined total = this ledger + the other machine's rows after the common prefix.
+# Paid calls run on ONE machine only: keep a copy of the other machine's ledger in promo/build/spend.other.jsonl
+# (scp it before a paid batch); the guard refuses paid calls without it.
 BUDGET = 9.0
+OTHER = ROOT / "promo" / "build" / "spend.other.jsonl"
 
 
 def guard(est=0.05):
+    if not OTHER.exists():
+        raise SystemExit(f"no {OTHER.name}: copy the other machine's promo/build/spend.jsonl there first (combined budget)")
     if total_spend() + est > BUDGET:
-        raise SystemExit(f"promo spend would pass ${BUDGET} (ledger {total_spend():.2f}): stop and tell the coordinator")
+        raise SystemExit(f"promo spend would pass ${BUDGET} combined (now {total_spend():.3f}): stop and tell the coordinator")
 
 
 def spend(provider, model, usd, what):
@@ -59,10 +65,17 @@ def spend(provider, model, usd, what):
         f.write(json.dumps({"provider": provider, "model": model, "usd": round(usd, 4), "what": what}) + "\n")
 
 
+def _rows(path):
+    return [l for l in path.read_text().splitlines() if l.strip()] if path.exists() else []
+
+
 def total_spend():
-    if not LEDGER.exists():
-        return 0.0
-    return sum(json.loads(l)["usd"] for l in LEDGER.read_text().splitlines() if l.strip())
+    """Combined spend of both machines: this ledger plus the other ledger's rows after the shared prefix."""
+    mine, other = _rows(LEDGER), _rows(OTHER)
+    n = 0
+    while n < min(len(mine), len(other)) and mine[n] == other[n]:
+        n += 1
+    return sum(json.loads(l)["usd"] for l in mine + other[n:])
 
 
 def _wav(pcm, out, rate=24000):
@@ -181,11 +194,46 @@ def norm(s):
     return re.sub(r"[^\wіїєґ' ]", " ", s).split()
 
 
+_NUMW = None
+
+
+def _num_stems():
+    """Stems of Ukrainian number words in any case (num2words forms cut to 4–5 letters + ordinal stems)."""
+    global _NUMW
+    if _NUMW is None:
+        from num2words import num2words
+        forms = set()
+        for n in list(range(0, 101)) + [200, 300, 400, 500, 600, 700, 800, 900, 1000, 2000, 5000, 1000000]:
+            forms.update(num2words(n, lang="uk").replace("-", " ").split())
+        forms.update("перш друг трет четверт п'ят шост сьом восьм дев'ят десят одинадцят дванадцят тринадцят "
+                     "чотирнадцят п'ятнадцят шістнадцят сімнадцят вісімнадцят дев'ятнадцят двадцят тридцят "
+                     "сороков ціла цілу цілих десятих сотих тисяч одну першого першому перша перше першу одного одній двох трьох чотирьох п'яти шести семи восьми "
+                     "дев'яти двохсот трьохсот чотирьохсот п'ятисот шестисот семисот восьмисот дев'ятисот "
+                     "дванадцяти двадцяти тридцяти сорока п'ятдесяти шістдесяти сімдесяти вісімдесяти дев'яноста".split())
+        _NUMW = {w[:5] for w in forms if len(w) >= 5} | {w for w in forms if len(w) < 5}
+    return _NUMW
+
+
+def norm_num(s):
+    """norm() with every run of number words or digits folded into one '#': whisper writes «4975 крон» where the
+    script says «чотирьох тисяч дев'ятисот сімдесяти п'яти крон». Every other word must still match exactly;
+    the numbers themselves are compared separately (heard_numbers vs the script's caption figures)."""
+    s = re.sub(r"(\d),(\d)", r"\1 ціла \2", s.replace("%", " відсотка "))
+    st, out = _num_stems(), []
+    for w in norm(s):
+        isnum = (w[:5] in st) if len(w) >= 5 else (w in st)
+        if isnum and out and out[-1] == "#":
+            continue
+        out.append("#" if isnum else w)
+    return out
+
+
 def transcribe(path, model="whisper-1", words=False, prompt=None):
     if model == "local":   # free: faster-whisper on this machine
         cmd = [ASR_PY, str(ROOT / "promo" / "tts_oss" / "local_asr.py"), str(path)] + (["--words"] if words else []) \
               + (["--prompt", prompt] if prompt else [])
         return json.loads(subprocess.run(cmd, capture_output=True, check=True).stdout.decode().strip().splitlines()[-1])
+    guard(0.002)   # paid ASR counts against the combined budget too
     data = {"model": model, "language": "uk"}
     if words:
         data.update({"response_format": "verbose_json", "timestamp_granularities[]": "word"})
@@ -210,8 +258,10 @@ def asr_check(path, text, local=False):
     rb = difflib.SequenceMatcher(a=norm(text), b=norm(b), autojunk=False).ratio()
     rn, hn = norm(text), norm(a)
     ends_ok = bool(rn and hn) and rn[0] == hn[0] and rn[-1] == hn[-1]
-    return {"ratio_4o": round(ra, 3), "ratio_whisper": round(rb, 3), "heard_4o": a, "heard_whisper": b,
-            "ends_ok": ends_ok, "ok": ra >= 0.97 and ends_ok}
+    rnum = difflib.SequenceMatcher(a=norm_num(text), b=norm_num(a), autojunk=False).ratio()
+    return {"ratio_4o": round(ra, 3), "ratio_whisper": round(rb, 3), "ratio_num": round(rnum, 3), "heard_4o": a,
+            "heard_whisper": b, "heard_numbers": re.findall(r"\d+(?:[,.]\d+)?", a),
+            "ends_ok": ends_ok, "ok": max(ra, rnum) >= 0.97 and ends_ok}
 
 
 def take(text, out, tries=3, **kw):

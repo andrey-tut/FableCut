@@ -100,7 +100,7 @@ def main(d, force=False):
         r = take(tts_text(sc["vo"]) if sc.get("engine") == "holos" else spoken, vo, tries=sc.get("tries", 3), engine=sc.get("engine", "speech"), voice=sc.get("voice", DEFAULT_VOICE))
         print("take", {k: r[k] for k in ("ratio_4o", "ratio_whisper", "ends_ok", "ok")}, "\n heard:", r["heard_4o"])
         (d / "vo_check.json").write_text(json.dumps(r, ensure_ascii=False, indent=1))
-    j = transcribe(vo, "local" if sc.get("engine") == "holos" else "whisper-1", words=True)
+    j = transcribe(vo, "whisper-1" if sc.get("paid_words") else "local", words=True)   # 28.12: free local word timings by default (coordinator: no paid checks)
     sw = [w for t in toks for w in t["spoken"]]
     times, cov = align(sw, j["words"])
     words, k = [], 0

@@ -1,7 +1,7 @@
 {
  "host": "prod",
  "qa_id": 9000000062,
- "note": "53-ad-ukrbiz (ad version of 34, coordinator 28.12). Recorded on hub 28.12 ~01:00 as QA 062 (Aarhus 8000), search/scroll/one tap on «Усі фірми Данії: N поруч» only. Never tap «Подзвонити» (tel:), «Поділитися», «Зберегти» or «Додати свою фірму». Probe 28.12 00:43: total «Знайдено 513»; Ukrainian firms per query: кафе/ресторан 7, торти й випічка 5, манікюр 23, перукар 26, автосервіс 21. «манікюр Орхус» cards all carry «Подзвонити»; not every card does (several автосервіс cards only «Написати») → copy says «дзвоніть або пишіть». Firm names blurred as in 34 (11 px + grayscale + faded); only LynBro 46321499 / Best Choice may stay readable. 28.12: prod no longer shows the «Усі фірми Данії: N поруч» button from 34; a query with no Ukrainian firm near (електрик/ветеринар) shows «Українських фірм із такою послугою поруч поки не знайшли.» and the «Усі фірми поруч» list under it; «Усі фірми Данії» is the top tab.",
+ "note": "53-ad-ukrbiz (ad version of 34, coordinator 28.12). Recorded on hub 28.12 ~01:00 as QA 062 (Aarhus 8000), search/scroll/one tap on «Усі фірми Данії: N поруч» only. Never tap «Подзвонити» (tel:), «Поділитися», «Зберегти» or «Додати свою фірму». Probe 28.12 00:43: total «Знайдено 513»; Ukrainian firms per query: кафе/ресторан 7, торти й випічка 5, манікюр 23, перукар 26, автосервіс 21. «манікюр Орхус» cards all carry «Подзвонити»; not every card does (several автосервіс cards only «Написати») → copy says «дзвоніть або пишіть». Firm names blurred as in 34 (11 px + grayscale + faded); only LynBro 46321499 / Best Choice may stay readable. 28.12: prod no longer shows the «Усі фірми Данії: N поруч» button from 34; a query with no Ukrainian firm near (електрик/ветеринар) shows «Українських фірм із такою послугою поруч поки не знайшли.» and the «Усі фірми поруч» list under it; «Усі фірми Данії» is the top tab. Re-captured 28.12 ~01:25: food types «кав'ярня Орхус» (2 Ukrainian firms: ресторан і кафе, 4,1 km and 31 km, then «Усі фірми в цьому місті»), auto types «автомеханік» (21; nearest Ukrainian 4,1 km) to match the new hook; probe 01:17–01:19: total «Знайдено 513», «манікюр Орхус» 4 Ukrainian (nearest 21 km), «б'юті» as a search word finds 0 (category «Краса» 122), so beauty keeps typing «манікюр Орхус».",
  "shots": {
   "food": {
    "route": "/ukrbiz",
@@ -15,7 +15,7 @@
      "tap": "input >> nth=0"
     },
     {
-     "type": "кафе Орхус",
+     "type": "кав'ярня Орхус",
      "sel": "input >> nth=0"
     },
     {
@@ -68,7 +68,7 @@
      "tap": "input >> nth=0"
     },
     {
-     "type": "автосервіс",
+     "type": "автомеханік",
      "sel": "input >> nth=0"
     },
     {

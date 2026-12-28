@@ -1,12 +1,12 @@
 {
  "host": "prod",
  "qa_id": 9000000061,
- "note": "Ad reel 28.12: calendar of changes, then a law card with its dates and the «У календар» button (not tapped).",
+ "note": "Ad reel 28.12: calendar of changes, then a law card with its dates and the «У календар» button (not tapped). Re-captured 28.12 ~01:25: card = /law/212 (daycare share ≤21,3 %, LOV 1286 of 15.12.2026, in force 1.01.2027) instead of the dental law 17 (L 64 not yet published in Lovtidende); dental item hidden in the calendar.",
  "shots": {
   "calendar": {
    "route": "/laws/calendar",
-   "settle": 3500,
-   "css": ".ai-assist__bubble,.ai-assist{display:none!important}",
+   "settle": 6000,
+   "css": ".ai-assist__bubble,.ai-assist{display:none!important}button[data-law=\"17\"]{display:none!important}",
    "actions": [
     {
      "wait": 1.4
@@ -21,8 +21,8 @@
    ]
   },
   "card": {
-   "route": "/law/17",
-   "settle": 3500,
+   "route": "/law/212",
+   "settle": 5000,
    "css": ".ai-assist__bubble,.ai-assist{display:none!important}",
    "actions": [
     {

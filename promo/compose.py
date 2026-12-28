@@ -11,11 +11,12 @@ scenes.json: {"lead": 0.3, "tail": 2.2, "scenes": [ {type, from, ...}, ... ], "s
   types: illus {img, headline, sub?}, wall {headline, items}, chats {headline, items, stamp}, tabs {headline, tabs},
          phone {shots:[{src, at, poster?, media_start?}], taps:[{at,x,y}] (+ capture.py sidecar taps/drags → tap rings / finger dot), zooms:[{at,scale,x,y,dur?}], labels:[{at,text}], fade_below?, badge?},
          chips {img, headline, chips:[...]}, cta {line?, line_size?, button?},
-         card {headline, items:[{at,icon,text}], people?:{count,lit,at,top?,label?} (person icons from frame 0, `lit` light up at `at`), big?:{at,value,unit,tag,old?,old_at?,also?:{at,text}}, stamp?:{at,text}, items_top?, note?:{at,text,top?}},
+         card {headline, items:[{at,icon,text}], people?:{count,lit,at,top?,label?} (person icons from frame 0, `lit` light up at `at`), big?:{at,value,unit,tag,old?,old_at?,also?:{at,text}}, stamp?:{at,text}, items_top?, items_gap?, large?: true|"xl", preview? (all items dimmed from frame 0, lit when spoken), note?:{at,text,top?}},
          illus badge? {text, t, top}: a pill fading in t s after the scene start
          week {pill?, headline, big, unit, segments:[{label,h,color}], legend_lead?, steps:[{at,icon,text}], miss?:{at,day,tag}},
          pic {img, headline, sub?, items?, tags?:[{at,x,y,label,value}], note?}
            — animated fact cards (stand-in for, or companion to, real screen recordings)
+  phone scene "fit": true — the phone frame is scaled to end inside the picture (default: it runs off the bottom)
   any scene: "cap": "mid" (captions stay mid-screen in phone/card/week/pic) · "cap_dy": px (move its captions down)
   scenes.json "nocap_before": N — no captions for groups entirely before word N (hook headline = same words).
   headline: HTML, <em>…</em> = yellow accent.
@@ -304,9 +305,12 @@ def sc_phone(sid, s, t0, dur):
     for i, sh in enumerate(shots):
         st = sh["t"]; en = shots[i + 1]["t"] if i + 1 < len(shots) else min(t0 + dur + s.get("_hold", 0), TOTAL_CAP[0])
         src = sh["src"]
+        ms = sh.get("media_start", 0)
+        if i == 0 and st > t0:               # 28.12: the phone flies in at t0 — show the first screen from t0, never a blank white phone
+            ms = round(max(0, ms - (st - t0)), 3); st = t0
         if src.endswith((".mp4", ".webm", ".mov")):
             media.append(f'<video id="{sid}-v{i}" class="clip scr" src="assets/screens/{src}" muted playsinline '
-                         f'data-start="{st}" data-duration="{round(en - st, 3)}" data-media-start="{sh.get("media_start", 0)}" '
+                         f'data-start="{st}" data-duration="{round(en - st, 3)}" data-media-start="{ms}" '
                          f'data-track-index="2"></video>')
         else:
             media.append(f'<div id="{sid}-v{i}" class="clip scrimg" data-start="{st}" data-duration="{round(en - st, 3)}" '
@@ -318,8 +322,13 @@ def sc_phone(sid, s, t0, dur):
     labels = "".join(f'<div class="label" id="{sid}-lb{i}"><span>{icons(lb["text"])}</span></div>' for i, lb in enumerate(s.get("labels", [])))
     # fade_below: hide the screen below this viewport y (css px) — keeps chosen page lines out of frame
     fade = (f'<div class="phfade" style="top:{round(18 + s["fade_below"] * PHONE_SCALE)}px"></div>' if s.get("fade_below") else "")
+    # fit: scale the whole phone from its top edge so the frame ends inside the 1920 picture (not with zooms)
+    fit = ""
+    if s.get("fit") and not s.get("zooms"):
+        k = round((H - 30 - (PHONE_TOP - 18)) / (PH_H + 36), 4)
+        fit = f' style="transform:scale({k});transform-origin:{W // 2}px {PHONE_TOP - 18}px"'
     inner = (f'<div class="fill navy grad"></div>'
-             f'<div class="phone-cam" id="{sid}-cam"><div class="phone" id="{sid}-ph" data-layout-allow-overflow><div class="screen">{"".join(media)}{taps}</div>{fade}</div></div>'
+             f'<div class="phone-cam" id="{sid}-cam"{fit}><div class="phone" id="{sid}-ph" data-layout-allow-overflow><div class="screen">{"".join(media)}{taps}</div>{fade}</div></div>'
              f'<div class="labels">{labels}</div>'
              + (f'<div class="phbadge" id="{sid}-bd"><span>{s["badge"]}</span></div>' if s.get("badge") else ""))
     tw = [f'tl.fromTo("#{sid}-ph", {{y:900, rotation:6}}, {{y:0, rotation:0, duration:0.6, ease:"power4.out"}}, {t0});']
@@ -370,7 +379,7 @@ def sc_card(sid, s, t0, dur):
                      + (f'<div class="ppl-lab" id="{sid}-pl" style="top:{pp.get("top", 560) + 2 * 190 - 20}px">{pp["label"]}</div>' if pp.get("label") else ""))
     if st:
         parts.append(f'<div class="stamp card-stamp" id="{sid}-st"' + (f' style="top:{st["top"]}px"' if st.get("top") else "") + f'>{st["text"]}</div>')
-    fcls = "fact lg" if s.get("large") else "fact"
+    fcls = {"xl": "fact xl", True: "fact lg"}.get(s.get("large"), "fact")
     for i, it in enumerate(s.get("items", [])):
         parts.append(f'<div class="{fcls}" id="{sid}-f{i}" style="top:{top + i * s.get("items_gap", 158)}px"><b>{icons(it.get("icon", ""))}</b><span>{icons(it["text"])}</span></div>')
     nt = s.get("note")                       # a small line under the items (e.g. «для родин, які мають на неї право · skat.dk»)
@@ -401,7 +410,12 @@ def sc_card(sid, s, t0, dur):
     if st:
         tw.append(f'tl.fromTo("#{sid}-st", {{scale:2.4, opacity:0, rotation:-16}}, {{scale:{st.get("scale", 1)}, opacity:1, rotation:-8, duration:0.28, ease:"power4.in"}}, {st["t"]});')
     for i, it in enumerate(s.get("items", [])):
-        tw.append(f'tl.fromTo("#{sid}-f{i}", {{x:-80, opacity:0}}, {{x:0, opacity:1, duration:0.4, ease:"back.out(1.8)"}}, {it["t"]});')
+        if s.get("preview") and it["t"] > t0 + 0.2 + i * 0.1 + 0.5:   # every later item shows dimmed from the first frames, lights up when the voice names it
+            tw.append(f'tl.fromTo("#{sid}-f{i}", {{x:-80, opacity:0}}, {{x:0, opacity:0.3, duration:0.4, ease:"power3.out"}}, {round(t0 + 0.2 + i * 0.1, 3)});')
+            tw.append(f'tl.to("#{sid}-f{i}", {{opacity:1, scale:1.04, duration:0.25, ease:"power2.out"}}, {it["t"]});')
+            tw.append(f'tl.to("#{sid}-f{i}", {{scale:1, duration:0.2}}, {round(it["t"] + 0.25, 3)});')
+        else:
+            tw.append(f'tl.fromTo("#{sid}-f{i}", {{x:-80, opacity:0}}, {{x:0, opacity:1, duration:0.4, ease:"back.out(1.8)"}}, {it["t"]});')
     return inner, tw
 
 
@@ -608,6 +622,8 @@ html, body { width:1080px; height:1920px; overflow:hidden; background:#0b1b3a; }
 .fact em { font-style:normal; color:#0057b7; }
 .fact.lg { left:60px; right:60px; height:180px; border-radius:36px; gap:30px; padding:0 40px; }
 .fact.lg b { font-size:76px; } .fact.lg span { font-size:60px; line-height:1.08; }
+.fact.xl { left:50px; right:50px; height:230px; border-radius:40px; gap:34px; padding:0 44px; }
+.fact.xl b { font-size:90px; } .fact.xl span { font-size:66px; line-height:1.06; }
 .big { position:absolute; left:0; right:0; top:560px; text-align:center; }
 .big-old { position:relative; display:inline-block; font-weight:800; font-size:84px; color:rgba(255,255,255,.55); margin-bottom:10px; }
 .big-old i { position:absolute; left:-12px; right:-12px; top:52%; height:12px; background:#c8102e; border-radius:6px; transform-origin:left; }
