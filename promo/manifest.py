@@ -9,7 +9,7 @@ Facebook __sfbNN, Telegram channel __schNN, Telegram group __sgrNN (startapp kee
 Paths are absolute and identical on air and hub (/Users/mac/Developer/FableCut). The video session owns this calendar and the texts;
 au-ads and au-engagement publish. Change the calendar here, never in the manifest by hand.
 """
-import hashlib, json, pathlib, re, sys
+import hashlib, json, pathlib, re, shutil, subprocess, sys
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 PROMO = ROOT / "promo"
@@ -19,7 +19,7 @@ POSTS = ROOT / "docs" / "au-promo-video" / "posts.json"
 TZ = "Europe/Copenhagen"
 
 # date, reel, places (fb, channel, group), condition (None = go), facts to re-check on the day.
-# Coordinator 24.12: one reel a day over the holidays, same reel everywhere; then weekly.
+# Coordinator 24.12: one reel a day, same reel everywhere; coordinator 28.12: daily until every finished reel is out (was: weekly from 13.01).
 CAL = [
     ("2026-12-24", "21-danish", ("channel", "group"), None,
      "Facebook skipped: the owner posted it on 24.12 morning. No live numbers."),
@@ -38,24 +38,61 @@ CAL = [
      "Must go before 31.12.2026: the guide screen in the reel shows the 2026 allowance rates. Swapped with #18 (coordinator 26.12)."),
     ("2026-12-31", "14-kids", ("fb", "channel", "group"), None,
      "Daycare limits: the description says 2027 limits apply from 1.01 and 2026 limits until 31.12 — still right on 31.12, must not slip to 1.01."),
-    ("2027-01-01", "24-diploma", ("fb", "channel", "group"), None,
-     "No live numbers. Doctors' stop «до кінця 2027» unchanged on stps.dk."),
+    # From 1.01: coordinator 28.12 (owner: «запости все що нагенеровано, озвучено, перевірено») — daily until every finished reel is out.
+    # Group budget until 11.01: at most 3 bot posts a day, at least 90 minutes apart. Mondays 4.01/11.01/18.01 carry «AU · post · jobs» 09:00 in topic 9.
+    ("2027-01-01", "50-ad-dates", ("fb", "channel", "group"), None,
+     "No live numbers. The changes calendar must show the 1.01.2027 items with the «У календар» button. No dental line anywhere unless L 64 is published with a 1.01.2027 start."),
     ("2027-01-02", "19-jan2027", ("fb", "channel", "group"),
      "only if L 64 (dental) passed — the coordinator says by 1.01; otherwise the phone frame is re-recorded first and this day moves",
      "Telegram: no separate post — au-engagement posts its own January-changes text at 10:30 with this video (agreed 23.12). Child benefit amounts 2027."),
-    ("2027-01-03", "23-phone", ("fb", "channel"), None,
-     "Telegram channel only, 13:00 (au-engagement reel_daily.PLAN, 24.12 clash check: topic 7 is full that day). The operators' arrangement runs to 4.03.2027 — must be out by the end of January; take it down after the 1.03.2027 re-check."),
-    ("2027-01-04", "13-bank", ("fb", "channel", "group"), None,
+    ("2027-01-03", "42-ad-flights", ("fb", "channel", "group"), None,
+     "Fares on #/flights: London (STN), Warsaw, Kaunas, Edinburgh, Milan (BGY) one way from CPH still from 112 kr (112,05 kr on 28.12, Ryanair). The texts name all five — if one is gone, tell the coordinator before posting. Rome and Paris are not named."),
+    ("2027-01-04", "43-ad-jobs", ("fb", "channel", "group"), None,
+     "Count in #/jobs chip «Без данської» still at least 800 (jobs_no_danish, 27.12). Monday: «AU · post · jobs» 09:00 in topic 9 — keep this post at least 90 minutes away from it."),
+    ("2027-01-05", "44-ad-housing", ("fb", "channel", "group"), None,
+     "Housing on #/housing (BoligPortal): Horsens 57 m² 2 960 kr, Frederikshavn 55 m² 3 100 kr, Randers 66 m² 3 200 kr (27.12) — if a listing is gone or the price changed, update facts in posts.py and SOCIAL §44 first."),
+    ("2027-01-06", "53-ad-ukrbiz", ("fb", "channel", "group"), None,
+     "Number of Ukrainian firms on #/ukrbiz (firms, 513 on 28.12). Replaces 34 (34 is not published)."),
+    ("2027-01-07", "49-ad-jan2027", ("fb", "channel", "group"), None,
+     "Must go before 17.01 (new public transport prices). Medicine cap 4 975 kr/year, kontanthjælp 37 h/week, daycare at most 21,3 % — against laegemiddelstyrelsen.dk, retsinformation.dk, dsb.dk. No dental line unless L 64 is published with a 1.01.2027 start."),
+    ("2027-01-08", "51-ad-events", ("fb", "channel", "group"), None,
+     "Counts on #/events: over 400 events, over 200 free (events_total/events_free, 28.12)."),
+    ("2027-01-09", "52-ad-together", ("fb", "channel", "group"), None,
+     "No live numbers. Replaces 47 (47 is not published)."),
+    ("2027-01-10", "48-ad-bus", ("fb", "channel", "group"), None,
+     "Bus on #/bus: Copenhagen → Kyiv from 519 kr one way, Mon 18 January, 1 change (28.12) — if changed, update facts in posts.py and SOCIAL §48 first; the 18.01 trip is still in the future on 10.01."),
+    ("2027-01-11", "46-ad-stats", ("fb", "channel", "group"), None,
+     "Figures on #/stats unchanged: 64 256, 31 483 employees, 553 born in 2025 (Statistics Denmark 1.10.2026; next release ~11.02). Monday: jobs post 09:00 in topic 9."),
+    ("2027-01-12", "23-phone", ("fb", "channel", "group"), None,
+     "All places (coordinator 28.12). Group neighbour that day: the games post — keep at least 90 minutes apart. The operators' arrangement runs to 4.03.2027 — must be out by the end of January; take it down after the 1.03.2027 re-check."),
+    ("2027-01-13", "24-diploma", ("fb", "channel", "group"), None,
+     "No live numbers. Doctors' stop «до кінця 2027» unchanged on stps.dk."),
+    ("2027-01-14", "13-bank", ("fb", "channel", "group"), None,
      "No live numbers. guide_bank unchanged on prod."),
-    ("2027-01-05", "06-household", ("fb", "channel", "group"),
-     "re-record the guide frame on hub on 4.01 (no paid calls): the frame shows fuel prices dated «вт, 22 груд.»",
-     "Telegram text: lowest petrol price in Denmark (fuel_min, 13,49 kr on 24.12)."),
-    ("2027-01-06", "01-jobs", ("fb", "channel", "group"),
-     "check on prod by 5.01 20:00 that «Без данської» still shows at least 200 and the nearest-first list looks like the frame (Aarhus, 1 km cards); under 200 → tell the coordinator, no post",
-     "Telegram: channel 13:30 on 6.01; the group post moved to 12.01 14:30, topic 9 (coordinator via au-engagement, 24.12), gated automatically (au-engagement 24.12): on 12.01 before 14:10 au-video writes the fresh count (mini app #/jobs chip «Без данської», GET /api/v1/jobs english_total), digits only, to au_engagement_config reel:jobs_count:2027-01-12 on hub (tools/au_engagement/db.py, db.rw inside db.session(), INSERT ... ON DUPLICATE KEY UPDATE, then read back); hub oneshots.py reel0112 sets reel:ok:2027-01-12 = yes if >=200, else nothing and reel_daily skips the group post. Also update jobs_no_danish in posts.py (642 on 24.12); never within 90 minutes of another post (6.01 also has the library post)."),
+    ("2027-01-15", "26-flights", ("fb", "channel", "group"),
+     "re-capture the hook frame on hub (capture.py, free) by 14.01 and re-render: the 24.12 frame shows «Рим 112 kr, вт 23 лютого», and Rome had no 112 kr day on 28.12; the new sha goes into this manifest",
+     "No numbers in the texts on purpose. After the re-render run manifest.py again (new sha) and --verify on hub."),
+    ("2027-01-16", "06-household", ("fb", "channel", "group"),
+     "re-record the guide frame on hub on 15.01 (no paid calls): the frame shows fuel prices dated «вт, 22 груд.»",
+     "Telegram text: lowest petrol price in Denmark (fuel_min, 13,49 kr on 24.12). Group neighbour that day: IGU post t9 — keep at least 90 minutes apart."),
+    ("2027-01-17", "35-stats", ("fb", "channel", "group"), None,
+     "«9 of 10 outside Copenhagen kommune» unchanged on #/stats (Statistics Denmark 1.10.2026)."),
+    ("2027-01-18", "01-jobs", ("fb", "channel", "group"),
+     "check on prod by 17.01 20:00 that «Без данської» still shows at least 200 and the nearest-first list looks like the frame (Aarhus, 1 km cards); under 200 → tell the coordinator, no post",
+     "Channel and group the same day (coordinator 28.12). Gated automatically: on 18.01 before 08:00 au-video writes the fresh count (mini app #/jobs chip «Без данської», GET /api/v1/jobs english_total), digits only, to au_engagement_config reel:jobs_count:2027-01-18 on hub (tools/au_engagement/db.py, db.rw inside db.session(), INSERT ... ON DUPLICATE KEY UPDATE, then read back); au-engagement's oneshot (was reel0112, retarget to 18.01) sets reel:ok:2027-01-18 = yes if >=200, else reel_daily skips. Update jobs_no_danish in posts.py. Monday: «AU · post · jobs» 09:00 in topic 9 — at least 90 minutes away."),
+    ("2027-01-19", "25-bus", ("fb", "channel", "group"),
+     "re-capture the hook frame on hub (capture.py, free) by 18.01 and re-render: the 24.12 frame shows «507 kr, пн 18 січня», a trip date that is past on 19.01; the new sha goes into this manifest",
+     "No numbers in the texts on purpose. After the re-render run manifest.py again (new sha) and --verify on hub."),
+    ("2027-01-20", "45-ad-danish", ("fb", "channel", "group"), None,
+     "No live numbers; rules checked 23.12.2026. Group neighbour that day: the stats post — keep at least 90 minutes apart."),
+    ("2027-01-21", "41-ad-general", ("fb", "channel", "group"), None,
+     "Flights from 112 kr (Paris Beauvais) on #/flights, at least 800 jobs «Без данської», two-room rents from 2 960 kr (Horsens) — if one is gone, update facts in posts.py and SOCIAL §41 first. Rome is not named."),
 ]
-LATER = ("Weekly from Wed 13.01: W4 (bus home) or W3 (cheap flights), whichever is stronger in the topic list (first list 31.12: coordinator 24.12 puts 2-3 «a right you may lose / a deadline you may miss» topics with an official source on top, before tips and prices, checked against au-ads reach figures; reel 21 got the owner's first story likes); then #15 (deals, re-record first), #17 (events, not finished), "
-         "and for Telegram also 02, 03, 05, 07, 09 (Facebook had them on 22.12) with numbers refreshed.")
+LATER = ("After 21.01 (the coordinator decides): Telegram-only 02, 03, 05, 07, 09 (Facebook had them on 22.12) with numbers refreshed; "
+         "#15 (deals) needs a re-record; #17 (events) is not finished. Not published at all: 34 (replaced by 53) and 47 (replaced by 52).")
+
+# Places a day leaves out, and why (default: not scheduled there).
+SKIP = {"21-danish": "already on Facebook (posted by the owner 24.12)"}
 
 # Telegram days where the video rides on au-engagement's existing post on the same subject (au-engagement 24.12):
 # their caption, our video/cover/button. Their numbers must match the reel (see caption_must_match).
@@ -75,6 +112,19 @@ def sha(p):
         for b in iter(lambda: f.read(1 << 20), b""):
             h.update(b)
     return h.hexdigest()
+
+
+def probe(p):
+    """Duration in seconds via ffprobe (reels without qa/qa.json); the venv copy on hub, PATH on air."""
+    exe = PROMO / ".venv" / "bin" / "ffprobe"
+    exe = str(exe) if exe.exists() else shutil.which("ffprobe")
+    if not exe or not pathlib.Path(p).exists():
+        return None
+    r = subprocess.run([exe, "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(p)], capture_output=True, text=True)
+    try:
+        return round(float(r.stdout.strip()), 2)
+    except ValueError:
+        return None
 
 
 def fileinfo(p):
@@ -125,8 +175,9 @@ def build():
         num = reel[:2]
         d = PROMO / "pilots" / reel
         qa = json.load(open(d / "qa" / "qa.json")) if (d / "qa" / "qa.json").exists() else {}
+        dur = qa.get("duration") or probe(d / "out" / f"au-{reel}.mp4")
         e = {"date": date, "reel": reel, "topic": soc.get(num, {}).get("topic"), "status": "conditional" if cond else "go", "condition": cond,
-             "video": {**fileinfo(d / "out" / f"au-{reel}.mp4"), "duration_s": qa.get("duration")},
+             "video": {**fileinfo(d / "out" / f"au-{reel}.mp4"), "duration_s": dur},
              "cover": fileinfo(d / "out" / f"au-{reel}-cover.png"),
              "srt": fileinfo(d / "out" / f"au-{reel}.srt"),
              "recheck_on_the_day": recheck, "places": {}}
@@ -134,7 +185,7 @@ def build():
         for key in ("fb", "channel", "group"):
             name, label = PLACE[key]
             if key not in places:
-                e["places"][name] = {"skip": True, "reason": "already on Facebook (posted by the owner 24.12)"}
+                e["places"][name] = {"skip": True, "reason": SKIP.get(reel, "not scheduled for this place that day")}
                 continue
             if key == "fb":
                 fc = s.get("Перший коментар", "")
@@ -163,7 +214,7 @@ def build():
                                          "caption_must_match": carried} if carried else {})}
         days.append(e)
     man = {"generated_by": "promo/manifest.py (video session)", "timezone": TZ,
-           "rule": "one reel a day, the same reel in every place; a 'conditional' day goes out only when its condition is confirmed by the coordinator",
+           "rule": "one reel a day, the same reel in every place, daily until every finished reel is out; a 'conditional' day goes out only when its condition is confirmed by the coordinator; Telegram group: at most 3 bot posts a day until 11.01, at least 90 minutes apart",
            "labels": {"facebook": "__sfbNN", "telegram_channel": "__schNN", "telegram_group": "__sgrNN"},
            "later": LATER, "days": days,
            "reels": catalog(soc, posts)}

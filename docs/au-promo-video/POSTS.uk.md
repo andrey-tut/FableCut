@@ -605,3 +605,425 @@ Telegram HTML. Живі цифри — станом на 21–22.12.2026 (11–1
 🎓 Оцінка українського диплома в Данії — безкоштовно, зазвичай 1–2 місяці. Як подати — у @ActiveUkrainians_bot
 ```
 **Живі факти:** 
+
+
+## 25-bus — `au-25-bus.mp4`
+
+**Куди:** топік travel (16367); коли: 19.01 (calendar); hook frame must be re-captured first (it shows 24.12 prices and a 18.01 trip). Канал: yes, same text + video. Сторіз: video + stories text.
+
+**Довгий (253 симв.)**
+
+```html
+🚌 <b>Додому автобусом — дешевше, ніж здається.</b>
+
+• найдешевші автобуси з Данії в Україну на найближчі тижні — зверху
+• дата й пересадки одразу видно
+• квиток купуєте напряму в перевізника
+
+Ціни орієнтовні й можуть змінитися.
+
+Коли ви востаннє їздили додому?
+```
+**Кнопки:** [🚌 Автобуси в Україну](https://t.me/ActiveUkrainians_bot/app?startapp=bus) · [📤 Поділитися](https://t.me/share/url?url=https%3A%2F%2Ft.me%2FActiveUkrainians_bot%2Fapp%3Fstartapp%3Dbus&text=%D0%9D%D0%B0%D0%B9%D0%B4%D0%B5%D1%88%D0%B5%D0%B2%D1%88%D1%96%20%D0%B0%D0%B2%D1%82%D0%BE%D0%B1%D1%83%D1%81%D0%B8%20%D0%B7%20%D0%94%D0%B0%D0%BD%D1%96%D1%97%20%D0%B2%20%D0%A3%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D1%83)
+
+**Сторіз (117 симв.)**
+
+```
+🚌 Найдешевші автобуси з Данії в Україну — дата й пересадки одразу видно. Відкрийте застосунок у @ActiveUkrainians_bot
+```
+**Живі факти:** 
+
+
+## 26-flights — `au-26-flights.mp4`
+
+**Куди:** топік travel (16367); коли: 15.01 (calendar); hook frame must be re-captured first (it shows Rome, 24.12). Канал: yes, same text + video. Сторіз: video + stories text.
+
+**Довгий (311 симв.)**
+
+```html
+✈️ <b>Куди полетіти з Данії недорого? Застосунок перевіряє за вас.</b>
+
+• Ryanair і Wizz Air з Копенгагена, Біллунна, Орхуса й Мальме — регулярно
+• календар покаже найдешевший день у кожному місяці
+• квиток купуєте напряму в авіакомпанії
+
+Ціни змінюються щодня — актуальні в застосунку.
+
+Куди б ви полетіли на вихідні?
+```
+**Кнопки:** [✈️ Дешеві рейси](https://t.me/ActiveUkrainians_bot/app?startapp=flights_from_CPH) · [📤 Поділитися](https://t.me/share/url?url=https%3A%2F%2Ft.me%2FActiveUkrainians_bot%2Fapp%3Fstartapp%3Dflights_from_CPH&text=%D0%94%D0%B5%D1%88%D0%B5%D0%B2%D1%96%20%D1%80%D0%B5%D0%B9%D1%81%D0%B8%20%D0%B7%20%D0%94%D0%B0%D0%BD%D1%96%D1%97%20%E2%80%94%20%D0%BD%D0%B0%D0%B9%D0%B4%D0%B5%D1%88%D0%B5%D0%B2%D1%88%D0%B8%D0%B9%20%D0%B4%D0%B5%D0%BD%D1%8C%20%D1%83%20%D0%BA%D0%B0%D0%BB%D0%B5%D0%BD%D0%B4%D0%B0%D1%80%D1%96)
+
+**Сторіз (133 симв.)**
+
+```
+✈️ Дешеві рейси з Копенгагена, Біллунна, Орхуса й Мальме — найдешевший день у календарі. Відкрийте застосунок у @ActiveUkrainians_bot
+```
+**Живі факти:** 
+
+
+## 35-stats — `au-35-stats.mp4`
+
+**Куди:** топік general chat (1); коли: 17.01 (calendar). Канал: yes, same text + video. Сторіз: video + stories text.
+
+**Довгий (238 симв.)**
+
+```html
+📊 <b>Майже всі українці Данії живуть у Копенгагені? Ні.</b>
+
+• девʼять із десяти — в інших комунах
+• знайдіть свою комуну — і побачите, скільки нас там і скільки нам років
+• лише офіційні цифри Статистики Данії, з датою
+
+У якій комуні живете ви?
+```
+**Кнопки:** [📊 Українці у вашій комуні](https://t.me/ActiveUkrainians_bot/app?startapp=stats) · [📤 Поділитися](https://t.me/share/url?url=https%3A%2F%2Ft.me%2FActiveUkrainians_bot%2Fapp%3Fstartapp%3Dstats&text=%D0%A1%D0%BA%D1%96%D0%BB%D1%8C%D0%BA%D0%B8%20%D1%83%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D1%86%D1%96%D0%B2%20%D1%83%20%D0%B2%D0%B0%D1%88%D1%96%D0%B9%20%D0%BA%D0%BE%D0%BC%D1%83%D0%BD%D1%96%20%E2%80%94%20%D0%BE%D1%84%D1%96%D1%86%D1%96%D0%B9%D0%BD%D1%96%20%D1%86%D0%B8%D1%84%D1%80%D0%B8)
+
+**Сторіз (102 симв.)**
+
+```
+📊 9 з 10 українців Данії живуть не в Копенгагені. Скільки нас у вашій комуні — у @ActiveUkrainians_bot
+```
+**Живі факти:** `outside_cph` = девʼять із десяти (Statistics Denmark (FOLK1AM via app #/stats))
+
+
+## 41-ad-general — `au-41-ad-general.mp4`
+
+**Куди:** топік general chat (1); коли: 21.01 (calendar, last ad reel). Канал: yes, same text + video. Сторіз: video + stories text.
+
+**Довгий (523 симв.)**
+
+```html
+✈️ <b>До Парижа за 112 kr? Так, буває.</b>
+
+І це лише одна з речей у застосунку:
+• рейси з Копенгагена в один бік від 112,05 kr
+• понад 800 вакансій у фільтрі «Без данської»
+• двокімнатне житло від 2 960,00 kr на місяць: Горсенс, Раннерс, Фредеріксгавн
+• безкоштовна данська: для багатьох може закінчитися вже навесні 2027
+• компанія на падел, пробіжку чи каву
+• скільки нас у вашій комуні
+
+Українською і безкоштовно. Ціни та кількість станом на 27.12.2026, можуть змінитися; оренда без комунальних.
+
+Що з цього подивитеся першим?
+```
+**Кнопки:** [📱 Відкрити застосунок](https://t.me/ActiveUkrainians_bot/app?startapp=home) · [📤 Поділитися](https://t.me/share/url?url=https%3A%2F%2Ft.me%2FActiveUkrainians_bot%2Fapp%3Fstartapp%3Dhome&text=%D0%97%D0%B0%D1%81%D1%82%D0%BE%D1%81%D1%83%D0%BD%D0%BE%D0%BA%20%D0%B4%D0%BB%D1%8F%20%D1%83%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D1%86%D1%96%D0%B2%20%D1%83%20%D0%94%D0%B0%D0%BD%D1%96%D1%97%20%E2%80%94%20%D1%80%D0%B5%D0%B9%D1%81%D0%B8%2C%20%D1%80%D0%BE%D0%B1%D0%BE%D1%82%D0%B0%2C%20%D0%B6%D0%B8%D1%82%D0%BB%D0%BE%2C%20%D0%B4%D0%B0%D0%BD%D1%81%D1%8C%D0%BA%D0%B0)
+
+**Сторіз (119 симв.)**
+
+```
+Рейси від 112 kr, робота без данської, житло, данська — усе в одному застосунку. Відкрийте його у @ActiveUkrainians_bot
+```
+**Живі факти:** `flight_min` = 112,05 kr (app #/flights (Ryanair CPH→BVA)); `jobs_no_danish` = 800 (app #/jobs chip «Без данської»); `home_min` = 2 960,00 kr (app #/housing (BoligPortal, Horsens 57 m²)); `as_of` = 27.12.2026 (date of the numbers above)
+
+
+## 42-ad-flights — `au-42-ad-flights.mp4`
+
+**Куди:** топік travel (16367); коли: 3.01 (calendar). Канал: yes, same text + video. Сторіз: video + stories text.
+
+**Довгий (373 симв.)**
+
+```html
+✈️ <b>Лондон. Варшава. Каунас. Единбург. Мілан. Кожен — від 112,05 kr.</b>
+
+І це не помилка: квиток в один бік із Копенгагена, базовий тариф з однією маленькою сумкою.
+
+• застосунок регулярно перевіряє Ryanair і Wizz Air
+• видно найдешевший день у кожному місяці
+• квиток купуєте напряму в авіакомпанії
+
+Ціни станом на 28.12.2026, можуть змінитися.
+
+Куди б ви полетіли на вихідні?
+```
+**Кнопки:** [✈️ Куди полетіти](https://t.me/ActiveUkrainians_bot/app?startapp=flights_from_CPH) · [📤 Поділитися](https://t.me/share/url?url=https%3A%2F%2Ft.me%2FActiveUkrainians_bot%2Fapp%3Fstartapp%3Dflights_from_CPH&text=%D0%A0%D0%B5%D0%B9%D1%81%D0%B8%20%D0%B7%20%D0%9A%D0%BE%D0%BF%D0%B5%D0%BD%D0%B3%D0%B0%D0%B3%D0%B5%D0%BD%D0%B0%20%D0%B2%D1%96%D0%B4%20112%20kr%20%E2%80%94%20%D0%9B%D0%BE%D0%BD%D0%B4%D0%BE%D0%BD%2C%20%D0%92%D0%B0%D1%80%D1%88%D0%B0%D0%B2%D0%B0%2C%20%D0%9A%D0%B0%D1%83%D0%BD%D0%B0%D1%81%2C%20%D0%95%D0%B4%D0%B8%D0%BD%D0%B1%D1%83%D1%80%D0%B3%2C%20%D0%9C%D1%96%D0%BB%D0%B0%D0%BD)
+
+**Сторіз (119 симв.)**
+
+```
+✈️ Лондон, Варшава, Каунас, Единбург, Мілан — від 112,05 kr в один бік із Копенгагена. Дивіться у @ActiveUkrainians_bot
+```
+**Живі факти:** `flight_min` = 112,05 kr (app #/flights (Ryanair, CPH→STN/WAW/KUN/EDI/BGY)); `as_of` = 28.12.2026 (date of the fares)
+
+
+## 43-ad-jobs — `au-43-ad-jobs.mp4`
+
+**Куди:** топік jobs (9); коли: 4.01 (calendar, Monday — keep ≥90 min from the «AU · post · jobs» 09:00 post). Канал: yes, same text + video. Сторіз: video + stories text.
+
+**Довгий (344 симв.)**
+
+```html
+💼 <b>Без данської роботи не знайти? Подивіться самі.</b>
+
+Понад 800 вакансій у фільтрі «Без данської» — оголошення, де данську не вимагають або не згадують.
+
+• склад, кухня, прибирання, виробництво, офіс, IT
+• назва кожної українською, поруч оригінал
+• вкажіть своє місто — найближчі будуть зверху
+
+Кількість станом на 27.12.2026.
+
+Яку роботу шукаєте?
+```
+**Кнопки:** [💼 Вакансії без данської](https://t.me/ActiveUkrainians_bot/app?startapp=jobs_nodanish) · [📤 Поділитися](https://t.me/share/url?url=https%3A%2F%2Ft.me%2FActiveUkrainians_bot%2Fapp%3Fstartapp%3Djobs_nodanish&text=%D0%92%D0%B0%D0%BA%D0%B0%D0%BD%D1%81%D1%96%D1%97%20%D0%B2%20%D0%94%D0%B0%D0%BD%D1%96%D1%97%20%D0%B1%D0%B5%D0%B7%20%D0%B4%D0%B0%D0%BD%D1%81%D1%8C%D0%BA%D0%BE%D1%97%20%E2%80%94%20%D0%BD%D0%B0%D0%B7%D0%B2%D0%B8%20%D1%83%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%BE%D1%8E)
+
+**Сторіз (94 симв.)**
+
+```
+💼 Понад 800 вакансій у Данії без данської, назви українською. Дивіться у @ActiveUkrainians_bot
+```
+**Живі факти:** `jobs_no_danish` = 800 (app #/jobs chip «Без данської» (GET /api/v1/jobs english_total)); `as_of` = 27.12.2026 (date of the count)
+
+
+## 44-ad-housing — `au-44-ad-housing.mp4`
+
+**Куди:** топік general chat (1); коли: 5.01 (calendar). Канал: yes, same text + video. Сторіз: video + stories text.
+
+**Довгий (371 симв.)**
+
+```html
+🏠 <b>2 кімнати, близько 3 000 kr на місяць. Де? Не в Копенгагені.</b>
+
+• Горсенс, 57 м²: 2 960,00 kr
+• Фредеріксгавн, 55 м²: 3 100,00 kr
+• Раннерс, 66 м²: 3 200,00 kr, на 6 місяців
+
+У застосунку одразу видно ціну, депозит і комунальні. Не платіть, поки не побачили житло й не підписали договір.
+
+Оренда без комунальних, BoligPortal, станом на 27.12.2026.
+
+У якому місті шукаєте?
+```
+**Кнопки:** [🏠 Шукати житло](https://t.me/ActiveUkrainians_bot/app?startapp=housing_cheap) · [📤 Поділитися](https://t.me/share/url?url=https%3A%2F%2Ft.me%2FActiveUkrainians_bot%2Fapp%3Fstartapp%3Dhousing_cheap&text=%D0%94%D0%B2%D0%BE%D0%BA%D1%96%D0%BC%D0%BD%D0%B0%D1%82%D0%BD%D0%B5%20%D0%B6%D0%B8%D1%82%D0%BB%D0%BE%20%D0%B2%20%D0%94%D0%B0%D0%BD%D1%96%D1%97%20%D0%B1%D0%BB%D0%B8%D0%B7%D1%8C%D0%BA%D0%BE%203%20000%20kr%20%E2%80%94%20%D0%BF%D1%80%D0%B8%D0%BA%D0%BB%D0%B0%D0%B4%D0%B8)
+
+**Сторіз (110 симв.)**
+
+```
+🏠 Двокімнатне житло в Данії від 2 960,00 kr — не в Копенгагені. Як не втратити гроші — у @ActiveUkrainians_bot
+```
+**Живі факти:** `horsens` = 2 960,00 kr (app #/housing (BoligPortal)); `frederikshavn` = 3 100,00 kr (app #/housing (BoligPortal)); `randers` = 3 200,00 kr (app #/housing (BoligPortal)); `as_of` = 27.12.2026 (date of the listings)
+
+
+## 45-ad-danish — `au-45-ad-danish.mp4`
+
+**Куди:** топік general chat (1); коли: 20.01 (calendar). Канал: yes, same text + video. Сторіз: video + stories text.
+
+**Довгий (360 симв.)**
+
+```html
+📚 <b>Безкоштовна данська — не назавжди.</b>
+
+Її дають на строк до 5 років. Хто почав навесні 2022, для багатьох це до весни 2027.
+
+Цей час можна повернути, якщо були:
+• хвороба
+• декрет
+• робота від 30 годин на тиждень (без løntilskud)
+
+Треба попросити комуну. Готовий лист данською — у застосунку: скопіюйте й надішліть. Перевірено 23.12.2026.
+
+Коли ви почали курси?
+```
+**Кнопки:** [📚 Строк данської](https://t.me/ActiveUkrainians_bot/app?startapp=guide_danish) · [📤 Поділитися](https://t.me/share/url?url=https%3A%2F%2Ft.me%2FActiveUkrainians_bot%2Fapp%3Fstartapp%3Dguide_danish&text=%D0%91%D0%B5%D0%B7%D0%BA%D0%BE%D1%88%D1%82%D0%BE%D0%B2%D0%BD%D0%B0%20%D0%B4%D0%B0%D0%BD%D1%81%D1%8C%D0%BA%D0%B0%20%E2%80%94%20%D0%B4%D0%BE%205%20%D1%80%D0%BE%D0%BA%D1%96%D0%B2.%20%D0%AF%D0%BA%20%D0%BF%D0%BE%D0%B2%D0%B5%D1%80%D0%BD%D1%83%D1%82%D0%B8%20%D1%87%D0%B0%D1%81)
+
+**Сторіз (134 симв.)**
+
+```
+📚 Безкоштовна данська — до 5 років. Хвороба, декрет чи робота від 30 год — час можна повернути. Готовий лист — у @ActiveUkrainians_bot
+```
+**Живі факти:** 
+
+
+## 46-ad-stats — `au-46-ad-stats.mp4`
+
+**Куди:** топік general chat (1); коли: 11.01 (calendar). Канал: yes, same text + video. Сторіз: video + stories text.
+
+**Довгий (286 симв.)**
+
+```html
+📊 <b>Скільки нас у Данії? 64 256.</b>
+
+• 31 483 працюють за наймом
+• 553 малюки народилися тут за 2025 рік
+• 9 із 10 живуть поза комуною Копенгаген
+
+А скільки нас у вашій комуні? Офіційні цифри — в застосунку.
+
+Статистика Данії, 1.10.2026; працівники — липень–вересень 2026.
+
+У якій ви комуні?
+```
+**Кнопки:** [📊 Знайти свою комуну](https://t.me/ActiveUkrainians_bot/app?startapp=stats) · [📤 Поділитися](https://t.me/share/url?url=https%3A%2F%2Ft.me%2FActiveUkrainians_bot%2Fapp%3Fstartapp%3Dstats&text=%D0%A1%D0%BA%D1%96%D0%BB%D1%8C%D0%BA%D0%B8%20%D1%83%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D1%86%D1%96%D0%B2%20%D1%83%20%D0%94%D0%B0%D0%BD%D1%96%D1%97%20%D1%96%20%D1%83%20%D0%B2%D0%B0%D1%88%D1%96%D0%B9%20%D0%BA%D0%BE%D0%BC%D1%83%D0%BD%D1%96)
+
+**Сторіз (84 симв.)**
+
+```
+📊 Нас у Данії вже 64 256. А скільки у вашій комуні? Дивіться у @ActiveUkrainians_bot
+```
+**Живі факти:** `total` = 64 256 (Statistics Denmark via app #/stats); `employees` = 31 483 (Statistics Denmark via app #/stats); `born` = 553 (Statistics Denmark via app #/stats)
+
+
+## 48-ad-bus — `au-48-ad-bus.mp4`
+
+**Куди:** топік travel (16367); коли: 10.01 (calendar). Канал: yes, same text + video. Сторіз: video + stories text.
+
+**Довгий (283 симв.)**
+
+```html
+🚌 <b>Додому в Україну — автобусом?</b>
+
+Копенгаген → Київ — від 519,00 kr в один бік (пн, 18 січня, 1 пересадка).
+
+• найдешевші рейси зверху
+• дата й пересадки одразу видно
+• квиток купуєте напряму в перевізника
+
+Ціни станом на 28.12.2026, орієнтовні — можуть змінитися.
+
+Коли їдете додому?
+```
+**Кнопки:** [🚌 Дивитися квитки](https://t.me/ActiveUkrainians_bot/app?startapp=bus) · [📤 Поділитися](https://t.me/share/url?url=https%3A%2F%2Ft.me%2FActiveUkrainians_bot%2Fapp%3Fstartapp%3Dbus&text=%D0%9A%D0%BE%D0%BF%D0%B5%D0%BD%D0%B3%D0%B0%D0%B3%D0%B5%D0%BD%20%E2%86%92%20%D0%9A%D0%B8%D1%97%D0%B2%20%D0%B0%D0%B2%D1%82%D0%BE%D0%B1%D1%83%D1%81%D0%BE%D0%BC%20%E2%80%94%20%D0%BD%D0%B0%D0%B9%D0%B4%D0%B5%D1%88%D0%B5%D0%B2%D1%88%D1%96%20%D1%80%D0%B5%D0%B9%D1%81%D0%B8)
+
+**Сторіз (98 симв.)**
+
+```
+🚌 Копенгаген → Київ автобусом від 519,00 kr в один бік. Найдешевші рейси — у @ActiveUkrainians_bot
+```
+**Живі факти:** `bus_min` = 519,00 kr (app #/bus (FlixBus)); `bus_trip` = пн, 18 січня, 1 пересадка (app #/bus); `as_of` = 28.12.2026 (date of the fare)
+
+
+## 49-ad-jan2027 — `au-49-ad-jan2027.mp4`
+
+**Куди:** топік help (7); коли: 7.01 (calendar; must go before 17.01). Канал: yes, same text + video. Сторіз: video + stories text.
+
+**Довгий (427 симв.)**
+
+```html
+📅 <b>З 1 січня 2027 — нові правила. Ось головне.</b>
+
+• ліки: за рік платите не більше 4 975,00 kr
+• kontanthjælp: 37 годин на тиждень; хто вже отримує — почне не пізніше 1 травня
+• садок: батьки платять щонайбільше 21,3 % вартості (було 25 %)
+• громадський транспорт: нові ціни з 17 січня
+
+Усі зміни по датах, з офіційним джерелом. Станом на 28.12.2026; laegemiddelstyrelsen.dk, retsinformation.dk, dsb.dk.
+
+Яка зміна стосується вас?
+```
+**Кнопки:** [📅 Усі зміни](https://t.me/ActiveUkrainians_bot/app?startapp=laws_calendar) · [📤 Поділитися](https://t.me/share/url?url=https%3A%2F%2Ft.me%2FActiveUkrainians_bot%2Fapp%3Fstartapp%3Dlaws_calendar&text=%D0%A9%D0%BE%20%D0%B7%D0%BC%D1%96%D0%BD%D0%B8%D0%BB%D0%BE%D1%81%D1%8F%20%D0%B7%201%20%D1%81%D1%96%D1%87%D0%BD%D1%8F%202027%20%D1%83%20%D0%94%D0%B0%D0%BD%D1%96%D1%97%20%E2%80%94%20%D0%BA%D0%BE%D1%80%D0%BE%D1%82%D0%BA%D0%BE%20%D1%83%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%BE%D1%8E)
+
+**Сторіз (112 симв.)**
+
+```
+📅 З 1 січня 2027: ліки, kontanthjælp, садок, нові ціни на проїзд з 17 січня. Усі зміни — у @ActiveUkrainians_bot
+```
+**Живі факти:** 
+
+
+## 50-ad-dates — `au-50-ad-dates.mp4`
+
+**Куди:** топік help (7); коли: 1.01 (calendar). Канал: yes, same text + video. Сторіз: video + stories text.
+
+**Довгий (291 симв.)**
+
+```html
+📅 <b>Знову дізналися про зміни запізно?</b>
+
+У застосунку — календар змін українською: що діє з 1 січня 2027 і що буде далі, з офіційним джерелом.
+
+• усі зміни по датах
+• у законі — що це означає для вас
+• кнопка «У календар»: дата — у календарі вашого телефону
+
+Про яку зміну ви дізналися запізно?
+```
+**Кнопки:** [📅 Календар змін](https://t.me/ActiveUkrainians_bot/app?startapp=laws_calendar) · [📤 Поділитися](https://t.me/share/url?url=https%3A%2F%2Ft.me%2FActiveUkrainians_bot%2Fapp%3Fstartapp%3Dlaws_calendar&text=%D0%9A%D0%B0%D0%BB%D0%B5%D0%BD%D0%B4%D0%B0%D1%80%20%D0%B7%D0%BC%D1%96%D0%BD%20%D1%83%20%D0%94%D0%B0%D0%BD%D1%96%D1%97%20%D1%83%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%BE%D1%8E%20%E2%80%94%20%D0%B7%20%D0%BA%D0%BD%D0%BE%D0%BF%D0%BA%D0%BE%D1%8E%20%C2%AB%D0%A3%20%D0%BA%D0%B0%D0%BB%D0%B5%D0%BD%D0%B4%D0%B0%D1%80%C2%BB)
+
+**Сторіз (110 симв.)**
+
+```
+📅 Календар змін у Данії українською. Одна кнопка — і дата в календарі вашого телефону. У @ActiveUkrainians_bot
+```
+**Живі факти:** 
+
+
+## 51-ad-events — `au-51-ad-events.mp4`
+
+**Куди:** топік general chat (1); коли: 8.01 (calendar, Friday). Канал: yes, same text + video. Сторіз: video + stories text.
+
+**Довгий (304 симв.)**
+
+```html
+🎟 <b>Куди піти на вихідних?</b>
+
+В Афіші застосунку — понад 400 заходів у Данії: для дітей, спорт, музика, свята. Понад 200 — безкоштовні, є й українською.
+
+• що поруч з вами — угорі
+• фільтри: «Ці вихідні», «Безкоштовно», «Для дітей», «Українською»
+
+Кількість станом на 28.12.2026.
+
+Куди підете цими вихідними?
+```
+**Кнопки:** [🎟 Афіша на вихідні](https://t.me/ActiveUkrainians_bot/app?startapp=events_weekend) · [📤 Поділитися](https://t.me/share/url?url=https%3A%2F%2Ft.me%2FActiveUkrainians_bot%2Fapp%3Fstartapp%3Devents_weekend&text=%D0%9A%D1%83%D0%B4%D0%B8%20%D0%BF%D1%96%D1%82%D0%B8%20%D0%BD%D0%B0%20%D0%B2%D0%B8%D1%85%D1%96%D0%B4%D0%BD%D0%B8%D1%85%20%D1%83%20%D0%94%D0%B0%D0%BD%D1%96%D1%97%20%E2%80%94%20%D0%B0%D1%84%D1%96%D1%88%D0%B0%20%D1%83%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%BE%D1%8E)
+
+**Сторіз (97 симв.)**
+
+```
+🎟 Понад 400 заходів у Данії, понад 200 безкоштовні. Фільтр «Ці вихідні» — у @ActiveUkrainians_bot
+```
+**Живі факти:** `events_total` = 400 (app #/events); `events_free` = 200 (app #/events filter «Безкоштовно»); `as_of` = 28.12.2026 (date of the count)
+
+
+## 52-ad-together — `au-52-ad-together.mp4`
+
+**Куди:** топік sport (88276); коли: 9.01 (calendar). Канал: yes, same text + video. Сторіз: video + stories text.
+
+**Довгий (293 симв.)**
+
+```html
+⛸ <b>Нема з ким покататися на ковзанах? Чи просто побігати?</b>
+
+У застосунку — спортивні заходи: ковзанка, паркран, сквош. Прийдіть — і познайомтеся на місці. А вдома — ігри компанією.
+
+• фільтр «Спорт» в Афіші
+• що поруч з вами — угорі
+• ігри на телефонах, до 12 гравців
+
+Чим би ви зайнялися разом?
+```
+**Кнопки:** [⛸ Знайти заходи](https://t.me/ActiveUkrainians_bot/app?startapp=events) · [📤 Поділитися](https://t.me/share/url?url=https%3A%2F%2Ft.me%2FActiveUkrainians_bot%2Fapp%3Fstartapp%3Devents&text=%D0%A1%D0%BF%D0%BE%D1%80%D1%82%20%D1%96%20%D1%96%D0%B3%D1%80%D0%B8%20%D0%BA%D0%BE%D0%BC%D0%BF%D0%B0%D0%BD%D1%96%D1%94%D1%8E%20%D0%B4%D0%BB%D1%8F%20%D1%83%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D1%86%D1%96%D0%B2%20%D1%83%20%D0%94%D0%B0%D0%BD%D1%96%D1%97)
+
+**Сторіз (99 симв.)**
+
+```
+⛸ Ковзанка, паркран, сквош — і ігри компанією до 12 гравців. Знайдіть своїх у @ActiveUkrainians_bot
+```
+**Живі факти:** 
+
+
+## 53-ad-ukrbiz — `au-53-ad-ukrbiz.mp4`
+
+**Куди:** топік general chat (1); коли: 6.01 (calendar). Канал: yes, same text + video. Сторіз: video + stories text.
+
+**Довгий (392 симв.)**
+
+```html
+🔧 <b>Шукаєте українське кафе, манікюр чи автосервіс у Данії?</b>
+
+У застосунку — 513 українських фірм. Напишіть, що треба, і своє місто — найближчі будуть зверху.
+
+• кафе, бʼюті, автосервіс та інші послуги
+• після авторизації дзвоніть або пишіть просто з картки
+• немає української фірми поруч — застосунок покаже всі фірми поруч
+
+Маєте фірму? Додайте її безкоштовно. Кількість станом на 28.12.2026.
+```
+**Кнопки:** [🔧 Знайти фірму](https://t.me/ActiveUkrainians_bot/app?startapp=ukrbiz) · [📤 Поділитися](https://t.me/share/url?url=https%3A%2F%2Ft.me%2FActiveUkrainians_bot%2Fapp%3Fstartapp%3Dukrbiz&text=%D0%A3%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D1%96%20%D1%84%D1%96%D1%80%D0%BC%D0%B8%20%D0%B2%20%D0%94%D0%B0%D0%BD%D1%96%D1%97%20%E2%80%94%20%D0%BD%D0%B0%D0%B9%D0%B1%D0%BB%D0%B8%D0%B6%D1%87%D1%96%20%D0%B7%D0%B2%D0%B5%D1%80%D1%85%D1%83)
+
+**Сторіз (96 симв.)**
+
+```
+🔧 Українські фірми в Данії — кафе, бʼюті, автосервіс. Найближчі зверху — у @ActiveUkrainians_bot
+```
+**Живі факти:** `firms` = 513 (app #/ukrbiz); `as_of` = 28.12.2026 (date of the count)

@@ -823,5 +823,630 @@
     ]
    ]
   }
+ },
+ {
+  "pilot": "25-bus",
+  "video": "au-25-bus.mp4",
+  "section": "bus",
+  "facts": {},
+  "placement": {
+   "topic": "travel (16367)",
+   "when": "19.01 (calendar); hook frame must be re-captured first (it shows 24.12 prices and a 18.01 trip)",
+   "channel": "yes, same text + video",
+   "stories": "video + stories text"
+  },
+  "parse_mode": "HTML",
+  "long": "🚌 <b>Додому автобусом — дешевше, ніж здається.</b>\n\n• найдешевші автобуси з Данії в Україну на найближчі тижні — зверху\n• дата й пересадки одразу видно\n• квиток купуєте напряму в перевізника\n\nЦіни орієнтовні й можуть змінитися.\n\nКоли ви востаннє їздили додому?",
+  "long_template": "🚌 <b>Додому автобусом — дешевше, ніж здається.</b>\n\n• найдешевші автобуси з Данії в Україну на найближчі тижні — зверху\n• дата й пересадки одразу видно\n• квиток купуєте напряму в перевізника\n\nЦіни орієнтовні й можуть змінитися.\n\nКоли ви востаннє їздили додому?",
+  "long_chars": 253,
+  "stories": "🚌 Найдешевші автобуси з Данії в Україну — дата й пересадки одразу видно. Відкрийте застосунок у @ActiveUkrainians_bot",
+  "stories_template": "🚌 Найдешевші автобуси з Данії в Україну — дата й пересадки одразу видно. Відкрийте застосунок у @ActiveUkrainians_bot",
+  "stories_chars": 117,
+  "reply_markup": {
+   "inline_keyboard": [
+    [
+     {
+      "text": "🚌 Автобуси в Україну",
+      "url": "https://t.me/ActiveUkrainians_bot/app?startapp=bus"
+     },
+     {
+      "text": "📤 Поділитися",
+      "url": "https://t.me/share/url?url=https%3A%2F%2Ft.me%2FActiveUkrainians_bot%2Fapp%3Fstartapp%3Dbus&text=%D0%9D%D0%B0%D0%B9%D0%B4%D0%B5%D1%88%D0%B5%D0%B2%D1%88%D1%96%20%D0%B0%D0%B2%D1%82%D0%BE%D0%B1%D1%83%D1%81%D0%B8%20%D0%B7%20%D0%94%D0%B0%D0%BD%D1%96%D1%97%20%D0%B2%20%D0%A3%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D1%83"
+     }
+    ]
+   ]
+  }
+ },
+ {
+  "pilot": "26-flights",
+  "video": "au-26-flights.mp4",
+  "section": "flights_from_CPH",
+  "facts": {},
+  "placement": {
+   "topic": "travel (16367)",
+   "when": "15.01 (calendar); hook frame must be re-captured first (it shows Rome, 24.12)",
+   "channel": "yes, same text + video",
+   "stories": "video + stories text"
+  },
+  "parse_mode": "HTML",
+  "long": "✈️ <b>Куди полетіти з Данії недорого? Застосунок перевіряє за вас.</b>\n\n• Ryanair і Wizz Air з Копенгагена, Біллунна, Орхуса й Мальме — регулярно\n• календар покаже найдешевший день у кожному місяці\n• квиток купуєте напряму в авіакомпанії\n\nЦіни змінюються щодня — актуальні в застосунку.\n\nКуди б ви полетіли на вихідні?",
+  "long_template": "✈️ <b>Куди полетіти з Данії недорого? Застосунок перевіряє за вас.</b>\n\n• Ryanair і Wizz Air з Копенгагена, Біллунна, Орхуса й Мальме — регулярно\n• календар покаже найдешевший день у кожному місяці\n• квиток купуєте напряму в авіакомпанії\n\nЦіни змінюються щодня — актуальні в застосунку.\n\nКуди б ви полетіли на вихідні?",
+  "long_chars": 311,
+  "stories": "✈️ Дешеві рейси з Копенгагена, Біллунна, Орхуса й Мальме — найдешевший день у календарі. Відкрийте застосунок у @ActiveUkrainians_bot",
+  "stories_template": "✈️ Дешеві рейси з Копенгагена, Біллунна, Орхуса й Мальме — найдешевший день у календарі. Відкрийте застосунок у @ActiveUkrainians_bot",
+  "stories_chars": 133,
+  "reply_markup": {
+   "inline_keyboard": [
+    [
+     {
+      "text": "✈️ Дешеві рейси",
+      "url": "https://t.me/ActiveUkrainians_bot/app?startapp=flights_from_CPH"
+     },
+     {
+      "text": "📤 Поділитися",
+      "url": "https://t.me/share/url?url=https%3A%2F%2Ft.me%2FActiveUkrainians_bot%2Fapp%3Fstartapp%3Dflights_from_CPH&text=%D0%94%D0%B5%D1%88%D0%B5%D0%B2%D1%96%20%D1%80%D0%B5%D0%B9%D1%81%D0%B8%20%D0%B7%20%D0%94%D0%B0%D0%BD%D1%96%D1%97%20%E2%80%94%20%D0%BD%D0%B0%D0%B9%D0%B4%D0%B5%D1%88%D0%B5%D0%B2%D1%88%D0%B8%D0%B9%20%D0%B4%D0%B5%D0%BD%D1%8C%20%D1%83%20%D0%BA%D0%B0%D0%BB%D0%B5%D0%BD%D0%B4%D0%B0%D1%80%D1%96"
+     }
+    ]
+   ]
+  }
+ },
+ {
+  "pilot": "35-stats",
+  "video": "au-35-stats.mp4",
+  "section": "stats",
+  "facts": {
+   "outside_cph": {
+    "value": "девʼять із десяти",
+    "as_of": "1.10.2026",
+    "source": "Statistics Denmark (FOLK1AM via app #/stats)",
+    "note": "next release ~11.02.2027"
+   }
+  },
+  "placement": {
+   "topic": "general chat (1)",
+   "when": "17.01 (calendar)",
+   "channel": "yes, same text + video",
+   "stories": "video + stories text"
+  },
+  "parse_mode": "HTML",
+  "long": "📊 <b>Майже всі українці Данії живуть у Копенгагені? Ні.</b>\n\n• девʼять із десяти — в інших комунах\n• знайдіть свою комуну — і побачите, скільки нас там і скільки нам років\n• лише офіційні цифри Статистики Данії, з датою\n\nУ якій комуні живете ви?",
+  "long_template": "📊 <b>Майже всі українці Данії живуть у Копенгагені? Ні.</b>\n\n• {outside_cph} — в інших комунах\n• знайдіть свою комуну — і побачите, скільки нас там і скільки нам років\n• лише офіційні цифри Статистики Данії, з датою\n\nУ якій комуні живете ви?",
+  "long_chars": 238,
+  "stories": "📊 9 з 10 українців Данії живуть не в Копенгагені. Скільки нас у вашій комуні — у @ActiveUkrainians_bot",
+  "stories_template": "📊 9 з 10 українців Данії живуть не в Копенгагені. Скільки нас у вашій комуні — у @ActiveUkrainians_bot",
+  "stories_chars": 102,
+  "reply_markup": {
+   "inline_keyboard": [
+    [
+     {
+      "text": "📊 Українці у вашій комуні",
+      "url": "https://t.me/ActiveUkrainians_bot/app?startapp=stats"
+     },
+     {
+      "text": "📤 Поділитися",
+      "url": "https://t.me/share/url?url=https%3A%2F%2Ft.me%2FActiveUkrainians_bot%2Fapp%3Fstartapp%3Dstats&text=%D0%A1%D0%BA%D1%96%D0%BB%D1%8C%D0%BA%D0%B8%20%D1%83%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D1%86%D1%96%D0%B2%20%D1%83%20%D0%B2%D0%B0%D1%88%D1%96%D0%B9%20%D0%BA%D0%BE%D0%BC%D1%83%D0%BD%D1%96%20%E2%80%94%20%D0%BE%D1%84%D1%96%D1%86%D1%96%D0%B9%D0%BD%D1%96%20%D1%86%D0%B8%D1%84%D1%80%D0%B8"
+     }
+    ]
+   ]
+  }
+ },
+ {
+  "pilot": "41-ad-general",
+  "video": "au-41-ad-general.mp4",
+  "section": "home",
+  "facts": {
+   "flight_min": {
+    "value": "112,05 kr",
+    "as_of": "27.12.2026",
+    "source": "app #/flights (Ryanair CPH→BVA)"
+   },
+   "jobs_no_danish": {
+    "value": "800",
+    "as_of": "27.12.2026",
+    "source": "app #/jobs chip «Без данської»"
+   },
+   "home_min": {
+    "value": "2 960,00 kr",
+    "as_of": "27.12.2026",
+    "source": "app #/housing (BoligPortal, Horsens 57 m²)"
+   },
+   "as_of": {
+    "value": "27.12.2026",
+    "as_of": "27.12.2026",
+    "source": "date of the numbers above"
+   }
+  },
+  "placement": {
+   "topic": "general chat (1)",
+   "when": "21.01 (calendar, last ad reel)",
+   "channel": "yes, same text + video",
+   "stories": "video + stories text"
+  },
+  "parse_mode": "HTML",
+  "long": "✈️ <b>До Парижа за 112 kr? Так, буває.</b>\n\nІ це лише одна з речей у застосунку:\n• рейси з Копенгагена в один бік від 112,05 kr\n• понад 800 вакансій у фільтрі «Без данської»\n• двокімнатне житло від 2 960,00 kr на місяць: Горсенс, Раннерс, Фредеріксгавн\n• безкоштовна данська: для багатьох може закінчитися вже навесні 2027\n• компанія на падел, пробіжку чи каву\n• скільки нас у вашій комуні\n\nУкраїнською і безкоштовно. Ціни та кількість станом на 27.12.2026, можуть змінитися; оренда без комунальних.\n\nЩо з цього подивитеся першим?",
+  "long_template": "✈️ <b>До Парижа за 112 kr? Так, буває.</b>\n\nІ це лише одна з речей у застосунку:\n• рейси з Копенгагена в один бік від {flight_min}\n• понад {jobs_no_danish} вакансій у фільтрі «Без данської»\n• двокімнатне житло від {home_min} на місяць: Горсенс, Раннерс, Фредеріксгавн\n• безкоштовна данська: для багатьох може закінчитися вже навесні 2027\n• компанія на падел, пробіжку чи каву\n• скільки нас у вашій комуні\n\nУкраїнською і безкоштовно. Ціни та кількість станом на {as_of}, можуть змінитися; оренда без комунальних.\n\nЩо з цього подивитеся першим?",
+  "long_chars": 523,
+  "stories": "Рейси від 112 kr, робота без данської, житло, данська — усе в одному застосунку. Відкрийте його у @ActiveUkrainians_bot",
+  "stories_template": "Рейси від 112 kr, робота без данської, житло, данська — усе в одному застосунку. Відкрийте його у @ActiveUkrainians_bot",
+  "stories_chars": 119,
+  "reply_markup": {
+   "inline_keyboard": [
+    [
+     {
+      "text": "📱 Відкрити застосунок",
+      "url": "https://t.me/ActiveUkrainians_bot/app?startapp=home"
+     },
+     {
+      "text": "📤 Поділитися",
+      "url": "https://t.me/share/url?url=https%3A%2F%2Ft.me%2FActiveUkrainians_bot%2Fapp%3Fstartapp%3Dhome&text=%D0%97%D0%B0%D1%81%D1%82%D0%BE%D1%81%D1%83%D0%BD%D0%BE%D0%BA%20%D0%B4%D0%BB%D1%8F%20%D1%83%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D1%86%D1%96%D0%B2%20%D1%83%20%D0%94%D0%B0%D0%BD%D1%96%D1%97%20%E2%80%94%20%D1%80%D0%B5%D0%B9%D1%81%D0%B8%2C%20%D1%80%D0%BE%D0%B1%D0%BE%D1%82%D0%B0%2C%20%D0%B6%D0%B8%D1%82%D0%BB%D0%BE%2C%20%D0%B4%D0%B0%D0%BD%D1%81%D1%8C%D0%BA%D0%B0"
+     }
+    ]
+   ]
+  }
+ },
+ {
+  "pilot": "42-ad-flights",
+  "video": "au-42-ad-flights.mp4",
+  "section": "flights_from_CPH",
+  "facts": {
+   "flight_min": {
+    "value": "112,05 kr",
+    "as_of": "28.12.2026",
+    "source": "app #/flights (Ryanair, CPH→STN/WAW/KUN/EDI/BGY)"
+   },
+   "as_of": {
+    "value": "28.12.2026",
+    "as_of": "28.12.2026",
+    "source": "date of the fares"
+   }
+  },
+  "placement": {
+   "topic": "travel (16367)",
+   "when": "3.01 (calendar)",
+   "channel": "yes, same text + video",
+   "stories": "video + stories text"
+  },
+  "parse_mode": "HTML",
+  "long": "✈️ <b>Лондон. Варшава. Каунас. Единбург. Мілан. Кожен — від 112,05 kr.</b>\n\nІ це не помилка: квиток в один бік із Копенгагена, базовий тариф з однією маленькою сумкою.\n\n• застосунок регулярно перевіряє Ryanair і Wizz Air\n• видно найдешевший день у кожному місяці\n• квиток купуєте напряму в авіакомпанії\n\nЦіни станом на 28.12.2026, можуть змінитися.\n\nКуди б ви полетіли на вихідні?",
+  "long_template": "✈️ <b>Лондон. Варшава. Каунас. Единбург. Мілан. Кожен — від {flight_min}.</b>\n\nІ це не помилка: квиток в один бік із Копенгагена, базовий тариф з однією маленькою сумкою.\n\n• застосунок регулярно перевіряє Ryanair і Wizz Air\n• видно найдешевший день у кожному місяці\n• квиток купуєте напряму в авіакомпанії\n\nЦіни станом на {as_of}, можуть змінитися.\n\nКуди б ви полетіли на вихідні?",
+  "long_chars": 373,
+  "stories": "✈️ Лондон, Варшава, Каунас, Единбург, Мілан — від 112,05 kr в один бік із Копенгагена. Дивіться у @ActiveUkrainians_bot",
+  "stories_template": "✈️ Лондон, Варшава, Каунас, Единбург, Мілан — від 112,05 kr в один бік із Копенгагена. Дивіться у @ActiveUkrainians_bot",
+  "stories_chars": 119,
+  "reply_markup": {
+   "inline_keyboard": [
+    [
+     {
+      "text": "✈️ Куди полетіти",
+      "url": "https://t.me/ActiveUkrainians_bot/app?startapp=flights_from_CPH"
+     },
+     {
+      "text": "📤 Поділитися",
+      "url": "https://t.me/share/url?url=https%3A%2F%2Ft.me%2FActiveUkrainians_bot%2Fapp%3Fstartapp%3Dflights_from_CPH&text=%D0%A0%D0%B5%D0%B9%D1%81%D0%B8%20%D0%B7%20%D0%9A%D0%BE%D0%BF%D0%B5%D0%BD%D0%B3%D0%B0%D0%B3%D0%B5%D0%BD%D0%B0%20%D0%B2%D1%96%D0%B4%20112%20kr%20%E2%80%94%20%D0%9B%D0%BE%D0%BD%D0%B4%D0%BE%D0%BD%2C%20%D0%92%D0%B0%D1%80%D1%88%D0%B0%D0%B2%D0%B0%2C%20%D0%9A%D0%B0%D1%83%D0%BD%D0%B0%D1%81%2C%20%D0%95%D0%B4%D0%B8%D0%BD%D0%B1%D1%83%D1%80%D0%B3%2C%20%D0%9C%D1%96%D0%BB%D0%B0%D0%BD"
+     }
+    ]
+   ]
+  }
+ },
+ {
+  "pilot": "43-ad-jobs",
+  "video": "au-43-ad-jobs.mp4",
+  "section": "jobs_nodanish",
+  "facts": {
+   "jobs_no_danish": {
+    "value": "800",
+    "as_of": "27.12.2026",
+    "source": "app #/jobs chip «Без данської» (GET /api/v1/jobs english_total)"
+   },
+   "as_of": {
+    "value": "27.12.2026",
+    "as_of": "27.12.2026",
+    "source": "date of the count"
+   }
+  },
+  "placement": {
+   "topic": "jobs (9)",
+   "when": "4.01 (calendar, Monday — keep ≥90 min from the «AU · post · jobs» 09:00 post)",
+   "channel": "yes, same text + video",
+   "stories": "video + stories text"
+  },
+  "parse_mode": "HTML",
+  "long": "💼 <b>Без данської роботи не знайти? Подивіться самі.</b>\n\nПонад 800 вакансій у фільтрі «Без данської» — оголошення, де данську не вимагають або не згадують.\n\n• склад, кухня, прибирання, виробництво, офіс, IT\n• назва кожної українською, поруч оригінал\n• вкажіть своє місто — найближчі будуть зверху\n\nКількість станом на 27.12.2026.\n\nЯку роботу шукаєте?",
+  "long_template": "💼 <b>Без данської роботи не знайти? Подивіться самі.</b>\n\nПонад {jobs_no_danish} вакансій у фільтрі «Без данської» — оголошення, де данську не вимагають або не згадують.\n\n• склад, кухня, прибирання, виробництво, офіс, IT\n• назва кожної українською, поруч оригінал\n• вкажіть своє місто — найближчі будуть зверху\n\nКількість станом на {as_of}.\n\nЯку роботу шукаєте?",
+  "long_chars": 344,
+  "stories": "💼 Понад 800 вакансій у Данії без данської, назви українською. Дивіться у @ActiveUkrainians_bot",
+  "stories_template": "💼 Понад 800 вакансій у Данії без данської, назви українською. Дивіться у @ActiveUkrainians_bot",
+  "stories_chars": 94,
+  "reply_markup": {
+   "inline_keyboard": [
+    [
+     {
+      "text": "💼 Вакансії без данської",
+      "url": "https://t.me/ActiveUkrainians_bot/app?startapp=jobs_nodanish"
+     },
+     {
+      "text": "📤 Поділитися",
+      "url": "https://t.me/share/url?url=https%3A%2F%2Ft.me%2FActiveUkrainians_bot%2Fapp%3Fstartapp%3Djobs_nodanish&text=%D0%92%D0%B0%D0%BA%D0%B0%D0%BD%D1%81%D1%96%D1%97%20%D0%B2%20%D0%94%D0%B0%D0%BD%D1%96%D1%97%20%D0%B1%D0%B5%D0%B7%20%D0%B4%D0%B0%D0%BD%D1%81%D1%8C%D0%BA%D0%BE%D1%97%20%E2%80%94%20%D0%BD%D0%B0%D0%B7%D0%B2%D0%B8%20%D1%83%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%BE%D1%8E"
+     }
+    ]
+   ]
+  }
+ },
+ {
+  "pilot": "44-ad-housing",
+  "video": "au-44-ad-housing.mp4",
+  "section": "housing_cheap",
+  "facts": {
+   "horsens": {
+    "value": "2 960,00 kr",
+    "as_of": "27.12.2026",
+    "source": "app #/housing (BoligPortal)"
+   },
+   "frederikshavn": {
+    "value": "3 100,00 kr",
+    "as_of": "27.12.2026",
+    "source": "app #/housing (BoligPortal)"
+   },
+   "randers": {
+    "value": "3 200,00 kr",
+    "as_of": "27.12.2026",
+    "source": "app #/housing (BoligPortal)"
+   },
+   "as_of": {
+    "value": "27.12.2026",
+    "as_of": "27.12.2026",
+    "source": "date of the listings"
+   }
+  },
+  "placement": {
+   "topic": "general chat (1)",
+   "when": "5.01 (calendar)",
+   "channel": "yes, same text + video",
+   "stories": "video + stories text"
+  },
+  "parse_mode": "HTML",
+  "long": "🏠 <b>2 кімнати, близько 3 000 kr на місяць. Де? Не в Копенгагені.</b>\n\n• Горсенс, 57 м²: 2 960,00 kr\n• Фредеріксгавн, 55 м²: 3 100,00 kr\n• Раннерс, 66 м²: 3 200,00 kr, на 6 місяців\n\nУ застосунку одразу видно ціну, депозит і комунальні. Не платіть, поки не побачили житло й не підписали договір.\n\nОренда без комунальних, BoligPortal, станом на 27.12.2026.\n\nУ якому місті шукаєте?",
+  "long_template": "🏠 <b>2 кімнати, близько 3 000 kr на місяць. Де? Не в Копенгагені.</b>\n\n• Горсенс, 57 м²: {horsens}\n• Фредеріксгавн, 55 м²: {frederikshavn}\n• Раннерс, 66 м²: {randers}, на 6 місяців\n\nУ застосунку одразу видно ціну, депозит і комунальні. Не платіть, поки не побачили житло й не підписали договір.\n\nОренда без комунальних, BoligPortal, станом на {as_of}.\n\nУ якому місті шукаєте?",
+  "long_chars": 371,
+  "stories": "🏠 Двокімнатне житло в Данії від 2 960,00 kr — не в Копенгагені. Як не втратити гроші — у @ActiveUkrainians_bot",
+  "stories_template": "🏠 Двокімнатне житло в Данії від 2 960,00 kr — не в Копенгагені. Як не втратити гроші — у @ActiveUkrainians_bot",
+  "stories_chars": 110,
+  "reply_markup": {
+   "inline_keyboard": [
+    [
+     {
+      "text": "🏠 Шукати житло",
+      "url": "https://t.me/ActiveUkrainians_bot/app?startapp=housing_cheap"
+     },
+     {
+      "text": "📤 Поділитися",
+      "url": "https://t.me/share/url?url=https%3A%2F%2Ft.me%2FActiveUkrainians_bot%2Fapp%3Fstartapp%3Dhousing_cheap&text=%D0%94%D0%B2%D0%BE%D0%BA%D1%96%D0%BC%D0%BD%D0%B0%D1%82%D0%BD%D0%B5%20%D0%B6%D0%B8%D1%82%D0%BB%D0%BE%20%D0%B2%20%D0%94%D0%B0%D0%BD%D1%96%D1%97%20%D0%B1%D0%BB%D0%B8%D0%B7%D1%8C%D0%BA%D0%BE%203%20000%20kr%20%E2%80%94%20%D0%BF%D1%80%D0%B8%D0%BA%D0%BB%D0%B0%D0%B4%D0%B8"
+     }
+    ]
+   ]
+  }
+ },
+ {
+  "pilot": "45-ad-danish",
+  "video": "au-45-ad-danish.mp4",
+  "section": "guide_danish",
+  "facts": {},
+  "placement": {
+   "topic": "general chat (1)",
+   "when": "20.01 (calendar)",
+   "channel": "yes, same text + video",
+   "stories": "video + stories text"
+  },
+  "parse_mode": "HTML",
+  "long": "📚 <b>Безкоштовна данська — не назавжди.</b>\n\nЇї дають на строк до 5 років. Хто почав навесні 2022, для багатьох це до весни 2027.\n\nЦей час можна повернути, якщо були:\n• хвороба\n• декрет\n• робота від 30 годин на тиждень (без løntilskud)\n\nТреба попросити комуну. Готовий лист данською — у застосунку: скопіюйте й надішліть. Перевірено 23.12.2026.\n\nКоли ви почали курси?",
+  "long_template": "📚 <b>Безкоштовна данська — не назавжди.</b>\n\nЇї дають на строк до 5 років. Хто почав навесні 2022, для багатьох це до весни 2027.\n\nЦей час можна повернути, якщо були:\n• хвороба\n• декрет\n• робота від 30 годин на тиждень (без løntilskud)\n\nТреба попросити комуну. Готовий лист данською — у застосунку: скопіюйте й надішліть. Перевірено 23.12.2026.\n\nКоли ви почали курси?",
+  "long_chars": 360,
+  "stories": "📚 Безкоштовна данська — до 5 років. Хвороба, декрет чи робота від 30 год — час можна повернути. Готовий лист — у @ActiveUkrainians_bot",
+  "stories_template": "📚 Безкоштовна данська — до 5 років. Хвороба, декрет чи робота від 30 год — час можна повернути. Готовий лист — у @ActiveUkrainians_bot",
+  "stories_chars": 134,
+  "reply_markup": {
+   "inline_keyboard": [
+    [
+     {
+      "text": "📚 Строк данської",
+      "url": "https://t.me/ActiveUkrainians_bot/app?startapp=guide_danish"
+     },
+     {
+      "text": "📤 Поділитися",
+      "url": "https://t.me/share/url?url=https%3A%2F%2Ft.me%2FActiveUkrainians_bot%2Fapp%3Fstartapp%3Dguide_danish&text=%D0%91%D0%B5%D0%B7%D0%BA%D0%BE%D1%88%D1%82%D0%BE%D0%B2%D0%BD%D0%B0%20%D0%B4%D0%B0%D0%BD%D1%81%D1%8C%D0%BA%D0%B0%20%E2%80%94%20%D0%B4%D0%BE%205%20%D1%80%D0%BE%D0%BA%D1%96%D0%B2.%20%D0%AF%D0%BA%20%D0%BF%D0%BE%D0%B2%D0%B5%D1%80%D0%BD%D1%83%D1%82%D0%B8%20%D1%87%D0%B0%D1%81"
+     }
+    ]
+   ]
+  }
+ },
+ {
+  "pilot": "46-ad-stats",
+  "video": "au-46-ad-stats.mp4",
+  "section": "stats",
+  "facts": {
+   "total": {
+    "value": "64 256",
+    "as_of": "1.10.2026",
+    "source": "Statistics Denmark via app #/stats"
+   },
+   "employees": {
+    "value": "31 483",
+    "as_of": "Jul–Sep 2026",
+    "source": "Statistics Denmark via app #/stats"
+   },
+   "born": {
+    "value": "553",
+    "as_of": "2025",
+    "source": "Statistics Denmark via app #/stats"
+   }
+  },
+  "placement": {
+   "topic": "general chat (1)",
+   "when": "11.01 (calendar)",
+   "channel": "yes, same text + video",
+   "stories": "video + stories text"
+  },
+  "parse_mode": "HTML",
+  "long": "📊 <b>Скільки нас у Данії? 64 256.</b>\n\n• 31 483 працюють за наймом\n• 553 малюки народилися тут за 2025 рік\n• 9 із 10 живуть поза комуною Копенгаген\n\nА скільки нас у вашій комуні? Офіційні цифри — в застосунку.\n\nСтатистика Данії, 1.10.2026; працівники — липень–вересень 2026.\n\nУ якій ви комуні?",
+  "long_template": "📊 <b>Скільки нас у Данії? {total}.</b>\n\n• {employees} працюють за наймом\n• {born} малюки народилися тут за 2025 рік\n• 9 із 10 живуть поза комуною Копенгаген\n\nА скільки нас у вашій комуні? Офіційні цифри — в застосунку.\n\nСтатистика Данії, 1.10.2026; працівники — липень–вересень 2026.\n\nУ якій ви комуні?",
+  "long_chars": 286,
+  "stories": "📊 Нас у Данії вже 64 256. А скільки у вашій комуні? Дивіться у @ActiveUkrainians_bot",
+  "stories_template": "📊 Нас у Данії вже 64 256. А скільки у вашій комуні? Дивіться у @ActiveUkrainians_bot",
+  "stories_chars": 84,
+  "reply_markup": {
+   "inline_keyboard": [
+    [
+     {
+      "text": "📊 Знайти свою комуну",
+      "url": "https://t.me/ActiveUkrainians_bot/app?startapp=stats"
+     },
+     {
+      "text": "📤 Поділитися",
+      "url": "https://t.me/share/url?url=https%3A%2F%2Ft.me%2FActiveUkrainians_bot%2Fapp%3Fstartapp%3Dstats&text=%D0%A1%D0%BA%D1%96%D0%BB%D1%8C%D0%BA%D0%B8%20%D1%83%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D1%86%D1%96%D0%B2%20%D1%83%20%D0%94%D0%B0%D0%BD%D1%96%D1%97%20%D1%96%20%D1%83%20%D0%B2%D0%B0%D1%88%D1%96%D0%B9%20%D0%BA%D0%BE%D0%BC%D1%83%D0%BD%D1%96"
+     }
+    ]
+   ]
+  }
+ },
+ {
+  "pilot": "48-ad-bus",
+  "video": "au-48-ad-bus.mp4",
+  "section": "bus",
+  "facts": {
+   "bus_min": {
+    "value": "519,00 kr",
+    "as_of": "28.12.2026",
+    "source": "app #/bus (FlixBus)"
+   },
+   "bus_trip": {
+    "value": "пн, 18 січня, 1 пересадка",
+    "as_of": "28.12.2026",
+    "source": "app #/bus"
+   },
+   "as_of": {
+    "value": "28.12.2026",
+    "as_of": "28.12.2026",
+    "source": "date of the fare"
+   }
+  },
+  "placement": {
+   "topic": "travel (16367)",
+   "when": "10.01 (calendar)",
+   "channel": "yes, same text + video",
+   "stories": "video + stories text"
+  },
+  "parse_mode": "HTML",
+  "long": "🚌 <b>Додому в Україну — автобусом?</b>\n\nКопенгаген → Київ — від 519,00 kr в один бік (пн, 18 січня, 1 пересадка).\n\n• найдешевші рейси зверху\n• дата й пересадки одразу видно\n• квиток купуєте напряму в перевізника\n\nЦіни станом на 28.12.2026, орієнтовні — можуть змінитися.\n\nКоли їдете додому?",
+  "long_template": "🚌 <b>Додому в Україну — автобусом?</b>\n\nКопенгаген → Київ — від {bus_min} в один бік ({bus_trip}).\n\n• найдешевші рейси зверху\n• дата й пересадки одразу видно\n• квиток купуєте напряму в перевізника\n\nЦіни станом на {as_of}, орієнтовні — можуть змінитися.\n\nКоли їдете додому?",
+  "long_chars": 283,
+  "stories": "🚌 Копенгаген → Київ автобусом від 519,00 kr в один бік. Найдешевші рейси — у @ActiveUkrainians_bot",
+  "stories_template": "🚌 Копенгаген → Київ автобусом від 519,00 kr в один бік. Найдешевші рейси — у @ActiveUkrainians_bot",
+  "stories_chars": 98,
+  "reply_markup": {
+   "inline_keyboard": [
+    [
+     {
+      "text": "🚌 Дивитися квитки",
+      "url": "https://t.me/ActiveUkrainians_bot/app?startapp=bus"
+     },
+     {
+      "text": "📤 Поділитися",
+      "url": "https://t.me/share/url?url=https%3A%2F%2Ft.me%2FActiveUkrainians_bot%2Fapp%3Fstartapp%3Dbus&text=%D0%9A%D0%BE%D0%BF%D0%B5%D0%BD%D0%B3%D0%B0%D0%B3%D0%B5%D0%BD%20%E2%86%92%20%D0%9A%D0%B8%D1%97%D0%B2%20%D0%B0%D0%B2%D1%82%D0%BE%D0%B1%D1%83%D1%81%D0%BE%D0%BC%20%E2%80%94%20%D0%BD%D0%B0%D0%B9%D0%B4%D0%B5%D1%88%D0%B5%D0%B2%D1%88%D1%96%20%D1%80%D0%B5%D0%B9%D1%81%D0%B8"
+     }
+    ]
+   ]
+  }
+ },
+ {
+  "pilot": "49-ad-jan2027",
+  "video": "au-49-ad-jan2027.mp4",
+  "section": "laws_calendar",
+  "facts": {},
+  "placement": {
+   "topic": "help (7)",
+   "when": "7.01 (calendar; must go before 17.01)",
+   "channel": "yes, same text + video",
+   "stories": "video + stories text"
+  },
+  "parse_mode": "HTML",
+  "long": "📅 <b>З 1 січня 2027 — нові правила. Ось головне.</b>\n\n• ліки: за рік платите не більше 4 975,00 kr\n• kontanthjælp: 37 годин на тиждень; хто вже отримує — почне не пізніше 1 травня\n• садок: батьки платять щонайбільше 21,3 % вартості (було 25 %)\n• громадський транспорт: нові ціни з 17 січня\n\nУсі зміни по датах, з офіційним джерелом. Станом на 28.12.2026; laegemiddelstyrelsen.dk, retsinformation.dk, dsb.dk.\n\nЯка зміна стосується вас?",
+  "long_template": "📅 <b>З 1 січня 2027 — нові правила. Ось головне.</b>\n\n• ліки: за рік платите не більше 4 975,00 kr\n• kontanthjælp: 37 годин на тиждень; хто вже отримує — почне не пізніше 1 травня\n• садок: батьки платять щонайбільше 21,3 % вартості (було 25 %)\n• громадський транспорт: нові ціни з 17 січня\n\nУсі зміни по датах, з офіційним джерелом. Станом на 28.12.2026; laegemiddelstyrelsen.dk, retsinformation.dk, dsb.dk.\n\nЯка зміна стосується вас?",
+  "long_chars": 427,
+  "stories": "📅 З 1 січня 2027: ліки, kontanthjælp, садок, нові ціни на проїзд з 17 січня. Усі зміни — у @ActiveUkrainians_bot",
+  "stories_template": "📅 З 1 січня 2027: ліки, kontanthjælp, садок, нові ціни на проїзд з 17 січня. Усі зміни — у @ActiveUkrainians_bot",
+  "stories_chars": 112,
+  "reply_markup": {
+   "inline_keyboard": [
+    [
+     {
+      "text": "📅 Усі зміни",
+      "url": "https://t.me/ActiveUkrainians_bot/app?startapp=laws_calendar"
+     },
+     {
+      "text": "📤 Поділитися",
+      "url": "https://t.me/share/url?url=https%3A%2F%2Ft.me%2FActiveUkrainians_bot%2Fapp%3Fstartapp%3Dlaws_calendar&text=%D0%A9%D0%BE%20%D0%B7%D0%BC%D1%96%D0%BD%D0%B8%D0%BB%D0%BE%D1%81%D1%8F%20%D0%B7%201%20%D1%81%D1%96%D1%87%D0%BD%D1%8F%202027%20%D1%83%20%D0%94%D0%B0%D0%BD%D1%96%D1%97%20%E2%80%94%20%D0%BA%D0%BE%D1%80%D0%BE%D1%82%D0%BA%D0%BE%20%D1%83%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%BE%D1%8E"
+     }
+    ]
+   ]
+  }
+ },
+ {
+  "pilot": "50-ad-dates",
+  "video": "au-50-ad-dates.mp4",
+  "section": "laws_calendar",
+  "facts": {},
+  "placement": {
+   "topic": "help (7)",
+   "when": "1.01 (calendar)",
+   "channel": "yes, same text + video",
+   "stories": "video + stories text"
+  },
+  "parse_mode": "HTML",
+  "long": "📅 <b>Знову дізналися про зміни запізно?</b>\n\nУ застосунку — календар змін українською: що діє з 1 січня 2027 і що буде далі, з офіційним джерелом.\n\n• усі зміни по датах\n• у законі — що це означає для вас\n• кнопка «У календар»: дата — у календарі вашого телефону\n\nПро яку зміну ви дізналися запізно?",
+  "long_template": "📅 <b>Знову дізналися про зміни запізно?</b>\n\nУ застосунку — календар змін українською: що діє з 1 січня 2027 і що буде далі, з офіційним джерелом.\n\n• усі зміни по датах\n• у законі — що це означає для вас\n• кнопка «У календар»: дата — у календарі вашого телефону\n\nПро яку зміну ви дізналися запізно?",
+  "long_chars": 291,
+  "stories": "📅 Календар змін у Данії українською. Одна кнопка — і дата в календарі вашого телефону. У @ActiveUkrainians_bot",
+  "stories_template": "📅 Календар змін у Данії українською. Одна кнопка — і дата в календарі вашого телефону. У @ActiveUkrainians_bot",
+  "stories_chars": 110,
+  "reply_markup": {
+   "inline_keyboard": [
+    [
+     {
+      "text": "📅 Календар змін",
+      "url": "https://t.me/ActiveUkrainians_bot/app?startapp=laws_calendar"
+     },
+     {
+      "text": "📤 Поділитися",
+      "url": "https://t.me/share/url?url=https%3A%2F%2Ft.me%2FActiveUkrainians_bot%2Fapp%3Fstartapp%3Dlaws_calendar&text=%D0%9A%D0%B0%D0%BB%D0%B5%D0%BD%D0%B4%D0%B0%D1%80%20%D0%B7%D0%BC%D1%96%D0%BD%20%D1%83%20%D0%94%D0%B0%D0%BD%D1%96%D1%97%20%D1%83%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%BE%D1%8E%20%E2%80%94%20%D0%B7%20%D0%BA%D0%BD%D0%BE%D0%BF%D0%BA%D0%BE%D1%8E%20%C2%AB%D0%A3%20%D0%BA%D0%B0%D0%BB%D0%B5%D0%BD%D0%B4%D0%B0%D1%80%C2%BB"
+     }
+    ]
+   ]
+  }
+ },
+ {
+  "pilot": "51-ad-events",
+  "video": "au-51-ad-events.mp4",
+  "section": "events_weekend",
+  "facts": {
+   "events_total": {
+    "value": "400",
+    "as_of": "28.12.2026",
+    "source": "app #/events"
+   },
+   "events_free": {
+    "value": "200",
+    "as_of": "28.12.2026",
+    "source": "app #/events filter «Безкоштовно»"
+   },
+   "as_of": {
+    "value": "28.12.2026",
+    "as_of": "28.12.2026",
+    "source": "date of the count"
+   }
+  },
+  "placement": {
+   "topic": "general chat (1)",
+   "when": "8.01 (calendar, Friday)",
+   "channel": "yes, same text + video",
+   "stories": "video + stories text"
+  },
+  "parse_mode": "HTML",
+  "long": "🎟 <b>Куди піти на вихідних?</b>\n\nВ Афіші застосунку — понад 400 заходів у Данії: для дітей, спорт, музика, свята. Понад 200 — безкоштовні, є й українською.\n\n• що поруч з вами — угорі\n• фільтри: «Ці вихідні», «Безкоштовно», «Для дітей», «Українською»\n\nКількість станом на 28.12.2026.\n\nКуди підете цими вихідними?",
+  "long_template": "🎟 <b>Куди піти на вихідних?</b>\n\nВ Афіші застосунку — понад {events_total} заходів у Данії: для дітей, спорт, музика, свята. Понад {events_free} — безкоштовні, є й українською.\n\n• що поруч з вами — угорі\n• фільтри: «Ці вихідні», «Безкоштовно», «Для дітей», «Українською»\n\nКількість станом на {as_of}.\n\nКуди підете цими вихідними?",
+  "long_chars": 304,
+  "stories": "🎟 Понад 400 заходів у Данії, понад 200 безкоштовні. Фільтр «Ці вихідні» — у @ActiveUkrainians_bot",
+  "stories_template": "🎟 Понад 400 заходів у Данії, понад 200 безкоштовні. Фільтр «Ці вихідні» — у @ActiveUkrainians_bot",
+  "stories_chars": 97,
+  "reply_markup": {
+   "inline_keyboard": [
+    [
+     {
+      "text": "🎟 Афіша на вихідні",
+      "url": "https://t.me/ActiveUkrainians_bot/app?startapp=events_weekend"
+     },
+     {
+      "text": "📤 Поділитися",
+      "url": "https://t.me/share/url?url=https%3A%2F%2Ft.me%2FActiveUkrainians_bot%2Fapp%3Fstartapp%3Devents_weekend&text=%D0%9A%D1%83%D0%B4%D0%B8%20%D0%BF%D1%96%D1%82%D0%B8%20%D0%BD%D0%B0%20%D0%B2%D0%B8%D1%85%D1%96%D0%B4%D0%BD%D0%B8%D1%85%20%D1%83%20%D0%94%D0%B0%D0%BD%D1%96%D1%97%20%E2%80%94%20%D0%B0%D1%84%D1%96%D1%88%D0%B0%20%D1%83%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%BE%D1%8E"
+     }
+    ]
+   ]
+  }
+ },
+ {
+  "pilot": "52-ad-together",
+  "video": "au-52-ad-together.mp4",
+  "section": "events",
+  "facts": {},
+  "placement": {
+   "topic": "sport (88276)",
+   "when": "9.01 (calendar)",
+   "channel": "yes, same text + video",
+   "stories": "video + stories text"
+  },
+  "parse_mode": "HTML",
+  "long": "⛸ <b>Нема з ким покататися на ковзанах? Чи просто побігати?</b>\n\nУ застосунку — спортивні заходи: ковзанка, паркран, сквош. Прийдіть — і познайомтеся на місці. А вдома — ігри компанією.\n\n• фільтр «Спорт» в Афіші\n• що поруч з вами — угорі\n• ігри на телефонах, до 12 гравців\n\nЧим би ви зайнялися разом?",
+  "long_template": "⛸ <b>Нема з ким покататися на ковзанах? Чи просто побігати?</b>\n\nУ застосунку — спортивні заходи: ковзанка, паркран, сквош. Прийдіть — і познайомтеся на місці. А вдома — ігри компанією.\n\n• фільтр «Спорт» в Афіші\n• що поруч з вами — угорі\n• ігри на телефонах, до 12 гравців\n\nЧим би ви зайнялися разом?",
+  "long_chars": 293,
+  "stories": "⛸ Ковзанка, паркран, сквош — і ігри компанією до 12 гравців. Знайдіть своїх у @ActiveUkrainians_bot",
+  "stories_template": "⛸ Ковзанка, паркран, сквош — і ігри компанією до 12 гравців. Знайдіть своїх у @ActiveUkrainians_bot",
+  "stories_chars": 99,
+  "reply_markup": {
+   "inline_keyboard": [
+    [
+     {
+      "text": "⛸ Знайти заходи",
+      "url": "https://t.me/ActiveUkrainians_bot/app?startapp=events"
+     },
+     {
+      "text": "📤 Поділитися",
+      "url": "https://t.me/share/url?url=https%3A%2F%2Ft.me%2FActiveUkrainians_bot%2Fapp%3Fstartapp%3Devents&text=%D0%A1%D0%BF%D0%BE%D1%80%D1%82%20%D1%96%20%D1%96%D0%B3%D1%80%D0%B8%20%D0%BA%D0%BE%D0%BC%D0%BF%D0%B0%D0%BD%D1%96%D1%94%D1%8E%20%D0%B4%D0%BB%D1%8F%20%D1%83%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D1%86%D1%96%D0%B2%20%D1%83%20%D0%94%D0%B0%D0%BD%D1%96%D1%97"
+     }
+    ]
+   ]
+  }
+ },
+ {
+  "pilot": "53-ad-ukrbiz",
+  "video": "au-53-ad-ukrbiz.mp4",
+  "section": "ukrbiz",
+  "facts": {
+   "firms": {
+    "value": "513",
+    "as_of": "28.12.2026",
+    "source": "app #/ukrbiz"
+   },
+   "as_of": {
+    "value": "28.12.2026",
+    "as_of": "28.12.2026",
+    "source": "date of the count"
+   }
+  },
+  "placement": {
+   "topic": "general chat (1)",
+   "when": "6.01 (calendar)",
+   "channel": "yes, same text + video",
+   "stories": "video + stories text"
+  },
+  "parse_mode": "HTML",
+  "long": "🔧 <b>Шукаєте українське кафе, манікюр чи автосервіс у Данії?</b>\n\nУ застосунку — 513 українських фірм. Напишіть, що треба, і своє місто — найближчі будуть зверху.\n\n• кафе, бʼюті, автосервіс та інші послуги\n• після авторизації дзвоніть або пишіть просто з картки\n• немає української фірми поруч — застосунок покаже всі фірми поруч\n\nМаєте фірму? Додайте її безкоштовно. Кількість станом на 28.12.2026.",
+  "long_template": "🔧 <b>Шукаєте українське кафе, манікюр чи автосервіс у Данії?</b>\n\nУ застосунку — {firms} українських фірм. Напишіть, що треба, і своє місто — найближчі будуть зверху.\n\n• кафе, бʼюті, автосервіс та інші послуги\n• після авторизації дзвоніть або пишіть просто з картки\n• немає української фірми поруч — застосунок покаже всі фірми поруч\n\nМаєте фірму? Додайте її безкоштовно. Кількість станом на {as_of}.",
+  "long_chars": 392,
+  "stories": "🔧 Українські фірми в Данії — кафе, бʼюті, автосервіс. Найближчі зверху — у @ActiveUkrainians_bot",
+  "stories_template": "🔧 Українські фірми в Данії — кафе, бʼюті, автосервіс. Найближчі зверху — у @ActiveUkrainians_bot",
+  "stories_chars": 96,
+  "reply_markup": {
+   "inline_keyboard": [
+    [
+     {
+      "text": "🔧 Знайти фірму",
+      "url": "https://t.me/ActiveUkrainians_bot/app?startapp=ukrbiz"
+     },
+     {
+      "text": "📤 Поділитися",
+      "url": "https://t.me/share/url?url=https%3A%2F%2Ft.me%2FActiveUkrainians_bot%2Fapp%3Fstartapp%3Dukrbiz&text=%D0%A3%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D1%96%20%D1%84%D1%96%D1%80%D0%BC%D0%B8%20%D0%B2%20%D0%94%D0%B0%D0%BD%D1%96%D1%97%20%E2%80%94%20%D0%BD%D0%B0%D0%B9%D0%B1%D0%BB%D0%B8%D0%B6%D1%87%D1%96%20%D0%B7%D0%B2%D0%B5%D1%80%D1%85%D1%83"
+     }
+    ]
+   ]
+  }
  }
 ]
