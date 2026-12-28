@@ -8,7 +8,8 @@
   {
    "type": "illus",
    "from": "0",
-   "img": "alone",
+   "img": "evening",
+   "cap_dy": -300,
    "headline": "Нема з ким\n<em>покататися на ковзанах</em>?"
   },
   {

@@ -306,8 +306,9 @@ def sc_phone(sid, s, t0, dur):
         st = sh["t"]; en = shots[i + 1]["t"] if i + 1 < len(shots) else min(t0 + dur + s.get("_hold", 0), TOTAL_CAP[0])
         src = sh["src"]
         ms = sh.get("media_start", 0)
-        if i == 0 and st > t0:               # 28.12: the phone flies in at t0 — show the first screen from t0, never a blank white phone
-            ms = round(max(0, ms - (st - t0)), 3); st = t0
+        if i == 0:                           # 28.12: the phone flies in at t0 — the first screen must already be drawn, never a blank white phone;
+            lead = max(0.0, st - max(0.0, t0 - 0.3))   # start the video 0.3 s before the fly-in so its first frame is decoded
+            ms = round(max(0, ms - lead), 3); st = round(st - lead, 3)
         if src.endswith((".mp4", ".webm", ".mov")):
             media.append(f'<video id="{sid}-v{i}" class="clip scr" src="assets/screens/{src}" muted playsinline '
                          f'data-start="{st}" data-duration="{round(en - st, 3)}" data-media-start="{ms}" '
