@@ -1,1 +1,13 @@
-{"taps": [{"t": 6.1, "x": 195, "y": 567}], "drags": [], "duration": 12.533}
+{
+ "taps": [
+  {
+   "t": 7.57,
+   "x": 195,
+   "y": 679
+  }
+ ],
+ "drags": [],
+ "duration": 14.367,
+ "names": [],
+ "names_note": "28.12: capture.py listed the destination cards (cities, not firms) as names; cleared so name_check checks firm forms only. No firm cards on /flights."
+}

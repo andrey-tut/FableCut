@@ -1,0 +1,40 @@
+{
+ "host": "prod",
+ "qa_id": 9000000062,
+ "note": "Ad 42 re-capture 28.12.2026: Rome left the 112 kr list after 27.12, so the tap goes to London Stansted (CPH/STN, 16 days at 112.05 kr on 28.12). QA 062 lives in Aarhus, so the Copenhagen origin chip is set first. Open, scroll and tap only. v3 14:57: scroll 830 in one move so the list starts below Bove (Paris, 1 day at 112) — Paris never in frame.",
+ "shots": {
+  "flights": {
+   "route": "/flights",
+   "settle": 3500,
+   "css": ".ai-assist__bubble,.ai-assist{display:none!important}",
+   "pre": [
+    "#fl-origin button:nth-child(1)"
+   ],
+   "actions": [
+    {
+     "wait": 1.8
+    },
+    {
+     "scroll": 830,
+     "dur": 1.6
+    },
+    {
+     "wait": 2.8
+    },
+    {
+     "tap": "[data-route='CPH/STN']"
+    },
+    {
+     "wait": 2.6
+    },
+    {
+     "scroll": 120,
+     "dur": 0.8
+    },
+    {
+     "wait": 2.2
+    }
+   ]
+  }
+ }
+}
