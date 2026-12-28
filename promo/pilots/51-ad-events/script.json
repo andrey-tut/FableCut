@@ -1,7 +1,9 @@
 {
- "engine": "holos",
- "voice": "Speaker_67",
- "vo": "Куди піти на вихідних? У застосунку — понад чотириста заходів. Для дітей, спорт, музика, свята. Понад двісті — безкоштовні. Є й українською. Угорі — що поруч з вами. Один фільтр — «Ці вихідні» — і план готовий. Відкрийте застосунок у {@ActiveUkrainians_bot|боті «Активні Українці»}.",
+ "engine": "speech",
+ "voice": "coral",
+ "vo": "Куди піти на вихідних? У застосунку — понад чотириста заходів. Для дітей, спорт, музика, свята. Понад двісті — безкоштовні. Є й українською. Угорі — що поруч з вами. Один фільтр — «Ці вихідні» — і план готовий. Тисніть кнопку — і обирайте, куди піти.",
  "style": "Warm, lively and friendly, a little brisk; short natural pauses only between sentences.",
- "note": "Ad reel (coordinator 27.12, owner topic «заходи»). Counts from /events as shown to QA 061 (Aarhus) on 28.12 00:19: «Знайдено 462», chips Безкоштовно 214, Для дітей 275, Спорт 24, Музика 74, Свята 68, Українською 33, «Поруч з вами 85». Event types and rounded counts only, no single events; the frame carries the date. Re-check «понад 400 / понад 200» before any launch."
+ "note": "Ad reel (coordinator 27.12, owner topic «заходи»). Counts from /events as shown to QA 061 (Aarhus) on 28.12 00:19: «Знайдено 462», chips Безкоштовно 214, Для дітей 275, Спорт 24, Музика 74, Свята 68, Українською 33, «Поруч з вами 85». Event types and rounded counts only, no single events; the frame carries the date. Re-check «понад 400 / понад 200» before any launch. Re-voiced 28.12 with coral (coordinator: sound as 43–46, bot handle only on screen, end on a full spoken sentence).",
+ "tries": 5,
+ "tempo": 1.06
 }

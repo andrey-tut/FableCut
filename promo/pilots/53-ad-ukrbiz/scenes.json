@@ -1,0 +1,38 @@
+{
+ "lead": 0.3,
+ "tail": 1.6,
+ "pre": 0.12,
+ "cover": 1.6,
+ "nocap_before": 0,
+ "weekly": {
+  "as_of": "2026-12-28",
+  "total": "513",
+  "how": "frame 1 = the total in «Знайдено N з <total>» of #/ukrbiz on the capture day (QA 062, 28.12 00:43); update big.value and big.tag date"
+ },
+ "scenes": [
+  {
+   "type": "card",
+   "from": "0",
+   "headline": "Шукаєте українське\n<em>кафе, манікюр</em>\nчи автосервіс?",
+   "big": {"at": "w:1", "value": "513", "unit": "фірм", "tag": "українські фірми в застосунку · 28.12"},
+   "big_top": 760
+  },
+  {
+   "type": "phone",
+   "from": "w:8",
+   "shots": [
+    {"src": "food.mp4", "at": "w:8", "media_start": 0.6},
+    {"src": "beauty.mp4", "at": "w:19", "media_start": 3.0},
+    {"src": "auto.mp4", "at": "w:23", "media_start": 2.6},
+    {"src": "elsewhere.mp4", "at": "w:27", "media_start": 2.4}
+   ],
+   "labels": [
+    {"at": "w:8", "text": "{i:search}Що треба + <em>ваше місто</em>"},
+    {"at": "w:14", "text": "{i:map-pin}Найближчі — <em>зверху</em>"},
+    {"at": "w:19", "text": "{i:phone}Після авторизації<br><em>дзвінок або повідомлення</em>"},
+    {"at": "w:27", "text": "Немає української поруч?<br><em>Усі фірми поруч</em>"}
+   ]
+  },
+  {"type": "cta", "from": "w:36", "line": "Відкрийте застосунок у", "button": "Знайти фірму"}
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "date": "2026-12-28",
+ "voice": {
+  "tool": "promo/vo_takes.py",
+  "engine": "speech",
+  "model": "gpt-4o-mini-tts-2025-12-15",
+  "voice": "coral",
+  "tempo": 1.06,
+  "pause_cap": false,
+  "tries": 5
+ },
+ "best_take": {
+  "ratio_4o": 0.974,
+  "ratio_whisper": 0.974,
+  "note": "ratios compare digit-free spoken text with ASR output that writes numbers as digits; numbers and Danish words lower the score"
+ },
+ "final_render": {
+  "file": "au-51-ad-events.mp4",
+  "duration": 22.27,
+  "asr": "faster-whisper local",
+  "ratio": 0.947,
+  "last_word_end": 20.6,
+  "tail_s": 1.67,
+  "heard": "Куди піти на вихідних? У застосовку понад 400 заходів. Для дітей спорт, музика, свята. Понад 200 безкоштовні. Є й українською. Угорі, що поруч з вами. Один фільтр, сі вихідні і план готовий. Тисніть кнопку і обирайте, куди піти."
+ }
+}

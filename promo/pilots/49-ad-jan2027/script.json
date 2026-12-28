@@ -1,7 +1,9 @@
 {
- "engine": "holos",
- "voice": "Speaker_67",
- "vo": "З першого січня — нові правила. Ось головне. Ліки: за рік платите {не більше 4 975 kr.|не більше чотирьох тисяч дев'ятисот сімдесяти п'яти крон.} На {kontanthjælp|контант-єльп} — тридцять сім годин на тиждень і безоплатне лікування зубів. Нові ціни на проїзд — з сімнадцятого січня. Усі зміни — по датах, українською. Відкрийте застосунок у {@ActiveUkrainians_bot|боті «Активні Українці»}.",
+ "engine": "speech",
+ "voice": "coral",
+ "vo": "З першого січня — нові правила. Ось головне. Ліки: за рік платите {не більше 4 975 kr.|не більше чотирьох тисяч дев'ятисот сімдесяти п'яти крон.} На {kontanthjælp|контант-єльп} — тридцять сім годин на тиждень і безоплатне лікування зубів. Нові ціни на проїзд — з сімнадцятого січня. Усі зміни — по датах, українською. Тисніть кнопку — і дивіться всі зміни.",
  "style": "Calm, clear and friendly, like a neighbour sharing useful news; a little brisk; no drama; short natural pauses only between sentences.",
- "note": "Ad reel (coordinator 27.12, owner topic «закони, зміни»). Each figure re-checked 28.12 against its official source: medicines yearly cap 4 975 kr (laegemiddelstyrelsen.dk, updated 16.12.2026); 37 hours a week on kontanthjælp from 1.01.2027, current recipients by 1.05.2027 (retsinformation.dk, LOV 1272 §92); free dental care for kontanthjælp recipients from 1.01.2027 (ft.dk L 64 2026-27, passed 18.12.2026; app /law/17); public transport prices change 17.01.2027 (dsb.dk/takst-27). Not used (not re-verified): child benefit, friplads, daycare share, boligsikring. No personal advice, no warnings."
+ "note": "Ad reel (coordinator 27.12, owner topic «закони, зміни»). Each figure re-checked 28.12 against its official source: medicines yearly cap 4 975 kr (laegemiddelstyrelsen.dk, updated 16.12.2026); 37 hours a week on kontanthjælp from 1.01.2027, current recipients by 1.05.2027 (retsinformation.dk, LOV 1272 §92); free dental care for kontanthjælp recipients from 1.01.2027 (ft.dk L 64 2026-27, passed 18.12.2026; app /law/17); public transport prices change 17.01.2027 (dsb.dk/takst-27). Not used (not re-verified): child benefit, friplads, daycare share, boligsikring. No personal advice, no warnings. Re-voiced 28.12 with coral (coordinator: sound as 43–46, bot handle only on screen, end on a full spoken sentence).",
+ "tries": 5,
+ "tempo": 1.06
 }

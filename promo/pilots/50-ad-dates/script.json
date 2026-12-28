@@ -1,7 +1,9 @@
 {
- "engine": "holos",
- "voice": "Speaker_67",
- "vo": "Знову дізналися про зміни запізно? У застосунку — календар змін, українською: що діє з першого січня і що буде далі. Натисніть на закон — там дата і кнопка «У календар». Додайте дату в календар свого телефону — і не загубите її. Відкрийте застосунок у {@ActiveUkrainians_bot|боті «Активні Українці»}.",
+ "engine": "speech",
+ "voice": "coral",
+ "vo": "Знову дізналися про зміни запізно? У застосунку — календар змін, українською: що діє з першого січня і що буде далі. Натисніть на закон — там дата і кнопка «У календар». Додайте дату в календар свого телефону — і не загубите її. Тисніть кнопку — і дивіться календар змін.",
  "style": "Calm, warm and helpful, like a friend sharing useful news; clear and a little brisk; short natural pauses only between sentences.",
- "note": "Ad reel (coordinator 27.12, owner topic «нагадування»). Checked 28.12 on prod: no bot reminders are live (flags event_reminders=0, laws_follow_dm=0), so this is «the dates to know»: /laws/calendar + the «У календар» button on a law date (/law/17). Never claim the app or the bot reminds. Captures: QA 061, 28.12."
+ "note": "Ad reel (coordinator 27.12, owner topic «нагадування»). Checked 28.12 on prod: no bot reminders are live (flags event_reminders=0, laws_follow_dm=0), so this is «the dates to know»: /laws/calendar + the «У календар» button on a law date (/law/17). Never claim the app or the bot reminds. Captures: QA 061, 28.12. Re-voiced 28.12 with coral (coordinator: sound as 43–46, bot handle only on screen, end on a full spoken sentence).",
+ "tries": 5,
+ "tempo": 1.06
 }

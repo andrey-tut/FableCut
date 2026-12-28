@@ -5,21 +5,69 @@
  "cover": 1.6,
  "nocap_before": 0,
  "scenes": [
-  {"type": "illus", "from": "0", "img": "tax",
-   "headline": "З 1 січня 2027 —\n<em>що зміниться</em>?"},
-  {"type": "card", "from": "Ліки",
+  {
+   "type": "illus",
+   "from": "0",
+   "img": "tax",
+   "headline": "З 1 січня 2027 —\n<em>що зміниться</em>?"
+  },
+  {
+   "type": "card",
+   "from": "Ліки",
    "headline": "Зміни з <em>1 січня</em>",
    "items": [
-    {"at": "Ліки", "icon": "<em>{i:heart-pulse}</em>", "text": "Ліки — до <em>4 975 kr</em> на рік"},
-    {"at": "kontanthjælp", "icon": "<em>{i:clock}</em>", "text": "<em>37 годин</em> на тиждень — kontanthjælp"},
-    {"at": "лікування", "icon": "<em>{i:stethoscope}</em>", "text": "Зуби <em>безоплатно</em> — kontanthjælp"},
-    {"at": "проїзд", "icon": "<em>{i:train-front}</em>", "text": "Проїзд — нові ціни з <em>17.01</em>"}],
-   "note": {"at": "проїзд", "text": "laegemiddelstyrelsen.dk · retsinformation.dk · ft.dk · dsb.dk · станом на 28.12"}},
-  {"type": "phone", "from": "Усі",
-   "shots": [{"src": "calendar.mp4", "at": "Усі", "media_start": 1.0}],
+    {
+     "at": "Ліки",
+     "icon": "<em>{i:heart-pulse}</em>",
+     "text": "Ліки — до <em>4 975 kr</em> на рік"
+    },
+    {
+     "at": "kontanthjælp",
+     "icon": "<em>{i:clock}</em>",
+     "text": "<em>37 годин</em> на тиждень — kontanthjælp"
+    },
+    {
+     "at": "лікування",
+     "icon": "<em>{i:stethoscope}</em>",
+     "text": "Зуби <em>безоплатно</em> — kontanthjælp"
+    },
+    {
+     "at": "проїзд",
+     "icon": "<em>{i:train-front}</em>",
+     "text": "Проїзд — нові ціни з <em>17.01</em>"
+    }
+   ],
+   "note": {
+    "at": "проїзд",
+    "text": "laegemiddelstyrelsen.dk · retsinformation.dk · ft.dk · dsb.dk · станом на 28.12"
+   }
+  },
+  {
+   "type": "phone",
+   "from": "Усі",
+   "shots": [
+    {
+     "src": "calendar.mp4",
+     "at": "Усі",
+     "media_start": 1.0
+    }
+   ],
    "labels": [
-    {"at": "Усі", "text": "{i:calendar-days} Календар змін — <em>по датах</em>"},
-    {"at": "українською", "text": "{i:languages} <em>Українською</em> + джерело"}]},
-  {"type": "cta", "from": "Відкрийте", "line": "Відкрийте застосунок у", "button": "Календар змін"}
+    {
+     "at": "Усі",
+     "text": "{i:calendar-days} Календар змін — <em>по датах</em>"
+    },
+    {
+     "at": "українською",
+     "text": "{i:languages} <em>Українською</em> + джерело"
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "from": "Тисніть",
+   "line": "Відкрийте застосунок у",
+   "button": "Календар змін"
+  }
  ]
 }

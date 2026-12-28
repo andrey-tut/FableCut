@@ -1,0 +1,26 @@
+{
+ "date": "2026-12-28",
+ "voice": {
+  "tool": "promo/vo_takes.py",
+  "engine": "speech",
+  "model": "gpt-4o-mini-tts-2025-12-15",
+  "voice": "coral",
+  "tempo": 1.06,
+  "pause_cap": false,
+  "tries": 3
+ },
+ "best_take": {
+  "ratio_4o": 0.943,
+  "ratio_whisper": 0.886,
+  "note": "ratios compare digit-free spoken text with ASR output that writes numbers as digits; numbers and Danish words lower the score"
+ },
+ "final_render": {
+  "file": "au-50-ad-dates.mp4",
+  "duration": 22.2,
+  "asr": "faster-whisper local",
+  "ratio": 0.955,
+  "last_word_end": 20.56,
+  "tail_s": 1.64,
+  "heard": "Знову дізналися про зміни забізно? У застосунку «Календар змін» українською, що діє з 1 січня і що буде далі. Натисніть на закон, там дата і кнопка у календар. Додайте дату в календар свого телефону і не загубите її. Тисніть кнопку і дивіться календар змін."
+ }
+}

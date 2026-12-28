@@ -1,7 +1,9 @@
 {
- "engine": "holos",
- "voice": "Speaker_67",
- "vo": "Додому в Україну — автобусом? Копенгаген — Київ: {від 519 kr|від п'ятисот дев'ятнадцяти крон} в один бік. Найдешевші рейси — зверху. Дата й пересадки — одразу видно. Ціна орієнтовна. Квиток купуєте напряму в перевізника. Відкрийте застосунок у {@ActiveUkrainians_bot|боті «Активні Українці»}.",
+ "engine": "speech",
+ "voice": "coral",
+ "vo": "Додому в Україну — автобусом? Копенгаген — Київ: {від 519 kr|від п'ятисот дев'ятнадцяти крон} в один бік. Найдешевші рейси — зверху. Дата й пересадки — одразу видно. Ціна орієнтовна. Квиток купуєте напряму в перевізника. Тисніть кнопку — і дивіться квитки.",
  "style": "Calm, warm and helpful, like a friend sharing useful news; clear and a little brisk; short natural pauses only between sentences.",
- "note": "Ad reel (coordinator 27.12, owner topic «квитки в Україну»). Fare from /travel as shown to QA 062 on 28.12 00:16 (prices updated 27.12 05:01; ad_numbers.py agrees: 519 DKK, 2027-01-18). The frame carries the price date. Re-capture and re-check the fare before any launch."
+ "note": "Ad reel (coordinator 27.12, owner topic «квитки в Україну»). Fare from /travel as shown to QA 062 on 28.12 00:16 (prices updated 27.12 05:01; ad_numbers.py agrees: 519 DKK, 2027-01-18). The frame carries the price date. Re-capture and re-check the fare before any launch. Re-voiced 28.12 with coral (coordinator: sound as 43–46, bot handle only on screen, end on a full spoken sentence).",
+ "tries": 5,
+ "tempo": 1.06
 }

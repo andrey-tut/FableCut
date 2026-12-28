@@ -1,0 +1,26 @@
+{
+ "date": "2026-12-28",
+ "voice": {
+  "tool": "promo/vo_takes.py",
+  "engine": "speech",
+  "model": "gpt-4o-mini-tts-2025-12-15",
+  "voice": "coral",
+  "tempo": 1.06,
+  "pause_cap": false,
+  "tries": 5
+ },
+ "best_take": {
+  "ratio_4o": 0.808,
+  "ratio_whisper": 0.825,
+  "note": "ratios compare digit-free spoken text with ASR output that writes numbers as digits; numbers and Danish words lower the score"
+ },
+ "final_render": {
+  "file": "au-49-ad-jan2027.mp4",
+  "duration": 28.9,
+  "asr": "faster-whisper local",
+  "ratio": 0.825,
+  "last_word_end": 27.24,
+  "tail_s": 1.66,
+  "heard": "З 1 січня нові правила. Ось головне. Ліки за рік платите не більше 4975 крон. На контант Yelp – 37 годин на тиждень і безоплатне лікування зубів. Нові ціни на проїзд – 17 січня. Усі зміни по датах – українською. Тисніть кнопку і дивіться всі зміни."
+ }
+}
