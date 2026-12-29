@@ -1,9 +1,11 @@
 """Mix → render → mux → SRT → cover → QA, for one pilot.
 
-  promo/.venv/bin/python promo/finish.py promo/pilots/01-jobs [--skip-render] [--draft] [--silent]
+  promo/.venv/bin/python promo/finish.py promo/pilots/01-jobs [--skip-render] [--draft] [--silent] [--local-asr]
 
 --silent: a cut without voice (music + SFX + captions). The take in assets/vo.wav only sets the caption clock (e.g. a free
 local Holos take); it is muted, the music is not ducked, and QA skips every ASR step (no paid calls).
+--local-asr: QA hears the final mix with the free local whisper instead of gpt-4o-transcribe (29.12: the combined
+$9 stop was reached; the takes are paid, the checks need not be).
 
 Audio (lessons 2026-11-04 / 11-05): the voice is one continuous take; the music is ducked with the voice fed TWICE as
 separate inputs (no asplit); the final WAV is rendered first and its length is asserted == the video length.
@@ -108,6 +110,9 @@ def qa_silent(d, mp4, tl):
     return rep
 
 
+ASR = "gpt-4o-transcribe"
+
+
 def qa(d, mp4, tl):
     rep = {"file": mp4.name, "size_mb": round(mp4.stat().st_size / 1e6, 2), "duration": round(dur(mp4), 2)}
     sc = json.loads((d / "script.json").read_text())
@@ -115,7 +120,8 @@ def qa(d, mp4, tl):
     _, spoken = parse(sc["vo"])
     wav = mp4.with_suffix(".qa.wav")
     run("ffmpeg", "-y", "-loglevel", "error", "-i", mp4, "-vn", "-ac", "1", "-ar", "16000", wav)
-    h4 = transcribe(wav, "gpt-4o-transcribe")["text"]
+    h4 = transcribe(wav, ASR)["text"]
+    rep["asr_model"] = ASR
     rep["asr_final_4o"] = h4
     rep["asr_ratio"] = round(difflib.SequenceMatcher(a=norm(spoken), b=norm(h4), autojunk=False).ratio(), 3)
     # silences inside the voice window
@@ -140,7 +146,7 @@ def qa(d, mp4, tl):
         a0 = max(0, t - 0.9)
         clip = snapdir / f"sync-w{i}.wav"
         run("ffmpeg", "-y", "-loglevel", "error", "-ss", f"{a0:.3f}", "-t", "1.6", "-i", wav, clip)
-        heard = transcribe(clip, "gpt-4o-transcribe")["text"]
+        heard = transcribe(clip, ASR)["text"]
         tgt = norm(w[i]["w"])
         heard_n = [cyr(h) for h in norm(heard)]
         hit = any(difflib.SequenceMatcher(a=tgt[0] if tgt else "", b=h).ratio() > 0.7 for h in heard_n)
@@ -178,4 +184,6 @@ def main(d, skip_render=False, draft=False, silent=False):
 
 
 if __name__ == "__main__":
+    if "--local-asr" in sys.argv:
+        ASR = "local"
     main(sys.argv[1], "--skip-render" in sys.argv, "--draft" in sys.argv, "--silent" in sys.argv)

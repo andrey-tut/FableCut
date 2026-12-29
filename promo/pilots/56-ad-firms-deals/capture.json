@@ -1,0 +1,107 @@
+{
+ "host": "prod",
+ "qa_id": 9000000062,
+ "note": "New-year ad 29.12: Ukrainian firms + discounts. Probe 18:31: /ukrbiz «Знайдено 517» (Краса 128, Ремонт 83). ALL firm titles and [data-check-co] blurred (no LynBro exception). Searches as in 53: «кав'ярня Орхус», «манікюр Орхус», «автомеханік». /deals 18:32: «Магазини поруч · 8000 Aarhus C», Lidl 20 м (146 акцій), REMA 1000 50 м (223 акції); needs ~12 s to load. Never tap «Подзвонити», «Поділитися», «Зберегти», «Додати свою фірму».",
+ "shots": {
+  "food": {
+   "route": "/ukrbiz",
+   "settle": 3500,
+   "css": ".ai-assist__bubble,.ai-assist{display:none!important}.ct-card__title,[data-check-co]{filter:blur(11px) grayscale(1) opacity(.55)!important}",
+   "actions": [
+    {
+     "wait": 0.8
+    },
+    {
+     "tap": "input >> nth=0"
+    },
+    {
+     "type": "кав'ярня Орхус",
+     "sel": "input >> nth=0"
+    },
+    {
+     "key": "Enter"
+    },
+    {
+     "wait": 3.2
+    },
+    {
+     "scroll": 200,
+     "dur": 1.2
+    },
+    {
+     "wait": 1.6
+    }
+   ]
+  },
+  "beauty": {
+   "route": "/ukrbiz",
+   "settle": 3500,
+   "css": ".ai-assist__bubble,.ai-assist{display:none!important}.ct-card__title,[data-check-co]{filter:blur(11px) grayscale(1) opacity(.55)!important}",
+   "actions": [
+    {
+     "wait": 0.8
+    },
+    {
+     "tap": "input >> nth=0"
+    },
+    {
+     "type": "манікюр Орхус",
+     "sel": "input >> nth=0"
+    },
+    {
+     "key": "Enter"
+    },
+    {
+     "wait": 4.0
+    }
+   ]
+  },
+  "auto": {
+   "route": "/ukrbiz",
+   "settle": 3500,
+   "css": ".ai-assist__bubble,.ai-assist{display:none!important}.ct-card__title,[data-check-co]{filter:blur(11px) grayscale(1) opacity(.55)!important}",
+   "actions": [
+    {
+     "wait": 0.8
+    },
+    {
+     "tap": "input >> nth=0"
+    },
+    {
+     "type": "автомеханік",
+     "sel": "input >> nth=0"
+    },
+    {
+     "key": "Enter"
+    },
+    {
+     "wait": 3.4
+    },
+    {
+     "scroll": 160,
+     "dur": 1.0
+    },
+    {
+     "wait": 1.4
+    }
+   ]
+  },
+  "deals": {
+   "route": "/deals",
+   "settle": 14000,
+   "css": ".ai-assist__bubble,.ai-assist{display:none!important}",
+   "actions": [
+    {
+     "wait": 2.4
+    },
+    {
+     "scroll": 300,
+     "dur": 1.4
+    },
+    {
+     "wait": 2.4
+    }
+   ]
+  }
+ }
+}

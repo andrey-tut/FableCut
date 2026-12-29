@@ -11,6 +11,9 @@ scenes.json: {"lead": 0.3, "tail": 2.2, "scenes": [ {type, from, ...}, ... ], "s
   types: illus {img, headline, sub?}, wall {headline, items}, chats {headline, items, stamp}, tabs {headline, tabs},
          phone {shots:[{src, at, poster?, media_start?}], taps:[{at,x,y}] (+ capture.py sidecar taps/drags → tap rings / finger dot), zooms:[{at,scale,x,y,dur?}], labels:[{at,text}], fade_below?, badge?},
          chips {img, headline, chips:[...]}, cta {line?, line_size?, button?},
+         split {blocks:[{icon, kicker, text, size?}, {…}], mark?} — two equal cards (white over yellow) fully drawn on
+           frame 0 (no entrance: the still is the post's cover), key text inside the central square y 430–1490;
+           icons pulse once after 0.6 s. Use it as the first scene; set nocap_before to the hook's word count.
          card {headline, items:[{at,icon,text}], people?:{count,lit,at,top?,label?} (person icons from frame 0, `lit` light up at `at`), big?:{at,value,unit,tag,old?,old_at?,also?:{at,text}}, stamp?:{at,text}, items_top?, items_gap?, large?: true|"xl", preview? (all items dimmed from frame 0, lit when spoken), note?:{at,text,top?}},
          illus badge? {text, t, top}: a pill fading in t s after the scene start
          week {pill?, headline, big, unit, segments:[{label,h,color}], legend_lead?, steps:[{at,icon,text}], miss?:{at,day,tag}},
@@ -522,7 +525,22 @@ def sc_cta(sid, s, t0, dur):
     return inner, tw
 
 
-SCENES = {"card": sc_card, "illus": sc_illus, "wall": sc_wall, "chats": sc_chats, "tabs": sc_tabs, "chips": sc_chips, "phone": sc_phone, "cta": sc_cta, "week": sc_week, "pic": sc_pic}
+def sc_split(sid, s, t0, dur):
+    parts = []
+    if s.get("mark", True):
+        parts.append(f'<div class="sp-mark" id="{sid}-mk">Активні Українці</div>')
+    for i, b in enumerate(s["blocks"][:2]):
+        lines = "".join(f"<span>{ln}</span>" for ln in b["text"].split("\n"))
+        parts.append(f'<div class="sp-blk sp-{i}" id="{sid}-b{i}"><i id="{sid}-i{i}">{icons(b["icon"])}</i>'
+                     + (f'<div class="sp-k">{b["kicker"]}</div>' if b.get("kicker") else "")
+                     + f'<div class="sp-t" style="font-size:{b.get("size", 104)}px">{lines}</div></div>')
+    inner = f'<div id="{sid}-in" class="fill navy grad">{"".join(parts)}</div>'
+    tw = [f'tl.fromTo("#{sid}-i{i}", {{scale:1}}, {{scale:1.14, duration:0.22, yoyo:true, repeat:1, ease:"power2.out"}}, {t0 + 0.6 + 0.25 * i});'
+          for i in range(min(2, len(s["blocks"])))]
+    return inner, tw
+
+
+SCENES = {"split": sc_split, "card": sc_card, "illus": sc_illus, "wall": sc_wall, "chats": sc_chats, "tabs": sc_tabs, "chips": sc_chips, "phone": sc_phone, "cta": sc_cta, "week": sc_week, "pic": sc_pic}
 
 
 # ---------------------------------------------------------------- captions
@@ -655,6 +673,15 @@ html, body { width:1080px; height:1920px; overflow:hidden; background:#0b1b3a; }
 .pic-note { color:#0b1b3a; background:rgba(246,241,231,.92); border-radius:20px; padding:10px 20px; }
 .card-stamp { left:0; right:0; margin:0 auto; width:max-content; top:600px; }
 .cta { display:flex; flex-direction:column; align-items:center; }
+.sp-mark { position:absolute; left:0; right:0; top:250px; text-align:center; font-weight:800; font-size:56px; color:#ffd500; letter-spacing:1px; }
+.sp-blk { position:absolute; left:56px; right:56px; height:510px; border-radius:48px; display:flex; flex-direction:column; align-items:center;
+  justify-content:center; text-align:center; color:#0b1b3a; box-shadow:0 18px 50px rgba(0,0,0,.35); padding:0 40px; }
+.sp-0 { top:430px; background:#fff; } .sp-1 { top:980px; background:#ffd500; }
+.sp-blk i { display:block; width:118px; height:118px; margin-bottom:18px; } .sp-blk i svg { width:118px; height:118px; }
+.sp-0 i { color:#0057b7; } .sp-1 i { color:#0b1b3a; }
+.sp-k { font-weight:800; font-size:62px; line-height:1.1; margin-bottom:14px; }
+.sp-t { font-weight:900; line-height:1.02; } .sp-t span { display:block; }
+.sp-0 .sp-t { color:#0057b7; }
 .cta-mark { margin-top:300px; font-weight:800; font-size:52px; color:#ffd500; }
 .cta-line { margin-top:70px; font-weight:800; font-size:84px; color:#fff; }
 .cta-handle { margin-top:30px; font-weight:800; font-size:72px; color:#0b1b3a; background:#ffd500; border-radius:28px; padding:18px 40px; }

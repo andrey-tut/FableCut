@@ -1,0 +1,165 @@
+{
+ "lead": 0.3,
+ "tail": 1.6,
+ "pre": 0.12,
+ "cover": 0,
+ "nocap_before": 7,
+ "scenes": [
+  {
+   "type": "split",
+   "from": "0",
+   "blocks": [
+    {
+     "icon": "{i:store}",
+     "kicker": "Українські фірми",
+     "text": "Їжа, манікюр,\nавтосервіс",
+     "size": 92
+    },
+    {
+     "icon": "{i:badge-percent}",
+     "kicker": "Знижки",
+     "text": "у магазинах\nпоруч",
+     "size": 96
+    }
+   ]
+  },
+  {
+   "type": "phone",
+   "from": "Напишіть",
+   "fit": true,
+   "shots": [
+    {
+     "src": "food.mp4",
+     "at": "Напишіть",
+     "media_start": 0.6
+    },
+    {
+     "src": "beauty.mp4",
+     "at": "місто",
+     "media_start": 3.0
+    },
+    {
+     "src": "deals.mp4",
+     "at": "І",
+     "media_start": 0.4
+    }
+   ],
+   "labels": [
+    {
+     "at": "Напишіть",
+     "text": "{i:search}Що треба + <em>ваше місто</em>"
+    },
+    {
+     "at": "І",
+     "text": "{i:badge-percent}Знижки <em>у магазинах поруч</em>"
+    }
+   ]
+  },
+  {
+   "type": "card",
+   "from": "А",
+   "headline": "А ще\n<em>у застосунку</em>",
+   "large": true,
+   "items_top": 600,
+   "items_gap": 205,
+   "items": [
+    {
+     "at": "робота",
+     "icon": "<em>{i:briefcase}</em>",
+     "text": "Робота"
+    },
+    {
+     "at": "житло",
+     "icon": "<em>{i:house}</em>",
+     "text": "Житло"
+    },
+    {
+     "at": "квитки",
+     "icon": "<em>{i:plane}</em>",
+     "text": "Квитки"
+    },
+    {
+     "at": "заходи",
+     "icon": "<em>{i:calendar-days}</em>",
+     "text": "Заходи"
+    }
+   ]
+  },
+  {
+   "type": "card",
+   "from": "Можна",
+   "headline": "Додайте\n<em>своє:</em>",
+   "large": true,
+   "items_top": 600,
+   "items_gap": 205,
+   "items": [
+    {
+     "at": "вакансію",
+     "icon": "<em>{i:briefcase}</em>",
+     "text": "вакансію"
+    },
+    {
+     "at": "фірму",
+     "icon": "<em>{i:store}</em>",
+     "text": "фірму"
+    },
+    {
+     "at": "захід",
+     "icon": "<em>{i:calendar-days}</em>",
+     "text": "захід"
+    }
+   ],
+   "note": {
+    "at": "перевіряємо",
+    "text": "Ми перевіряємо",
+    "top": 1260
+   }
+  },
+  {
+   "type": "card",
+   "from": "Є",
+   "headline": "Група українців\n<em>у Данії</em>",
+   "large": "xl",
+   "items_top": 640,
+   "items_gap": 270,
+   "items": [
+    {
+     "at": "суворий",
+     "icon": "<em>{i:shield-check}</em>",
+     "text": "Суворий антиспам"
+    },
+    {
+     "at": "пишуть",
+     "icon": "<em>{i:smartphone}</em>",
+     "text": "Пишуть лише з <em>данським номером</em>"
+    }
+   ]
+  },
+  {
+   "type": "card",
+   "from": "Усе",
+   "headline": "Безкоштовно.\n<em>Від волонтерів.</em>",
+   "large": "xl",
+   "items_top": 720,
+   "items": [
+    {
+     "at": "волонтерів",
+     "icon": "<em>{i:hand-heart}</em>",
+     "text": "Активні Українці"
+    }
+   ]
+  },
+  {
+   "type": "card",
+   "from": "Щасливого",
+   "headline": "Щасливого\n<em>Нового року!</em>",
+   "big": {
+    "at": "Нового",
+    "value": "2027",
+    "unit": "",
+    "tag": "Активні Українці"
+   },
+   "big_top": 760
+  }
+ ]
+}

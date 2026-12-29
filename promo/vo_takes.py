@@ -15,9 +15,9 @@ EDGE = "silenceremove=start_periods=1:start_threshold=-50dB,areverse,silenceremo
 
 
 def main(d, tries=4, paid_asr=False):
-    T.guard(tries * 0.012)   # the whole batch must fit under the combined budget before the first paid call
     d = pathlib.Path(d); s = json.loads((d / "script.json").read_text())
     said = re.sub(r"\{[^|}]*\|([^}]*)\}", r"\1", s["vo"]); _, spoken = parse(s["vo"])
+    T.guard(tries * T.speech_cost(said) + (0 if not paid_asr else tries * 0.004))   # the whole batch must fit under the combined budget before the first paid call
     b = d / "build" / "takes"; b.mkdir(parents=True, exist_ok=True)
 
     def take(i):

@@ -1,0 +1,159 @@
+{
+ "lead": 0.3,
+ "tail": 1.6,
+ "pre": 0.12,
+ "cover": 0,
+ "nocap_before": 7,
+ "scenes": [
+  {
+   "type": "split",
+   "from": "0",
+   "blocks": [
+    {
+     "icon": "{i:plane}",
+     "kicker": "Париж, Варшава, Венеція",
+     "text": "від 112 kr",
+     "size": 120
+    },
+    {
+     "icon": "{i:calendar-days}",
+     "kicker": "По всій Данії",
+     "text": "500+ заходів"
+    }
+   ]
+  },
+  {
+   "type": "phone",
+   "from": "Париж",
+   "fit": true,
+   "shots": [
+    {
+     "src": "flights.mp4",
+     "at": "Париж",
+     "media_start": 0.4
+    },
+    {
+     "src": "events.mp4",
+     "at": "І",
+     "media_start": 1.0
+    }
+   ],
+   "labels": [
+    {
+     "at": "Париж",
+     "text": "{i:plane}З Копенгагена — <em>від 112 kr</em>"
+    },
+    {
+     "at": "І",
+     "text": "{i:calendar-days}500+ заходів —<br><em>багато безкоштовних</em>"
+    }
+   ]
+  },
+  {
+   "type": "card",
+   "from": "А",
+   "headline": "А ще\n<em>у застосунку</em>",
+   "large": true,
+   "items_top": 600,
+   "items_gap": 205,
+   "items": [
+    {
+     "at": "робота",
+     "icon": "<em>{i:briefcase}</em>",
+     "text": "Робота"
+    },
+    {
+     "at": "житло",
+     "icon": "<em>{i:house}</em>",
+     "text": "Житло"
+    },
+    {
+     "at": "знижки",
+     "icon": "<em>{i:badge-percent}</em>",
+     "text": "Знижки"
+    },
+    {
+     "at": "українські",
+     "icon": "<em>{i:store}</em>",
+     "text": "Українські фірми"
+    }
+   ]
+  },
+  {
+   "type": "card",
+   "from": "Можна",
+   "headline": "Додайте\n<em>своє:</em>",
+   "large": true,
+   "items_top": 600,
+   "items_gap": 205,
+   "items": [
+    {
+     "at": "вакансію",
+     "icon": "<em>{i:briefcase}</em>",
+     "text": "вакансію"
+    },
+    {
+     "at": "фірму",
+     "icon": "<em>{i:store}</em>",
+     "text": "фірму"
+    },
+    {
+     "at": "захід",
+     "icon": "<em>{i:calendar-days}</em>",
+     "text": "захід"
+    }
+   ],
+   "note": {
+    "at": "перевіряємо",
+    "text": "Ми перевіряємо",
+    "top": 1260
+   }
+  },
+  {
+   "type": "card",
+   "from": "Є",
+   "headline": "Група українців\n<em>у Данії</em>",
+   "large": "xl",
+   "items_top": 640,
+   "items_gap": 270,
+   "items": [
+    {
+     "at": "суворий",
+     "icon": "<em>{i:shield-check}</em>",
+     "text": "Суворий антиспам"
+    },
+    {
+     "at": "пишуть",
+     "icon": "<em>{i:smartphone}</em>",
+     "text": "Пишуть лише з <em>данським номером</em>"
+    }
+   ]
+  },
+  {
+   "type": "card",
+   "from": "Усе",
+   "headline": "Безкоштовно.\n<em>Від волонтерів.</em>",
+   "large": "xl",
+   "items_top": 720,
+   "items": [
+    {
+     "at": "волонтерів",
+     "icon": "<em>{i:hand-heart}</em>",
+     "text": "Активні Українці"
+    }
+   ]
+  },
+  {
+   "type": "card",
+   "from": "Щасливого",
+   "headline": "Щасливого\n<em>Нового року!</em>",
+   "big": {
+    "at": "Нового",
+    "value": "2027",
+    "unit": "",
+    "tag": "Активні Українці"
+   },
+   "big_top": 760
+  }
+ ]
+}

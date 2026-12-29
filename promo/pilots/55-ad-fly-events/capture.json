@@ -1,0 +1,56 @@
+{
+ "host": "prod",
+ "qa_id": 9000000062,
+ "note": "New-year ad 29.12: flights + events. QA 062 lives in Aarhus (9 destinations), so the Copenhagen origin chip is set first (147 destinations). Probe 18:32: from Copenhagen 13 destinations at від 112,04 kr incl. Бове (Париж), Венеція, Варшава (Модлін); footer «Оновлено 29.12 о 05:51». 18:31: /events «Знайдено 535», chips Безкоштовно 214 → «500+», «багато безкоштовних». Open/scroll only.",
+ "shots": {
+  "flights": {
+   "route": "/flights",
+   "settle": 3500,
+   "css": ".ai-assist__bubble,.ai-assist{display:none!important}",
+   "pre": [
+    "#fl-origin button:nth-child(1)"
+   ],
+   "actions": [
+    {
+     "wait": 1.6
+    },
+    {
+     "eval": "(()=>{const c=[...document.querySelectorAll('[data-route]')].find(e=>/Бове/.test(e.textContent));if(!c)return false;const se=document.scrollingElement;se.scrollTo({top:se.scrollTop+c.getBoundingClientRect().top-300,behavior:'smooth'});return true})()"
+    },
+    {
+     "wait": 3.0
+    },
+    {
+     "eval": "(()=>{const c=[...document.querySelectorAll('[data-route]')].find(e=>/Венеція/.test(e.textContent));if(!c)return false;const se=document.scrollingElement;se.scrollTo({top:se.scrollTop+c.getBoundingClientRect().top-260,behavior:'smooth'});return true})()"
+    },
+    {
+     "wait": 3.2
+    }
+   ]
+  },
+  "events": {
+   "route": "/events",
+   "settle": 5000,
+   "css": ".ai-assist__bubble,.ai-assist{display:none!important}",
+   "actions": [
+    {
+     "wait": 2.4
+    },
+    {
+     "scroll": 380,
+     "dur": 1.8
+    },
+    {
+     "wait": 1.6
+    },
+    {
+     "scroll": 420,
+     "dur": 1.8
+    },
+    {
+     "wait": 2.0
+    }
+   ]
+  }
+ }
+}

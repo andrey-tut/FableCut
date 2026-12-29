@@ -83,15 +83,19 @@ def _wav(pcm, out, rate=24000):
         w.setnchannels(1); w.setsampwidth(2); w.setframerate(rate); w.writeframes(pcm)
 
 
+def speech_cost(text):
+    return len(text) / 900 * 0.015   # what spend() books for one gpt-4o-mini-tts call (~$0.007 for a 25 s reel)
+
+
 def _speech(text, voice, out, model="gpt-4o-mini-tts-2025-12-15", style=""):
-    guard()
+    guard(speech_cost(text))   # 29.12 (coordinator, option A): reserve = the real per-call estimate; the $9 stop is unchanged
     r = requests.post("https://api.openai.com/v1/audio/speech",
                       headers={"Authorization": f"Bearer {os.environ['OPENAI_API_KEY']}"},
                       json={"model": model, "voice": voice, "input": text, "instructions": ROLE + " " + style,
                             "response_format": "wav"}, timeout=180)
     r.raise_for_status()
     open(out, "wb").write(r.content)
-    spend("openai", model, len(text) / 900 * 0.015, os.path.basename(str(out)))
+    spend("openai", model, speech_cost(text), os.path.basename(str(out)))
 
 
 async def _realtime_async(text, voice, out, model, style):

@@ -1,0 +1,77 @@
+{
+ "host": "prod",
+ "qa_id": 9000000062,
+ "note": "New-year ad 29.12 (owner via coordinator): work + home. QA 062 (Aarhus C), open/search/scroll only; never tap «Подзвонити»/«Поділитися»/«Зберегти». Probe 29.12 18:30: /jobs default has «Без данської» on, «Знайдено 874» → «800+». 18:35: /housing sort cheap + search «2-кімнатна», all Denmark: «Знайдено 825», cheapest 3 223,00 kr/міс (Гольстебро 41 м²), then 3 365 Раннерс, 3 450 Орс, 3 672 Горсенс → «від 3 200 kr» (the brief's «близько 3 000» does not hold). Employer names blurred as in 01-jobs (inline spans + data-check-co); housing cards show city only, no phones.",
+ "shots": {
+  "jobs": {
+   "route": "/jobs",
+   "settle": 6000,
+   "css": ".ai-assist__bubble,.ai-assist{display:none!important}[data-check-co]{filter:blur(11px) grayscale(1) opacity(.55)!important}.ct-pay,.ax-act,.ct-card__orig{display:none!important}",
+   "pre": [
+    {
+     "eval": "(()=>{const up=()=>{const s=new Set([\"Roberta's Society\",\"Roberta's\",\"Bluefin\"]);for(const h of document.querySelectorAll('.ct-card__title')){const m=h.textContent.match(/,\\s*([A-Z][^,]{2,})$/);if(m)s.add(m[1].trim());const m2=h.textContent.match(/^([A-Za-z][A-Za-z'&. ]{2,})\\s+—/);if(m2)s.add(m2[1].trim());}window.__auExtraNames=[...s];};up();window.__auNameTimer=window.__auNameTimer||setInterval(up,150);return true})()",
+     "wait": 200
+    },
+    {
+     "eval": "(()=>{const F='blur(11px) grayscale(1) opacity(.55)';\nconst run=()=>{for(const a of document.querySelectorAll('article.ct-job')){const el=a.querySelector('[data-check-co]');const co=el&&el.dataset.checkCo;if(!co)continue;\nconst names=new Set([co,co.replace(/\\s+(ApS|A\\/S|IVS|P\\/S|K\\/S|I\\/S|AB|AS|GmbH|Ltd\\.?)$/i,'')]);const first=co.split(/\\s+/)[0];if(first.length>3)names.add(first);\n(window.__auExtraNames||[]).forEach(n=>names.add(n));\nconst w=document.createTreeWalker(a,NodeFilter.SHOW_TEXT);const ts=[];while(w.nextNode())ts.push(w.currentNode);\nfor(const t of ts){if(t.parentElement.closest('button,[data-au-blur]'))continue;const s=t.nodeValue;let hit=null;\nfor(const nm of [...names].sort((x,y)=>y.length-x.length)){const i=s.toLowerCase().indexOf(nm.toLowerCase());if(i>=0){hit=[i,nm.length];break;}}\nif(!hit)continue;const r=document.createRange();r.setStart(t,hit[0]);r.setEnd(t,hit[0]+hit[1]);const sp=document.createElement('span');sp.dataset.auBlur='1';sp.style.filter=F;r.surroundContents(sp);}}};\nrun();window.__auBlurTimer=window.__auBlurTimer||setInterval(run,200);return true})()",
+     "wait": 800
+    }
+   ],
+   "actions": [
+    {
+     "wait": 2.2
+    },
+    {
+     "scroll": 420,
+     "dur": 1.6
+    },
+    {
+     "wait": 1.4
+    },
+    {
+     "scroll": 420,
+     "dur": 1.6
+    },
+    {
+     "wait": 1.8
+    }
+   ]
+  },
+  "housing": {
+   "route": "/housing",
+   "settle": 6000,
+   "css": ".ai-assist__bubble,.ai-assist{display:none!important}.hf-dep{display:none!important}",
+   "pre": [
+    {
+     "eval": "(()=>{const s=document.querySelector('#it-sort'); s.value='cheap'; s.dispatchEvent(new Event('change',{bubbles:true})); return true})()",
+     "wait": 3500
+    }
+   ],
+   "actions": [
+    {
+     "wait": 0.6
+    },
+    {
+     "tap": "#it-q"
+    },
+    {
+     "type": "2-кімнатна",
+     "sel": "#it-q"
+    },
+    {
+     "key": "Enter"
+    },
+    {
+     "wait": 3.6
+    },
+    {
+     "scroll": 260,
+     "dur": 1.4
+    },
+    {
+     "wait": 2.2
+    }
+   ]
+  }
+ }
+}

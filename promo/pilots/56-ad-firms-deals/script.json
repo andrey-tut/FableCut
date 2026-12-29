@@ -1,0 +1,9 @@
+{
+ "engine": "speech",
+ "voice": "coral",
+ "vo": "Шукаєте українську їжу, майстра манікюру чи автомеханіка? Напишіть, що треба, і своє місто. І подивіться знижки в магазинах поруч. А ще робота, житло, квитки та заходи. Можна додати і своє: вакансію, фірму чи захід, ми все перевіряємо. Є й група українців у Данії: суворий антиспам, пишуть лише люди з данським номером. Усе безкоштовно, від волонтерів. Щасливого Нового року!",
+ "style": "Calm, warm and helpful, like a friend sharing useful news; clear and a little brisk; short natural pauses only between sentences.",
+ "tries": 5,
+ "tempo": 1.06,
+ "note": "New Year reel for Ukrainian groups, owner posts himself; au-video 29.12.2026 (coordinator brief); figures from prod QA 062 29.12 18:30-18:35"
+}
