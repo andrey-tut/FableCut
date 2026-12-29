@@ -397,8 +397,8 @@
    "date": "2026-12-29",
    "reel": "12-workpermit",
    "topic": "Робоча віза",
-   "status": "conditional",
-   "condition": "only after the coordinator's SIRI re-check at 09:41 confirms 333 000 kr (2027 level) and applications from 1.01.2027 via SIRI-certified companies",
+   "status": "go",
+   "condition": null,
    "video": {
     "path": "/Users/mac/Developer/FableCut/promo/pilots/12-workpermit/out/au-12-workpermit.mp4",
     "bytes": 4085549,
@@ -415,7 +415,7 @@
     "bytes": 1049,
     "sha256": "11478b7a557e45c55c372ff74c145c7de3a750b5aa9f412d71dfbc10e2b14fff"
    },
-   "recheck_on_the_day": "SIRI: 333 000 kr (2027 level, SIRI news 14.12.2026), application pages from 1.01.2027; the company applies for SIRI certification from 1.01.2027, only then the worker's permit; the description says «станом на 26.12.2026» — update the date if re-checked.",
+   "recheck_on_the_day": "Coordinator's yes 29.12 09:45 (SIRI pages re-read, updated 18-12-2026, unchanged). SIRI: 333 000 kr (2027 level, SIRI news 14.12.2026), application pages from 1.01.2027; the company applies for SIRI certification from 1.01.2027, only then the worker's permit; the description says «станом на 26.12.2026» — update the date if re-checked.",
    "places": {
     "facebook": {
      "title": "Робоча віза: поріг зарплати знизили",
