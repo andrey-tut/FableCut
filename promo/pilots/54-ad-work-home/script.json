@@ -1,9 +1,9 @@
 {
  "engine": "speech",
  "voice": "coral",
- "vo": "Шукаєте роботу чи недороге житло? У застосунку понад {800|вісімсот} вакансій, де данська не потрібна. Двокімнатне житло — від {3 200 крон|трьох тисяч двохсот крон} на місяць. А ще квитки, заходи, знижки та українські фірми. Можна додати і своє: вакансію, фірму чи захід, ми все перевіряємо. Є й група українців у Данії: суворий антиспам, пишуть лише люди з данським номером. Усе безкоштовно, від волонтерів. Щасливого Нового року!",
+ "vo": "Робота чи житло? Понад {800|вісімсот} вакансій, де данська не потрібна. Дві кімнати — від {3 200 крон|трьох тисяч двохсот крон} на місяць. А ще квитки, заходи, знижки й українські фірми. Додайте своє: вакансію, фірму чи захід — ми перевіряємо. Група українців у Данії — суворий антиспам, тільки з данським номером. Безкоштовно, від волонтерів. Щасливого Нового року!",
  "style": "Calm, warm and helpful, like a friend sharing useful news; clear and a little brisk; short natural pauses only between sentences.",
  "tries": 5,
  "tempo": 1.06,
- "note": "New Year reel for Ukrainian groups, owner posts himself; au-video 29.12.2026 (coordinator brief); figures from prod QA 062 29.12 18:30-18:35"
+ "note": "New Year reel for Ukrainian groups, owner posts himself; au-video 29.12.2026 (coordinator brief); figures from prod QA 062 29.12 18:30-18:35; v2 29.12 evening: shortened to fit 30 s (owner: finish regardless of budget)"
 }

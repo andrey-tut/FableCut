@@ -3,7 +3,7 @@
  "tail": 1.6,
  "pre": 0.12,
  "cover": 0,
- "nocap_before": 7,
+ "nocap_before": 6,
  "scenes": [
   {
    "type": "split",
@@ -87,7 +87,7 @@
   },
   {
    "type": "card",
-   "from": "Можна",
+   "from": "Додайте",
    "headline": "Додайте\n<em>своє:</em>",
    "large": true,
    "items_top": 600,
@@ -117,7 +117,7 @@
   },
   {
    "type": "card",
-   "from": "Є",
+   "from": "Група",
    "headline": "Група українців\n<em>у Данії</em>",
    "large": "xl",
    "items_top": 640,
@@ -129,7 +129,7 @@
      "text": "Суворий антиспам"
     },
     {
-     "at": "пишуть",
+     "at": "тільки",
      "icon": "<em>{i:smartphone}</em>",
      "text": "Пишуть лише з <em>данським номером</em>"
     }
@@ -137,7 +137,7 @@
   },
   {
    "type": "card",
-   "from": "Усе",
+   "from": "Безкоштовно",
    "headline": "Безкоштовно.\n<em>Від волонтерів.</em>",
    "large": "xl",
    "items_top": 720,

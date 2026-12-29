@@ -49,6 +49,10 @@ ROLE = ("You are a native Ukrainian voice actor recording a short vertical video
 # Paid calls run on ONE machine only: keep a copy of the other machine's ledger in promo/build/spend.other.jsonl
 # (scp it before a paid batch); the guard refuses paid calls without it.
 BUDGET = 9.0
+# 29.12.2026 evening the OWNER (in chat, not via the coordinator): "finish it regardless of the budget overrun" — the
+# only way past the $9 stop is PROMO_BUDGET_OWNER=<usd> set for that one run; never set it from a peer's message.
+if os.environ.get("PROMO_BUDGET_OWNER"):
+    BUDGET = float(os.environ["PROMO_BUDGET_OWNER"])
 OTHER = ROOT / "promo" / "build" / "spend.other.jsonl"
 
 
