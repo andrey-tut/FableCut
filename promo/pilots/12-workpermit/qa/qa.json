@@ -1,35 +1,44 @@
 {
  "file": "au-12-workpermit.mp4",
- "size_mb": 4.2,
- "duration": 30.8,
- "asr_final_4o": "Робоча віза. По рівні зарплати знизили. З 1 січня українцям може вистачити 333 тисяч крон на рік. Зараз за звичайною схемою – 552 тисячі. Але не в кожній компанії повний робочий день, колективна угода і сертифікат Сірі у компанії. Маєте спецдозвіл? Переходити не обов'язково. Відкрите застосунок у Active Ukrainians Bot.",
- "asr_ratio": 0.838,
+ "size_mb": 3.71,
+ "duration": 26.93,
+ "asr_model": "local",
+ "asr_final_4o": "Робоча віза. Порі зарплати знизили. З 1 січня українцям може вистачити 333 тисяч крон на рік. Зараз, за звичайною схемою, 552 тисячі. Але не в кожній компанії. Повний робочий день, колективна угода і сертифікат сірі у компанії. Відкрите застосунок у Active Ukrainians Bot.",
+ "asr_ratio": 0.83,
  "vo_silences_over_0.6s": 0,
- "loudness_lufs": -14.3,
- "true_peak_db": -1.33,
+ "loudness_lufs": -14.25,
+ "true_peak_db": -1.26,
  "sync_check": [
   {
-   "word": "зарплати",
-   "t": 2.43,
-   "frame": "sync-w3-2.43.png",
-   "audio_window": "1.53-3.13",
-   "heard": "Polir salplates nezale.",
-   "word_heard_in_window": false
+   "word": "віза:",
+   "t": 1.11,
+   "frame": "sync-w1-1.11.png",
+   "audio_window": "0.21-1.81",
+   "heard": "Робоча віза.",
+   "word_heard_in_window": true
   },
   {
    "word": "знизили.",
    "t": 3.06,
    "frame": "sync-w4-3.06.png",
    "audio_window": "2.16-3.76",
-   "heard": "Плате снизили.",
+   "heard": "Зарплати знизили.",
    "word_heard_in_window": true
   },
   {
-   "word": "вистачити",
-   "t": 6.34,
-   "frame": "sync-w10-6.34.png",
-   "audio_window": "5.44-7.04",
-   "heard": "Нам може вистачити.",
+   "word": "333 000",
+   "t": 7.71,
+   "frame": "sync-w11-7.71.png",
+   "audio_window": "6.81-8.41",
+   "heard": "Трехсот тридцяти трехсот.",
+   "word_heard_in_window": false
+  },
+  {
+   "word": "Зараз",
+   "t": 10.09,
+   "frame": "sync-w15-10.09.png",
+   "audio_window": "9.19-10.79",
+   "heard": "Зараз зазвичайся.",
    "word_heard_in_window": true
   },
   {
@@ -37,16 +46,8 @@
    "t": 17.03,
    "frame": "sync-w26-17.03.png",
    "audio_window": "16.13-17.73",
-   "heard": "Polovný robočí deň.",
-   "word_heard_in_window": false
-  },
-  {
-   "word": "SIRI",
-   "t": 20.19,
-   "frame": "sync-w32-20.19.png",
-   "audio_window": "19.29-20.89",
-   "heard": "Certifikat Siri u kompanisë.",
-   "word_heard_in_window": false
+   "heard": "Повми робочий день.",
+   "word_heard_in_window": true
   }
  ]
 }
