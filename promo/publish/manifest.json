@@ -709,8 +709,8 @@
    "date": "2027-01-02",
    "reel": "19-jan2027",
    "topic": "Що змінюється з 1 січня 2027",
-   "status": "conditional",
-   "condition": "only if L 64 (dental) passed — the coordinator says by 1.01; otherwise the phone frame is re-recorded first and this day moves",
+   "status": "go",
+   "condition": null,
    "video": {
     "path": "/Users/mac/Developer/FableCut/promo/pilots/19-jan2027/out/au-19-jan2027.mp4",
     "bytes": 5781491,
@@ -727,7 +727,7 @@
     "bytes": 1192,
     "sha256": "1980d80551f00ac143ca37939f17097c68f1830b6b2353b1f51304b34a4f1969"
    },
-   "recheck_on_the_day": "Telegram: no separate post — au-engagement posts its own January-changes text at 10:30 with this video (agreed 23.12). Child benefit amounts 2027.",
+   "recheck_on_the_day": "Coordinator's yes 31.12: L 64 (dental) published 30.12.2026 as LOV nr 1540 af 29/12/2026, in force 1.01.2027 (retsinformation.dk/eli/lta/2026/1540) — the phone frame stays, no re-recording. Telegram: no separate post — au-engagement posts its own January-changes text at 10:30 with this video (agreed 23.12). Child benefit amounts 2027.",
    "places": {
     "facebook": {
      "title": "З 1 січня: 37 годин на тиждень і нові суми на дітей",

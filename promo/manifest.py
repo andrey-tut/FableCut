@@ -43,8 +43,8 @@ CAL = [
     ("2027-01-01", "50-ad-dates", ("fb", "channel", "group"), None,
      "No live numbers. The changes calendar must show the 1.01.2027 items with the «У календар» button. No dental line anywhere unless L 64 is published with a 1.01.2027 start."),
     ("2027-01-02", "19-jan2027", ("fb", "channel", "group"),
-     "only if L 64 (dental) passed — the coordinator says by 1.01; otherwise the phone frame is re-recorded first and this day moves",
-     "Telegram: no separate post — au-engagement posts its own January-changes text at 10:30 with this video (agreed 23.12). Child benefit amounts 2027."),
+     None,
+     "Coordinator's yes 31.12: L 64 (dental) published 30.12.2026 as LOV nr 1540 af 29/12/2026, in force 1.01.2027 (retsinformation.dk/eli/lta/2026/1540) — the phone frame stays, no re-recording. Telegram: no separate post — au-engagement posts its own January-changes text at 10:30 with this video (agreed 23.12). Child benefit amounts 2027."),
     ("2027-01-03", "42-ad-flights", ("fb", "channel", "group"), None,
      "Fares on #/flights: London (STN), Warsaw, Kaunas, Edinburgh, Milan (BGY) one way from CPH still from 112 kr (112,05 kr on 28.12, Ryanair). The texts name all five — if one is gone, tell the coordinator before posting. Rome and Paris are not named."),
     ("2027-01-04", "43-ad-jobs", ("fb", "channel", "group"), None,
@@ -155,12 +155,16 @@ def relabel(url, num, label):
     return url
 
 
+# Group ad reels the owner posts himself (brief 29.12): drafts, never in the manifest.
+NOT_IN_MANIFEST = {"54-ad-work-home", "55-ad-fly-events", "56-ad-firms-deals"}
+
+
 def catalog(soc, posts):
     """Every reel that exists (has an mp4), for «is there a reel on this already?»: topic = SOCIAL heading, section = app section."""
     out = []
     for d in sorted((PROMO / "pilots").iterdir()):
         mp4 = d / "out" / f"au-{d.name}.mp4"
-        if not mp4.exists():
+        if not mp4.exists() or d.name in NOT_IN_MANIFEST:
             continue
         num, p = d.name[:2], posts.get(d.name, {})
         out.append({"reel": d.name, "topic": soc.get(num, {}).get("topic"), "fb_title": soc.get(num, {}).get("Заголовок"),
