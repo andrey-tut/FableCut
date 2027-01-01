@@ -4,8 +4,9 @@
 
 YouTube: avatar 800×800, banner 2560×1440 with everything inside the 1546×423 safe area (visible on every device).
 LinkedIn page: cover 1128×191 only — the page keeps the logo it already has.
-The banner file in the repo is the one live on the channel (placed by the coordinator 1.01.2027, emblem a little larger
-than this script draws); running the script overwrites it with an equivalent — restore with git if that matters.
+
+The art names the COMMUNITY first, never only the app (owner, 1.01.2027: «це в першу чергу спільнота, а вже для спільноти
+застосунок»).
 
 Emblem: the t.me/activeukrainians picture (320 px, the largest Telegram serves), in brand/src/. NOT the app icon: the
 owner rejected it as the channel picture (1.01.2027), so it is not used in channel or page art.
@@ -40,15 +41,19 @@ def avatar(size):
     return Image.open(EMBLEM).convert("RGB").resize((size, size), Image.LANCZOS)
 
 
-def lockup(im, cx, cy, icon_px, title_px, sub, sub_px):
+def lockup(im, cx, cy, icon_px, title_px, sub, sub_px, sub2=""):
     d = ImageDraw.Draw(im); ft, fs = ImageFont.truetype(XB, title_px), ImageFont.truetype(SB, sub_px)
     title = "Активні Українці"
-    tw = max(d.textlength(title, font=ft), d.textlength(sub, font=fs))
+    tw = max(d.textlength(t, font=f) for t, f in ((title, ft), (sub, fs), (sub2, fs)))
+    if sub2:
+        cy -= int(sub_px * 0.65)
     x0 = int(cx - (icon_px + icon_px * 0.35 + tw) / 2)
-    ic = icon(icon_px); im.paste(ic, (x0, cy - icon_px // 2), ic)
+    ic = icon(icon_px); im.paste(ic, (x0, cy + (int(sub_px * 0.65) if sub2 else 0) - icon_px // 2), ic)
     tx = int(x0 + icon_px * 1.35)
     d.text((tx, cy - int(title_px * 0.12)), title, font=ft, fill=(255, 255, 255), anchor="ls")
     d.text((tx, cy + int(sub_px * 1.25)), sub, font=fs, fill=YELLOW, anchor="ls")
+    if sub2:
+        d.text((tx, cy + int(sub_px * 2.6)), sub2, font=fs, fill=MUTED, anchor="ls")
 
 
 def flag_strip(im, h):
@@ -60,10 +65,10 @@ def main():
     OUT.mkdir(parents=True, exist_ok=True)
     avatar(800).save(OUT / "yt-avatar-800.png")
     b = navy(2560, 1440); flag_strip(b, 18)
-    lockup(b, 1280, 700, 250, 100, "Застосунок українською для українців у Данії", 44)
+    lockup(b, 1280, 720, 330, 112, "Волонтерська спільнота українців у Данії", 50, "спілкування · підтримка · зустрічі")
     b.save(OUT / "yt-banner-2560x1440.png")
     c = navy(1128, 191); flag_strip(c, 8)
-    lockup(c, 640, 92, 96, 46, "Робота, дозволи, IGU, українські фірми в Данії", 22)
+    lockup(c, 660, 90, 132, 44, "Волонтерська спільнота українців у Данії", 23, "спілкування · підтримка · зустрічі")
     c.save(OUT / "li-cover-1128x191.png")
     # safe-area proof for the banner (not uploaded): the 1546×423 box YouTube shows on phones
     p = b.copy(); ImageDraw.Draw(p).rectangle(((2560 - 1546) // 2, (1440 - 423) // 2, (2560 + 1546) // 2, (1440 + 423) // 2),

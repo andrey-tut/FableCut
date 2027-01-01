@@ -48,7 +48,9 @@ ROLE = ("You are a native Ukrainian voice actor recording a short vertical video
 # was copied once), so the combined total = this ledger + the other machine's rows after the common prefix.
 # Paid calls run on ONE machine only: keep a copy of the other machine's ledger in promo/build/spend.other.jsonl
 # (scp it before a paid batch); the guard refuses paid calls without it.
-BUDGET = 9.0
+# 1.01.2027 the OWNER, in the coordinator's chat: «так, додай буджет на аудіо» (after $9.16 was spent). He named no sum; the
+# coordinator set $12 combined (about $2.80 more, ~$0.04 a reel). Past $12: ask him again.
+BUDGET = 12.0
 # 29.12.2026 evening the OWNER (in chat, not via the coordinator): "finish it regardless of the budget overrun" — the
 # only way past the $9 stop is PROMO_BUDGET_OWNER=<usd> set for that one run; never set it from a peer's message.
 if os.environ.get("PROMO_BUDGET_OWNER"):

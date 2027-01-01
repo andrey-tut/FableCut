@@ -3,6 +3,8 @@
 Art: `docs/au-promo-video/brand/` (built by `promo/publish/xpost_brand.py` from the Telegram channel's emblem
 `brand/src/tg-activeukrainians-320.jpg`, the reels' colours and Manrope). The app icon is NOT used for channel or page art:
 the owner rejected it as the channel picture (1.01.2027).
+**Community first (owner, 1.01.2027):** «це в першу чергу спільнота, а вже для спільноти застосунок». Channel and page texts, art
+and link order name the community first; the app is one thing it made for its members.
 Texts for the videos: `docs/au-promo-video/XPOST.uk.md` (plan for the uploader: `xpost.json`).
 Link marks: YouTube `__syt<NN>` per Short, `__sytapp` in the long-form, `__sytch` on the channel; LinkedIn `__sli<NN>`,
 `__slich` on the page (the mini app counts opens per tag, like `__sfb`/`__sch`/`__sgr`).
@@ -22,17 +24,23 @@ to this channel id: if the sign-in picks any other channel it refuses before sen
 - **Description:**
 
 ```
-Короткі відео українською для українців у Данії: робота й вакансії без данської, дозволи й робоча віза, IGU, садок, зміни в законах, заходи поруч і українські фірми.
+«Активні Українці» — волонтерська спільнота українців у Данії. Почалося в лютому 2023 з щотижневої гри в «Мафію», а сьогодні нас понад 3 000 у Telegram.
 
-Кожен факт — з офіційного джерела і з датою перевірки. Це короткі пояснення, а не юридична порада.
+Спілкуємось українською, підтримуємо одне одного, зустрічаємось: прогулянки, настільні ігри, концерти, заняття для дітей. Усе безкоштовно, працюють волонтери. У групі пишуть ті, хто підтвердив данський номер, а спам прибираємо.
 
-Безкоштовний застосунок «Активні Українці» відкривається просто в Telegram: https://t.me/ActiveUkrainians_bot?startapp=home__sytch
+Долучайтеся до групи: https://t.me/ukrainians_cph_dk
+
+На каналі — короткі відео українською про життя в Данії: робота, дозволи, IGU, садок, зміни в законах, заходи. Факти — з офіційних джерел. Це пояснення, а не юридична порада.
+
+Для спільноти ми зробили й безкоштовний застосунок у Telegram: https://t.me/ActiveUkrainians_bot?startapp=home__sytch
+
+Сайт: https://aktive-ukrainere.dk
 ```
 
 - **Links** (Customization → Profile → Links; the first one shows next to the channel name and opens with one tap):
-  1. Застосунок у Telegram — `https://t.me/ActiveUkrainians_bot?startapp=home__sytch`
+  1. Група в Telegram — `https://t.me/ukrainians_cph_dk`
   2. Telegram-канал — `https://t.me/activeukrainians`
-  3. Група в Telegram — `https://t.me/ukrainians_cph_dk`
+  3. Застосунок спільноти — `https://t.me/ActiveUkrainians_bot?startapp=home__sytch`
   4. Facebook — `https://www.facebook.com/102738646119471`
 - **Upload defaults** (Studio → Settings → Upload defaults): language Ukrainian, category People & Blogs,
   audience «No, it's not made for kids». The uploader sets these per video anyway.
@@ -53,20 +61,25 @@ more than one page, JaDel may pick another one. The uploader's check then refuse
 (that is a JaDel task, not done here).
 
 - **Name:** keep **Aktive Ukrainere** (Danish employers recognise it; the 31 followers know it).
-- **Tagline** (≤ 120): Застосунок українською для українців у Данії: робота, дозволи, IGU, українські фірми
+- **Tagline** (≤ 120): Волонтерська спільнота українців у Данії: спілкування, підтримка, зустрічі, корисне українською
 - **Logo:** keep the one the page already has · **Cover:** `docs/au-promo-video/brand/li-cover-1128x191.png` (Telegram emblem)
 - **Website:** `https://t.me/ActiveUkrainians_bot?startapp=home__slich`
 - **About:**
 
 ```
-«Активні Українці» — безкоштовний застосунок українською для українців у Данії, просто в Telegram.
+«Активні Українці» — волонтерська спільнота українців у Данії. Почалося в лютому 2023 з щотижневої гри в «Мафію», з березня 2023 ми зареєстрована громадська організація (CVR 43922939), а в групі в Telegram нас понад 3 000.
 
-Робота: вакансії без данської, назви українською, найближчі — зверху.
-Дозволи: робоча віза, IGU, дозвіл за спецзаконом — коротко, з офіційним джерелом і датою перевірки.
-Українські фірми в Данії: кафе, бʼюті, автосервіс та інші — і безкоштовне додавання своєї фірми.
-Статистика: скільки українців живе у вашій комуні.
+Що ми робимо:
+• Спілкуємось і підтримуємо одне одного: робота, документи, лікарі, школа.
+• Зустрічаємось: прогулянки, настільні ігри, концерти, заняття для дітей.
+• Пояснюємо данські правила українською, з офіційних джерел. Це пояснення, а не юридична порада.
+• Для спільноти зробили безкоштовний застосунок у Telegram: робота, житло, заходи, українські фірми.
 
-Це короткі пояснення, а не юридична порада.
+Усе безкоштовно, працюють волонтери.
+Група: https://t.me/ukrainians_cph_dk
+Застосунок: https://t.me/ActiveUkrainians_bot?startapp=home__slich
+
+Dansk: Aktive Ukrainere er en frivillig forening for ukrainere i Danmark, startet i 2023. Vi mødes, hjælper hinanden og forklarer danske regler på ukrainsk. Foreninger, kommuner og virksomheder er velkomne til at kontakte os: info@aktive-ukrainere.dk
 ```
 
 Posts here: work topics only (jobs, work permit, IGU, diploma, Ukrainian companies, statistics) — now 4 of the 15
