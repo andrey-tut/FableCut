@@ -12,9 +12,16 @@ Plan: docs/au-promo-video/xpost.json (built by xpost_texts.py). An entry goes ou
 has the sha256 of the plan (reel 12 = v3), and the platform text exists.
 
 State, outside git, in $XPOST_HOME (default ~/.au-xpost, folder 0700):
-  .env                0600  YT_CLIENT_ID, YT_CLIENT_SECRET (Google "Desktop app" OAuth client), JADEL_API_KEY (jd_sk_…,
-                            scopes posts:write posts:read media:write), JADEL_LINKEDIN_CHANNEL_ID, JADEL_BASE (optional)
+  youtube-client.json 0600  the Google "Desktop app" OAuth client JSON as downloaded from Cloud Console
+                            (or YT_CLIENT_ID / YT_CLIENT_SECRET in .env)
   youtube-token.json  0600  the owner's refresh token (auth-youtube writes it)
+  .env                0600  JADEL_API_KEY (jd_sk_…, scopes posts:write posts:read media:write channels:read),
+                            JADEL_LINKEDIN_CHANNEL_ID (optional: found by the page URN), JADEL_BASE (optional)
+
+Targets are fixed (owner facts, 1.01.2027): YouTube channel UCpTQzrZ-rUooAcwAAGy4bcw (brand account, @AktiveUkraineredk),
+LinkedIn page urn:li:organization:93636544 («Aktive Ukrainere»). Before the first write of every post the uploader
+asks YouTube (channels.list mine=true) / JaDel (GET /channels) who it would post as and refuses anything else — a personal
+profile, another page, another channel.
   ledger.jsonl              append-only: every step with its ids, so a stop/crash resumes and nothing is posted twice
   STOP                      if this file exists, nothing starts and a running job stops before its next step
 
@@ -34,6 +41,9 @@ ROOT = pathlib.Path(__file__).resolve().parents[2]
 PLAN = ROOT / "docs" / "au-promo-video" / "xpost.json"
 HOME = pathlib.Path(os.environ.get("XPOST_HOME", pathlib.Path.home() / ".au-xpost"))
 ENV, TOKEN, LEDGER, STOP = HOME / ".env", HOME / "youtube-token.json", HOME / "ledger.jsonl", HOME / "STOP"
+CLIENT = HOME / "youtube-client.json"
+YT_CHANNEL = "UCpTQzrZ-rUooAcwAAGy4bcw"           # «Aktive Ukrainere dk», @AktiveUkraineredk (brand account)
+LI_AUTHOR = "urn:li:organization:93636544"        # LinkedIn page «Aktive Ukrainere» — never a personal profile
 TZ = dt.timezone(dt.timedelta(hours=1))   # Copenhagen winter time; the day boundary only gates "one per day"
 YT_API, YT_UP = "https://www.googleapis.com/youtube/v3", "https://www.googleapis.com/upload/youtube/v3"
 SCOPES = ["https://www.googleapis.com/auth/youtube.upload", "https://www.googleapis.com/auth/youtube.force-ssl"]
@@ -58,6 +68,18 @@ def env():
 
 def private(p):
     return p.exists() and (p.stat().st_mode & 0o077) == 0
+
+
+def yt_client(cfg):
+    """(client_id, client_secret) from youtube-client.json (Cloud Console download, 0600) or .env; None if neither."""
+    if CLIENT.exists():
+        if not private(CLIENT):
+            raise SystemExit(f"{CLIENT} must be 0600 (chmod 600)")
+        j = json.loads(CLIENT.read_text()); j = j.get("installed") or j.get("web") or j
+        return j["client_id"], j["client_secret"]
+    if cfg.get("YT_CLIENT_ID") and cfg.get("YT_CLIENT_SECRET") and private(ENV):
+        return cfg["YT_CLIENT_ID"], cfg["YT_CLIENT_SECRET"]
+    return None
 
 
 def ledger():
@@ -144,14 +166,26 @@ def next_entry(platform):
 def yt_token(cfg):
     if not private(TOKEN):
         raise SystemExit(f"{TOKEN} missing or not 0600: run auth-youtube first")
-    t = json.loads(TOKEN.read_text())
+    t = json.loads(TOKEN.read_text()); cid, csec = yt_client(cfg)
     r = requests.post("https://oauth2.googleapis.com/token", timeout=30, data={
-        "client_id": cfg["YT_CLIENT_ID"], "client_secret": cfg["YT_CLIENT_SECRET"],
+        "client_id": cid, "client_secret": csec,
         "refresh_token": t["refresh_token"], "grant_type": "refresh_token"})
     if r.status_code != 200:
         raise SystemExit(f"YouTube token refresh failed {r.status_code}: {r.text[:300]} — run auth-youtube again")
     j = r.json()
     return j["access_token"], t.get("scope", j.get("scope", ""))
+
+
+def yt_channel(tok):
+    """The channel this token uploads to (the one picked at sign-in). Refuses anything but YT_CHANNEL."""
+    r = requests.get(f"{YT_API}/channels", params={"part": "id,snippet", "mine": "true"},
+                     headers={"Authorization": f"Bearer {tok}"}, timeout=30)
+    items = r.json().get("items", []) if r.status_code == 200 else []
+    got = [(i["id"], i.get("snippet", {}).get("title", "")) for i in items]
+    if [g[0] for g in got] != [YT_CHANNEL]:
+        raise SystemExit(f"YouTube token is for {got or r.status_code}, not {YT_CHANNEL} — run auth-youtube and pick "
+                         f"«Aktive Ukrainere dk» at sign-in; nothing sent")
+    return got[0]
 
 
 def yt_body(e):
@@ -265,14 +299,15 @@ def yt_finish(e, vid, tok, scope):
 
 
 def auth_youtube(port):
-    cfg = env()
-    if not private(ENV) or not cfg.get("YT_CLIENT_ID"):
-        raise SystemExit(f"{ENV} (0600) needs YT_CLIENT_ID and YT_CLIENT_SECRET first")
+    cfg = env(); client = yt_client(cfg)
+    if not client:
+        raise SystemExit(f"put the Google Desktop-app client JSON at {CLIENT} (chmod 600) first")
+    cid, csec = client
     verifier = secrets.token_urlsafe(64)
     challenge = base64.urlsafe_b64encode(hashlib.sha256(verifier.encode()).digest()).rstrip(b"=").decode()
     state, redirect = secrets.token_urlsafe(16), f"http://127.0.0.1:{port}"
     url = "https://accounts.google.com/o/oauth2/v2/auth?" + urllib.parse.urlencode({
-        "client_id": cfg["YT_CLIENT_ID"], "redirect_uri": redirect, "response_type": "code", "scope": " ".join(SCOPES),
+        "client_id": cid, "redirect_uri": redirect, "response_type": "code", "scope": " ".join(SCOPES),
         "access_type": "offline", "prompt": "consent", "state": state, "code_challenge": challenge,
         "code_challenge_method": "S256"})
     print("Open this in the browser of the Google account that owns the channel:\n\n" + url + "\n")
@@ -293,7 +328,7 @@ def auth_youtube(port):
     if got.get("state") != state or "code" not in got:
         raise SystemExit(f"sign-in failed: {html.escape(str(got.get('error', 'state mismatch')))}")
     r = requests.post("https://oauth2.googleapis.com/token", timeout=30, data={
-        "client_id": cfg["YT_CLIENT_ID"], "client_secret": cfg["YT_CLIENT_SECRET"], "code": got["code"],
+        "client_id": cid, "client_secret": csec, "code": got["code"],
         "code_verifier": verifier, "redirect_uri": redirect, "grant_type": "authorization_code"})
     j = r.json()
     if "refresh_token" not in j:
@@ -304,6 +339,11 @@ def auth_youtube(port):
         json.dump({"refresh_token": j["refresh_token"], "scope": j.get("scope", ""),
                    "created": dt.datetime.now(TZ).isoformat()}, f)
     print(f"saved {TOKEN} (0600), scopes: {j.get('scope')}")
+    try:
+        print("channel: %s «%s» — OK, the uploader will post here" % yt_channel(j["access_token"]))
+    except SystemExit as err:
+        TOKEN.unlink()
+        raise SystemExit(f"{err}\n(token removed; sign in again and choose the brand channel)")
 
 
 # ---------- LinkedIn via JaDel ----------
@@ -322,9 +362,25 @@ def jd(cfg):
     return call
 
 
+def li_channel(cfg):
+    """JaDel channel id that posts as LI_AUTHOR. Refuses a personal profile, another page or an unhealthy channel."""
+    call = jd(cfg)
+    rows = [c for c in call("GET", "/channels", "-", "channels").get("channels", []) if c.get("provider") == "linkedin"]
+    want = cfg.get("JADEL_LINKEDIN_CHANNEL_ID")
+    hit = [c for c in rows if c.get("external_id") == LI_AUTHOR and (not want or c["id"] == want)]
+    if len(hit) != 1:
+        seen = [(c["id"], c.get("external_id"), c.get("handle")) for c in rows]
+        raise SystemExit(f"JaDel has no single LinkedIn channel posting as {LI_AUTHOR}"
+                         f"{' with id ' + want if want else ''}: {seen} — reconnect the page in JaDel; nothing sent")
+    if hit[0].get("status") != "active":
+        raise SystemExit(f"JaDel LinkedIn channel {hit[0]['id']} status {hit[0].get('status')}: "
+                         f"{hit[0].get('status_reason')} — nothing sent")
+    return hit[0]["id"]
+
+
 def li_post(e, cfg):
     call, reel, s = jd(cfg), e["reel"], steps("linkedin", e["reel"])
-    ch, text = cfg["JADEL_LINKEDIN_CHANNEL_ID"], e["linkedin"]["text"]
+    ch, text = li_channel(cfg), e["linkedin"]["text"]
     if "asset" not in s:
         check_stop()
         with open(ROOT / e["video"], "rb") as f:
@@ -396,10 +452,17 @@ def cmd_run(live, only):
         if not e:
             print(f"\n[{platform}] nothing eligible (all posted, or waiting on ready/recheck)"); continue
         ok = dry(e, platform, resume)
-        need = ["YT_CLIENT_ID", "YT_CLIENT_SECRET"] if platform == "youtube" else ["JADEL_API_KEY", "JADEL_LINKEDIN_CHANNEL_ID"]
-        miss = [k for k in need if not cfg.get(k)] + ([] if private(ENV) else [f"{ENV} missing or not 0600"])
-        if platform == "youtube" and not private(TOKEN):
-            miss.append(f"{TOKEN} missing or not 0600")
+        if platform == "youtube":
+            try:
+                miss = [] if yt_client(cfg) else [f"{CLIENT} (0600)"]
+            except SystemExit as err:
+                miss = [str(err)]
+            if not private(TOKEN):
+                miss.append(f"{TOKEN} missing or not 0600")
+            print(f"  posts as: YouTube channel {YT_CHANNEL} (checked live before the first byte)")
+        else:
+            miss = ([] if cfg.get("JADEL_API_KEY") else ["JADEL_API_KEY"]) + ([] if private(ENV) else [f"{ENV} missing or not 0600"])
+            print(f"  posts as: {LI_AUTHOR} via its JaDel channel (checked live before the first write)")
         print("  secrets:", "present" if not miss else f"MISSING {miss}")
         if not live:
             print("  DRY RUN — nothing sent (add --live)"); continue
@@ -408,6 +471,7 @@ def cmd_run(live, only):
         try:
             if platform == "youtube":
                 tok, scope = yt_token(cfg)
+                yt_channel(tok)
                 vid = yt_upload(e, tok)
                 yt_finish(e, vid, tok, scope)
             else:
@@ -419,7 +483,9 @@ def cmd_run(live, only):
 def cmd_status():
     L = ledger()
     print(f"plan {PLAN.relative_to(ROOT)} · state {HOME} · STOP {'ON' if STOP.exists() else 'off'} · "
-          f".env {'0600' if private(ENV) else 'missing/open'} · youtube token {'0600' if private(TOKEN) else 'missing'}")
+          f".env {'0600' if private(ENV) else 'missing/open'} · youtube client {'0600' if private(CLIENT) else 'missing'} · "
+          f"youtube token {'0600' if private(TOKEN) else 'missing'}\n"
+          f"targets: YouTube {YT_CHANNEL} · LinkedIn {LI_AUTHOR}")
     for platform in PLATFORMS:
         donev = [r for r in L if r.get("platform") == platform and r["step"] == "done"]
         print(f"\n{platform}: {len(donev)} done" + "".join(f"\n  {r['ts'][:16]} {r['reel']} {r.get('url')}" for r in donev))

@@ -22,6 +22,7 @@ class FakeYT:
     """Resumable session that can 'die' after the first chunk, like a network drop."""
     def __init__(self, size, die_after_first=False):
         self.size, self.got, self.die, self.calls, self.sessions = size, 0, die_after_first, [], 0
+        self.channel = "UCpTQzrZ-rUooAcwAAGy4bcw"
 
     def __call__(self, method, url, **kw):
         self.calls.append((method, url.split("?")[0]))
@@ -42,6 +43,8 @@ class FakeYT:
                 self.die = False
                 raise ConnectionError("network drop")
             return Resp(200, {"id": "VID1"}) if self.got >= self.size else Resp(308, headers={"Range": f"bytes=0-{b}"})
+        if method == "GET" and url.endswith("/channels"):
+            return Resp(200, {"items": [{"id": self.channel, "snippet": {"title": "Aktive Ukrainere dk"}}]})
         if "thumbnails/set" in url or "/captions" in url:
             return Resp(200, {})
         if method == "GET" and url.endswith("/videos"):
@@ -69,7 +72,8 @@ def x(tmp_path, monkeypatch):
     monkeypatch.setattr(xp, "ROOT", root); monkeypatch.setattr(xp, "PLAN", root / "docs/au-promo-video/xpost.json")
     monkeypatch.setattr(xp, "cover_jpeg", lambda p: b"jpg"); monkeypatch.setattr(xp.time, "sleep", lambda s: None)
     xp.HOME.mkdir(mode=0o700)
-    xp.ENV.write_text("YT_CLIENT_ID=c\nYT_CLIENT_SECRET=s\nJADEL_API_KEY=jd_sk_t\nJADEL_LINKEDIN_CHANNEL_ID=CH\n"); xp.ENV.chmod(0o600)
+    xp.ENV.write_text("JADEL_API_KEY=jd_sk_t\nJADEL_LINKEDIN_CHANNEL_ID=CH\n"); xp.ENV.chmod(0o600)
+    xp.CLIENT.write_text(json.dumps({"installed": {"client_id": "c", "client_secret": "s"}})); xp.CLIENT.chmod(0o600)
     xp.TOKEN.write_text(json.dumps({"refresh_token": "R", "scope": "youtube.upload youtube.force-ssl"})); xp.TOKEN.chmod(0o600)
     return xp, e, video
 
@@ -119,12 +123,18 @@ def test_stop_file(x, monkeypatch):
         xp.cmd_run(True, None)
 
 
+CHANNELS = [{"id": "PERSON", "provider": "linkedin", "external_id": "urn:li:person:abc", "status": "active"},
+            {"id": "CH", "provider": "linkedin", "external_id": "urn:li:organization:93636544", "status": "active"}]
+
+
 def test_linkedin_resume_uses_same_ids(x, monkeypatch):
     xp, e, _ = x
     seen, state = [], {"fail_attach": True}
 
     def fake(method, url, **kw):
         path = url.split("/api/v1")[1]; seen.append((method, path, kw.get("headers", {}).get("Idempotency-Key")))
+        if path == "/channels":
+            return Resp(200, {"channels": state.get("channels", CHANNELS)})
         if path == "/assets":
             return Resp(200, {"id": "A1"})
         if path == "/ideas":
@@ -147,3 +157,37 @@ def test_linkedin_resume_uses_same_ids(x, monkeypatch):
     assert [m + p for m, p, _ in seen].count("POST/assets") == 1 and [m + p for m, p, _ in seen].count("POST/ideas") == 1
     assert xp.ledger()[-1]["step"] == "done" and xp.ledger()[-1]["url"].startswith("https://linkedin.com")
     assert all(k for m, p, k in seen if m == "POST")                # every write carries an Idempotency-Key
+
+
+def test_youtube_refuses_another_channel(x, monkeypatch):
+    xp, e, video = x
+    fake = FakeYT(video.stat().st_size); fake.title = "T"; fake.channel = "UCpersonal"; use(monkeypatch, xp, fake)
+    with pytest.raises(SystemExit, match="not UCpTQzrZ"):
+        xp.cmd_run(True, "youtube")
+    assert xp.ledger() == [] and fake.sessions == 0
+
+
+def test_client_json_must_be_private(x, monkeypatch):
+    xp, e, _ = x
+    xp.CLIENT.chmod(0o644)
+    with pytest.raises(SystemExit, match="0600"):
+        xp.yt_client(xp.env())
+
+
+@pytest.mark.parametrize("rows", [
+    [CHANNELS[0]],                                                             # only the personal profile
+    [dict(CHANNELS[1], id="OTHER")],                                           # the page, but not the configured id
+    [dict(CHANNELS[1], status="needs_reconnect")],                             # the page, unhealthy
+])
+def test_linkedin_refuses_anything_but_the_page(x, monkeypatch, rows):
+    xp, e, _ = x
+    writes = []
+
+    def fake(method, url, **kw):
+        if url.endswith("/channels"):
+            return Resp(200, {"channels": rows})
+        writes.append(url); return Resp(200, {"id": "X"})
+    use(monkeypatch, xp, fake)
+    with pytest.raises(SystemExit):
+        xp.cmd_run(True, "linkedin")
+    assert writes == [] and xp.ledger() == []
