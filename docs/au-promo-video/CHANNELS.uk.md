@@ -71,36 +71,26 @@ reels: 11-igu, 12-workpermit (v3), 43-ad-jobs and 53-ad-ukrbiz (the last two aft
 
 ## What the owner does (exact clicks)
 
-### YouTube (once, about 15 minutes)
+### YouTube (set up 1.01.2027)
 
-Y1. https://console.cloud.google.com → project picker (top bar) → **New project** → name `au-youtube` → **Create**.
-    A separate project: the old project's consent screen belongs to another test app, and mixing them would put that
-    app's name on the sign-in and share its quota.
-Y2. ☰ → **APIs & Services** → **Library** → search «YouTube Data API v3» → **Enable**.
-Y3. ☰ → **APIs & Services** → **OAuth consent screen** → **Get started** → App name «Активні Українці uploader», your
-e-mail → **Next** → Audience **External** → **Next** → your e-mail → **Create**.
-Y4. **Audience** → **Publish app** → **Confirm** (status «In production»; in «Testing» the sign-in expires after 7 days —
-developers.google.com/identity/protocols/oauth2). No verification needed for your own use: at sign-in Google shows
-«Google hasn't verified this app» → **Advanced** → **Go to … (unsafe)**.
-Y5. **Clients** → **Create client** → Application type **Desktop app** → name `hub uploader` → **Create** →
-    **Download JSON** (file `client_secret_….json`). Put it on hub yourself, from the folder it downloaded to
-    (the secret never goes through chat):
+Done with the owner: Google Cloud project «Aktive Ukrainere» (`shaped-pride-473217-p9`), YouTube Data API v3 on,
+consent screen in production, OAuth client «YouTube uploader (hub)» (Desktop app). Scopes, exactly:
+`youtube.upload` + `youtube.readonly` — no `youtube.force-ssl`, so no captions upload and no comments through the API
+(the reels have burned-in subtitles). Files on hub, 0600, outside git: `~/.config/au-youtube/client.json` (the
+Cloud Console download, placed by the coordinator) and `~/.config/au-youtube/token.json` (written by the helper).
+
+Y6. Sign in once, on air (the owner's browser is there):
 
 ```bash
-ssh hub 'mkdir -m 700 -p ~/.au-xpost' && scp ~/Downloads/client_secret_*.json hub:.au-xpost/youtube-client.json && ssh hub 'chmod 600 ~/.au-xpost/youtube-client.json'
+cd ~/Developer/FableCut && python3 promo/publish/yt_signin.py
 ```
 
-Y6. Sign in once (from air; the tunnel carries Google's answer back to hub):
-
-```bash
-ssh -L 8765:127.0.0.1:8765 hub 'cd ~/Developer/FableCut && promo/.venv/bin/python promo/publish/xpost.py auth-youtube'
-```
-
-    Open the printed address in the browser of the Google account that manages the brand channel → when Google asks
-    «Choose an account or a brand account» pick **Aktive Ukrainere dk** (not your personal channel) →
-    **Advanced** → **Go to … (unsafe)** → tick both permissions (upload; see and edit videos and captions —
-    captions and the read-back need the second) → **Continue** → page «Готово». The terminal says «saved … (0600)» and
-    «channel: UCpTQzrZ-rUooAcwAAGy4bcw «…» — OK». If it names any other channel it deletes the token: sign in again.
+    It reads the client (air `~/.config/au-youtube/client.json` if present, else hub's, over ssh, into memory) and
+    prints one URL. In the owner's browser: choose the brand account **Aktive Ukrainere dk** → if Google shows
+    «hasn't verified this app»: **Advanced** → **Go to … (unsafe)** → allow both permissions → **Continue** → page
+    «Готово». The helper then checks the channel: anything but `UCpTQzrZ-rUooAcwAAGy4bcw` → token revoked, nothing
+    saved. On success it writes the token (0600), copies it to hub (0600, sha256 checked), deletes it on air, and hub's
+    `xpost.py check-youtube` prints «OK: token refreshes, channel UCpTQzrZ… «…»».
 
 Y7. Channel: https://studio.youtube.com → switch to **Aktive Ukrainere dk** (avatar → Switch account) →
 **Customization** → **Profile**: picture, banner, name, description, links from above (handle unchanged) → **Publish**. Then https://www.youtube.com/verify (phone) — custom thumbnails need it.

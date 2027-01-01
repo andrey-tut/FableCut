@@ -6,15 +6,20 @@ DRY RUN BY DEFAULT: nothing leaves the machine without --live.
   promo/.venv/bin/python promo/publish/xpost.py run                    # dry run: every check, the exact payloads, no calls
   promo/.venv/bin/python promo/publish/xpost.py run --live [--only youtube|linkedin]
   promo/.venv/bin/python promo/publish/xpost.py verify                 # read back every posted video (live read, no writes)
-  promo/.venv/bin/python promo/publish/xpost.py auth-youtube [--port 8765]   # one-time owner sign-in (opens a URL)
+  promo/.venv/bin/python promo/publish/xpost.py check-youtube          # refresh the token, name its channel (read only)
+  python3 promo/publish/yt_signin.py                                   # one-time owner sign-in, on air (see that file)
 
 Plan: docs/au-promo-video/xpost.json (built by xpost_texts.py). An entry goes out only when ready is true, its file still
 has the sha256 of the plan (reel 12 = v3), and the platform text exists.
 
-State, outside git, in $XPOST_HOME (default ~/.au-xpost, folder 0700):
-  youtube-client.json 0600  the Google "Desktop app" OAuth client JSON as downloaded from Cloud Console
+YouTube access, outside git, in $AU_YOUTUBE_HOME (default ~/.config/au-youtube, folder 0700):
+  client.json         0600  the Google "Desktop app" OAuth client JSON as downloaded from Cloud Console
                             (or YT_CLIENT_ID / YT_CLIENT_SECRET in .env)
-  youtube-token.json  0600  the owner's refresh token (auth-youtube writes it)
+  token.json          0600  the owner's refresh token (yt_signin.py writes it on air and moves it here)
+Scopes: youtube.upload + youtube.readonly only (owner's choice). No force-ssl → no captions.insert and no comments;
+the reels carry burned-in subtitles.
+
+Other state, outside git, in $XPOST_HOME (default ~/.au-xpost, folder 0700):
   .env                0600  JADEL_API_KEY (jd_sk_…, scopes posts:write posts:read media:write channels:read),
                             JADEL_LINKEDIN_CHANNEL_ID (optional: found by the page URN), JADEL_BASE (optional)
 
@@ -26,27 +31,27 @@ profile, another page, another channel.
   STOP                      if this file exists, nothing starts and a running job stops before its next step
 
 YouTube: resumable upload (session URL logged BEFORE bytes move; on restart the session is asked for its offset), then
-thumbnail (cover → JPEG ≤ 2 MB), captions (our SRT, language uk; needs the youtube.force-ssl scope, else skipped and
-logged), read-back of status/title. Not made for kids, language uk, category 22, public. Quota: upload ~100 units
-(own bucket), thumbnail 50, captions 400 of 10 000/day.
+thumbnail (cover → JPEG ≤ 2 MB), captions only if a token ever carries youtube.force-ssl (today it does not: skipped
+and logged), read-back of status/title. Not made for kids, language uk, category 22, public. Quota: upload ~100 units
+(own bucket), thumbnail 50 of 10 000/day.
 LinkedIn: JaDel public API (Bearer jd_sk_…, Idempotency-Key on every write): asset upload → idea → variant on the
 LinkedIn channel → attach video → schedule now → poll the variant until published/failed, read back external_url.
 """
-import datetime as dt, hashlib, html, http.server, io, json, os, pathlib, secrets, sys, time, urllib.parse
-import base64
+import datetime as dt, hashlib, io, json, os, pathlib, secrets, sys, time
 
 import requests
 
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 PLAN = ROOT / "docs" / "au-promo-video" / "xpost.json"
 HOME = pathlib.Path(os.environ.get("XPOST_HOME", pathlib.Path.home() / ".au-xpost"))
-ENV, TOKEN, LEDGER, STOP = HOME / ".env", HOME / "youtube-token.json", HOME / "ledger.jsonl", HOME / "STOP"
-CLIENT = HOME / "youtube-client.json"
+YTDIR = pathlib.Path(os.environ.get("AU_YOUTUBE_HOME", pathlib.Path.home() / ".config" / "au-youtube"))
+ENV, LEDGER, STOP = HOME / ".env", HOME / "ledger.jsonl", HOME / "STOP"
+CLIENT, TOKEN = YTDIR / "client.json", YTDIR / "token.json"
 YT_CHANNEL = "UCpTQzrZ-rUooAcwAAGy4bcw"           # «Aktive Ukrainere dk», @AktiveUkraineredk (brand account)
 LI_AUTHOR = "urn:li:organization:93636544"        # LinkedIn page «Aktive Ukrainere» — never a personal profile
 TZ = dt.timezone(dt.timedelta(hours=1))   # Copenhagen winter time; the day boundary only gates "one per day"
 YT_API, YT_UP = "https://www.googleapis.com/youtube/v3", "https://www.googleapis.com/upload/youtube/v3"
-SCOPES = ["https://www.googleapis.com/auth/youtube.upload", "https://www.googleapis.com/auth/youtube.force-ssl"]
+SCOPES = ["https://www.googleapis.com/auth/youtube.upload", "https://www.googleapis.com/auth/youtube.readonly"]
 CHUNK = 8 * 1024 * 1024   # multiple of 256 KiB, as the resumable protocol requires
 PLATFORMS = ("youtube", "linkedin")
 
@@ -165,13 +170,13 @@ def next_entry(platform):
 
 def yt_token(cfg):
     if not private(TOKEN):
-        raise SystemExit(f"{TOKEN} missing or not 0600: run auth-youtube first")
+        raise SystemExit(f"{TOKEN} missing or not 0600: run yt_signin.py on air first")
     t = json.loads(TOKEN.read_text()); cid, csec = yt_client(cfg)
     r = requests.post("https://oauth2.googleapis.com/token", timeout=30, data={
         "client_id": cid, "client_secret": csec,
         "refresh_token": t["refresh_token"], "grant_type": "refresh_token"})
     if r.status_code != 200:
-        raise SystemExit(f"YouTube token refresh failed {r.status_code}: {r.text[:300]} — run auth-youtube again")
+        raise SystemExit(f"YouTube token refresh failed {r.status_code}: {r.text[:300]} — run yt_signin.py on air again")
     j = r.json()
     return j["access_token"], t.get("scope", j.get("scope", ""))
 
@@ -183,8 +188,8 @@ def yt_channel(tok):
     items = r.json().get("items", []) if r.status_code == 200 else []
     got = [(i["id"], i.get("snippet", {}).get("title", "")) for i in items]
     if [g[0] for g in got] != [YT_CHANNEL]:
-        raise SystemExit(f"YouTube token is for {got or r.status_code}, not {YT_CHANNEL} — run auth-youtube and pick "
-                         f"«Aktive Ukrainere dk» at sign-in; nothing sent")
+        raise SystemExit(f"YouTube token is for {got or r.status_code}, not {YT_CHANNEL} — run yt_signin.py on air and "
+                         f"pick «Aktive Ukrainere dk» at sign-in; nothing sent")
     return got[0]
 
 
@@ -279,7 +284,8 @@ def yt_finish(e, vid, tok, scope):
         if not e.get("srt"):
             log(platform="youtube", reel=e["reel"], step="captions", ok=True, note="no voice, no captions")
         elif "youtube.force-ssl" not in scope:
-            log(platform="youtube", reel=e["reel"], step="captions", ok=False, note="token has no youtube.force-ssl scope")
+            log(platform="youtube", reel=e["reel"], step="captions", ok=True,
+                note="not sent: scopes are upload+readonly by the owner's choice; subtitles are burned in")
         else:
             meta = json.dumps({"snippet": {"videoId": vid, "language": "uk", "name": "Українська", "isDraft": False}})
             bnd = "xpost" + secrets.token_hex(8)
@@ -296,54 +302,6 @@ def yt_finish(e, vid, tok, scope):
     log(platform="youtube", reel=e["reel"], step="done" if ok else "readback_mismatch", video_id=vid,
         url=yt_url(e, vid), privacy=st.get("privacyStatus"), upload=st.get("uploadStatus"),
         kids=st.get("selfDeclaredMadeForKids"), title_ok=sn.get("title") == e["youtube"]["title"])
-
-
-def auth_youtube(port):
-    cfg = env(); client = yt_client(cfg)
-    if not client:
-        raise SystemExit(f"put the Google Desktop-app client JSON at {CLIENT} (chmod 600) first")
-    cid, csec = client
-    verifier = secrets.token_urlsafe(64)
-    challenge = base64.urlsafe_b64encode(hashlib.sha256(verifier.encode()).digest()).rstrip(b"=").decode()
-    state, redirect = secrets.token_urlsafe(16), f"http://127.0.0.1:{port}"
-    url = "https://accounts.google.com/o/oauth2/v2/auth?" + urllib.parse.urlencode({
-        "client_id": cid, "redirect_uri": redirect, "response_type": "code", "scope": " ".join(SCOPES),
-        "access_type": "offline", "prompt": "consent", "state": state, "code_challenge": challenge,
-        "code_challenge_method": "S256"})
-    print("Open this in the browser of the Google account that owns the channel:\n\n" + url + "\n")
-    got = {}
-
-    class H(http.server.BaseHTTPRequestHandler):
-        def do_GET(self):
-            q = urllib.parse.parse_qs(urllib.parse.urlparse(self.path).query)
-            got.update({k: v[0] for k, v in q.items()})
-            self.send_response(200); self.send_header("Content-Type", "text/html; charset=utf-8"); self.end_headers()
-            self.wfile.write("<p>Готово, це вікно можна закрити.</p>".encode())
-
-        def log_message(self, *a):
-            pass
-    srv = http.server.HTTPServer(("127.0.0.1", port), H)
-    while "code" not in got and "error" not in got:
-        srv.handle_request()
-    if got.get("state") != state or "code" not in got:
-        raise SystemExit(f"sign-in failed: {html.escape(str(got.get('error', 'state mismatch')))}")
-    r = requests.post("https://oauth2.googleapis.com/token", timeout=30, data={
-        "client_id": cid, "client_secret": csec, "code": got["code"],
-        "code_verifier": verifier, "redirect_uri": redirect, "grant_type": "authorization_code"})
-    j = r.json()
-    if "refresh_token" not in j:
-        raise SystemExit(f"no refresh token: {r.status_code} {str(j)[:300]}")
-    HOME.mkdir(mode=0o700, exist_ok=True)
-    fd = os.open(TOKEN, os.O_WRONLY | os.O_CREAT | os.O_TRUNC, 0o600)
-    with os.fdopen(fd, "w") as f:
-        json.dump({"refresh_token": j["refresh_token"], "scope": j.get("scope", ""),
-                   "created": dt.datetime.now(TZ).isoformat()}, f)
-    print(f"saved {TOKEN} (0600), scopes: {j.get('scope')}")
-    try:
-        print("channel: %s «%s» — OK, the uploader will post here" % yt_channel(j["access_token"]))
-    except SystemExit as err:
-        TOKEN.unlink()
-        raise SystemExit(f"{err}\n(token removed; sign in again and choose the brand channel)")
 
 
 # ---------- LinkedIn via JaDel ----------
@@ -432,7 +390,7 @@ def dry(e, platform, resume):
         print("   ", json.dumps({**b, "snippet": {**b["snippet"], "description": b["snippet"]["description"][:120] + "…"}},
                                 ensure_ascii=False))
         print(f"  then: PUT bytes in {CHUNK // 1048576} MiB chunks · thumbnails.set ← {e['cover']} (JPEG ≤ 2 MB) · "
-              f"captions.insert ← {e['srt'] or 'none (no voice)'} · videos.list read-back"
+              f"captions: not sent (no force-ssl scope; burned-in subtitles) · videos.list read-back"
               + (" · LONG-FORM (16:9): the Shorts link to it as «related video» (set in YouTube Studio)" if e.get("longform") else ""))
     else:
         print("  JaDel: POST /assets (video) → POST /ideas → POST /ideas/{id}/variants {channel_id} → "
@@ -525,8 +483,12 @@ def main():
         cmd_status()
     elif cmd == "verify":
         cmd_verify()
+    elif cmd == "check-youtube":
+        tok, scope = yt_token(env())
+        cid, title = yt_channel(tok)
+        print(f"OK: token refreshes, channel {cid} «{title}», scopes: {scope}")
     elif cmd == "auth-youtube":
-        auth_youtube(int(a[a.index("--port") + 1]) if "--port" in a else 8765)
+        raise SystemExit("sign-in moved to promo/publish/yt_signin.py (run it on air)")
     else:
         raise SystemExit(__doc__)
 

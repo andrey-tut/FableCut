@@ -28,7 +28,7 @@ class FakeYT:
         self.calls.append((method, url.split("?")[0]))
         h = kw.get("headers", {})
         if "oauth2" in url:
-            return Resp(200, {"access_token": "AT", "scope": "youtube.upload youtube.force-ssl"})
+            return Resp(200, {"access_token": "AT", "scope": "youtube.upload youtube.readonly"})
         if method == "POST" and url.endswith("uploadType=resumable&part=snippet,status"):
             self.sessions += 1
             return Resp(200, headers={"Location": "https://up/session1"})
@@ -45,7 +45,8 @@ class FakeYT:
             return Resp(200, {"id": "VID1"}) if self.got >= self.size else Resp(308, headers={"Range": f"bytes=0-{b}"})
         if method == "GET" and url.endswith("/channels"):
             return Resp(200, {"items": [{"id": self.channel, "snippet": {"title": "Aktive Ukrainere dk"}}]})
-        if "thumbnails/set" in url or "/captions" in url:
+        assert "/captions" not in url, "captions must not be sent without force-ssl"
+        if "thumbnails/set" in url:
             return Resp(200, {})
         if method == "GET" and url.endswith("/videos"):
             return Resp(200, {"items": [{"status": {"privacyStatus": "public", "uploadStatus": "processed",
@@ -58,6 +59,7 @@ class FakeYT:
 @pytest.fixture
 def x(tmp_path, monkeypatch):
     monkeypatch.setenv("XPOST_HOME", str(tmp_path / "home"))
+    monkeypatch.setenv("AU_YOUTUBE_HOME", str(tmp_path / "yt"))
     import xpost
     xp = importlib.reload(xpost)
     root = tmp_path / "repo"; (root / "docs/au-promo-video").mkdir(parents=True); (root / "v").mkdir()
@@ -71,10 +73,10 @@ def x(tmp_path, monkeypatch):
     (root / "docs/au-promo-video/xpost.json").write_text(json.dumps({"reels": [e]}))
     monkeypatch.setattr(xp, "ROOT", root); monkeypatch.setattr(xp, "PLAN", root / "docs/au-promo-video/xpost.json")
     monkeypatch.setattr(xp, "cover_jpeg", lambda p: b"jpg"); monkeypatch.setattr(xp.time, "sleep", lambda s: None)
-    xp.HOME.mkdir(mode=0o700)
+    xp.HOME.mkdir(mode=0o700); xp.YTDIR.mkdir(mode=0o700)
     xp.ENV.write_text("JADEL_API_KEY=jd_sk_t\nJADEL_LINKEDIN_CHANNEL_ID=CH\n"); xp.ENV.chmod(0o600)
     xp.CLIENT.write_text(json.dumps({"installed": {"client_id": "c", "client_secret": "s"}})); xp.CLIENT.chmod(0o600)
-    xp.TOKEN.write_text(json.dumps({"refresh_token": "R", "scope": "youtube.upload youtube.force-ssl"})); xp.TOKEN.chmod(0o600)
+    xp.TOKEN.write_text(json.dumps({"refresh_token": "R", "scope": "youtube.upload youtube.readonly"})); xp.TOKEN.chmod(0o600)
     return xp, e, video
 
 
