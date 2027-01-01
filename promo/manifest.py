@@ -48,7 +48,7 @@ CAL = [
     ("2027-01-03", "42-ad-flights", ("fb", "channel", "group"), None,
      "Fares on #/flights: London (STN), Warsaw, Kaunas, Edinburgh, Milan (BGY) one way from CPH still from 112 kr (112,05 kr on 28.12, Ryanair). The texts name all five — if one is gone, tell the coordinator before posting. Rome and Paris are not named."),
     ("2027-01-04", "43-ad-jobs", ("fb", "channel", "group"), None,
-     "Count in #/jobs chip «Без данської» still at least 800 (jobs_no_danish, 27.12). Monday: «AU · post · jobs» 09:00 in topic 9 — keep this post at least 90 minutes away from it."),
+     "Count in #/jobs chip «Без данської» still at least 700 (770 on 1.01; reel v2 re-voiced to «понад 700», owner 1.01). Monday: «AU · post · jobs» 09:00 in topic 9 — keep this post at least 90 minutes away from it."),
     ("2027-01-05", "44-ad-housing", ("fb", "channel", "group"), None,
      "Housing on #/housing (BoligPortal): Horsens 57 m² 2 960 kr, Frederikshavn 55 m² 3 100 kr, Randers 66 m² 3 200 kr (27.12) — if a listing is gone or the price changed, update facts in posts.py and SOCIAL §44 first."),
     ("2027-01-06", "53-ad-ukrbiz", ("fb", "channel", "group"), None,
@@ -156,7 +156,7 @@ def relabel(url, num, label):
 
 
 # Group ad reels the owner posts himself (brief 29.12): drafts, never in the manifest.
-NOT_IN_MANIFEST = {"54-ad-work-home", "55-ad-fly-events", "56-ad-firms-deals"}
+NOT_IN_MANIFEST = {"54-ad-work-home", "55-ad-fly-events", "56-ad-firms-deals", "60-longform-app"}   # 60: 16:9 YouTube film, not a reel
 
 
 def catalog(soc, posts):

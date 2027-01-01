@@ -350,47 +350,7 @@ IGU — це два роки роботи в данській компанії, 
 
 **LinkedIn**: skip — not a work topic (LinkedIn: jobs, work permit, IGU, diploma, Ukrainian companies, statistics)
 
-## 13. 43-ad-jobs — ready: no
-`promo/pilots/43-ad-jobs/out/au-43-ad-jobs.mp4` · 28.44 s · sha256 edbf381a0f22
-
-> Recheck: NOT TRUE NOW — live 01.01.2027 22:38 (QA 062): chip «Без данської» = 770, the video says «понад 800». Post only if the count is back ≥ 800 (then set ready, the new date in asof and the LinkedIn text), or re-voice with «понад 700»
-
-**YouTube title** (66): Робота в Данії без данської: понад 800 вакансій, назви українською
-
-**YouTube description**
-
-```
-У застосунку «Активні Українці» понад 800 вакансій у фільтрі «Без данської» — оголошення, де данську не вимагають або не згадують.
-
-Склад, кухня, прибирання, виробництво, офіс, IT.
-Назва кожної українською, поруч оригінал.
-Вкажіть своє місто — найближчі будуть зверху.
-
-Відкрийте в Telegram: https://t.me/ActiveUkrainians_bot?startapp=jobs_nodanish__syt43
-У Shorts посилання не натискається: скопіюйте його або знайдіть у Telegram ＠ActiveUkrainians_bot. Посилання, яке відкривається одним дотиком, — у профілі каналу.
-
-Кількість станом на 27.12.2026.
-
-#українцівданії #данія #роботавданії
-```
-
-**LinkedIn**
-
-```
-Робота в Данії без данської мови — реальна. У застосунку «Активні Українці» понад 800 вакансій у фільтрі «Без данської»: оголошення, де данську не вимагають або не згадують.
-
-– склад, кухня, прибирання, виробництво, офіс, IT
-– назва кожної вакансії українською, поруч оригінал
-– вкажіть своє місто — найближчі будуть зверху
-
-Не чекайте, поки вивчите мову. Вакансії — у Telegram: https://t.me/ActiveUkrainians_bot?startapp=jobs_nodanish__sli43
-
-Кількість станом на 27.12.2026.
-
-#роботавданії #Данія #українцівданії #вакансії
-```
-
-## 14. 44-ad-housing — ready: no
+## 13. 44-ad-housing — ready: no
 `promo/pilots/44-ad-housing/out/au-44-ad-housing.mp4` · 26.77 s · sha256 a6ac0ab21f5e
 
 > Recheck: NOT TRUE NOW — live 01.01.2027 22:38 (QA 062, #/housing, 2-кімнатна, cheapest first): the three 27.12 listings shown (Horsens 57 m² 2 960 kr, Frederikshavn 3 100 kr, Randers 3 200 kr) are gone; cheapest 2-room is 3 275 kr, then Randers 3 365, Horsens 42 m² 3 672. Needs a new cut with current listings
@@ -417,7 +377,7 @@ IGU — це два роки роботи в данській компанії, 
 
 **LinkedIn**: skip — not a work topic (LinkedIn: jobs, work permit, IGU, diploma, Ukrainian companies, statistics)
 
-## 15. 53-ad-ukrbiz — ready: yes
+## 14. 53-ad-ukrbiz — ready: yes
 `promo/pilots/53-ad-ukrbiz/out/au-53-ad-ukrbiz.mp4` · 26.74 s · sha256 43730678cf6c
 
 > Recheck: Live 01.01.2027 22:38 (QA 062, #/ukrbiz): «Знайдено 516» ≥ the 513 the video shows (dated 28.12); our text now says «понад 500» so it stays true
@@ -457,6 +417,46 @@ IGU — це два роки роботи в данській компанії, 
 Станом на 28.12.2026.
 
 #українськийбізнес #Данія #українцівданії #малийбізнес
+```
+
+## 15. 43-ad-jobs — ready: yes
+`promo/pilots/43-ad-jobs/out/au-43-ad-jobs.mp4` · 25.9 s · sha256 2a8083ac80f5
+
+> Recheck: v2 1.01.2027: re-voiced «понад 700» (owner's yes) — live 22:50 QA 062: chip «Без данської» 770; searches in it: склад 37, кухня 85, прибирання 56, виробництво 90, офіс 9, IT 84. Re-read if it drops near 700
+
+**YouTube title** (66): Робота в Данії без данської: понад 700 вакансій, назви українською
+
+**YouTube description**
+
+```
+У застосунку «Активні Українці» понад 700 вакансій у фільтрі «Без данської» — оголошення, де данську не вимагають або не згадують.
+
+Склад, кухня, прибирання, виробництво, офіс, IT.
+Назва кожної українською, поруч оригінал.
+Вкажіть своє місто — найближчі будуть зверху.
+
+Відкрийте в Telegram: https://t.me/ActiveUkrainians_bot?startapp=jobs_nodanish__syt43
+У Shorts посилання не натискається: скопіюйте його або знайдіть у Telegram ＠ActiveUkrainians_bot. Посилання, яке відкривається одним дотиком, — у профілі каналу.
+
+Кількість станом на 01.01.2027.
+
+#українцівданії #данія #роботавданії
+```
+
+**LinkedIn**
+
+```
+Робота в Данії без данської мови — реальна. У застосунку «Активні Українці» понад 700 вакансій у фільтрі «Без данської»: оголошення, де данську не вимагають або не згадують.
+
+– склад, кухня, прибирання, виробництво, офіс, IT
+– назва кожної вакансії українською, поруч оригінал
+– вкажіть своє місто — найближчі будуть зверху
+
+Не чекайте, поки вивчите мову. Вакансії — у Telegram: https://t.me/ActiveUkrainians_bot?startapp=jobs_nodanish__sli43
+
+Кількість станом на 01.01.2027.
+
+#роботавданії #Данія #українцівданії #вакансії
 ```
 
 ## Skipped

@@ -403,7 +403,7 @@
     "path": "/Users/mac/Developer/FableCut/promo/pilots/12-workpermit/out/au-12-workpermit.mp4",
     "bytes": 4085549,
     "sha256": "0104798a6a4f30a4b633eeb2d4d87e2ef9aa05db4fe8599f88dd8d9c16d2d812",
-    "duration_s": 30.8
+    "duration_s": 26.63
    },
    "cover": {
     "path": "/Users/mac/Developer/FableCut/promo/pilots/12-workpermit/out/au-12-workpermit-cover.png",
@@ -837,25 +837,25 @@
    "condition": null,
    "video": {
     "path": "/Users/mac/Developer/FableCut/promo/pilots/43-ad-jobs/out/au-43-ad-jobs.mp4",
-    "bytes": 6800260,
-    "sha256": "edbf381a0f2269f157c0125c7e492b18ffa6f8cfb274b0af96f5b1d4ca42b34e",
-    "duration_s": 28.44
+    "bytes": 6649240,
+    "sha256": "2a8083ac80f510386b6fc538e2069e9dd643b5f1a7086e6ac5ff2c25a6d39f3a",
+    "duration_s": 25.9
    },
    "cover": {
     "path": "/Users/mac/Developer/FableCut/promo/pilots/43-ad-jobs/out/au-43-ad-jobs-cover.png",
-    "bytes": 2048074,
-    "sha256": "7c4a309d83625ce4ebb04f49d0e5847507c530a39bbd53ec4d86ac8181ad50b5"
+    "bytes": 2045273,
+    "sha256": "32b4da881bae39ac8898305b06d8a0cc0f67446e2d9323ef592a8e1213cd0318"
    },
    "srt": {
     "path": "/Users/mac/Developer/FableCut/promo/pilots/43-ad-jobs/out/au-43-ad-jobs.srt",
     "bytes": 1235,
-    "sha256": "a36f46965a1aa28bd868c630fec3617dd88be3c7a203a192cfdd681cb07a1d46"
+    "sha256": "ceeae8ba0f69b84bf4154c0ed6e3e91dc303e3c1a62c7e36cf4025bc0cc6d9ec"
    },
-   "recheck_on_the_day": "Count in #/jobs chip «Без данської» still at least 800 (jobs_no_danish, 27.12). Monday: «AU · post · jobs» 09:00 in topic 9 — keep this post at least 90 minutes away from it.",
+   "recheck_on_the_day": "Count in #/jobs chip «Без данської» still at least 700 (770 on 1.01; reel v2 re-voiced to «понад 700», owner 1.01). Monday: «AU · post · jobs» 09:00 in topic 9 — keep this post at least 90 minutes away from it.",
    "places": {
     "facebook": {
-     "title": "Без данської роботи не знайти? 800+ вакансій",
-     "description": "Без данської роботи не знайти? Подивіться самі 💼\n\nУ застосунку понад 800 вакансій у фільтрі «Без данської» — оголошення, де данську не вимагають або не згадують.\n\n– склад, кухня, прибирання, виробництво, офіс, IT\n– назва кожної українською, поруч оригінал\n– вкажіть своє місто — найближчі будуть зверху\n\nНе чекайте, поки вивчите мову. Кількість станом на 27.12.2026.\n\nЯку роботу шукаєте? 👇\n\n#українцівданії #данія #роботавданії",
+     "title": "Без данської роботи не знайти? 700+ вакансій",
+     "description": "Без данської роботи не знайти? Подивіться самі 💼\n\nУ застосунку понад 700 вакансій у фільтрі «Без данської» — оголошення, де данську не вимагають або не згадують.\n\n– склад, кухня, прибирання, виробництво, офіс, IT\n– назва кожної українською, поруч оригінал\n– вкажіть своє місто — найближчі будуть зверху\n\nНе чекайте, поки вивчите мову. Кількість станом на 01.01.2027.\n\nЯку роботу шукаєте? 👇\n\n#українцівданії #данія #роботавданії",
      "first_comment": "Вакансії без данської — відкривається в Telegram 👉 https://t.me/ActiveUkrainians_bot?startapp=jobs_nodanish__sfb43",
      "link": "https://t.me/ActiveUkrainians_bot?startapp=jobs_nodanish__sfb43",
      "src": "jobs_nodanish__sfb43",
@@ -863,7 +863,7 @@
     },
     "telegram_channel": {
      "parse_mode": "HTML",
-     "text_html": "💼 <b>Без данської роботи не знайти? Подивіться самі.</b>\n\nПонад 800 вакансій у фільтрі «Без данської» — оголошення, де данську не вимагають або не згадують.\n\n• склад, кухня, прибирання, виробництво, офіс, IT\n• назва кожної українською, поруч оригінал\n• вкажіть своє місто — найближчі будуть зверху\n\nКількість станом на 27.12.2026.\n\nЯку роботу шукаєте?",
+     "text_html": "💼 <b>Без данської роботи не знайти? Подивіться самі.</b>\n\nПонад 700 вакансій у фільтрі «Без данської» — оголошення, де данську не вимагають або не згадують.\n\n• склад, кухня, прибирання, виробництво, офіс, IT\n• назва кожної українською, поруч оригінал\n• вкажіть своє місто — найближчі будуть зверху\n\nКількість станом на 01.01.2027.\n\nЯку роботу шукаєте?",
      "reply_markup": {
       "inline_keyboard": [
        [
@@ -881,13 +881,13 @@
      "link": "https://t.me/ActiveUkrainians_bot/app?startapp=jobs_nodanish__sch43",
      "src": "jobs_nodanish__sch43",
      "live_facts": {
-      "jobs_no_danish": "800 (as of 27.12.2026; app #/jobs chip «Без данської» (GET /api/v1/jobs english_total))",
-      "as_of": "27.12.2026 (as of 27.12.2026; date of the count)"
+      "jobs_no_danish": "700 (as of 01.01.2027; app #/jobs chip «Без данської» (770 live 1.01 22:50, QA 062; reel re-voiced to «понад 700»))",
+      "as_of": "01.01.2027 (as of 01.01.2027; date of the count)"
      }
     },
     "telegram_group": {
      "parse_mode": "HTML",
-     "text_html": "💼 <b>Без данської роботи не знайти? Подивіться самі.</b>\n\nПонад 800 вакансій у фільтрі «Без данської» — оголошення, де данську не вимагають або не згадують.\n\n• склад, кухня, прибирання, виробництво, офіс, IT\n• назва кожної українською, поруч оригінал\n• вкажіть своє місто — найближчі будуть зверху\n\nКількість станом на 27.12.2026.\n\nЯку роботу шукаєте?",
+     "text_html": "💼 <b>Без данської роботи не знайти? Подивіться самі.</b>\n\nПонад 700 вакансій у фільтрі «Без данської» — оголошення, де данську не вимагають або не згадують.\n\n• склад, кухня, прибирання, виробництво, офіс, IT\n• назва кожної українською, поруч оригінал\n• вкажіть своє місто — найближчі будуть зверху\n\nКількість станом на 01.01.2027.\n\nЯку роботу шукаєте?",
      "reply_markup": {
       "inline_keyboard": [
        [
@@ -905,8 +905,8 @@
      "link": "https://t.me/ActiveUkrainians_bot/app?startapp=jobs_nodanish__sgr43",
      "src": "jobs_nodanish__sgr43",
      "live_facts": {
-      "jobs_no_danish": "800 (as of 27.12.2026; app #/jobs chip «Без данської» (GET /api/v1/jobs english_total))",
-      "as_of": "27.12.2026 (as of 27.12.2026; date of the count)"
+      "jobs_no_danish": "700 (as of 01.01.2027; app #/jobs chip «Без данської» (770 live 1.01 22:50, QA 062; reel re-voiced to «понад 700»))",
+      "as_of": "01.01.2027 (as of 01.01.2027; date of the count)"
      }
     }
    }
@@ -2466,7 +2466,7 @@
   {
    "reel": "43-ad-jobs",
    "topic": "Робота без данської",
-   "fb_title": "Без данської роботи не знайти? 800+ вакансій",
+   "fb_title": "Без данської роботи не знайти? 700+ вакансій",
    "section": "jobs_nodanish",
    "scheduled": "2027-01-04"
   },

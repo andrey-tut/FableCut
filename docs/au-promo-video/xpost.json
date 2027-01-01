@@ -453,40 +453,6 @@
   },
   {
    "order": 13,
-   "reel": "43-ad-jobs",
-   "longform": false,
-   "ready": false,
-   "recheck": "NOT TRUE NOW — live 01.01.2027 22:38 (QA 062): chip «Без данської» = 770, the video says «понад 800». Post only if the count is back ≥ 800 (then set ready, the new date in asof and the LinkedIn text), or re-voice with «понад 700»",
-   "video": "promo/pilots/43-ad-jobs/out/au-43-ad-jobs.mp4",
-   "sha256": "edbf381a0f2269f157c0125c7e492b18ffa6f8cfb274b0af96f5b1d4ca42b34e",
-   "duration_s": 28.44,
-   "size": [
-    1080,
-    1920
-   ],
-   "cover": "promo/pilots/43-ad-jobs/out/au-43-ad-jobs-cover.png",
-   "srt": "promo/pilots/43-ad-jobs/out/au-43-ad-jobs.srt",
-   "youtube": {
-    "title": "Робота в Данії без данської: понад 800 вакансій, назви українською",
-    "description": "У застосунку «Активні Українці» понад 800 вакансій у фільтрі «Без данської» — оголошення, де данську не вимагають або не згадують.\n\nСклад, кухня, прибирання, виробництво, офіс, IT.\nНазва кожної українською, поруч оригінал.\nВкажіть своє місто — найближчі будуть зверху.\n\nВідкрийте в Telegram: https://t.me/ActiveUkrainians_bot?startapp=jobs_nodanish__syt43\nУ Shorts посилання не натискається: скопіюйте його або знайдіть у Telegram ＠ActiveUkrainians_bot. Посилання, яке відкривається одним дотиком, — у профілі каналу.\n\nКількість станом на 27.12.2026.\n\n#українцівданії #данія #роботавданії",
-    "tags": [
-     "українцівданії",
-     "данія",
-     "роботавданії"
-    ],
-    "link": "https://t.me/ActiveUkrainians_bot?startapp=jobs_nodanish__syt43",
-    "category_id": "22",
-    "language": "uk",
-    "made_for_kids": false,
-    "privacy": "public"
-   },
-   "linkedin": {
-    "text": "Робота в Данії без данської мови — реальна. У застосунку «Активні Українці» понад 800 вакансій у фільтрі «Без данської»: оголошення, де данську не вимагають або не згадують.\n\n– склад, кухня, прибирання, виробництво, офіс, IT\n– назва кожної вакансії українською, поруч оригінал\n– вкажіть своє місто — найближчі будуть зверху\n\nНе чекайте, поки вивчите мову. Вакансії — у Telegram: https://t.me/ActiveUkrainians_bot?startapp=jobs_nodanish__sli43\n\nКількість станом на 27.12.2026.\n\n#роботавданії #Данія #українцівданії #вакансії",
-    "link": "https://t.me/ActiveUkrainians_bot?startapp=jobs_nodanish__sli43"
-   }
-  },
-  {
-   "order": 14,
    "reel": "44-ad-housing",
    "longform": false,
    "ready": false,
@@ -519,7 +485,7 @@
    }
   },
   {
-   "order": 15,
+   "order": 14,
    "reel": "53-ad-ukrbiz",
    "longform": false,
    "ready": true,
@@ -550,6 +516,40 @@
    "linkedin": {
     "text": "Українських фірм у Данії більше, ніж здається. У застосунку «Активні Українці» — понад 500 українських фірм: кафе, бʼюті, автосервіс та інші послуги.\n\n– напишіть, що треба, і своє місто — найближчі будуть зверху\n– після авторизації дзвоніть або пишіть просто з картки\n– немає української фірми поруч — застосунок покаже всі фірми поруч\n\nМаєте фірму в Данії? Додайте її безкоштовно, щоб вас знаходили українці поруч: https://t.me/ActiveUkrainians_bot?startapp=ukrbiz__sli53\n\nСтаном на 28.12.2026.\n\n#українськийбізнес #Данія #українцівданії #малийбізнес",
     "link": "https://t.me/ActiveUkrainians_bot?startapp=ukrbiz__sli53"
+   }
+  },
+  {
+   "order": 15,
+   "reel": "43-ad-jobs",
+   "longform": false,
+   "ready": true,
+   "recheck": "v2 1.01.2027: re-voiced «понад 700» (owner's yes) — live 22:50 QA 062: chip «Без данської» 770; searches in it: склад 37, кухня 85, прибирання 56, виробництво 90, офіс 9, IT 84. Re-read if it drops near 700",
+   "video": "promo/pilots/43-ad-jobs/out/au-43-ad-jobs.mp4",
+   "sha256": "2a8083ac80f510386b6fc538e2069e9dd643b5f1a7086e6ac5ff2c25a6d39f3a",
+   "duration_s": 25.9,
+   "size": [
+    1080,
+    1920
+   ],
+   "cover": "promo/pilots/43-ad-jobs/out/au-43-ad-jobs-cover.png",
+   "srt": "promo/pilots/43-ad-jobs/out/au-43-ad-jobs.srt",
+   "youtube": {
+    "title": "Робота в Данії без данської: понад 700 вакансій, назви українською",
+    "description": "У застосунку «Активні Українці» понад 700 вакансій у фільтрі «Без данської» — оголошення, де данську не вимагають або не згадують.\n\nСклад, кухня, прибирання, виробництво, офіс, IT.\nНазва кожної українською, поруч оригінал.\nВкажіть своє місто — найближчі будуть зверху.\n\nВідкрийте в Telegram: https://t.me/ActiveUkrainians_bot?startapp=jobs_nodanish__syt43\nУ Shorts посилання не натискається: скопіюйте його або знайдіть у Telegram ＠ActiveUkrainians_bot. Посилання, яке відкривається одним дотиком, — у профілі каналу.\n\nКількість станом на 01.01.2027.\n\n#українцівданії #данія #роботавданії",
+    "tags": [
+     "українцівданії",
+     "данія",
+     "роботавданії"
+    ],
+    "link": "https://t.me/ActiveUkrainians_bot?startapp=jobs_nodanish__syt43",
+    "category_id": "22",
+    "language": "uk",
+    "made_for_kids": false,
+    "privacy": "public"
+   },
+   "linkedin": {
+    "text": "Робота в Данії без данської мови — реальна. У застосунку «Активні Українці» понад 700 вакансій у фільтрі «Без данської»: оголошення, де данську не вимагають або не згадують.\n\n– склад, кухня, прибирання, виробництво, офіс, IT\n– назва кожної вакансії українською, поруч оригінал\n– вкажіть своє місто — найближчі будуть зверху\n\nНе чекайте, поки вивчите мову. Вакансії — у Telegram: https://t.me/ActiveUkrainians_bot?startapp=jobs_nodanish__sli43\n\nКількість станом на 01.01.2027.\n\n#роботавданії #Данія #українцівданії #вакансії",
+    "link": "https://t.me/ActiveUkrainians_bot?startapp=jobs_nodanish__sli43"
    }
   }
  ]

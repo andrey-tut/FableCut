@@ -474,9 +474,9 @@ POSTS = [
          "• вкажіть своє місто — найближчі будуть зверху\n\n"
          "Кількість станом на {as_of}.\n\n"
          "Яку роботу шукаєте?"),
-     "stories": "💼 Понад 800 вакансій у Данії без данської, назви українською. Дивіться у @ActiveUkrainians_bot",
-     "facts": {"jobs_no_danish": {"value": "800", "as_of": "27.12.2026", "source": "app #/jobs chip «Без данської» (GET /api/v1/jobs english_total)"},
-               "as_of": {"value": "27.12.2026", "as_of": "27.12.2026", "source": "date of the count"}},
+     "stories": "💼 Понад 700 вакансій у Данії без данської, назви українською. Дивіться у @ActiveUkrainians_bot",
+     "facts": {"jobs_no_danish": {"value": "700", "as_of": "01.01.2027", "source": "app #/jobs chip «Без данської» (770 live 1.01 22:50, QA 062; reel re-voiced to «понад 700»)"},
+               "as_of": {"value": "01.01.2027", "as_of": "01.01.2027", "source": "date of the count"}},
      "placement": {"topic": "jobs (9)", "when": "4.01 (calendar, Monday — keep ≥90 min from the «AU · post · jobs» 09:00 post)",
                    "channel": "yes, same text + video", "stories": "video + stories text"},
      "source": "au-ads ad-v4/jobs text"},

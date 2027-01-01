@@ -1,51 +1,52 @@
 {
  "file": "au-43-ad-jobs.mp4",
- "size_mb": 6.8,
- "duration": 28.44,
- "asr_final_4o": "Без данської роботи не знайти? У застосунку понад вісімсот вакансій із фільтром без данської. Склад, кухня, прибирання, виробництво. І навіть офіс та айті. Назва кожної українською, поруч оригінал. Скажіть своє місто і найближчі будуть зверху. Не чекайте, поки вивчите мову. Тисніть кнопку і дивіться вакансії.",
- "asr_ratio": 0.945,
- "vo_silences_over_0.6s": 3,
+ "size_mb": 6.65,
+ "duration": 25.9,
+ "asr_model": "gpt-4o-transcribe",
+ "asr_final_4o": "Без данської роботи не знайти? У застосунку понад сімсот вакансій із фільтром без данської: склад, кухня, прибирання, виробництво. І навіть офіс та ІТ. Назва кожної українською, поруч оригінал. Вкажіть своє місто, і найближче буде зверху. Не чекайте, поки вивчите мову. Тисніть кнопку і дивіться вакансії.",
+ "asr_ratio": 0.923,
+ "vo_silences_over_0.6s": 0,
  "loudness_lufs": -14.4,
  "true_peak_db": -1.28,
  "sync_check": [
   {
    "word": "знайти?",
-   "t": 2.53,
-   "frame": "sync-w4-2.53.png",
-   "audio_window": "1.63-3.23",
-   "heard": "Děkuju.",
-   "word_heard_in_window": false
+   "t": 2.47,
+   "frame": "sync-w4-2.47.png",
+   "audio_window": "1.57-3.17",
+   "heard": "Ote neznajty?",
+   "word_heard_in_window": true
   },
   {
    "word": "застосунку —",
-   "t": 3.67,
-   "frame": "sync-w6-3.67.png",
-   "audio_window": "2.77-4.37",
-   "heard": "Uza stosunku!",
+   "t": 3.63,
+   "frame": "sync-w6-3.63.png",
+   "audio_window": "2.73-4.33",
+   "heard": "Uzas stosunku.",
    "word_heard_in_window": true
   },
   {
    "word": "«Без",
-   "t": 7.17,
-   "frame": "sync-w12-7.17.png",
-   "audio_window": "6.26-7.87",
-   "heard": "Фільтром без данської.",
+   "t": 6.45,
+   "frame": "sync-w12-6.45.png",
+   "audio_window": "5.55-7.15",
+   "heard": "Jest filtrą bezdańskiej.",
+   "word_heard_in_window": false
+  },
+  {
+   "word": "поруч",
+   "t": 15.0,
+   "frame": "sync-w26-15.00.png",
+   "audio_window": "14.10-15.70",
+   "heard": "Аїнською поруч оригіналу.",
    "word_heard_in_window": true
   },
   {
-   "word": "Вкажіть",
-   "t": 18.11,
-   "frame": "sync-w28-18.11.png",
-   "audio_window": "17.21-18.81",
-   "heard": "Скажіть своємі",
-   "word_heard_in_window": true
-  },
-  {
-   "word": "зверху.",
-   "t": 20.77,
-   "frame": "sync-w34-20.77.png",
-   "audio_window": "19.87-21.47",
-   "heard": "Ісці будуць зверху.",
+   "word": "найближчі",
+   "t": 18.2,
+   "frame": "sync-w32-18.20.png",
+   "audio_window": "17.30-18.90",
+   "heard": "І найближче буде",
    "word_heard_in_window": true
   }
  ]
