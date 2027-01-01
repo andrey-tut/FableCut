@@ -27,10 +27,23 @@ def tg(target, tag):
     return f"https://t.me/{BOT}?startapp={target}__s{tag}"
 
 
-def yt_desc(body, link, asof, tags):
-    parts = [body.strip(), f"Відкрийте в Telegram: {link}\n"
-             f"У Shorts посилання не натискається: скопіюйте його або знайдіть у Telegram {AT}. "
-             "Посилання, яке відкривається одним дотиком, — у профілі каналу."]
+# Owner 01.01.2027: «це в першу чергу спільнота, а вже для спільноти застосунок» — the closing lines name the volunteer
+# community and its group first, then the app (docs/au-promo-video/CHANNELS.uk.md). Texts already published stay as they went out.
+GROUP = "https://t.me/ukrainians_cph_dk"
+COMMUNITY = f"«Активні Українці» — волонтерська спільнота українців у Данії. Долучайтеся до групи в Telegram: {GROUP}"
+COMMUNITY_LI = f"«Активні Українці» — волонтерська спільнота українців у Данії: спілкування, підтримка, зустрічі. Група в Telegram: {GROUP}"
+PUBLISHED = {"youtube": {"21-danish", "60-longform-app"}, "linkedin": {"12-workpermit"}}   # from the xpost ledger, 01.01.2027
+
+
+def yt_desc(body, link, asof, tags, community=True):
+    if community:
+        parts = [body.strip(), COMMUNITY, f"Для спільноти ми зробили безкоштовний застосунок у Telegram: {link}\n"
+                 f"У Shorts посилання не натискаються: скопіюйте їх або знайдіть у Telegram {AT}. "
+                 "Посилання, які відкриваються одним дотиком, — у профілі каналу."]
+    else:     # the text as published before the community-first rule
+        parts = [body.strip(), f"Відкрийте в Telegram: {link}\n"
+                 f"У Shorts посилання не натискається: скопіюйте його або знайдіть у Telegram {AT}. "
+                 "Посилання, яке відкривається одним дотиком, — у профілі каналу."]
     if asof:
         parts.append(asof)
     parts.append(" ".join(tags))
@@ -463,9 +476,13 @@ def main():
         dur, w, h = probe(video)
         yt_link = r.get("url") or tg(r["target"], r.get("tag") or "yt" + nn)
         li_link = (r.get("url") or "").replace("_syt", "_sli") or (tg(r["target"], "li" + nn) if r["target"] else "")
-        desc = yt_desc(r["yt_body"], yt_link, r["asof"], r["tags"]) if not lf else "\n\n".join(
+        desc = yt_desc(r["yt_body"], yt_link, r["asof"], r["tags"], r["reel"] not in PUBLISHED["youtube"]) if not lf else "\n\n".join(
             [r["yt_body"], f"Відкрийте в Telegram: {yt_link}", f"Або знайдіть у Telegram {AT}.", " ".join(r["tags"])])
-        li = r["li"].replace("{link}", li_link) if r["li"] else None
+        li = r["li"]
+        if li and r["reel"] not in PUBLISHED["linkedin"]:
+            paras = li.split("\n\n"); k = next(i for i, x in enumerate(paras) if "{link}" in x)
+            li = "\n\n".join(paras[:k] + [COMMUNITY_LI] + paras[k:])
+        li = li.replace("{link}", li_link) if li else None
         e = {"order": i, "reel": r["reel"], "longform": lf, "ready": r["ready"], "recheck": r["recheck"],
              "video": str(video.relative_to(ROOT)), "sha256": hashlib.sha256(video.read_bytes()).hexdigest(),
              "duration_s": dur, "size": [w, h], "cover": str(cover.relative_to(ROOT)), "srt": str(srt.relative_to(ROOT)) if srt else None,
@@ -485,6 +502,10 @@ def main():
                    (not re.search(r"\bти\b|\bтобі\b|\bтвій\b", blob, re.I), "«ти» form"),
                    (not re.search(r"датськ|переїхав", blob, re.I), "forbidden word")]
         checks.append((bool(li) == (r["reel"] in LI_ORDER), "LinkedIn text and LI_ORDER disagree"))
+        if not lf and r["reel"] not in PUBLISHED["youtube"]:
+            checks.append((GROUP in desc and desc.index(GROUP) < desc.index(yt_link), "YouTube: community group before the app"))
+        if li and r["reel"] not in PUBLISHED["linkedin"]:
+            checks.append((GROUP in li and li.index(GROUP) < li.index(li_link), "LinkedIn: community group before the app"))
         if li:
             checks += [(len(li) <= 3000, "LinkedIn > 3000"), (li_link.startswith("https://") and li_link in li, "LinkedIn link"),
                        (f"__sli{nn}" in li_link, "li tag")]
