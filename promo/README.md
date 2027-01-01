@@ -52,6 +52,7 @@ from `capture_data/*.json` (real dumps, 2026-12-21) in the same shapes the contr
 
 ## Rules baked in
 
+- Phone zoom in 16:9 films (feedback on 60-longform-app v2): zoom only as far as the card/column stays whole — text at the screen edges must not be cut. Pick the zoom per shot from the content width, not one range for all.
 - Music for new reels (owner 1.01.2027): quiet modern rhythmic beds (lo-fi / soft electronic, no vocals), ducked under the voice — not the piano beds. Default: `media/music/lofi-cozy-commercial-music-465985.mp3` (Pixabay Content License; source and licence in `media/music/manifest.json`, copy in `pilots/60-longform-app/music.json`).
 
 - Write «данської», never «датської».

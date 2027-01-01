@@ -9,8 +9,8 @@
    "order": 0,
    "reel": "60-longform-app",
    "longform": true,
-   "ready": false,
-   "recheck": "v2 (1.01.2027): voiced (coral) + lo-fi bed, live screens as QA 062 1.01 22:13–22:18 — WAITS for the owner's approval of the new video (v1 silent was rejected). No counts in voice or text. Music: Pixabay «LoFi Cozy Commercial Music» 465985 (Content License; a Content ID claim is possible)",
+   "ready": true,
+   "recheck": "published 1.01.2027: v2 (voiced, coral + lo-fi bed) approved by the owner after watching it; uploaded 22:36 as https://www.youtube.com/watch?v=7uUF9UpNgAY (also the channel trailer), ledger done on hub. Cover refused (403) until the channel is phone-verified. Music: Pixabay «LoFi Cozy Commercial Music» 465985 (Content License)",
    "video": "promo/pilots/60-longform-app/out/au-60-longform-app.mp4",
    "sha256": "90135871eb1e074788196c34b82120ca1cb1d31df524142d63c6106bfdcb9d21",
    "duration_s": 54.65,
@@ -74,146 +74,6 @@
   },
   {
    "order": 2,
-   "reel": "22-lapse",
-   "longform": false,
-   "ready": true,
-   "recheck": "",
-   "video": "promo/pilots/22-lapse/out/au-22-lapse.mp4",
-   "sha256": "a3c85cbbd6620ba25743e51dbec1258de41ddeddcbcf505edbb6cf8152dd2c2f",
-   "duration_s": 24.96,
-   "size": [
-    1080,
-    1920
-   ],
-   "cover": "promo/pilots/22-lapse/out/au-22-lapse-cover.png",
-   "srt": "promo/pilots/22-lapse/out/au-22-lapse.srt",
-   "youtube": {
-    "title": "Їдете з Данії надовго? Дозвіл за спецзаконом може припинитися",
-    "description": "Коротка поїздка, наприклад на свята, — не проблема, якщо житло в Данії лишається за вами.\nДозвіл може припинитися, якщо ви понад 6 місяців поспіль за кордоном або відмовилися від житла в Данії.\nДля багатьох є виняток, якщо поїздка в Україну має поважну причину; вирішує Udlændingestyrelsen.\nПлануєте поїхати понад 6 місяців? Подайте заяву ще до виїзду: форма BF1/US на nyidanmark.dk, потрібен MitID.\nУже за кордоном довше? Подайте заяву BF2-3/US до повернення в Данію: онлайн або в посольстві чи візовому центрі Данії.\n\nЩоб повернутися, потрібна чинна картка проживання (opholdskort).\n\nВідкрийте в Telegram: https://t.me/ActiveUkrainians_bot?startapp=guide_lapse__syt22\nУ Shorts посилання не натискається: скопіюйте його або знайдіть у Telegram ＠ActiveUkrainians_bot. Посилання, яке відкривається одним дотиком, — у профілі каналу.\n\nПеревірено 23.12.2026 за сторінкою Udlændingestyrelsen (nyidanmark.dk). Це коротке пояснення, а не юридична порада.\n\n#українцівданії #данія #дозвілнапроживання #спецзакон #nyidanmark",
-    "tags": [
-     "українцівданії",
-     "данія",
-     "дозвілнапроживання",
-     "спецзакон",
-     "nyidanmark"
-    ],
-    "link": "https://t.me/ActiveUkrainians_bot?startapp=guide_lapse__syt22",
-    "category_id": "22",
-    "language": "uk",
-    "made_for_kids": false,
-    "privacy": "public"
-   },
-   "linkedin": {
-    "skip": "not a work topic (LinkedIn: jobs, work permit, IGU, diploma, Ukrainian companies, statistics)"
-   }
-  },
-  {
-   "order": 3,
-   "reel": "08-padel",
-   "longform": false,
-   "ready": true,
-   "recheck": "",
-   "video": "promo/pilots/08-padel/out/au-08-padel.mp4",
-   "sha256": "c442a5216db0d9538fbc0c43fee478f1361ca507a9fe9ab78f48fc2fe7f8ef56",
-   "duration_s": 25.26,
-   "size": [
-    1080,
-    1920
-   ],
-   "cover": "promo/pilots/08-padel/out/au-08-padel-cover.png",
-   "srt": "promo/pilots/08-padel/out/au-08-padel.srt",
-   "youtube": {
-    "title": "Шукаєте, з ким пограти в падел у Данії? Бот знайде партнера поруч",
-    "description": "Скажіть боту, що, коли й де. Щойно поруч хтось шукає те саме, він спитає обох. Імена відкриються, лише якщо обоє скажуть «Так». Є теніс, футбол, біг та інші види спорту.\n\nУ що граєте й у якому місті? Пишіть у коментарях.\n\nВідкрийте в Telegram: https://t.me/ActiveUkrainians_bot?start=rz_sport_padel_syt08\nУ Shorts посилання не натискається: скопіюйте його або знайдіть у Telegram ＠ActiveUkrainians_bot. Посилання, яке відкривається одним дотиком, — у профілі каналу.\n\n#падел #українцівданії #данія #спорт #padeldanmark",
-    "tags": [
-     "падел",
-     "українцівданії",
-     "данія",
-     "спорт",
-     "padeldanmark"
-    ],
-    "link": "https://t.me/ActiveUkrainians_bot?start=rz_sport_padel_syt08",
-    "category_id": "22",
-    "language": "uk",
-    "made_for_kids": false,
-    "privacy": "public"
-   },
-   "linkedin": {
-    "skip": "not a work topic (LinkedIn: jobs, work permit, IGU, diploma, Ukrainian companies, statistics)"
-   }
-  },
-  {
-   "order": 4,
-   "reel": "11-igu",
-   "longform": false,
-   "ready": true,
-   "recheck": "",
-   "video": "promo/pilots/11-igu/out/au-11-igu.mp4",
-   "sha256": "04a7f3fad7a45e974d32f5b20438d62ef99998a9e4284812e1ea80048b5225dd",
-   "duration_s": 32.58,
-   "size": [
-    1080,
-    1920
-   ],
-   "cover": "promo/pilots/11-igu/out/au-11-igu-cover.png",
-   "srt": "promo/pilots/11-igu/out/au-11-igu.srt",
-   "youtube": {
-    "title": "Без данської не беруть на роботу? IGU: два роки роботи, а данську оплачує держава",
-    "description": "IGU — це два роки роботи в данській компанії, а данську мову й курси оплачує держава. У середньому 25–29 годин роботи на тиждень і ще 23 тижні навчання за два роки. Вік 18–49, дозвіл за спецзаконом підходить.\n\nЗа роботу компанія платить за ставкою учня: вона нижча за звичайну зарплату. За навчання платить комуна.\n\nВажливо: це не віза. Дозвіл на проживання вже має бути. Почати можна до 31.12.2027.\n\nВідкрийте в Telegram: https://t.me/ActiveUkrainians_bot?startapp=guide_igu__syt11\nУ Shorts посилання не натискається: скопіюйте його або знайдіть у Telegram ＠ActiveUkrainians_bot. Посилання, яке відкривається одним дотиком, — у профілі каналу.\n\n#українцівданії #данія #igu #роботавданії #данськамова",
-    "tags": [
-     "українцівданії",
-     "данія",
-     "igu",
-     "роботавданії",
-     "данськамова"
-    ],
-    "link": "https://t.me/ActiveUkrainians_bot?startapp=guide_igu__syt11",
-    "category_id": "22",
-    "language": "uk",
-    "made_for_kids": false,
-    "privacy": "public"
-   },
-   "linkedin": {
-    "text": "Два роки роботи в данській компанії, а данську мову й курси оплачує держава. Це IGU, і українці з дозволом за спецзаконом можуть на нього піти.\n\n– у середньому 25–29 годин роботи на тиждень і ще 23 тижні навчання за два роки\n– вік 18–49\n– за роботу компанія платить за ставкою учня (вона нижча за звичайну зарплату), за навчання — комуна\n– приватний роботодавець отримує від держави до 40 000,00 kr\n\nВажливо: це не віза, дозвіл на проживання вже має бути. Почати можна до 31.12.2027.\n\nЯк потрапити на IGU і що показати роботодавцю — українською, у застосунку «Активні Українці» в Telegram: https://t.me/ActiveUkrainians_bot?startapp=guide_igu__sli11\n\nЗнаєте роботодавця, який бере на IGU? Поділіться з тим, хто шукає роботу.\n\n#IGU #Данія #українцівданії #робота",
-    "link": "https://t.me/ActiveUkrainians_bot?startapp=guide_igu__sli11"
-   }
-  },
-  {
-   "order": 5,
-   "reel": "18-games",
-   "longform": false,
-   "ready": true,
-   "recheck": "",
-   "video": "promo/pilots/18-games/out/au-18-games.mp4",
-   "sha256": "fe0d952e22ac9d773f6dcdc8e765869b4c98504681772a58e0745d64f8caae81",
-   "duration_s": 24.18,
-   "size": [
-    1080,
-    1920
-   ],
-   "cover": "promo/pilots/18-games/out/au-18-games-cover.png",
-   "srt": "promo/pilots/18-games/out/au-18-games.srt",
-   "youtube": {
-    "title": "У поїзді нудно? Понад 100 ігор просто в Telegram, на весь екран",
-    "description": "У застосунку «Активні Українці» — понад 100 ігор, і на телефоні вони відкриваються на весь екран:\n«Косинка»: карти тягнете пальцем;\n«Захист городу»: не пустіть колорадських жуків до картоплі;\n«П’ять літер»: вгадайте слово за шість спроб;\nа ще рейтинг тижня.\n\nНічого не треба завантажувати: ігри відкриваються просто в Telegram.\n\nВідкрийте в Telegram: https://t.me/ActiveUkrainians_bot?startapp=games__syt18\nУ Shorts посилання не натискається: скопіюйте його або знайдіть у Telegram ＠ActiveUkrainians_bot. Посилання, яке відкривається одним дотиком, — у профілі каналу.\n\n#українцівданії #данія #ігри #telegram",
-    "tags": [
-     "українцівданії",
-     "данія",
-     "ігри",
-     "telegram"
-    ],
-    "link": "https://t.me/ActiveUkrainians_bot?startapp=games__syt18",
-    "category_id": "22",
-    "language": "uk",
-    "made_for_kids": false,
-    "privacy": "public"
-   },
-   "linkedin": {
-    "skip": "not a work topic (LinkedIn: jobs, work permit, IGU, diploma, Ukrainian companies, statistics)"
-   }
-  },
-  {
-   "order": 6,
    "reel": "12-workpermit",
    "longform": false,
    "ready": true,
@@ -249,31 +109,29 @@
    }
   },
   {
-   "order": 7,
-   "reel": "14-kids",
+   "order": 3,
+   "reel": "51-ad-events",
    "longform": false,
    "ready": true,
-   "recheck": "",
-   "video": "promo/pilots/14-kids/out/au-14-kids.mp4",
-   "sha256": "ef655848853d09dd1ec9721486727c6689a124ce37a83f604994b6fc0742eeed",
-   "duration_s": 31.38,
+   "recheck": "Live 01.01.2027 22:38 (QA 062, #/events): «Знайдено 527» (video: понад 400), «Безкоштовно» 201 (понад 200 — thin margin: re-read if it waits past 3.01), music/concerts, «Українською» and «Ці вихідні» present",
+   "video": "promo/pilots/51-ad-events/out/au-51-ad-events.mp4",
+   "sha256": "dc105926352df69dd2168dd3741ab69f7ae2616eae639229c44a9ebc47fdb7a2",
+   "duration_s": 22.2,
    "size": [
     1080,
     1920
    ],
-   "cover": "promo/pilots/14-kids/out/au-14-kids-cover.png",
-   "srt": "promo/pilots/14-kids/out/au-14-kids.srt",
+   "cover": "promo/pilots/51-ad-events/out/au-51-ad-events-cover.png",
+   "srt": "promo/pilots/51-ad-events/out/au-51-ad-events.srt",
    "youtube": {
-    "title": "Садок у Данії може бути безкоштовним: межі доходу 2027 року",
-    "description": "Якщо дохід родини до 224 400 kr на рік, за місце в садку не платять. До 697 099 kr на рік — часткова знижка. Виховуєте дитину самі? Межа вища.\n\nЗ 1 січня 2027 року батьки платять не більше 21,3 % вартості місця (було 25 %), а ціну визначає комуна.\n\nКомуна має дати місце дитині з 26 тижнів, зазвичай протягом 3 місяців після заяви. Заяву на знижку (friplads) подають онлайн у своїй комуні.\n\nВідкрийте в Telegram: https://t.me/ActiveUkrainians_bot?startapp=guide_kids__syt14\nУ Shorts посилання не натискається: скопіюйте його або знайдіть у Telegram ＠ActiveUkrainians_bot. Посилання, яке відкривається одним дотиком, — у профілі каналу.\n\nМежі 2027 року.\n\n#українцівданії #данія #садок #дітивданії #friplads",
+    "title": "Куди піти на вихідних у Данії? Понад 400 заходів, понад 200 безкоштовних",
+    "description": "В Афіші застосунку «Активні Українці» — понад 400 заходів у Данії: для дітей, спорт, музика, свята. Понад 200 — безкоштовні, є й українською.\n\nЩо поруч з вами — угорі.\nФільтри: «Ці вихідні», «Безкоштовно», «Для дітей», «Українською».\n\nВідкрийте в Telegram: https://t.me/ActiveUkrainians_bot?startapp=events_weekend__syt51\nУ Shorts посилання не натискається: скопіюйте його або знайдіть у Telegram ＠ActiveUkrainians_bot. Посилання, яке відкривається одним дотиком, — у профілі каналу.\n\nКількість станом на 01.01.2027.\n\n#українцівданії #данія #заходиданія",
     "tags": [
      "українцівданії",
      "данія",
-     "садок",
-     "дітивданії",
-     "friplads"
+     "заходиданія"
     ],
-    "link": "https://t.me/ActiveUkrainians_bot?startapp=guide_kids__syt14",
+    "link": "https://t.me/ActiveUkrainians_bot?startapp=events_weekend__syt51",
     "category_id": "22",
     "language": "uk",
     "made_for_kids": false,
@@ -284,29 +142,30 @@
    }
   },
   {
-   "order": 8,
-   "reel": "50-ad-dates",
+   "order": 4,
+   "reel": "42-ad-flights",
    "longform": false,
    "ready": true,
-   "recheck": "",
-   "video": "promo/pilots/50-ad-dates/out/au-50-ad-dates.mp4",
-   "sha256": "7fad2dc2056307a6388afebd7d4345b62332a690b58e9faf480d237921894d70",
-   "duration_s": 21.84,
+   "recheck": "Live 01.01.2027 22:40 (QA 062, #/flights from CPH): London STN 112,05, Bergamo 112,06, Edinburgh 112,06, Kaunas 112,06, Warsaw Modlin 112,06 kr — all five still «від 112 kr»; re-read if it waits past mid-January",
+   "video": "promo/pilots/42-ad-flights/out/au-42-ad-flights.mp4",
+   "sha256": "9d3767c961d63f8515beb6fb8fa5b0536c2305d9928385cf1d4211e992ab2306",
+   "duration_s": 25.96,
    "size": [
     1080,
     1920
    ],
-   "cover": "promo/pilots/50-ad-dates/out/au-50-ad-dates-cover.png",
-   "srt": "promo/pilots/50-ad-dates/out/au-50-ad-dates.srt",
+   "cover": "promo/pilots/42-ad-flights/out/au-42-ad-flights-cover.png",
+   "srt": "promo/pilots/42-ad-flights/out/au-42-ad-flights.srt",
    "youtube": {
-    "title": "Знову дізналися про зміни в Данії запізно? Календар змін українською",
-    "description": "У застосунку «Активні Українці» — календар змін українською: що діє з 1 січня 2027 і що буде далі, з офіційним джерелом.\n\nУсі зміни по датах.\nУ законі — що це означає для вас.\nКнопка «У календар»: дата — у календарі вашого телефону.\n\nВідкрийте в Telegram: https://t.me/ActiveUkrainians_bot?startapp=laws_calendar__syt50\nУ Shorts посилання не натискається: скопіюйте його або знайдіть у Telegram ＠ActiveUkrainians_bot. Посилання, яке відкривається одним дотиком, — у профілі каналу.\n\n#українцівданії #данія #закониданії",
+    "title": "Лондон, Варшава, Мілан з Копенгагена — від 112 kr в один бік",
+    "description": "Лондон. Варшава. Каунас. Единбург. Мілан. Кожен — від 112,05 kr: квиток в один бік із Копенгагена, базовий тариф з однією маленькою сумкою.\n\nЗастосунок регулярно перевіряє Ryanair і Wizz Air.\nВидно найдешевший день у кожному місяці.\nКвиток купуєте напряму в авіакомпанії.\n\nВідкрийте в Telegram: https://t.me/ActiveUkrainians_bot?startapp=flights_from_CPH__syt42\nУ Shorts посилання не натискається: скопіюйте його або знайдіть у Telegram ＠ActiveUkrainians_bot. Посилання, яке відкривається одним дотиком, — у профілі каналу.\n\nЦіни станом на 01.01.2027, можуть змінитися.\n\n#українцівданії #данія #копенгаген #подорожі",
     "tags": [
      "українцівданії",
      "данія",
-     "закониданії"
+     "копенгаген",
+     "подорожі"
     ],
-    "link": "https://t.me/ActiveUkrainians_bot?startapp=laws_calendar__syt50",
+    "link": "https://t.me/ActiveUkrainians_bot?startapp=flights_from_CPH__syt42",
     "category_id": "22",
     "language": "uk",
     "made_for_kids": false,
@@ -317,7 +176,7 @@
    }
   },
   {
-   "order": 9,
+   "order": 5,
    "reel": "19-jan2027",
    "longform": false,
    "ready": true,
@@ -352,30 +211,29 @@
    }
   },
   {
-   "order": 10,
-   "reel": "42-ad-flights",
+   "order": 6,
+   "reel": "49-ad-jan2027",
    "longform": false,
    "ready": true,
-   "recheck": "Live 01.01.2027 22:40 (QA 062, #/flights from CPH): London STN 112,05, Bergamo 112,06, Edinburgh 112,06, Kaunas 112,06, Warsaw Modlin 112,06 kr — all five still «від 112 kr»; re-read if it waits past mid-January",
-   "video": "promo/pilots/42-ad-flights/out/au-42-ad-flights.mp4",
-   "sha256": "9d3767c961d63f8515beb6fb8fa5b0536c2305d9928385cf1d4211e992ab2306",
-   "duration_s": 25.96,
+   "recheck": "",
+   "video": "promo/pilots/49-ad-jan2027/out/au-49-ad-jan2027.mp4",
+   "sha256": "5b0040c122e27ce3f2a288be306522844e3d65dac64b39ff32e7cb847c4e7999",
+   "duration_s": 31.24,
    "size": [
     1080,
     1920
    ],
-   "cover": "promo/pilots/42-ad-flights/out/au-42-ad-flights-cover.png",
-   "srt": "promo/pilots/42-ad-flights/out/au-42-ad-flights.srt",
+   "cover": "promo/pilots/49-ad-jan2027/out/au-49-ad-jan2027-cover.png",
+   "srt": "promo/pilots/49-ad-jan2027/out/au-49-ad-jan2027.srt",
    "youtube": {
-    "title": "Лондон, Варшава, Мілан з Копенгагена — від 112 kr в один бік",
-    "description": "Лондон. Варшава. Каунас. Единбург. Мілан. Кожен — від 112,05 kr: квиток в один бік із Копенгагена, базовий тариф з однією маленькою сумкою.\n\nЗастосунок регулярно перевіряє Ryanair і Wizz Air.\nВидно найдешевший день у кожному місяці.\nКвиток купуєте напряму в авіакомпанії.\n\nВідкрийте в Telegram: https://t.me/ActiveUkrainians_bot?startapp=flights_from_CPH__syt42\nУ Shorts посилання не натискається: скопіюйте його або знайдіть у Telegram ＠ActiveUkrainians_bot. Посилання, яке відкривається одним дотиком, — у профілі каналу.\n\nЦіни станом на 01.01.2027, можуть змінитися.\n\n#українцівданії #данія #копенгаген #подорожі",
+    "title": "З 1 січня 2027 у Данії: ліки, kontanthjælp, садок, проїзд — головне",
+    "description": "Ліки: за рік платите не більше 4 975,00 kr.\nKontanthjælp: 37 годин на тиждень; хто вже отримує — почне не пізніше 1 травня.\nСадок: батьки платять щонайбільше 21,3 % вартості (було 25 %).\nГромадський транспорт: нові ціни з 17 січня.\n\nУсі зміни по датах, українською, з офіційним джерелом — у застосунку «Активні Українці».\n\nВідкрийте в Telegram: https://t.me/ActiveUkrainians_bot?startapp=laws_calendar__syt49\nУ Shorts посилання не натискається: скопіюйте його або знайдіть у Telegram ＠ActiveUkrainians_bot. Посилання, яке відкривається одним дотиком, — у профілі каналу.\n\nСтаном на 28.12.2026. Джерела: laegemiddelstyrelsen.dk, retsinformation.dk, dsb.dk.\n\n#українцівданії #данія #закониданії",
     "tags": [
      "українцівданії",
      "данія",
-     "копенгаген",
-     "подорожі"
+     "закониданії"
     ],
-    "link": "https://t.me/ActiveUkrainians_bot?startapp=flights_from_CPH__syt42",
+    "link": "https://t.me/ActiveUkrainians_bot?startapp=laws_calendar__syt49",
     "category_id": "22",
     "language": "uk",
     "made_for_kids": false,
@@ -386,7 +244,215 @@
    }
   },
   {
+   "order": 7,
+   "reel": "50-ad-dates",
+   "longform": false,
+   "ready": true,
+   "recheck": "",
+   "video": "promo/pilots/50-ad-dates/out/au-50-ad-dates.mp4",
+   "sha256": "7fad2dc2056307a6388afebd7d4345b62332a690b58e9faf480d237921894d70",
+   "duration_s": 21.84,
+   "size": [
+    1080,
+    1920
+   ],
+   "cover": "promo/pilots/50-ad-dates/out/au-50-ad-dates-cover.png",
+   "srt": "promo/pilots/50-ad-dates/out/au-50-ad-dates.srt",
+   "youtube": {
+    "title": "Знову дізналися про зміни в Данії запізно? Календар змін українською",
+    "description": "У застосунку «Активні Українці» — календар змін українською: що діє з 1 січня 2027 і що буде далі, з офіційним джерелом.\n\nУсі зміни по датах.\nУ законі — що це означає для вас.\nКнопка «У календар»: дата — у календарі вашого телефону.\n\nВідкрийте в Telegram: https://t.me/ActiveUkrainians_bot?startapp=laws_calendar__syt50\nУ Shorts посилання не натискається: скопіюйте його або знайдіть у Telegram ＠ActiveUkrainians_bot. Посилання, яке відкривається одним дотиком, — у профілі каналу.\n\n#українцівданії #данія #закониданії",
+    "tags": [
+     "українцівданії",
+     "данія",
+     "закониданії"
+    ],
+    "link": "https://t.me/ActiveUkrainians_bot?startapp=laws_calendar__syt50",
+    "category_id": "22",
+    "language": "uk",
+    "made_for_kids": false,
+    "privacy": "public"
+   },
+   "linkedin": {
+    "skip": "not a work topic (LinkedIn: jobs, work permit, IGU, diploma, Ukrainian companies, statistics)"
+   }
+  },
+  {
+   "order": 8,
+   "reel": "22-lapse",
+   "longform": false,
+   "ready": true,
+   "recheck": "",
+   "video": "promo/pilots/22-lapse/out/au-22-lapse.mp4",
+   "sha256": "a3c85cbbd6620ba25743e51dbec1258de41ddeddcbcf505edbb6cf8152dd2c2f",
+   "duration_s": 24.96,
+   "size": [
+    1080,
+    1920
+   ],
+   "cover": "promo/pilots/22-lapse/out/au-22-lapse-cover.png",
+   "srt": "promo/pilots/22-lapse/out/au-22-lapse.srt",
+   "youtube": {
+    "title": "Їдете з Данії надовго? Дозвіл за спецзаконом може припинитися",
+    "description": "Коротка поїздка, наприклад на свята, — не проблема, якщо житло в Данії лишається за вами.\nДозвіл може припинитися, якщо ви понад 6 місяців поспіль за кордоном або відмовилися від житла в Данії.\nДля багатьох є виняток, якщо поїздка в Україну має поважну причину; вирішує Udlændingestyrelsen.\nПлануєте поїхати понад 6 місяців? Подайте заяву ще до виїзду: форма BF1/US на nyidanmark.dk, потрібен MitID.\nУже за кордоном довше? Подайте заяву BF2-3/US до повернення в Данію: онлайн або в посольстві чи візовому центрі Данії.\n\nЩоб повернутися, потрібна чинна картка проживання (opholdskort).\n\nВідкрийте в Telegram: https://t.me/ActiveUkrainians_bot?startapp=guide_lapse__syt22\nУ Shorts посилання не натискається: скопіюйте його або знайдіть у Telegram ＠ActiveUkrainians_bot. Посилання, яке відкривається одним дотиком, — у профілі каналу.\n\nПеревірено 23.12.2026 за сторінкою Udlændingestyrelsen (nyidanmark.dk). Це коротке пояснення, а не юридична порада.\n\n#українцівданії #данія #дозвілнапроживання #спецзакон #nyidanmark",
+    "tags": [
+     "українцівданії",
+     "данія",
+     "дозвілнапроживання",
+     "спецзакон",
+     "nyidanmark"
+    ],
+    "link": "https://t.me/ActiveUkrainians_bot?startapp=guide_lapse__syt22",
+    "category_id": "22",
+    "language": "uk",
+    "made_for_kids": false,
+    "privacy": "public"
+   },
+   "linkedin": {
+    "skip": "not a work topic (LinkedIn: jobs, work permit, IGU, diploma, Ukrainian companies, statistics)"
+   }
+  },
+  {
+   "order": 9,
+   "reel": "08-padel",
+   "longform": false,
+   "ready": true,
+   "recheck": "",
+   "video": "promo/pilots/08-padel/out/au-08-padel.mp4",
+   "sha256": "c442a5216db0d9538fbc0c43fee478f1361ca507a9fe9ab78f48fc2fe7f8ef56",
+   "duration_s": 25.26,
+   "size": [
+    1080,
+    1920
+   ],
+   "cover": "promo/pilots/08-padel/out/au-08-padel-cover.png",
+   "srt": "promo/pilots/08-padel/out/au-08-padel.srt",
+   "youtube": {
+    "title": "Шукаєте, з ким пограти в падел у Данії? Бот знайде партнера поруч",
+    "description": "Скажіть боту, що, коли й де. Щойно поруч хтось шукає те саме, він спитає обох. Імена відкриються, лише якщо обоє скажуть «Так». Є теніс, футбол, біг та інші види спорту.\n\nУ що граєте й у якому місті? Пишіть у коментарях.\n\nВідкрийте в Telegram: https://t.me/ActiveUkrainians_bot?start=rz_sport_padel_syt08\nУ Shorts посилання не натискається: скопіюйте його або знайдіть у Telegram ＠ActiveUkrainians_bot. Посилання, яке відкривається одним дотиком, — у профілі каналу.\n\n#падел #українцівданії #данія #спорт #padeldanmark",
+    "tags": [
+     "падел",
+     "українцівданії",
+     "данія",
+     "спорт",
+     "padeldanmark"
+    ],
+    "link": "https://t.me/ActiveUkrainians_bot?start=rz_sport_padel_syt08",
+    "category_id": "22",
+    "language": "uk",
+    "made_for_kids": false,
+    "privacy": "public"
+   },
+   "linkedin": {
+    "skip": "not a work topic (LinkedIn: jobs, work permit, IGU, diploma, Ukrainian companies, statistics)"
+   }
+  },
+  {
+   "order": 10,
+   "reel": "11-igu",
+   "longform": false,
+   "ready": true,
+   "recheck": "",
+   "video": "promo/pilots/11-igu/out/au-11-igu.mp4",
+   "sha256": "04a7f3fad7a45e974d32f5b20438d62ef99998a9e4284812e1ea80048b5225dd",
+   "duration_s": 32.58,
+   "size": [
+    1080,
+    1920
+   ],
+   "cover": "promo/pilots/11-igu/out/au-11-igu-cover.png",
+   "srt": "promo/pilots/11-igu/out/au-11-igu.srt",
+   "youtube": {
+    "title": "Без данської не беруть на роботу? IGU: два роки роботи, а данську оплачує держава",
+    "description": "IGU — це два роки роботи в данській компанії, а данську мову й курси оплачує держава. У середньому 25–29 годин роботи на тиждень і ще 23 тижні навчання за два роки. Вік 18–49, дозвіл за спецзаконом підходить.\n\nЗа роботу компанія платить за ставкою учня: вона нижча за звичайну зарплату. За навчання платить комуна.\n\nВажливо: це не віза. Дозвіл на проживання вже має бути. Почати можна до 31.12.2027.\n\nВідкрийте в Telegram: https://t.me/ActiveUkrainians_bot?startapp=guide_igu__syt11\nУ Shorts посилання не натискається: скопіюйте його або знайдіть у Telegram ＠ActiveUkrainians_bot. Посилання, яке відкривається одним дотиком, — у профілі каналу.\n\n#українцівданії #данія #igu #роботавданії #данськамова",
+    "tags": [
+     "українцівданії",
+     "данія",
+     "igu",
+     "роботавданії",
+     "данськамова"
+    ],
+    "link": "https://t.me/ActiveUkrainians_bot?startapp=guide_igu__syt11",
+    "category_id": "22",
+    "language": "uk",
+    "made_for_kids": false,
+    "privacy": "public"
+   },
+   "linkedin": {
+    "text": "Два роки роботи в данській компанії, а данську мову й курси оплачує держава. Це IGU, і українці з дозволом за спецзаконом можуть на нього піти.\n\n– у середньому 25–29 годин роботи на тиждень і ще 23 тижні навчання за два роки\n– вік 18–49\n– за роботу компанія платить за ставкою учня (вона нижча за звичайну зарплату), за навчання — комуна\n– приватний роботодавець отримує від держави до 40 000,00 kr\n\nВажливо: це не віза, дозвіл на проживання вже має бути. Почати можна до 31.12.2027.\n\nЯк потрапити на IGU і що показати роботодавцю — українською, у застосунку «Активні Українці» в Telegram: https://t.me/ActiveUkrainians_bot?startapp=guide_igu__sli11\n\nЗнаєте роботодавця, який бере на IGU? Поділіться з тим, хто шукає роботу.\n\n#IGU #Данія #українцівданії #робота",
+    "link": "https://t.me/ActiveUkrainians_bot?startapp=guide_igu__sli11"
+   }
+  },
+  {
    "order": 11,
+   "reel": "18-games",
+   "longform": false,
+   "ready": true,
+   "recheck": "",
+   "video": "promo/pilots/18-games/out/au-18-games.mp4",
+   "sha256": "fe0d952e22ac9d773f6dcdc8e765869b4c98504681772a58e0745d64f8caae81",
+   "duration_s": 24.18,
+   "size": [
+    1080,
+    1920
+   ],
+   "cover": "promo/pilots/18-games/out/au-18-games-cover.png",
+   "srt": "promo/pilots/18-games/out/au-18-games.srt",
+   "youtube": {
+    "title": "У поїзді нудно? Понад 100 ігор просто в Telegram, на весь екран",
+    "description": "У застосунку «Активні Українці» — понад 100 ігор, і на телефоні вони відкриваються на весь екран:\n«Косинка»: карти тягнете пальцем;\n«Захист городу»: не пустіть колорадських жуків до картоплі;\n«П’ять літер»: вгадайте слово за шість спроб;\nа ще рейтинг тижня.\n\nНічого не треба завантажувати: ігри відкриваються просто в Telegram.\n\nВідкрийте в Telegram: https://t.me/ActiveUkrainians_bot?startapp=games__syt18\nУ Shorts посилання не натискається: скопіюйте його або знайдіть у Telegram ＠ActiveUkrainians_bot. Посилання, яке відкривається одним дотиком, — у профілі каналу.\n\n#українцівданії #данія #ігри #telegram",
+    "tags": [
+     "українцівданії",
+     "данія",
+     "ігри",
+     "telegram"
+    ],
+    "link": "https://t.me/ActiveUkrainians_bot?startapp=games__syt18",
+    "category_id": "22",
+    "language": "uk",
+    "made_for_kids": false,
+    "privacy": "public"
+   },
+   "linkedin": {
+    "skip": "not a work topic (LinkedIn: jobs, work permit, IGU, diploma, Ukrainian companies, statistics)"
+   }
+  },
+  {
+   "order": 12,
+   "reel": "14-kids",
+   "longform": false,
+   "ready": true,
+   "recheck": "",
+   "video": "promo/pilots/14-kids/out/au-14-kids.mp4",
+   "sha256": "ef655848853d09dd1ec9721486727c6689a124ce37a83f604994b6fc0742eeed",
+   "duration_s": 31.38,
+   "size": [
+    1080,
+    1920
+   ],
+   "cover": "promo/pilots/14-kids/out/au-14-kids-cover.png",
+   "srt": "promo/pilots/14-kids/out/au-14-kids.srt",
+   "youtube": {
+    "title": "Садок у Данії може бути безкоштовним: межі доходу 2027 року",
+    "description": "Якщо дохід родини до 224 400 kr на рік, за місце в садку не платять. До 697 099 kr на рік — часткова знижка. Виховуєте дитину самі? Межа вища.\n\nЗ 1 січня 2027 року батьки платять не більше 21,3 % вартості місця (було 25 %), а ціну визначає комуна.\n\nКомуна має дати місце дитині з 26 тижнів, зазвичай протягом 3 місяців після заяви. Заяву на знижку (friplads) подають онлайн у своїй комуні.\n\nВідкрийте в Telegram: https://t.me/ActiveUkrainians_bot?startapp=guide_kids__syt14\nУ Shorts посилання не натискається: скопіюйте його або знайдіть у Telegram ＠ActiveUkrainians_bot. Посилання, яке відкривається одним дотиком, — у профілі каналу.\n\nМежі 2027 року.\n\n#українцівданії #данія #садок #дітивданії #friplads",
+    "tags": [
+     "українцівданії",
+     "данія",
+     "садок",
+     "дітивданії",
+     "friplads"
+    ],
+    "link": "https://t.me/ActiveUkrainians_bot?startapp=guide_kids__syt14",
+    "category_id": "22",
+    "language": "uk",
+    "made_for_kids": false,
+    "privacy": "public"
+   },
+   "linkedin": {
+    "skip": "not a work topic (LinkedIn: jobs, work permit, IGU, diploma, Ukrainian companies, statistics)"
+   }
+  },
+  {
+   "order": 13,
    "reel": "43-ad-jobs",
    "longform": false,
    "ready": false,
@@ -420,7 +486,7 @@
    }
   },
   {
-   "order": 12,
+   "order": 14,
    "reel": "44-ad-housing",
    "longform": false,
    "ready": false,
@@ -453,7 +519,7 @@
    }
   },
   {
-   "order": 13,
+   "order": 15,
    "reel": "53-ad-ukrbiz",
    "longform": false,
    "ready": true,
@@ -484,72 +550,6 @@
    "linkedin": {
     "text": "Українських фірм у Данії більше, ніж здається. У застосунку «Активні Українці» — понад 500 українських фірм: кафе, бʼюті, автосервіс та інші послуги.\n\n– напишіть, що треба, і своє місто — найближчі будуть зверху\n– після авторизації дзвоніть або пишіть просто з картки\n– немає української фірми поруч — застосунок покаже всі фірми поруч\n\nМаєте фірму в Данії? Додайте її безкоштовно, щоб вас знаходили українці поруч: https://t.me/ActiveUkrainians_bot?startapp=ukrbiz__sli53\n\nСтаном на 28.12.2026.\n\n#українськийбізнес #Данія #українцівданії #малийбізнес",
     "link": "https://t.me/ActiveUkrainians_bot?startapp=ukrbiz__sli53"
-   }
-  },
-  {
-   "order": 14,
-   "reel": "49-ad-jan2027",
-   "longform": false,
-   "ready": true,
-   "recheck": "",
-   "video": "promo/pilots/49-ad-jan2027/out/au-49-ad-jan2027.mp4",
-   "sha256": "5b0040c122e27ce3f2a288be306522844e3d65dac64b39ff32e7cb847c4e7999",
-   "duration_s": 31.24,
-   "size": [
-    1080,
-    1920
-   ],
-   "cover": "promo/pilots/49-ad-jan2027/out/au-49-ad-jan2027-cover.png",
-   "srt": "promo/pilots/49-ad-jan2027/out/au-49-ad-jan2027.srt",
-   "youtube": {
-    "title": "З 1 січня 2027 у Данії: ліки, kontanthjælp, садок, проїзд — головне",
-    "description": "Ліки: за рік платите не більше 4 975,00 kr.\nKontanthjælp: 37 годин на тиждень; хто вже отримує — почне не пізніше 1 травня.\nСадок: батьки платять щонайбільше 21,3 % вартості (було 25 %).\nГромадський транспорт: нові ціни з 17 січня.\n\nУсі зміни по датах, українською, з офіційним джерелом — у застосунку «Активні Українці».\n\nВідкрийте в Telegram: https://t.me/ActiveUkrainians_bot?startapp=laws_calendar__syt49\nУ Shorts посилання не натискається: скопіюйте його або знайдіть у Telegram ＠ActiveUkrainians_bot. Посилання, яке відкривається одним дотиком, — у профілі каналу.\n\nСтаном на 28.12.2026. Джерела: laegemiddelstyrelsen.dk, retsinformation.dk, dsb.dk.\n\n#українцівданії #данія #закониданії",
-    "tags": [
-     "українцівданії",
-     "данія",
-     "закониданії"
-    ],
-    "link": "https://t.me/ActiveUkrainians_bot?startapp=laws_calendar__syt49",
-    "category_id": "22",
-    "language": "uk",
-    "made_for_kids": false,
-    "privacy": "public"
-   },
-   "linkedin": {
-    "skip": "not a work topic (LinkedIn: jobs, work permit, IGU, diploma, Ukrainian companies, statistics)"
-   }
-  },
-  {
-   "order": 15,
-   "reel": "51-ad-events",
-   "longform": false,
-   "ready": true,
-   "recheck": "Live 01.01.2027 22:38 (QA 062, #/events): «Знайдено 527» (video: понад 400), «Безкоштовно» 201 (понад 200 — thin margin: re-read if it waits past 3.01), music/concerts, «Українською» and «Ці вихідні» present",
-   "video": "promo/pilots/51-ad-events/out/au-51-ad-events.mp4",
-   "sha256": "dc105926352df69dd2168dd3741ab69f7ae2616eae639229c44a9ebc47fdb7a2",
-   "duration_s": 22.2,
-   "size": [
-    1080,
-    1920
-   ],
-   "cover": "promo/pilots/51-ad-events/out/au-51-ad-events-cover.png",
-   "srt": "promo/pilots/51-ad-events/out/au-51-ad-events.srt",
-   "youtube": {
-    "title": "Куди піти на вихідних у Данії? Понад 400 заходів, понад 200 безкоштовних",
-    "description": "В Афіші застосунку «Активні Українці» — понад 400 заходів у Данії: для дітей, спорт, музика, свята. Понад 200 — безкоштовні, є й українською.\n\nЩо поруч з вами — угорі.\nФільтри: «Ці вихідні», «Безкоштовно», «Для дітей», «Українською».\n\nВідкрийте в Telegram: https://t.me/ActiveUkrainians_bot?startapp=events_weekend__syt51\nУ Shorts посилання не натискається: скопіюйте його або знайдіть у Telegram ＠ActiveUkrainians_bot. Посилання, яке відкривається одним дотиком, — у профілі каналу.\n\nКількість станом на 01.01.2027.\n\n#українцівданії #данія #заходиданія",
-    "tags": [
-     "українцівданії",
-     "данія",
-     "заходиданія"
-    ],
-    "link": "https://t.me/ActiveUkrainians_bot?startapp=events_weekend__syt51",
-    "category_id": "22",
-    "language": "uk",
-    "made_for_kids": false,
-    "privacy": "public"
-   },
-   "linkedin": {
-    "skip": "not a work topic (LinkedIn: jobs, work permit, IGU, diploma, Ukrainian companies, statistics)"
    }
   }
  ]
