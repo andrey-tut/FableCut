@@ -1,20 +1,23 @@
 # YouTube + LinkedIn: channel texts, art and the owner's steps (prepared 1.01.2027, nothing published)
 
-Art: `docs/au-promo-video/brand/` (built by `promo/publish/xpost_brand.py` from the app icon, the reels' colours and Manrope).
+Art: `docs/au-promo-video/brand/` (built by `promo/publish/xpost_brand.py` from the Telegram channel's emblem
+`brand/src/tg-activeukrainians-320.jpg`, the reels' colours and Manrope). The app icon is NOT used for channel or page art:
+the owner rejected it as the channel picture (1.01.2027).
 Texts for the videos: `docs/au-promo-video/XPOST.uk.md` (plan for the uploader: `xpost.json`).
 Link marks: YouTube `__syt<NN>` per Short, `__sytapp` in the long-form, `__sytch` on the channel; LinkedIn `__sli<NN>`,
 `__slich` on the page (the mini app counts opens per tag, like `__sfb`/`__sch`/`__sgr`).
 
-## YouTube channel — refresh of the existing one (do not create a new channel)
+## YouTube channel — DONE 1.01.2027 (refresh of the existing one)
+
+Done by the coordinator and checked on youtube.com: picture (the Telegram emblem), banner, description and the 4 links
+below. Name «Aktive Ukrainere dk» and handle @AktiveUkraineredk unchanged (no rename: the owner did not ask for one).
 
 Existing: **«Aktive Ukrainere dk»**, handle **@AktiveUkraineredk**, id `UCpTQzrZ-rUooAcwAAGy4bcw`, a brand account,
 one public Short from about a year ago (interview announcement). **That old Short stays as it is.** The uploader is locked
 to this channel id: if the sign-in picks any other channel it refuses before sending a byte (`YT_CHANNEL` in `xpost.py`).
 
-- **Name:** Активні Українці, Данія — the app's own name, so the channel, the Shorts and the Telegram app read as one.
-  (Default; to keep «Aktive Ukrainere dk» just skip the name field. YouTube allows 2 name changes per 14 days.)
-- **Handle:** keep **@AktiveUkraineredk** — changing it breaks links already shared.
-- **Avatar:** `docs/au-promo-video/brand/yt-avatar-800.png` · **Banner:** `docs/au-promo-video/brand/yt-banner-2560x1440.png`
+- **Name / handle:** unchanged — «Aktive Ukrainere dk», @AktiveUkraineredk.
+- **Avatar (live):** `docs/au-promo-video/brand/yt-avatar-800.png` · **Banner (live):** `docs/au-promo-video/brand/yt-banner-2560x1440.png`
   (everything sits inside the 1546×423 area shown on phones; check: `_banner-safe-area-check.png`)
 - **Description:**
 
@@ -51,7 +54,7 @@ more than one page, JaDel may pick another one. The uploader's check then refuse
 
 - **Name:** keep **Aktive Ukrainere** (Danish employers recognise it; the 31 followers know it).
 - **Tagline** (≤ 120): Застосунок українською для українців у Данії: робота, дозволи, IGU, українські фірми
-- **Logo:** `docs/au-promo-video/brand/li-logo-400.png` · **Cover:** `docs/au-promo-video/brand/li-cover-1128x191.png`
+- **Logo:** keep the one the page already has · **Cover:** `docs/au-promo-video/brand/li-cover-1128x191.png` (Telegram emblem)
 - **Website:** `https://t.me/ActiveUkrainians_bot?startapp=home__slich`
 - **About:**
 
@@ -92,15 +95,15 @@ cd ~/Developer/FableCut && python3 promo/publish/yt_signin.py
     saved. On success it writes the token (0600), copies it to hub (0600, sha256 checked), deletes it on air, and hub's
     `xpost.py check-youtube` prints «OK: token refreshes, channel UCpTQzrZ… «…»».
 
-Y7. Channel: https://studio.youtube.com → switch to **Aktive Ukrainere dk** (avatar → Switch account) →
-**Customization** → **Profile**: picture, banner, name, description, links from above (handle unchanged) → **Publish**. Then https://www.youtube.com/verify (phone) — custom thumbnails need it.
+Y7. Channel profile: done 1.01.2027 (see above). Phone verification for custom thumbnails: https://www.youtube.com/verify
+    (skip if Studio already allows custom thumbnails).
 Y8. After each Short is up: Studio → **Content** → **Shorts** → the Short → **Details** → **Related video** → pick
 «Активні Українці: безкоштовний застосунок…» → **Save**.
 
 ### LinkedIn (once, about 5 minutes)
 
-L1. https://www.linkedin.com/company/93636544/admin/ → **Edit page**: tagline, about, website, logo and cover from above
-    → **Save**. Name stays.
+L1. https://www.linkedin.com/company/93636544/admin/ → **Edit page**: tagline, about, website and cover from above
+    → **Save**. Name and logo stay.
 L2. https://jadel.dk/app/channels → remove the current LinkedIn channel (the account with no pages) → **LinkedIn** →
     connect with a LinkedIn account that is an admin of «Aktive Ukrainere» → **Allow**. The channel should show the
     page name, not a person's name.

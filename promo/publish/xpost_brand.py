@@ -1,9 +1,14 @@
-"""Channel art for YouTube + LinkedIn from the existing brand (app icon, reel colours, Manrope) → docs/au-promo-video/brand/.
+"""Channel art for YouTube + LinkedIn from the Telegram channel's emblem, reel colours and Manrope → docs/au-promo-video/brand/.
 
   promo/.venv/bin/python promo/publish/xpost_brand.py
 
 YouTube: avatar 800×800, banner 2560×1440 with everything inside the 1546×423 safe area (visible on every device).
-LinkedIn page: logo 400×400, cover 1128×191.
+LinkedIn page: cover 1128×191 only — the page keeps the logo it already has.
+The banner file in the repo is the one live on the channel (placed by the coordinator 1.01.2027, emblem a little larger
+than this script draws); running the script overwrites it with an equivalent — restore with git if that matters.
+
+Emblem: the t.me/activeukrainians picture (320 px, the largest Telegram serves), in brand/src/. NOT the app icon: the
+owner rejected it as the channel picture (1.01.2027), so it is not used in channel or page art.
 """
 import pathlib
 
@@ -11,16 +16,16 @@ from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
 PROMO = pathlib.Path(__file__).resolve().parents[1]
 OUT = PROMO.parent / "docs" / "au-promo-video" / "brand"
-ICON = pathlib.Path.home() / "Developer/ukr_bot_tg_app-stage1/public/assets/img/icon-512.png"
+EMBLEM = PROMO.parent / "docs" / "au-promo-video" / "brand" / "src" / "tg-activeukrainians-320.jpg"
 XB, SB = str(PROMO / "media/fonts/Manrope-ExtraBold.ttf"), str(PROMO / "media/fonts/Manrope-SemiBold.ttf")
 NAVY, NAVY2, YELLOW, BLUE, MUTED = (11, 27, 58), (23, 51, 107), (255, 213, 0), (0, 87, 183), (201, 214, 242)
 
 
-def icon(size, square=False):
-    ic = Image.open(ICON).convert("RGBA").crop((96, 92, 416, 412)).resize((size, size), Image.LANCZOS)
-    if not square:
-        m = Image.new("L", (size, size), 0)
-        ImageDraw.Draw(m).rounded_rectangle((0, 0, size - 1, size - 1), int(size * 0.22), fill=255); ic.putalpha(m)
+def icon(size):
+    """The round emblem, cut to its circle so it sits cleanly on the navy background."""
+    ic = Image.open(EMBLEM).convert("RGBA").resize((size, size), Image.LANCZOS)
+    m = Image.new("L", (size * 4, size * 4), 0); ImageDraw.Draw(m).ellipse((0, 0, size * 4 - 1, size * 4 - 1), fill=255)
+    ic.putalpha(m.resize((size, size), Image.LANCZOS))
     return ic
 
 
@@ -31,10 +36,8 @@ def navy(w, h):
 
 
 def avatar(size):
-    """Round crops (YouTube) cut the corners: the icon tile at 68 % fits inside the circle."""
-    im = navy(size, size); ic = icon(int(size * 0.68)); o = (size - ic.width) // 2
-    im.paste(ic, (o, o), ic)
-    return im
+    """The emblem itself, full frame: it is already a round composition, so YouTube's circle crop keeps all of it."""
+    return Image.open(EMBLEM).convert("RGB").resize((size, size), Image.LANCZOS)
 
 
 def lockup(im, cx, cy, icon_px, title_px, sub, sub_px):
@@ -57,9 +60,8 @@ def main():
     OUT.mkdir(parents=True, exist_ok=True)
     avatar(800).save(OUT / "yt-avatar-800.png")
     b = navy(2560, 1440); flag_strip(b, 18)
-    lockup(b, 1280, 700, 210, 100, "Застосунок українською для українців у Данії", 44)
+    lockup(b, 1280, 700, 250, 100, "Застосунок українською для українців у Данії", 44)
     b.save(OUT / "yt-banner-2560x1440.png")
-    avatar(400).save(OUT / "li-logo-400.png")
     c = navy(1128, 191); flag_strip(c, 8)
     lockup(c, 640, 92, 96, 46, "Робота, дозволи, IGU, українські фірми в Данії", 22)
     c.save(OUT / "li-cover-1128x191.png")
