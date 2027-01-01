@@ -152,7 +152,34 @@ Kontanthjælp: 37 годин на тиждень; хто вже отримує �
 
 **LinkedIn**: skip — not a work topic (LinkedIn: jobs, work permit, IGU, diploma, Ukrainian companies, statistics)
 
-## 6. 50-ad-dates — ready: yes
+## 6. 48-ad-bus — ready: yes
+`promo/pilots/48-ad-bus/out/au-48-ad-bus.mp4` · 24.24 s · sha256 c04f2d8f3473
+
+> Recheck: Live 01.01.2027 23:05 (QA 062, «Додому» #/travel): Copenhagen → Kyiv from 517,00 kr, Mon 18.01, 1 change — the trip in the video (519 on 28.12, now 2 kr cheaper). Must go out before 18.01 (queued right after 49, ~6.01); re-read if it slips past 12.01
+
+**YouTube title** (56): Додому в Україну автобусом: Копенгаген → Київ від 517 kr
+
+**YouTube description**
+
+```
+Копенгаген → Київ — від 517,00 kr в один бік (понеділок, 18 січня, 1 пересадка).
+
+У застосунку «Активні Українці» — найдешевші автобуси з Данії на найближчі 30 днів:
+– найдешевші рейси зверху
+– дата й пересадки одразу видно
+– квиток купуєте напряму в перевізника
+
+Відкрийте в Telegram: https://t.me/ActiveUkrainians_bot?startapp=bus__syt48
+У Shorts посилання не натискається: скопіюйте його або знайдіть у Telegram ＠ActiveUkrainians_bot. Посилання, яке відкривається одним дотиком, — у профілі каналу.
+
+Ціна станом на 01.01.2027, орієнтовна — може змінитися.
+
+#українцівданії #данія #квиткивукраїну #автобус
+```
+
+**LinkedIn**: skip — not a work topic (LinkedIn: jobs, work permit, IGU, diploma, Ukrainian companies, statistics)
+
+## 7. 50-ad-dates — ready: yes
 `promo/pilots/50-ad-dates/out/au-50-ad-dates.mp4` · 21.84 s · sha256 7fad2dc20563
 
 **YouTube title** (68): Знову дізналися про зміни в Данії запізно? Календар змін українською
@@ -174,7 +201,7 @@ Kontanthjælp: 37 годин на тиждень; хто вже отримує �
 
 **LinkedIn**: skip — not a work topic (LinkedIn: jobs, work permit, IGU, diploma, Ukrainian companies, statistics)
 
-## 7. 22-lapse — ready: yes
+## 8. 22-lapse — ready: yes
 `promo/pilots/22-lapse/out/au-22-lapse.mp4` · 24.96 s · sha256 a3c85cbbd662
 
 **YouTube title** (61): Їдете з Данії надовго? Дозвіл за спецзаконом може припинитися
@@ -198,9 +225,27 @@ Kontanthjælp: 37 годин на тиждень; хто вже отримує �
 #українцівданії #данія #дозвілнапроживання #спецзакон #nyidanmark
 ```
 
-**LinkedIn**: skip — not a work topic (LinkedIn: jobs, work permit, IGU, diploma, Ukrainian companies, statistics)
+**LinkedIn**
 
-## 8. 08-padel — ready: yes
+```
+Дозвіл за спецзаконом може припинитися, якщо людина понад 6 місяців поспіль за кордоном або відмовилася від житла в Данії.
+
+– коротка поїздка, наприклад на свята, не проблема, якщо житло в Данії лишається
+– плануєте поїхати понад 6 місяців — заява ще до виїзду (форма BF1/US на nyidanmark.dk, потрібен MitID)
+– уже за кордоном довше — заява BF2-3/US до повернення в Данію
+– для багатьох є виняток, якщо поїздка в Україну має поважну причину; вирішує Udlændingestyrelsen
+– щоб повернутися, потрібна чинна картка проживання (opholdskort)
+
+Це стосується й працівників: довге відрядження чи відпустка в Україні без заяви можуть коштувати дозволу.
+
+Коротко й українською — у застосунку «Активні Українці» в Telegram: https://t.me/ActiveUkrainians_bot?startapp=guide_lapse__sli22
+
+Джерело: Udlændingestyrelsen (nyidanmark.dk); перевірено 23.12.2026. Це коротке пояснення, а не юридична порада.
+
+#Данія #українцівданії #дозвілнапроживання #спецзакон
+```
+
+## 9. 08-padel — ready: yes
 `promo/pilots/08-padel/out/au-08-padel.mp4` · 25.26 s · sha256 c442a5216db0
 
 **YouTube title** (65): Шукаєте, з ким пограти в падел у Данії? Бот знайде партнера поруч
@@ -220,7 +265,7 @@ Kontanthjælp: 37 годин на тиждень; хто вже отримує �
 
 **LinkedIn**: skip — not a work topic (LinkedIn: jobs, work permit, IGU, diploma, Ukrainian companies, statistics)
 
-## 9. 11-igu — ready: yes
+## 10. 11-igu — ready: yes
 `promo/pilots/11-igu/out/au-11-igu.mp4` · 32.58 s · sha256 04a7f3fad7a4
 
 **YouTube title** (81): Без данської не беруть на роботу? IGU: два роки роботи, а данську оплачує держава
@@ -259,7 +304,7 @@ IGU — це два роки роботи в данській компанії, 
 #IGU #Данія #українцівданії #робота
 ```
 
-## 10. 18-games — ready: yes
+## 11. 18-games — ready: yes
 `promo/pilots/18-games/out/au-18-games.mp4` · 24.18 s · sha256 fe0d952e22ac
 
 **YouTube title** (63): У поїзді нудно? Понад 100 ігор просто в Telegram, на весь екран
@@ -283,7 +328,7 @@ IGU — це два роки роботи в данській компанії, 
 
 **LinkedIn**: skip — not a work topic (LinkedIn: jobs, work permit, IGU, diploma, Ukrainian companies, statistics)
 
-## 11. 12-workpermit — ready: yes
+## 12. 12-workpermit — ready: yes
 `promo/pilots/12-workpermit/out/au-12-workpermit-v3.mp4` · 26.63 s · sha256 d3703e4ce325
 
 > Recheck: v3 only (571 000 kr); swap the path when v3 replaces au-12-workpermit.mp4
@@ -326,7 +371,7 @@ IGU — це два роки роботи в данській компанії, 
 #робочавіза #Данія #SIRI #українцівданії
 ```
 
-## 12. 14-kids — ready: yes
+## 13. 14-kids — ready: yes
 `promo/pilots/14-kids/out/au-14-kids.mp4` · 31.38 s · sha256 ef655848853d
 
 **YouTube title** (59): Садок у Данії може бути безкоштовним: межі доходу 2027 року
@@ -350,7 +395,7 @@ IGU — це два роки роботи в данській компанії, 
 
 **LinkedIn**: skip — not a work topic (LinkedIn: jobs, work permit, IGU, diploma, Ukrainian companies, statistics)
 
-## 13. 44-ad-housing — ready: no
+## 14. 44-ad-housing — ready: no
 `promo/pilots/44-ad-housing/out/au-44-ad-housing.mp4` · 26.77 s · sha256 a6ac0ab21f5e
 
 > Recheck: NOT TRUE NOW — live 01.01.2027 22:38 (QA 062, #/housing, 2-кімнатна, cheapest first): the three 27.12 listings shown (Horsens 57 m² 2 960 kr, Frederikshavn 3 100 kr, Randers 3 200 kr) are gone; cheapest 2-room is 3 275 kr, then Randers 3 365, Horsens 42 m² 3 672. Needs a new cut with current listings
@@ -377,7 +422,7 @@ IGU — це два роки роботи в данській компанії, 
 
 **LinkedIn**: skip — not a work topic (LinkedIn: jobs, work permit, IGU, diploma, Ukrainian companies, statistics)
 
-## 14. 53-ad-ukrbiz — ready: yes
+## 15. 53-ad-ukrbiz — ready: yes
 `promo/pilots/53-ad-ukrbiz/out/au-53-ad-ukrbiz.mp4` · 26.74 s · sha256 43730678cf6c
 
 > Recheck: Live 01.01.2027 22:38 (QA 062, #/ukrbiz): «Знайдено 516» ≥ the 513 the video shows (dated 28.12); our text now says «понад 500» so it stays true
@@ -419,7 +464,7 @@ IGU — це два роки роботи в данській компанії, 
 #українськийбізнес #Данія #українцівданії #малийбізнес
 ```
 
-## 15. 43-ad-jobs — ready: yes
+## 16. 43-ad-jobs — ready: yes
 `promo/pilots/43-ad-jobs/out/au-43-ad-jobs.mp4` · 25.9 s · sha256 2a8083ac80f5
 
 > Recheck: v2 1.01.2027: re-voiced «понад 700» (owner's yes) — live 22:50 QA 062: chip «Без данської» 770; searches in it: склад 37, кухня 85, прибирання 56, виробництво 90, офіс 9, IT 84. Re-read if it drops near 700
@@ -459,6 +504,365 @@ IGU — це два роки роботи в данській компанії, 
 #роботавданії #Данія #українцівданії #вакансії
 ```
 
+## 17. 46-ad-stats — ready: yes
+`promo/pilots/46-ad-stats/out/au-46-ad-stats.mp4` · 30.9 s · sha256 b49fe31dd97d
+
+> Recheck: Live 01.01.2027 23:00 (QA 062, #/stats): 64 256 (FOLK1C, 1.10.2026), 31 483 employees, 553 born — as in the video. Next Statistics Denmark release ~11.02.2027: re-read after it
+
+**YouTube title** (50): Скільки українців у Данії? 64 256 — офіційні цифри
+
+**YouTube description**
+
+```
+Скільки нас у Данії? 64 256.
+
+– 31 483 працюють за наймом
+– 553 малюки народилися тут за 2025 рік
+– 9 із 10 живуть поза комуною Копенгаген
+
+А скільки нас у вашій комуні і скільки нам років — у застосунку «Активні Українці».
+
+Відкрийте в Telegram: https://t.me/ActiveUkrainians_bot?startapp=stats__syt46
+У Shorts посилання не натискається: скопіюйте його або знайдіть у Telegram ＠ActiveUkrainians_bot. Посилання, яке відкривається одним дотиком, — у профілі каналу.
+
+Люди з походженням з України, Статистика Данії (FOLK1C), 1.10.2026. Працівники: липень–вересень 2026.
+
+#українцівданії #данія #українці #статистика
+```
+
+**LinkedIn**
+
+```
+Скільки українців живе в Данії? 64 256 — за офіційними даними Статистики Данії на 1 жовтня 2026.
+
+– 31 483 працюють за наймом (липень–вересень 2026)
+– 553 дитини народилися в Данії за 2025 рік
+– 9 із 10 живуть поза комуною Копенгаген
+
+Скільки нас у кожній комуні й якого ми віку — українською, у застосунку «Активні Українці» в Telegram: https://t.me/ActiveUkrainians_bot?startapp=stats__sli46
+
+Джерело: Danmarks Statistik, таблиця FOLK1C (люди з походженням з України), станом на 1.10.2026.
+
+#Данія #українцівданії #статистика #ринокпраці
+```
+
+## 18. 23-phone — ready: yes
+`promo/pilots/23-phone/out/au-23-phone.mp4` · 29.64 s · sha256 ab5c50c21dfc
+
+> Recheck: Guide checked 23.12.2026 (Your Europe, EEAS, НКЕК); the operators' arrangement runs to 4.03.2027 — must be out by the end of January (calendar 12.01); drop it after 1.03.2027
+
+**YouTube title** (64): Живете в Данії з українським номером? Чи буде доплата за роумінг
+
+**YouTube description**
+
+```
+З 1 січня 2026 року Україна в роумінговій зоні ЄС: з українською SIM у Данії дзвінки, SMS та інтернет коштують як удома. Але це правило для поїздок.
+
+Якщо ви живете в Данії постійно, оператор може після попередження брати доплату. Для українців, які за кордоном через війну, оператори домовилися про пільгові умови до 4 березня 2027 року. Участь добровільна — уточніть у свого оператора.
+
+Номер потрібен для кодів від банку й «Дії» — питайте й про те, як часто його поповнювати.
+
+Відкрийте в Telegram: https://t.me/ActiveUkrainians_bot?startapp=guide_phone__syt23
+У Shorts посилання не натискається: скопіюйте його або знайдіть у Telegram ＠ActiveUkrainians_bot. Посилання, яке відкривається одним дотиком, — у профілі каналу.
+
+Перевірено 23.12.2026 за сторінками ЄС (Your Europe, EEAS) і НКЕК. Ми не радимо жодного оператора.
+
+#українцівданії #данія #роумінг #українськийномер
+```
+
+**LinkedIn**
+
+```
+Живете в Данії з українським номером? Ось що змінилося з роумінгом.
+
+– з 1 січня 2026 року Україна в роумінговій зоні ЄС: дзвінки, SMS та інтернет з українською SIM коштують як удома, але це правило для поїздок
+– якщо ви живете в Данії постійно, оператор може після попередження брати доплату
+– для українців, які за кордоном через війну, оператори домовилися про пільгові умови до 4 березня 2027 року; участь операторів добровільна
+
+Номер потрібен для кодів від банку й «Дії», тож краще уточнити умови у свого оператора заздалегідь.
+
+Коротко й українською — у застосунку «Активні Українці» в Telegram: https://t.me/ActiveUkrainians_bot?startapp=guide_phone__sli23
+
+Джерела: Your Europe (europa.eu), EEAS, НКЕК; перевірено 23.12.2026.
+
+#Данія #українцівданії #роумінг #телефон
+```
+
+## 19. 45-ad-danish — ready: yes
+`promo/pilots/45-ad-danish/out/au-45-ad-danish.mp4` · 32.53 s · sha256 21df930356ba
+
+> Recheck: Rules checked 23.12.2026; «цієї весни» = spring 2027, still true in January–March 2027
+
+**YouTube title** (55): Безкоштовна данська — не назавжди. Перевірте свій строк
+
+**YouTube description**
+
+```
+Безкоштовну данську дають на строк до 5 років і рахують від дня, коли вам дозволили почати. Хто почав навесні 2022, для багатьох це до весни 2027.
+
+Цей час можна повернути, якщо були:
+– хвороба
+– декрет
+– робота від 30 годин на тиждень (без løntilskud)
+
+Треба попросити комуну. Готовий лист данською — у застосунку «Активні Українці»: скопіюйте й надішліть.
+
+Відкрийте в Telegram: https://t.me/ActiveUkrainians_bot?startapp=guide_danish__syt45
+У Shorts посилання не натискається: скопіюйте його або знайдіть у Telegram ＠ActiveUkrainians_bot. Посилання, яке відкривається одним дотиком, — у профілі каналу.
+
+Перевірено 23.12.2026. Це коротке пояснення, а не юридична порада.
+
+#українцівданії #данія #данськамова #комуна
+```
+
+**LinkedIn**: skip — not a work topic (LinkedIn: jobs, work permit, IGU, diploma, Ukrainian companies, statistics)
+
+## 20. 24-diploma — ready: yes
+`promo/pilots/24-diploma/out/au-24-diploma.mp4` · 29.57 s · sha256 4b25f095b127
+
+> Recheck: Guide checked 23.12.2026 (ufsn.dk, stps.dk); doctors' stop «до кінця 2027» — re-read on stps.dk if it waits past February
+
+**YouTube title** (70): Український диплом у Данії: оцінка безкоштовна, зазвичай за 1–2 місяці
+
+**YouTube description**
+
+```
+Що ваш український диплом означає в Данії? Його можна оцінити безкоштовно.
+
+– оцінку робить Uddannelses- og Forskningsstyrelsen, зазвичай за 1–2 місяці після всіх документів
+– оцінка — не дозвіл: про роботу вирішує роботодавець, про навчання — навчальний заклад
+– лікарі й медсестри з освітою поза ЄС: нові заяви зараз зупинені (лікарям — до 31 грудня 2027), але для тих, хто вже легально живе в Данії, є виняток
+
+Як подати — коротко й українською, у застосунку «Активні Українці».
+
+Відкрийте в Telegram: https://t.me/ActiveUkrainians_bot?startapp=guide_diploma__syt24
+У Shorts посилання не натискається: скопіюйте його або знайдіть у Telegram ＠ActiveUkrainians_bot. Посилання, яке відкривається одним дотиком, — у профілі каналу.
+
+Перевірено 23.12.2026 за сторінками ufsn.dk і stps.dk. Це коротке пояснення, а не юридична порада.
+
+#українцівданії #данія #диплом #визнаннядиплому
+```
+
+**LinkedIn**
+
+```
+Що український диплом означає в Данії? Його можна оцінити безкоштовно.
+
+– оцінку робить Uddannelses- og Forskningsstyrelsen, зазвичай за 1–2 місяці після того, як надіслано всі документи
+– оцінка — не дозвіл на роботу: чи підходить людина на посаду, вирішує роботодавець, а про навчання — навчальний заклад
+– переклад не потрібен, якщо документ англійською або є Diploma Supplement англійською; файли — лише PDF
+– лікарі й медсестри з освітою поза ЄС: нові заяви зараз зупинені (лікарям — до 31 грудня 2027), але є виняток для тих, хто вже легально живе в Данії
+
+Як подати, крок за кроком і українською, — у застосунку «Активні Українці» в Telegram: https://t.me/ActiveUkrainians_bot?startapp=guide_diploma__sli24
+
+Джерела: ufsn.dk, stps.dk; перевірено 23.12.2026. Це коротке пояснення, а не юридична порада.
+
+Наймаєте людей з освітою з України? Поділіться з колегами з HR.
+
+#Данія #українцівданії #диплом #робота
+```
+
+## 21. 13-bank — ready: yes
+`promo/pilots/13-bank/out/au-13-bank.mp4` · 31.4 s · sha256 9bd6cc24d676
+
+> Recheck: Live 01.01.2027 23:10 (QA 062, #/guide/bank): basic account if you are in Denmark legally, answer within 10 working days, complaints to the bank and then Det finansielle ankenævn — as in the video
+
+**YouTube title** (61): Банк у Данії відмовив у рахунку? Вимагайте письмову відповідь
+
+**YouTube description**
+
+```
+Якщо ви законно перебуваєте в Данії, банк має відкрити вам базовий рахунок. Відповідь мають дати щонайпізніше за 10 робочих днів після повної заяви.
+
+Відмовити можуть лише з кількох причин і тільки письмово. У листі має бути, куди скаржитися, і зазвичай причина.
+
+Скаргу спершу подають у сам банк, а якщо не вирішили — у Det finansielle ankenævn.
+
+Відкрийте в Telegram: https://t.me/ActiveUkrainians_bot?startapp=guide_bank__syt13
+У Shorts посилання не натискається: скопіюйте його або знайдіть у Telegram ＠ActiveUkrainians_bot. Посилання, яке відкривається одним дотиком, — у профілі каналу.
+
+Перевірено 01.01.2027 за гідом у застосунку (Finanstilsynet, fanke.dk). Це коротке пояснення, а не юридична порада.
+
+#українцівданії #данія #банквданії #nemkonto
+```
+
+**LinkedIn**
+
+```
+Банк у Данії відмовив відкрити рахунок? Відмова має бути письмовою.
+
+– якщо людина законно перебуває в Данії, банк має відкрити їй базовий рахунок
+– відповідь — щонайпізніше за 10 робочих днів після повної заяви
+– відмовити можуть лише з кількох причин, і в листі має бути, куди скаржитися, і зазвичай причина
+– скаргу спершу подають у сам банк, потім — у Det finansielle ankenævn
+
+Без рахунку не отримати зарплату на NemKonto, тож це важливо і для нових працівників, і для роботодавців.
+
+Гід про базовий рахунок, MitID і NemKonto — українською, у застосунку «Активні Українці» в Telegram: https://t.me/ActiveUkrainians_bot?startapp=guide_bank__sli13
+
+Джерела: Finanstilsynet, Det finansielle ankenævn (fanke.dk); перевірено 01.01.2027. Це коротке пояснення, а не юридична порада.
+
+#Данія #українцівданії #банк #NemKonto
+```
+
+## 22. 52-ad-together — ready: yes
+`promo/pilots/52-ad-together/out/au-52-ad-together.mp4` · 24.2 s · sha256 c68d07603489
+
+> Recheck: Live 01.01.2027 23:05 (QA 062, #/events search): ковзан 4, parkrun 2, сквош 1; games «до 12 гравців» — as in the video
+
+**YouTube title** (66): Нема з ким покататися на ковзанах у Данії? Заходи й ігри компанією
+
+**YouTube description**
+
+```
+Нема з ким покататися на ковзанах? Чи просто побігати?
+
+В Афіші застосунку «Активні Українці» — спортивні заходи: ковзанка, паркран, сквош. Прийдіть і познайомтеся на місці.
+
+А вдома — ігри компанією: телефон замість пульта, до 12 гравців.
+
+Відкрийте в Telegram: https://t.me/ActiveUkrainians_bot?startapp=events__syt52
+У Shorts посилання не натискається: скопіюйте його або знайдіть у Telegram ＠ActiveUkrainians_bot. Посилання, яке відкривається одним дотиком, — у профілі каналу.
+
+Станом на 01.01.2027.
+
+#українцівданії #данія #спортвданії #ковзанка
+```
+
+**LinkedIn**: skip — not a work topic (LinkedIn: jobs, work permit, IGU, diploma, Ukrainian companies, statistics)
+
+## 23. 02-weekend — ready: yes
+`promo/pilots/02-weekend/out/au-02-weekend.mp4` · 24.46 s · sha256 69afc3aae0f3
+
+> Recheck: Live 01.01.2027 23:00 (QA 062, #/events): chips «Ці вихідні», «Безкоштовно», «✅ Йду» present; no numbers in the video
+
+**YouTube title** (62): Куди піти на вихідних у Данії? Українські заходи в одній афіші
+
+**YouTube description**
+
+```
+Знову вихідні, і знову «а куди піти?»
+
+Українські заходи в Данії — в одній афіші застосунку «Активні Українці»: концерти, зустрічі, події для дітей.
+– фільтри «Ці вихідні» й «Безкоштовно»
+– немає з ким піти — відмітьте «Шукаю компанію»
+– тиснете «Йду» — нагадаємо напередодні
+
+Відкрийте в Telegram: https://t.me/ActiveUkrainians_bot?startapp=events_weekend__syt02
+У Shorts посилання не натискається: скопіюйте його або знайдіть у Telegram ＠ActiveUkrainians_bot. Посилання, яке відкривається одним дотиком, — у профілі каналу.
+
+#українцівданії #данія #заходи #афіша
+```
+
+**LinkedIn**: skip — not a work topic (LinkedIn: jobs, work permit, IGU, diploma, Ukrainian companies, statistics)
+
+## 24. 05-prices — ready: yes
+`promo/pilots/05-prices/out/au-05-prices.mp4` · 23.92 s · sha256 d3f2665ecd70
+
+> Recheck: Live 01.01.2027 23:00 (QA 062, «Де дешевше»): Rema 1000, Bilka, Nemlig — «близько 22 000 товарів», chip «Молоко» — as in the video
+
+**YouTube title** (54): Де в Данії дешевше молоко: Rema 1000, Bilka чи Nemlig?
+
+**YouTube description**
+
+```
+«Де дешевше» в застосунку «Активні Українці» порівнює ціни Rema 1000, Bilka й Nemlig — близько 22 000 товарів.
+
+Тиснете «Молоко» — і найдешевше за літр уже зверху. Або залиште лише свій магазин.
+
+Відкрийте в Telegram: https://t.me/ActiveUkrainians_bot?startapp=prices__syt05
+У Shorts посилання не натискається: скопіюйте його або знайдіть у Telegram ＠ActiveUkrainians_bot. Посилання, яке відкривається одним дотиком, — у профілі каналу.
+
+Кількість станом на 01.01.2027. Ціни з онлайн-магазинів мереж; у вашому магазині можуть трохи відрізнятися.
+
+#українцівданії #данія #ціни #продукти
+```
+
+**LinkedIn**: skip — not a work topic (LinkedIn: jobs, work permit, IGU, diploma, Ukrainian companies, statistics)
+
+## 25. 09-evening — ready: yes
+`promo/pilots/09-evening/out/au-09-evening.mp4` · 24.1 s · sha256 23336697e304
+
+> Recheck: Live 01.01.2027 23:05 (QA 062, #/games): «Головоломки (35)» as in the video; about 90+ game cards counted in «Усі» (video: 94) — the text says «понад 90»
+
+**YouTube title** (55): Нудно ввечері? Шахи, пасьянси й слова просто в Telegram
+
+**YouTube description**
+
+```
+У застосунку «Активні Українці» — понад 90 ігор просто в Telegram, нічого не треба завантажувати.
+
+Шахи, пасьянси, слова — і 35 головоломок в одній збірці. Побили рекорд — конфеті, і можна поділитися. А в рейтингу видно, хто найсильніший цього тижня.
+
+Відкрийте в Telegram: https://t.me/ActiveUkrainians_bot?startapp=games__syt09
+У Shorts посилання не натискається: скопіюйте його або знайдіть у Telegram ＠ActiveUkrainians_bot. Посилання, яке відкривається одним дотиком, — у профілі каналу.
+
+Станом на 01.01.2027.
+
+#українцівданії #данія #ігри #шахи
+```
+
+**LinkedIn**: skip — not a work topic (LinkedIn: jobs, work permit, IGU, diploma, Ukrainian companies, statistics)
+
+## 26. 06-household — ready: no
+`promo/pilots/06-household/out/au-06-household.mp4` · 21.38 s · sha256 3284be1b548b
+
+> Recheck: Waits for the re-record of its guide frame (calendar 15.01: the frame shows fuel prices dated «вт, 22 груд.»); the section itself is live 01.01.2027 (hourly prices, cheapest fuel nearby). After the re-render: rebuild, set ready
+
+**YouTube title** (65): Коли в Данії найдешевша електрика? Ціни по годинах і пальне поруч
+
+**YouTube description**
+
+```
+Коли вмикати пралку, щоб платити менше?
+
+У Данії ціна електрики може змінюватися щогодини. Застосунок «Активні Українці» показує найдешевші години сьогодні, а нижче — найдешевші заправки поруч.
+
+Погодинна ціна важлива, якщо у вас змінний тариф.
+
+Відкрийте в Telegram: https://t.me/ActiveUkrainians_bot?startapp=household__syt06
+У Shorts посилання не натискається: скопіюйте його або знайдіть у Telegram ＠ActiveUkrainians_bot. Посилання, яке відкривається одним дотиком, — у профілі каналу.
+
+Спотова ціна біржі — без мережевих тарифів і податків; найдешевші години ті самі.
+
+#українцівданії #данія #електрика #економія
+```
+
+**LinkedIn**: skip — not a work topic (LinkedIn: jobs, work permit, IGU, diploma, Ukrainian companies, statistics)
+
+## 27. 01-jobs — ready: yes
+`promo/pilots/01-jobs/out/au-01-jobs.mp4` · 19.57 s · sha256 b462782416ee
+
+> Recheck: Live 01.01.2027 22:50 (QA 062): «Без данської» 770 = «сотні вакансій»; titles in Ukrainian with the original; nearest first. YouTube only: LinkedIn gets 43 (the same message)
+
+**YouTube title** (62): Робота в Данії без данської: сотні вакансій, назви українською
+
+**YouTube description**
+
+```
+Шукаєте роботу в Данії, але данської ще немає?
+
+У застосунку «Активні Українці» є фільтр «Без данської» — сотні вакансій. Кожна назва українською, поруч оригінал. Вкажіть свою адресу — і найближчі будуть зверху.
+
+Відкрийте в Telegram: https://t.me/ActiveUkrainians_bot?startapp=jobs_nodanish__syt01
+У Shorts посилання не натискається: скопіюйте його або знайдіть у Telegram ＠ActiveUkrainians_bot. Посилання, яке відкривається одним дотиком, — у профілі каналу.
+
+#українцівданії #данія #роботавданії #вакансії
+```
+
+**LinkedIn**: skip — not a work topic (LinkedIn: jobs, work permit, IGU, diploma, Ukrainian companies, statistics)
+
 ## Skipped
 
 - 16-igu-pay: out of date: its guide screen shows the 2026 allowance rates (the manifest: must go before 31.12.2026)
+- 03-travel: not true now: says Copenhagen → Kyiv «за 507 kr»; live 01.01.2027 from 517,00 kr (48-ad-bus covers the bus)
+- 04-games: not true now: says «16 ігор»; the app has about 90+ (09-evening and 18-games cover games)
+- 07-sim: not true now: says chip «Дзвінки в Україну»; live the chip is «🌍 Дзвінки за кордон»
+- 10-stores: seasonal: Christmas opening hours («Святвечір») — next December
+- 15-deals: needs a re-record from prod (SOCIAL §15: do not publish until re-recorded)
+- 25-bus: waits for a re-render (calendar 19.01, conditional); its screen is dated 24.12
+- 26-flights: waits for a re-render (calendar 15.01, conditional); its screen is dated 24.12
+- 41-ad-general: not true now: says «понад 800 вакансій»; live 770 (re-voice like 43 if wanted)
+- 54-ad-work-home: not true now: says «понад 800»; also a New Year combo the owner already posted in groups
+- 55-ad-fly-events: seasonal: ends «Щасливого Нового року!» (numbers still true: from 112 kr, 527 events); owner posted it in groups
+- 56-ad-firms-deals: seasonal: ends «Щасливого Нового року!»; owner posted it in groups

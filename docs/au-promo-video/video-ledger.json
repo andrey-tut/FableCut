@@ -1,0 +1,1920 @@
+{
+ "generated_by": "promo/publish/video_ledger.py",
+ "at": "2027-01-01T23:14:57+01:00",
+ "telegram_error": null,
+ "voice_cost_silent": "≈ $0.04 (one coral take + checks; up to $0.10 with retakes)",
+ "totals": {
+  "youtube": {
+   "counts": {
+    "planned": 24,
+    "held": 14,
+    "silent": 3,
+    "done": 2
+   },
+   "last_planned": "2027-01-25"
+  },
+  "linkedin": {
+   "counts": {
+    "skip": 17,
+    "held": 14,
+    "planned": 8,
+    "done": 1,
+    "silent": 3
+   },
+   "last_planned": "2027-01-09"
+  },
+  "fb_page": {
+   "counts": {
+    "planned": 20,
+    "done": 16,
+    "none": 7
+   },
+   "last_planned": "2027-01-21"
+  },
+  "fb_group": {
+   "counts": {
+    "planned": 20,
+    "done": 16,
+    "none": 7
+   },
+   "last_planned": "2027-01-21"
+  },
+  "tg_channel": {
+   "counts": {
+    "planned": 20,
+    "later": 5,
+    "none": 9,
+    "done": 8,
+    "missed": 1
+   },
+   "last_planned": "2027-01-21"
+  },
+  "tg_group": {
+   "counts": {
+    "done": 8,
+    "later": 5,
+    "none": 9,
+    "planned": 19,
+    "missed": 2
+   },
+   "last_planned": "2027-01-21"
+  }
+ },
+ "calendar_repeats": [
+  {
+   "reel": "01-jobs",
+   "platform": "TG група",
+   "calendar_day": "2027-01-18",
+   "already": "2026-12-28"
+  }
+ ],
+ "videos": [
+  {
+   "reel": "01-jobs",
+   "file": "promo/pilots/01-jobs/out/au-01-jobs.mp4",
+   "duration_s": 19.6,
+   "voice": true,
+   "topic": "Робота",
+   "replaces": [],
+   "replaced_by": [],
+   "reuses": [],
+   "related": [],
+   "platforms": {
+    "youtube": {
+     "state": "planned",
+     "date": "2027-01-25"
+    },
+    "linkedin": {
+     "state": "skip",
+     "why": "the same message as 43-ad-jobs, which LinkedIn gets on 4.01"
+    },
+    "fb_page": {
+     "state": "planned",
+     "date": "2027-01-18",
+     "cond": true,
+     "why": "check on prod by 17.01 20:00 that «Без данської» still shows at least 200 and the nearest-first list looks like the frame (Aarhus, 1 km cards); under 200 → tell the coordinator, no post",
+     "warn": ""
+    },
+    "fb_group": {
+     "state": "planned",
+     "date": "2027-01-18",
+     "cond": true,
+     "why": "check on prod by 17.01 20:00 that «Без данської» still shows at least 200 and the nearest-first list looks like the frame (Aarhus, 1 km cards); under 200 → tell the coordinator, no post",
+     "warn": ""
+    },
+    "tg_channel": {
+     "state": "planned",
+     "date": "2027-01-18",
+     "cond": true,
+     "why": "check on prod by 17.01 20:00 that «Без данської» still shows at least 200 and the nearest-first list looks like the frame (Aarhus, 1 km cards); under 200 → tell the coordinator, no post",
+     "warn": ""
+    },
+    "tg_group": {
+     "state": "done",
+     "date": "2026-12-28",
+     "link": "https://t.me/c/1809914587/88442",
+     "how": "clip under the jobs post"
+    }
+   }
+  },
+  {
+   "reel": "02-weekend",
+   "file": "promo/pilots/02-weekend/out/au-02-weekend.mp4",
+   "duration_s": 24.5,
+   "voice": true,
+   "topic": "Вихідні",
+   "replaces": [],
+   "replaced_by": [],
+   "reuses": [],
+   "related": [],
+   "platforms": {
+    "youtube": {
+     "state": "planned",
+     "date": "2027-01-22"
+    },
+    "linkedin": {
+     "state": "skip",
+     "why": "not a work topic (LinkedIn: jobs, work permit, IGU, diploma, Ukrainian companies, statistics)"
+    },
+    "fb_page": {
+     "state": "done",
+     "date": "2026-12-22",
+     "link": "https://www.facebook.com/reel/1094684207012656/",
+     "how": ""
+    },
+    "fb_group": {
+     "state": "done",
+     "date": "2026-12-22",
+     "link": "https://www.facebook.com/groups/2104546999755421/posts/3349730451903730/",
+     "how": "before share.py"
+    },
+    "tg_channel": {
+     "state": "later",
+     "why": "after 21.01, Telegram only, numbers refreshed (calendar «later»)"
+    },
+    "tg_group": {
+     "state": "later",
+     "why": "after 21.01, Telegram only, numbers refreshed (calendar «later»)"
+    }
+   }
+  },
+  {
+   "reel": "03-travel",
+   "file": "promo/pilots/03-travel/out/au-03-travel.mp4",
+   "duration_s": 24.9,
+   "voice": true,
+   "topic": "Дешево додому",
+   "replaces": [],
+   "replaced_by": [],
+   "reuses": [],
+   "related": [],
+   "platforms": {
+    "youtube": {
+     "state": "held",
+     "why": "not true now: says Copenhagen → Kyiv «за 507 kr»; live 01.01.2027 from 517,00 kr (48-ad-bus covers the bus)"
+    },
+    "linkedin": {
+     "state": "held",
+     "why": "not true now: says Copenhagen → Kyiv «за 507 kr»; live 01.01.2027 from 517,00 kr (48-ad-bus covers the bus)"
+    },
+    "fb_page": {
+     "state": "done",
+     "date": "2026-12-22",
+     "link": "https://www.facebook.com/reel/1149668311401370/",
+     "how": ""
+    },
+    "fb_group": {
+     "state": "done",
+     "date": "2026-12-22",
+     "link": "https://www.facebook.com/groups/2104546999755421/posts/3349742935235815/",
+     "how": "before share.py"
+    },
+    "tg_channel": {
+     "state": "later",
+     "why": "after 21.01, Telegram only, numbers refreshed (calendar «later»)"
+    },
+    "tg_group": {
+     "state": "later",
+     "why": "after 21.01, Telegram only, numbers refreshed (calendar «later»)"
+    }
+   }
+  },
+  {
+   "reel": "04-games",
+   "file": "promo/pilots/04-games/out/au-04-games.mp4",
+   "duration_s": 22.5,
+   "voice": true,
+   "topic": "Ігри",
+   "replaces": [],
+   "replaced_by": [],
+   "reuses": [],
+   "related": [],
+   "platforms": {
+    "youtube": {
+     "state": "held",
+     "why": "not true now: says «16 ігор»; the app has about 90+ (09-evening and 18-games cover games)"
+    },
+    "linkedin": {
+     "state": "held",
+     "why": "not true now: says «16 ігор»; the app has about 90+ (09-evening and 18-games cover games)"
+    }
+   }
+  },
+  {
+   "reel": "05-prices",
+   "file": "promo/pilots/05-prices/out/au-05-prices.mp4",
+   "duration_s": 23.9,
+   "voice": true,
+   "topic": "Ціни",
+   "replaces": [],
+   "replaced_by": [],
+   "reuses": [],
+   "related": [],
+   "platforms": {
+    "youtube": {
+     "state": "planned",
+     "date": "2027-01-23"
+    },
+    "linkedin": {
+     "state": "skip",
+     "why": "not a work topic (LinkedIn: jobs, work permit, IGU, diploma, Ukrainian companies, statistics)"
+    },
+    "fb_page": {
+     "state": "done",
+     "date": "2026-12-22",
+     "link": "https://www.facebook.com/reel/1147614434701691/",
+     "how": ""
+    },
+    "fb_group": {
+     "state": "done",
+     "date": "2026-12-22",
+     "link": "https://www.facebook.com/groups/2104546999755421/posts/3349740265236082/",
+     "how": "before share.py"
+    },
+    "tg_channel": {
+     "state": "later",
+     "why": "after 21.01, Telegram only, numbers refreshed (calendar «later»)"
+    },
+    "tg_group": {
+     "state": "later",
+     "why": "after 21.01, Telegram only, numbers refreshed (calendar «later»)"
+    }
+   }
+  },
+  {
+   "reel": "06-household",
+   "file": "promo/pilots/06-household/out/au-06-household.mp4",
+   "duration_s": 21.4,
+   "voice": true,
+   "topic": "Світло й пальне",
+   "replaces": [],
+   "replaced_by": [],
+   "reuses": [],
+   "related": [],
+   "platforms": {
+    "youtube": {
+     "state": "held",
+     "why": "Waits for the re-record of its guide frame (calendar 15.01: the frame shows fuel prices dated «вт, 22 груд.»); the section itself is live 01.01.2027 (hourly prices, cheapest fuel nearby). After the re-render: rebuild, set ready"
+    },
+    "linkedin": {
+     "state": "held",
+     "why": "Waits for the re-record of its guide frame (calendar 15.01: the frame shows fuel prices dated «вт, 22 груд.»); the section itself is live 01.01.2027 (hourly prices, cheapest fuel nearby). After the re-render: rebuild, set ready"
+    },
+    "fb_page": {
+     "state": "planned",
+     "date": "2027-01-16",
+     "cond": true,
+     "why": "re-record the guide frame on hub on 15.01 (no paid calls): the frame shows fuel prices dated «вт, 22 груд.»",
+     "warn": ""
+    },
+    "fb_group": {
+     "state": "planned",
+     "date": "2027-01-16",
+     "cond": true,
+     "why": "re-record the guide frame on hub on 15.01 (no paid calls): the frame shows fuel prices dated «вт, 22 груд.»",
+     "warn": ""
+    },
+    "tg_channel": {
+     "state": "planned",
+     "date": "2027-01-16",
+     "cond": true,
+     "why": "re-record the guide frame on hub on 15.01 (no paid calls): the frame shows fuel prices dated «вт, 22 груд.»",
+     "warn": ""
+    },
+    "tg_group": {
+     "state": "planned",
+     "date": "2027-01-16",
+     "cond": true,
+     "why": "re-record the guide frame on hub on 15.01 (no paid calls): the frame shows fuel prices dated «вт, 22 груд.»",
+     "warn": ""
+    }
+   }
+  },
+  {
+   "reel": "07-sim",
+   "file": "promo/pilots/07-sim/out/au-07-sim.mp4",
+   "duration_s": 20.3,
+   "voice": true,
+   "topic": "Мобільні тарифи",
+   "replaces": [],
+   "replaced_by": [],
+   "reuses": [],
+   "related": [],
+   "platforms": {
+    "youtube": {
+     "state": "held",
+     "why": "not true now: says chip «Дзвінки в Україну»; live the chip is «🌍 Дзвінки за кордон»"
+    },
+    "linkedin": {
+     "state": "held",
+     "why": "not true now: says chip «Дзвінки в Україну»; live the chip is «🌍 Дзвінки за кордон»"
+    },
+    "fb_page": {
+     "state": "done",
+     "date": "2026-12-22",
+     "link": "https://www.facebook.com/reel/1893811795088818/",
+     "how": ""
+    },
+    "fb_group": {
+     "state": "done",
+     "date": "2026-12-22",
+     "link": "https://www.facebook.com/groups/2104546999755421/posts/3349737775236331/",
+     "how": "before share.py"
+    },
+    "tg_channel": {
+     "state": "later",
+     "why": "after 21.01, Telegram only, numbers refreshed (calendar «later»)"
+    },
+    "tg_group": {
+     "state": "later",
+     "why": "after 21.01, Telegram only, numbers refreshed (calendar «later»)"
+    }
+   }
+  },
+  {
+   "reel": "08-padel",
+   "file": "promo/pilots/08-padel/out/au-08-padel.mp4",
+   "duration_s": 25.3,
+   "voice": true,
+   "topic": "Партнер для спорту",
+   "replaces": [],
+   "replaced_by": [],
+   "reuses": [],
+   "related": [],
+   "platforms": {
+    "youtube": {
+     "state": "planned",
+     "date": "2027-01-09"
+    },
+    "linkedin": {
+     "state": "skip",
+     "why": "not a work topic (LinkedIn: jobs, work permit, IGU, diploma, Ukrainian companies, statistics)"
+    },
+    "fb_page": {
+     "state": "done",
+     "date": "2026-12-26",
+     "link": "https://www.facebook.com/reel/1719671573143790/",
+     "how": ""
+    },
+    "fb_group": {
+     "state": "done",
+     "date": "2026-12-26",
+     "link": "https://www.facebook.com/groups/2104546999755421/posts/3354893968054045/",
+     "how": ""
+    },
+    "tg_channel": {
+     "state": "done",
+     "date": "2026-12-26",
+     "link": "https://t.me/c/1925016340/985",
+     "how": ""
+    },
+    "tg_group": {
+     "state": "done",
+     "date": "2026-12-26",
+     "link": "https://t.me/c/1809914587/88416",
+     "how": ""
+    }
+   }
+  },
+  {
+   "reel": "09-evening",
+   "file": "promo/pilots/09-evening/out/au-09-evening.mp4",
+   "duration_s": 24.1,
+   "voice": true,
+   "topic": "Ігри ввечері",
+   "replaces": [],
+   "replaced_by": [],
+   "reuses": [],
+   "related": [],
+   "platforms": {
+    "youtube": {
+     "state": "planned",
+     "date": "2027-01-24"
+    },
+    "linkedin": {
+     "state": "skip",
+     "why": "not a work topic (LinkedIn: jobs, work permit, IGU, diploma, Ukrainian companies, statistics)"
+    },
+    "fb_page": {
+     "state": "done",
+     "date": "2026-12-22",
+     "link": "https://www.facebook.com/reel/1905242590906880/",
+     "how": ""
+    },
+    "fb_group": {
+     "state": "done",
+     "date": "2026-12-22",
+     "link": "https://www.facebook.com/groups/2104546999755421/posts/3349746655235443/",
+     "how": "before share.py"
+    },
+    "tg_channel": {
+     "state": "later",
+     "why": "after 21.01, Telegram only, numbers refreshed (calendar «later»)"
+    },
+    "tg_group": {
+     "state": "later",
+     "why": "after 21.01, Telegram only, numbers refreshed (calendar «later»)"
+    }
+   }
+  },
+  {
+   "reel": "10-stores",
+   "file": "promo/pilots/10-stores/out/au-10-stores.mp4",
+   "duration_s": 21.3,
+   "voice": true,
+   "topic": "Магазини на свята",
+   "replaces": [],
+   "replaced_by": [],
+   "reuses": [],
+   "related": [],
+   "platforms": {
+    "youtube": {
+     "state": "held",
+     "why": "seasonal: Christmas opening hours («Святвечір») — next December"
+    },
+    "linkedin": {
+     "state": "held",
+     "why": "seasonal: Christmas opening hours («Святвечір») — next December"
+    },
+    "fb_page": {
+     "state": "done",
+     "date": "2026-12-22",
+     "link": "https://www.facebook.com/reel/2100876930564478/",
+     "how": ""
+    },
+    "fb_group": {
+     "state": "done",
+     "date": "2026-12-22",
+     "link": "https://www.facebook.com/groups/2104546999755421/posts/3349734321903343/",
+     "how": "before share.py"
+    }
+   }
+  },
+  {
+   "reel": "11-igu",
+   "file": "promo/pilots/11-igu/out/au-11-igu.mp4",
+   "duration_s": 32.6,
+   "voice": true,
+   "topic": "IGU",
+   "replaces": [],
+   "replaced_by": [],
+   "reuses": [],
+   "related": [],
+   "platforms": {
+    "youtube": {
+     "state": "planned",
+     "date": "2027-01-10"
+    },
+    "linkedin": {
+     "state": "planned",
+     "date": "2027-01-02"
+    },
+    "fb_page": {
+     "state": "done",
+     "date": "2026-12-27",
+     "link": "https://www.facebook.com/reel/1682243017257829/",
+     "how": ""
+    },
+    "fb_group": {
+     "state": "done",
+     "date": "2026-12-27",
+     "link": "https://www.facebook.com/groups/2104546999755421/posts/3356181454591963/",
+     "how": ""
+    },
+    "tg_channel": {
+     "state": "done",
+     "date": "2026-12-27",
+     "link": "https://t.me/c/1925016340/994",
+     "how": ""
+    },
+    "tg_group": {
+     "state": "done",
+     "date": "2026-12-27",
+     "link": "https://t.me/c/1809914587/88432",
+     "how": ""
+    }
+   }
+  },
+  {
+   "reel": "12-workpermit",
+   "file": "promo/pilots/12-workpermit/out/au-12-workpermit-v3.mp4",
+   "duration_s": 26.6,
+   "voice": true,
+   "topic": "Робоча віза",
+   "replaces": [],
+   "replaced_by": [],
+   "reuses": [],
+   "related": [],
+   "platforms": {
+    "youtube": {
+     "state": "planned",
+     "date": "2027-01-12"
+    },
+    "linkedin": {
+     "state": "done",
+     "date": "2027-01-01",
+     "link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7544878078204755968/",
+     "how": ""
+    },
+    "fb_page": {
+     "state": "done",
+     "date": "2026-12-29",
+     "link": "https://www.facebook.com/reel/1950027572831308/",
+     "how": ""
+    },
+    "fb_group": {
+     "state": "done",
+     "date": "2026-12-29",
+     "link": "https://www.facebook.com/groups/2104546999755421/posts/3358802647663177/",
+     "how": ""
+    },
+    "tg_channel": {
+     "state": "done",
+     "date": "2026-12-29",
+     "link": "https://t.me/c/1925016340/1007",
+     "how": "with the law post workpermit"
+    },
+    "tg_group": {
+     "state": "done",
+     "date": "2026-12-29",
+     "link": "https://t.me/c/1809914587/88453",
+     "how": "with the law post workpermit"
+    }
+   }
+  },
+  {
+   "reel": "13-bank",
+   "file": "promo/pilots/13-bank/out/au-13-bank.mp4",
+   "duration_s": 31.4,
+   "voice": true,
+   "topic": "Банк",
+   "replaces": [],
+   "replaced_by": [],
+   "reuses": [],
+   "related": [],
+   "platforms": {
+    "youtube": {
+     "state": "planned",
+     "date": "2027-01-20"
+    },
+    "linkedin": {
+     "state": "planned",
+     "date": "2027-01-06"
+    },
+    "fb_page": {
+     "state": "planned",
+     "date": "2027-01-14",
+     "cond": false,
+     "why": "",
+     "warn": ""
+    },
+    "fb_group": {
+     "state": "planned",
+     "date": "2027-01-14",
+     "cond": false,
+     "why": "",
+     "warn": ""
+    },
+    "tg_channel": {
+     "state": "planned",
+     "date": "2027-01-14",
+     "cond": false,
+     "why": "",
+     "warn": ""
+    },
+    "tg_group": {
+     "state": "planned",
+     "date": "2027-01-14",
+     "cond": false,
+     "why": "",
+     "warn": ""
+    }
+   }
+  },
+  {
+   "reel": "14-kids",
+   "file": "promo/pilots/14-kids/out/au-14-kids.mp4",
+   "duration_s": 31.4,
+   "voice": true,
+   "topic": "Садок",
+   "replaces": [],
+   "replaced_by": [],
+   "reuses": [],
+   "related": [],
+   "platforms": {
+    "youtube": {
+     "state": "planned",
+     "date": "2027-01-13"
+    },
+    "linkedin": {
+     "state": "skip",
+     "why": "not a work topic (LinkedIn: jobs, work permit, IGU, diploma, Ukrainian companies, statistics)"
+    },
+    "fb_page": {
+     "state": "done",
+     "date": "2026-12-31",
+     "link": "https://www.facebook.com/reel/1181167491364018/",
+     "how": ""
+    },
+    "fb_group": {
+     "state": "done",
+     "date": "2026-12-31",
+     "link": "https://www.facebook.com/groups/2104546999755421/posts/3361335397409902/",
+     "how": ""
+    },
+    "tg_channel": {
+     "state": "missed",
+     "why": "calendar day passed, no record in the ledger"
+    },
+    "tg_group": {
+     "state": "missed",
+     "why": "calendar day passed, no record in the ledger"
+    }
+   }
+  },
+  {
+   "reel": "15-deals",
+   "file": "promo/pilots/15-deals/out/au-15-deals.mp4",
+   "duration_s": 20.7,
+   "voice": true,
+   "topic": "Знижки",
+   "replaces": [],
+   "replaced_by": [],
+   "reuses": [],
+   "related": [
+    "56-ad-firms-deals"
+   ],
+   "platforms": {
+    "youtube": {
+     "state": "held",
+     "why": "needs a re-record from prod (SOCIAL §15: do not publish until re-recorded)"
+    },
+    "linkedin": {
+     "state": "held",
+     "why": "needs a re-record from prod (SOCIAL §15: do not publish until re-recorded)"
+    }
+   }
+  },
+  {
+   "reel": "16-igu-pay",
+   "file": "promo/pilots/16-igu-pay/out/au-16-igu-pay.mp4",
+   "duration_s": 30.5,
+   "voice": true,
+   "topic": "IGU: хто за що платить",
+   "replaces": [],
+   "replaced_by": [],
+   "reuses": [],
+   "related": [],
+   "platforms": {
+    "youtube": {
+     "state": "held",
+     "why": "out of date: its guide screen shows the 2026 allowance rates (the manifest: must go before 31.12.2026)"
+    },
+    "linkedin": {
+     "state": "held",
+     "why": "out of date: its guide screen shows the 2026 allowance rates (the manifest: must go before 31.12.2026)"
+    },
+    "fb_page": {
+     "state": "done",
+     "date": "2026-12-30",
+     "link": "https://www.facebook.com/reel/30561278736788987/",
+     "how": ""
+    },
+    "fb_group": {
+     "state": "done",
+     "date": "2026-12-30",
+     "link": "https://www.facebook.com/groups/2104546999755421/posts/3360060100870765/",
+     "how": ""
+    },
+    "tg_channel": {
+     "state": "done",
+     "date": "2026-12-30",
+     "link": "https://t.me/c/1925016340/1011",
+     "how": ""
+    },
+    "tg_group": {
+     "state": "done",
+     "date": "2026-12-30",
+     "link": "https://t.me/c/1809914587/88479",
+     "how": ""
+    }
+   }
+  },
+  {
+   "reel": "18-games",
+   "file": "promo/pilots/18-games/out/au-18-games.mp4",
+   "duration_s": 24.2,
+   "voice": true,
+   "topic": "Ігри на весь екран",
+   "replaces": [],
+   "replaced_by": [],
+   "reuses": [],
+   "related": [],
+   "platforms": {
+    "youtube": {
+     "state": "planned",
+     "date": "2027-01-11"
+    },
+    "linkedin": {
+     "state": "skip",
+     "why": "not a work topic (LinkedIn: jobs, work permit, IGU, diploma, Ukrainian companies, statistics)"
+    },
+    "fb_page": {
+     "state": "done",
+     "date": "2026-12-28",
+     "link": "https://www.facebook.com/reel/1882025199765051/",
+     "how": ""
+    },
+    "fb_group": {
+     "state": "done",
+     "date": "2026-12-28",
+     "link": "https://www.facebook.com/groups/2104546999755421/posts/3357484004461708/",
+     "how": ""
+    },
+    "tg_channel": {
+     "state": "done",
+     "date": "2026-12-28",
+     "link": "https://t.me/c/1925016340/1001",
+     "how": ""
+    },
+    "tg_group": {
+     "state": "missed",
+     "why": "calendar day passed, no record in the ledger"
+    }
+   }
+  },
+  {
+   "reel": "19-jan2027",
+   "file": "promo/pilots/19-jan2027/out/au-19-jan2027.mp4",
+   "duration_s": 29.8,
+   "voice": true,
+   "topic": "Що змінюється з 1 січня 2027",
+   "replaces": [],
+   "replaced_by": [],
+   "reuses": [],
+   "related": [],
+   "platforms": {
+    "youtube": {
+     "state": "planned",
+     "date": "2027-01-04"
+    },
+    "linkedin": {
+     "state": "skip",
+     "why": "about benefits (kontanthjælp, child benefit): nothing about income on LinkedIn"
+    },
+    "fb_page": {
+     "state": "planned",
+     "date": "2027-01-02",
+     "cond": false,
+     "why": "",
+     "warn": ""
+    },
+    "fb_group": {
+     "state": "planned",
+     "date": "2027-01-02",
+     "cond": false,
+     "why": "",
+     "warn": ""
+    },
+    "tg_channel": {
+     "state": "planned",
+     "date": "2027-01-02",
+     "cond": false,
+     "why": "",
+     "warn": ""
+    },
+    "tg_group": {
+     "state": "planned",
+     "date": "2027-01-02",
+     "cond": false,
+     "why": "",
+     "warn": ""
+    }
+   }
+  },
+  {
+   "reel": "20-app-gif-v2",
+   "file": "promo/pilots/20-app-gif-v2/out/au-app-ad-v2-story.mp4",
+   "duration_s": 17.7,
+   "voice": false,
+   "topic": "Реклама застосунку (анімація)",
+   "replaces": [
+    "20-app-gif"
+   ],
+   "replaced_by": [],
+   "reuses": [],
+   "related": [
+    "20-app-gif"
+   ],
+   "platforms": {
+    "youtube": {
+     "state": "silent",
+     "why": "app animation ad, no sound (Facebook page story 23.12)"
+    },
+    "linkedin": {
+     "state": "silent",
+     "why": "app animation ad, no sound (Facebook page story 23.12)"
+    },
+    "fb_page": {
+     "state": "done",
+     "date": "2026-12-23",
+     "link": "https://www.facebook.com/reel/29978948741724650/",
+     "how": ""
+    },
+    "fb_group": {
+     "state": "done",
+     "date": "2026-12-23",
+     "link": "https://www.facebook.com/groups/2104546999755421/posts/3350980811778694/",
+     "how": "before share.py"
+    }
+   }
+  },
+  {
+   "reel": "21-danish",
+   "file": "promo/pilots/21-danish/out/au-21-danish.mp4",
+   "duration_s": 22.7,
+   "voice": true,
+   "topic": "Уроки данської: до 5 років",
+   "replaces": [],
+   "replaced_by": [],
+   "reuses": [],
+   "related": [],
+   "platforms": {
+    "youtube": {
+     "state": "done",
+     "date": "2027-01-01",
+     "link": "https://youtube.com/shorts/B_ELLCzlCaI",
+     "how": ""
+    },
+    "linkedin": {
+     "state": "skip",
+     "why": "not a work topic (LinkedIn: jobs, work permit, IGU, diploma, Ukrainian companies, statistics)"
+    },
+    "fb_page": {
+     "state": "done",
+     "date": "2026-12-24",
+     "link": "https://www.facebook.com/reel/1480735553614396/",
+     "how": ""
+    },
+    "fb_group": {
+     "state": "done",
+     "date": "2026-12-24",
+     "link": "https://www.facebook.com/groups/2104546999755421/posts/3352129798330462/",
+     "how": "before share.py"
+    },
+    "tg_channel": {
+     "state": "done",
+     "date": "2026-12-24",
+     "link": "https://t.me/c/1925016340/972",
+     "how": ""
+    },
+    "tg_group": {
+     "state": "done",
+     "date": "2026-12-24",
+     "link": "https://t.me/c/1809914587/88384",
+     "how": ""
+    }
+   }
+  },
+  {
+   "reel": "22-lapse",
+   "file": "promo/pilots/22-lapse/out/au-22-lapse.mp4",
+   "duration_s": 25.0,
+   "voice": true,
+   "topic": "Поїхали з Данії надовго?",
+   "replaces": [],
+   "replaced_by": [],
+   "reuses": [],
+   "related": [],
+   "platforms": {
+    "youtube": {
+     "state": "planned",
+     "date": "2027-01-08"
+    },
+    "linkedin": {
+     "state": "planned",
+     "date": "2027-01-09"
+    },
+    "fb_page": {
+     "state": "done",
+     "date": "2026-12-25",
+     "link": "https://www.facebook.com/reel/1207371888351650/",
+     "how": ""
+    },
+    "fb_group": {
+     "state": "done",
+     "date": "2026-12-25",
+     "link": "https://www.facebook.com/groups/2104546999755421/posts/3353613314848777/",
+     "how": ""
+    },
+    "tg_channel": {
+     "state": "done",
+     "date": "2026-12-25",
+     "link": "https://t.me/c/1925016340/980",
+     "how": ""
+    },
+    "tg_group": {
+     "state": "done",
+     "date": "2026-12-25",
+     "link": "https://t.me/c/1809914587/88407",
+     "how": ""
+    }
+   }
+  },
+  {
+   "reel": "23-phone",
+   "file": "promo/pilots/23-phone/out/au-23-phone.mp4",
+   "duration_s": 29.6,
+   "voice": true,
+   "topic": "Український номер у Данії",
+   "replaces": [],
+   "replaced_by": [],
+   "reuses": [],
+   "related": [],
+   "platforms": {
+    "youtube": {
+     "state": "planned",
+     "date": "2027-01-17"
+    },
+    "linkedin": {
+     "state": "planned",
+     "date": "2027-01-08"
+    },
+    "fb_page": {
+     "state": "planned",
+     "date": "2027-01-12",
+     "cond": false,
+     "why": "",
+     "warn": ""
+    },
+    "fb_group": {
+     "state": "planned",
+     "date": "2027-01-12",
+     "cond": false,
+     "why": "",
+     "warn": ""
+    },
+    "tg_channel": {
+     "state": "planned",
+     "date": "2027-01-12",
+     "cond": false,
+     "why": "",
+     "warn": ""
+    },
+    "tg_group": {
+     "state": "planned",
+     "date": "2027-01-12",
+     "cond": false,
+     "why": "",
+     "warn": ""
+    }
+   }
+  },
+  {
+   "reel": "24-diploma",
+   "file": "promo/pilots/24-diploma/out/au-24-diploma.mp4",
+   "duration_s": 29.6,
+   "voice": true,
+   "topic": "Оцінка диплома — безкоштовно",
+   "replaces": [],
+   "replaced_by": [],
+   "reuses": [],
+   "related": [],
+   "platforms": {
+    "youtube": {
+     "state": "planned",
+     "date": "2027-01-19"
+    },
+    "linkedin": {
+     "state": "planned",
+     "date": "2027-01-05"
+    },
+    "fb_page": {
+     "state": "planned",
+     "date": "2027-01-13",
+     "cond": false,
+     "why": "",
+     "warn": ""
+    },
+    "fb_group": {
+     "state": "planned",
+     "date": "2027-01-13",
+     "cond": false,
+     "why": "",
+     "warn": ""
+    },
+    "tg_channel": {
+     "state": "planned",
+     "date": "2027-01-13",
+     "cond": false,
+     "why": "",
+     "warn": ""
+    },
+    "tg_group": {
+     "state": "planned",
+     "date": "2027-01-13",
+     "cond": false,
+     "why": "",
+     "warn": ""
+    }
+   }
+  },
+  {
+   "reel": "25-bus",
+   "file": "promo/pilots/25-bus/out/au-25-bus.mp4",
+   "duration_s": 21.1,
+   "voice": true,
+   "topic": "Додому автобусом",
+   "replaces": [],
+   "replaced_by": [],
+   "reuses": [],
+   "related": [],
+   "platforms": {
+    "youtube": {
+     "state": "held",
+     "why": "waits for a re-render (calendar 19.01, conditional); its screen is dated 24.12"
+    },
+    "linkedin": {
+     "state": "held",
+     "why": "waits for a re-render (calendar 19.01, conditional); its screen is dated 24.12"
+    },
+    "fb_page": {
+     "state": "planned",
+     "date": "2027-01-19",
+     "cond": true,
+     "why": "re-capture the hook frame on hub (capture.py, free) by 18.01 and re-render: the 24.12 frame shows «507 kr, пн 18 січня», a trip date that is past on 19.01; the new sha goes into this manifest",
+     "warn": ""
+    },
+    "fb_group": {
+     "state": "planned",
+     "date": "2027-01-19",
+     "cond": true,
+     "why": "re-capture the hook frame on hub (capture.py, free) by 18.01 and re-render: the 24.12 frame shows «507 kr, пн 18 січня», a trip date that is past on 19.01; the new sha goes into this manifest",
+     "warn": ""
+    },
+    "tg_channel": {
+     "state": "planned",
+     "date": "2027-01-19",
+     "cond": true,
+     "why": "re-capture the hook frame on hub (capture.py, free) by 18.01 and re-render: the 24.12 frame shows «507 kr, пн 18 січня», a trip date that is past on 19.01; the new sha goes into this manifest",
+     "warn": ""
+    },
+    "tg_group": {
+     "state": "planned",
+     "date": "2027-01-19",
+     "cond": true,
+     "why": "re-capture the hook frame on hub (capture.py, free) by 18.01 and re-render: the 24.12 frame shows «507 kr, пн 18 січня», a trip date that is past on 19.01; the new sha goes into this manifest",
+     "warn": ""
+    }
+   }
+  },
+  {
+   "reel": "26-flights",
+   "file": "promo/pilots/26-flights/out/au-26-flights.mp4",
+   "duration_s": 22.8,
+   "voice": true,
+   "topic": "Куди полетіти з Данії недорого",
+   "replaces": [],
+   "replaced_by": [],
+   "reuses": [],
+   "related": [],
+   "platforms": {
+    "youtube": {
+     "state": "held",
+     "why": "waits for a re-render (calendar 15.01, conditional); its screen is dated 24.12"
+    },
+    "linkedin": {
+     "state": "held",
+     "why": "waits for a re-render (calendar 15.01, conditional); its screen is dated 24.12"
+    },
+    "fb_page": {
+     "state": "planned",
+     "date": "2027-01-15",
+     "cond": true,
+     "why": "re-capture the hook frame on hub (capture.py, free) by 14.01 and re-render: the 24.12 frame shows «Рим 112 kr, вт 23 лютого», and Rome had no 112 kr day on 28.12; the new sha goes into this manifest",
+     "warn": ""
+    },
+    "fb_group": {
+     "state": "planned",
+     "date": "2027-01-15",
+     "cond": true,
+     "why": "re-capture the hook frame on hub (capture.py, free) by 14.01 and re-render: the 24.12 frame shows «Рим 112 kr, вт 23 лютого», and Rome had no 112 kr day on 28.12; the new sha goes into this manifest",
+     "warn": ""
+    },
+    "tg_channel": {
+     "state": "planned",
+     "date": "2027-01-15",
+     "cond": true,
+     "why": "re-capture the hook frame on hub (capture.py, free) by 14.01 and re-render: the 24.12 frame shows «Рим 112 kr, вт 23 лютого», and Rome had no 112 kr day on 28.12; the new sha goes into this manifest",
+     "warn": ""
+    },
+    "tg_group": {
+     "state": "planned",
+     "date": "2027-01-15",
+     "cond": true,
+     "why": "re-capture the hook frame on hub (capture.py, free) by 14.01 and re-render: the 24.12 frame shows «Рим 112 kr, вт 23 лютого», and Rome had no 112 kr day on 28.12; the new sha goes into this manifest",
+     "warn": ""
+    }
+   }
+  },
+  {
+   "reel": "34-ukrbiz",
+   "file": "promo/pilots/34-ukrbiz/out/au-34-ukrbiz.mp4",
+   "duration_s": 20.8,
+   "voice": false,
+   "topic": "Українські фірми (стара версія)",
+   "replaces": [],
+   "replaced_by": [
+    "53-ad-ukrbiz"
+   ],
+   "reuses": [],
+   "related": [
+    "53-ad-ukrbiz"
+   ],
+   "platforms": {
+    "youtube": {
+     "state": "silent",
+     "why": "replaced by 53-ad-ukrbiz (the voiced version); never published"
+    },
+    "linkedin": {
+     "state": "silent",
+     "why": "replaced by 53-ad-ukrbiz (the voiced version); never published"
+    }
+   }
+  },
+  {
+   "reel": "35-stats",
+   "file": "promo/pilots/35-stats/out/au-35-stats.mp4",
+   "duration_s": 18.4,
+   "voice": false,
+   "topic": "9 з 10 — не в Копенгагені",
+   "replaces": [],
+   "replaced_by": [],
+   "reuses": [],
+   "related": [],
+   "platforms": {
+    "youtube": {
+     "state": "silent",
+     "why": "music + captions only (Holos take only set the caption clock); Facebook/Telegram 17.01 as is"
+    },
+    "linkedin": {
+     "state": "silent",
+     "why": "music + captions only (Holos take only set the caption clock); Facebook/Telegram 17.01 as is"
+    },
+    "fb_page": {
+     "state": "planned",
+     "date": "2027-01-17",
+     "cond": false,
+     "why": "",
+     "warn": ""
+    },
+    "fb_group": {
+     "state": "planned",
+     "date": "2027-01-17",
+     "cond": false,
+     "why": "",
+     "warn": ""
+    },
+    "tg_channel": {
+     "state": "planned",
+     "date": "2027-01-17",
+     "cond": false,
+     "why": "",
+     "warn": ""
+    },
+    "tg_group": {
+     "state": "planned",
+     "date": "2027-01-17",
+     "cond": false,
+     "why": "",
+     "warn": ""
+    }
+   }
+  },
+  {
+   "reel": "41-ad-general",
+   "file": "promo/pilots/41-ad-general/out/au-41-ad-general.mp4",
+   "duration_s": 32.8,
+   "voice": true,
+   "topic": "Усе в одному застосунку",
+   "replaces": [],
+   "replaced_by": [],
+   "reuses": [],
+   "related": [],
+   "platforms": {
+    "youtube": {
+     "state": "held",
+     "why": "not true now: says «понад 800 вакансій»; live 770 (re-voice like 43 if wanted)"
+    },
+    "linkedin": {
+     "state": "held",
+     "why": "not true now: says «понад 800 вакансій»; live 770 (re-voice like 43 if wanted)"
+    },
+    "fb_page": {
+     "state": "planned",
+     "date": "2027-01-21",
+     "cond": false,
+     "why": "",
+     "warn": "not true now: says «понад 800 вакансій»; live 770 (re-voice like 43 if wanted)"
+    },
+    "fb_group": {
+     "state": "planned",
+     "date": "2027-01-21",
+     "cond": false,
+     "why": "",
+     "warn": "not true now: says «понад 800 вакансій»; live 770 (re-voice like 43 if wanted)"
+    },
+    "tg_channel": {
+     "state": "planned",
+     "date": "2027-01-21",
+     "cond": false,
+     "why": "",
+     "warn": "not true now: says «понад 800 вакансій»; live 770 (re-voice like 43 if wanted)"
+    },
+    "tg_group": {
+     "state": "planned",
+     "date": "2027-01-21",
+     "cond": false,
+     "why": "",
+     "warn": "not true now: says «понад 800 вакансій»; live 770 (re-voice like 43 if wanted)"
+    }
+   }
+  },
+  {
+   "reel": "42-ad-flights",
+   "file": "promo/pilots/42-ad-flights/out/au-42-ad-flights.mp4",
+   "duration_s": 26.0,
+   "voice": true,
+   "topic": "Рейси від 112 kr",
+   "replaces": [],
+   "replaced_by": [],
+   "reuses": [],
+   "related": [
+    "55-ad-fly-events"
+   ],
+   "platforms": {
+    "youtube": {
+     "state": "planned",
+     "date": "2027-01-03"
+    },
+    "linkedin": {
+     "state": "skip",
+     "why": "not a work topic (LinkedIn: jobs, work permit, IGU, diploma, Ukrainian companies, statistics)"
+    },
+    "fb_page": {
+     "state": "planned",
+     "date": "2027-01-03",
+     "cond": false,
+     "why": "",
+     "warn": ""
+    },
+    "fb_group": {
+     "state": "planned",
+     "date": "2027-01-03",
+     "cond": false,
+     "why": "",
+     "warn": ""
+    },
+    "tg_channel": {
+     "state": "planned",
+     "date": "2027-01-03",
+     "cond": false,
+     "why": "",
+     "warn": ""
+    },
+    "tg_group": {
+     "state": "planned",
+     "date": "2027-01-03",
+     "cond": false,
+     "why": "",
+     "warn": ""
+    }
+   }
+  },
+  {
+   "reel": "43-ad-jobs",
+   "file": "promo/pilots/43-ad-jobs/out/au-43-ad-jobs.mp4",
+   "duration_s": 25.9,
+   "voice": true,
+   "topic": "Робота без данської",
+   "replaces": [],
+   "replaced_by": [],
+   "reuses": [],
+   "related": [
+    "54-ad-work-home"
+   ],
+   "platforms": {
+    "youtube": {
+     "state": "planned",
+     "date": "2027-01-15"
+    },
+    "linkedin": {
+     "state": "planned",
+     "date": "2027-01-04"
+    },
+    "fb_page": {
+     "state": "planned",
+     "date": "2027-01-04",
+     "cond": false,
+     "why": "",
+     "warn": ""
+    },
+    "fb_group": {
+     "state": "planned",
+     "date": "2027-01-04",
+     "cond": false,
+     "why": "",
+     "warn": ""
+    },
+    "tg_channel": {
+     "state": "planned",
+     "date": "2027-01-04",
+     "cond": false,
+     "why": "",
+     "warn": ""
+    },
+    "tg_group": {
+     "state": "planned",
+     "date": "2027-01-04",
+     "cond": false,
+     "why": "",
+     "warn": ""
+    }
+   }
+  },
+  {
+   "reel": "44-ad-housing",
+   "file": "promo/pilots/44-ad-housing/out/au-44-ad-housing.mp4",
+   "duration_s": 26.8,
+   "voice": true,
+   "topic": "Житло близько 3 000 kr",
+   "replaces": [],
+   "replaced_by": [],
+   "reuses": [],
+   "related": [
+    "54-ad-work-home"
+   ],
+   "platforms": {
+    "youtube": {
+     "state": "held",
+     "why": "NOT TRUE NOW — live 01.01.2027 22:38 (QA 062, #/housing, 2-кімнатна, cheapest first): the three 27.12 listings shown (Horsens 57 m² 2 960 kr, Frederikshavn 3 100 kr, Randers 3 200 kr) are gone; cheapest 2-room is 3 275 kr, then Randers 3 365, Horsens 42 m² 3 672. Needs a new cut with current listings"
+    },
+    "linkedin": {
+     "state": "held",
+     "why": "NOT TRUE NOW — live 01.01.2027 22:38 (QA 062, #/housing, 2-кімнатна, cheapest first): the three 27.12 listings shown (Horsens 57 m² 2 960 kr, Frederikshavn 3 100 kr, Randers 3 200 kr) are gone; cheapest 2-room is 3 275 kr, then Randers 3 365, Horsens 42 m² 3 672. Needs a new cut with current listings"
+    },
+    "fb_page": {
+     "state": "planned",
+     "date": "2027-01-05",
+     "cond": false,
+     "why": "",
+     "warn": "NOT TRUE NOW — live 01.01.2027 22:38 (QA 062, #/housing, 2-кімнатна, cheapest first): the three 27.12 listings shown (Horsens 57 m² 2 960 kr, Frederikshavn 3 100 kr, Randers 3 200 kr) are gone; cheapest 2-room is 3 275 kr, then Randers 3 365, Horsens 42 m² 3 672. Needs a new cut with current listings"
+    },
+    "fb_group": {
+     "state": "planned",
+     "date": "2027-01-05",
+     "cond": false,
+     "why": "",
+     "warn": "NOT TRUE NOW — live 01.01.2027 22:38 (QA 062, #/housing, 2-кімнатна, cheapest first): the three 27.12 listings shown (Horsens 57 m² 2 960 kr, Frederikshavn 3 100 kr, Randers 3 200 kr) are gone; cheapest 2-room is 3 275 kr, then Randers 3 365, Horsens 42 m² 3 672. Needs a new cut with current listings"
+    },
+    "tg_channel": {
+     "state": "planned",
+     "date": "2027-01-05",
+     "cond": false,
+     "why": "",
+     "warn": "NOT TRUE NOW — live 01.01.2027 22:38 (QA 062, #/housing, 2-кімнатна, cheapest first): the three 27.12 listings shown (Horsens 57 m² 2 960 kr, Frederikshavn 3 100 kr, Randers 3 200 kr) are gone; cheapest 2-room is 3 275 kr, then Randers 3 365, Horsens 42 m² 3 672. Needs a new cut with current listings"
+    },
+    "tg_group": {
+     "state": "planned",
+     "date": "2027-01-05",
+     "cond": false,
+     "why": "",
+     "warn": "NOT TRUE NOW — live 01.01.2027 22:38 (QA 062, #/housing, 2-кімнатна, cheapest first): the three 27.12 listings shown (Horsens 57 m² 2 960 kr, Frederikshavn 3 100 kr, Randers 3 200 kr) are gone; cheapest 2-room is 3 275 kr, then Randers 3 365, Horsens 42 m² 3 672. Needs a new cut with current listings"
+    }
+   }
+  },
+  {
+   "reel": "45-ad-danish",
+   "file": "promo/pilots/45-ad-danish/out/au-45-ad-danish.mp4",
+   "duration_s": 32.5,
+   "voice": true,
+   "topic": "Безкоштовна данська — не назавжди",
+   "replaces": [],
+   "replaced_by": [],
+   "reuses": [],
+   "related": [],
+   "platforms": {
+    "youtube": {
+     "state": "planned",
+     "date": "2027-01-18"
+    },
+    "linkedin": {
+     "state": "skip",
+     "why": "not a work topic (LinkedIn: jobs, work permit, IGU, diploma, Ukrainian companies, statistics)"
+    },
+    "fb_page": {
+     "state": "planned",
+     "date": "2027-01-20",
+     "cond": false,
+     "why": "",
+     "warn": ""
+    },
+    "fb_group": {
+     "state": "planned",
+     "date": "2027-01-20",
+     "cond": false,
+     "why": "",
+     "warn": ""
+    },
+    "tg_channel": {
+     "state": "planned",
+     "date": "2027-01-20",
+     "cond": false,
+     "why": "",
+     "warn": ""
+    },
+    "tg_group": {
+     "state": "planned",
+     "date": "2027-01-20",
+     "cond": false,
+     "why": "",
+     "warn": ""
+    }
+   }
+  },
+  {
+   "reel": "46-ad-stats",
+   "file": "promo/pilots/46-ad-stats/out/au-46-ad-stats.mp4",
+   "duration_s": 30.9,
+   "voice": true,
+   "topic": "Скільки нас у Данії",
+   "replaces": [],
+   "replaced_by": [],
+   "reuses": [],
+   "related": [],
+   "platforms": {
+    "youtube": {
+     "state": "planned",
+     "date": "2027-01-16"
+    },
+    "linkedin": {
+     "state": "planned",
+     "date": "2027-01-07"
+    },
+    "fb_page": {
+     "state": "planned",
+     "date": "2027-01-11",
+     "cond": false,
+     "why": "",
+     "warn": ""
+    },
+    "fb_group": {
+     "state": "planned",
+     "date": "2027-01-11",
+     "cond": false,
+     "why": "",
+     "warn": ""
+    },
+    "tg_channel": {
+     "state": "planned",
+     "date": "2027-01-11",
+     "cond": false,
+     "why": "",
+     "warn": ""
+    },
+    "tg_group": {
+     "state": "planned",
+     "date": "2027-01-11",
+     "cond": false,
+     "why": "",
+     "warn": ""
+    }
+   }
+  },
+  {
+   "reel": "48-ad-bus",
+   "file": "promo/pilots/48-ad-bus/out/au-48-ad-bus.mp4",
+   "duration_s": 24.2,
+   "voice": true,
+   "topic": "Додому в Україну — автобусом",
+   "replaces": [],
+   "replaced_by": [],
+   "reuses": [],
+   "related": [],
+   "platforms": {
+    "youtube": {
+     "state": "planned",
+     "date": "2027-01-06"
+    },
+    "linkedin": {
+     "state": "skip",
+     "why": "not a work topic (LinkedIn: jobs, work permit, IGU, diploma, Ukrainian companies, statistics)"
+    },
+    "fb_page": {
+     "state": "planned",
+     "date": "2027-01-10",
+     "cond": false,
+     "why": "",
+     "warn": ""
+    },
+    "fb_group": {
+     "state": "planned",
+     "date": "2027-01-10",
+     "cond": false,
+     "why": "",
+     "warn": ""
+    },
+    "tg_channel": {
+     "state": "planned",
+     "date": "2027-01-10",
+     "cond": false,
+     "why": "",
+     "warn": ""
+    },
+    "tg_group": {
+     "state": "planned",
+     "date": "2027-01-10",
+     "cond": false,
+     "why": "",
+     "warn": ""
+    }
+   }
+  },
+  {
+   "reel": "49-ad-jan2027",
+   "file": "promo/pilots/49-ad-jan2027/out/au-49-ad-jan2027.mp4",
+   "duration_s": 31.2,
+   "voice": true,
+   "topic": "З 1 січня 2027 — що змінилося",
+   "replaces": [],
+   "replaced_by": [],
+   "reuses": [],
+   "related": [],
+   "platforms": {
+    "youtube": {
+     "state": "planned",
+     "date": "2027-01-05"
+    },
+    "linkedin": {
+     "state": "skip",
+     "why": "about benefits and prices (kontanthjælp, medicine, childcare): nothing about income on LinkedIn"
+    },
+    "fb_page": {
+     "state": "planned",
+     "date": "2027-01-07",
+     "cond": false,
+     "why": "",
+     "warn": ""
+    },
+    "fb_group": {
+     "state": "planned",
+     "date": "2027-01-07",
+     "cond": false,
+     "why": "",
+     "warn": ""
+    },
+    "tg_channel": {
+     "state": "planned",
+     "date": "2027-01-07",
+     "cond": false,
+     "why": "",
+     "warn": ""
+    },
+    "tg_group": {
+     "state": "planned",
+     "date": "2027-01-07",
+     "cond": false,
+     "why": "",
+     "warn": ""
+    }
+   }
+  },
+  {
+   "reel": "50-ad-dates",
+   "file": "promo/pilots/50-ad-dates/out/au-50-ad-dates.mp4",
+   "duration_s": 21.8,
+   "voice": true,
+   "topic": "Календар змін",
+   "replaces": [],
+   "replaced_by": [],
+   "reuses": [],
+   "related": [],
+   "platforms": {
+    "youtube": {
+     "state": "planned",
+     "date": "2027-01-07"
+    },
+    "linkedin": {
+     "state": "skip",
+     "why": "not a work topic (LinkedIn: jobs, work permit, IGU, diploma, Ukrainian companies, statistics)"
+    },
+    "fb_page": {
+     "state": "done",
+     "date": "2027-01-01",
+     "link": "https://www.facebook.com/reel/1205496408958117/",
+     "how": ""
+    },
+    "fb_group": {
+     "state": "done",
+     "date": "2027-01-01",
+     "link": "https://www.facebook.com/groups/2104546999755421/posts/3362851267258315/",
+     "how": ""
+    },
+    "tg_channel": {
+     "state": "done",
+     "date": "2027-01-01",
+     "link": "https://t.me/c/1925016340/1021",
+     "how": ""
+    },
+    "tg_group": {
+     "state": "done",
+     "date": "2027-01-01",
+     "link": "https://t.me/c/1809914587/88498",
+     "how": ""
+    }
+   }
+  },
+  {
+   "reel": "51-ad-events",
+   "file": "promo/pilots/51-ad-events/out/au-51-ad-events.mp4",
+   "duration_s": 22.2,
+   "voice": true,
+   "topic": "Куди піти на вихідних",
+   "replaces": [],
+   "replaced_by": [],
+   "reuses": [],
+   "related": [
+    "55-ad-fly-events"
+   ],
+   "platforms": {
+    "youtube": {
+     "state": "planned",
+     "date": "2027-01-02"
+    },
+    "linkedin": {
+     "state": "skip",
+     "why": "not a work topic (LinkedIn: jobs, work permit, IGU, diploma, Ukrainian companies, statistics)"
+    },
+    "fb_page": {
+     "state": "planned",
+     "date": "2027-01-08",
+     "cond": false,
+     "why": "",
+     "warn": ""
+    },
+    "fb_group": {
+     "state": "planned",
+     "date": "2027-01-08",
+     "cond": false,
+     "why": "",
+     "warn": ""
+    },
+    "tg_channel": {
+     "state": "planned",
+     "date": "2027-01-08",
+     "cond": false,
+     "why": "",
+     "warn": ""
+    },
+    "tg_group": {
+     "state": "planned",
+     "date": "2027-01-08",
+     "cond": false,
+     "why": "",
+     "warn": ""
+    }
+   }
+  },
+  {
+   "reel": "52-ad-together",
+   "file": "promo/pilots/52-ad-together/out/au-52-ad-together.mp4",
+   "duration_s": 24.2,
+   "voice": true,
+   "topic": "Спорт і ігри компанією",
+   "replaces": [
+    "47-ad-people"
+   ],
+   "replaced_by": [],
+   "reuses": [],
+   "related": [
+    "47-ad-people"
+   ],
+   "platforms": {
+    "youtube": {
+     "state": "planned",
+     "date": "2027-01-21"
+    },
+    "linkedin": {
+     "state": "skip",
+     "why": "not a work topic (LinkedIn: jobs, work permit, IGU, diploma, Ukrainian companies, statistics)"
+    },
+    "fb_page": {
+     "state": "planned",
+     "date": "2027-01-09",
+     "cond": false,
+     "why": "",
+     "warn": ""
+    },
+    "fb_group": {
+     "state": "planned",
+     "date": "2027-01-09",
+     "cond": false,
+     "why": "",
+     "warn": ""
+    },
+    "tg_channel": {
+     "state": "planned",
+     "date": "2027-01-09",
+     "cond": false,
+     "why": "",
+     "warn": ""
+    },
+    "tg_group": {
+     "state": "planned",
+     "date": "2027-01-09",
+     "cond": false,
+     "why": "",
+     "warn": ""
+    }
+   }
+  },
+  {
+   "reel": "53-ad-ukrbiz",
+   "file": "promo/pilots/53-ad-ukrbiz/out/au-53-ad-ukrbiz.mp4",
+   "duration_s": 26.7,
+   "voice": true,
+   "topic": "Українські фірми поруч",
+   "replaces": [
+    "34-ukrbiz"
+   ],
+   "replaced_by": [],
+   "reuses": [],
+   "related": [
+    "34-ukrbiz",
+    "56-ad-firms-deals"
+   ],
+   "platforms": {
+    "youtube": {
+     "state": "planned",
+     "date": "2027-01-14"
+    },
+    "linkedin": {
+     "state": "planned",
+     "date": "2027-01-03"
+    },
+    "fb_page": {
+     "state": "planned",
+     "date": "2027-01-06",
+     "cond": false,
+     "why": "",
+     "warn": ""
+    },
+    "fb_group": {
+     "state": "planned",
+     "date": "2027-01-06",
+     "cond": false,
+     "why": "",
+     "warn": ""
+    },
+    "tg_channel": {
+     "state": "planned",
+     "date": "2027-01-06",
+     "cond": false,
+     "why": "",
+     "warn": ""
+    },
+    "tg_group": {
+     "state": "planned",
+     "date": "2027-01-06",
+     "cond": false,
+     "why": "",
+     "warn": ""
+    }
+   }
+  },
+  {
+   "reel": "54-ad-work-home",
+   "file": "promo/pilots/54-ad-work-home/out/au-54-ad-work-home.mp4",
+   "duration_s": 29.8,
+   "voice": true,
+   "topic": "Новорічний: робота й житло",
+   "replaces": [],
+   "replaced_by": [],
+   "reuses": [
+    "43-ad-jobs",
+    "44-ad-housing"
+   ],
+   "related": [
+    "43-ad-jobs",
+    "44-ad-housing"
+   ],
+   "platforms": {
+    "youtube": {
+     "state": "held",
+     "why": "not true now: says «понад 800»; also a New Year combo the owner already posted in groups"
+    },
+    "linkedin": {
+     "state": "held",
+     "why": "not true now: says «понад 800»; also a New Year combo the owner already posted in groups"
+    }
+   }
+  },
+  {
+   "reel": "55-ad-fly-events",
+   "file": "promo/pilots/55-ad-fly-events/out/au-55-ad-fly-events.mp4",
+   "duration_s": 29.6,
+   "voice": true,
+   "topic": "Новорічний: рейси й заходи",
+   "replaces": [],
+   "replaced_by": [],
+   "reuses": [
+    "42-ad-flights",
+    "51-ad-events"
+   ],
+   "related": [
+    "42-ad-flights",
+    "51-ad-events"
+   ],
+   "platforms": {
+    "youtube": {
+     "state": "held",
+     "why": "seasonal: ends «Щасливого Нового року!» (numbers still true: from 112 kr, 527 events); owner posted it in groups"
+    },
+    "linkedin": {
+     "state": "held",
+     "why": "seasonal: ends «Щасливого Нового року!» (numbers still true: from 112 kr, 527 events); owner posted it in groups"
+    }
+   }
+  },
+  {
+   "reel": "56-ad-firms-deals",
+   "file": "promo/pilots/56-ad-firms-deals/out/au-56-ad-firms-deals.mp4",
+   "duration_s": 27.5,
+   "voice": true,
+   "topic": "Новорічний: фірми й знижки",
+   "replaces": [],
+   "replaced_by": [],
+   "reuses": [
+    "53-ad-ukrbiz",
+    "15-deals"
+   ],
+   "related": [
+    "15-deals",
+    "53-ad-ukrbiz"
+   ],
+   "platforms": {
+    "youtube": {
+     "state": "held",
+     "why": "seasonal: ends «Щасливого Нового року!»; owner posted it in groups"
+    },
+    "linkedin": {
+     "state": "held",
+     "why": "seasonal: ends «Щасливого Нового року!»; owner posted it in groups"
+    }
+   }
+  },
+  {
+   "reel": "60-longform-app",
+   "file": "promo/pilots/60-longform-app/out/au-60-longform-app.mp4",
+   "duration_s": 54.6,
+   "voice": true,
+   "topic": "Активні Українці: безкоштовний застосунок українською для українців у Данії",
+   "replaces": [],
+   "replaced_by": [],
+   "reuses": [],
+   "related": [],
+   "platforms": {
+    "youtube": {
+     "state": "done",
+     "date": "2027-01-01",
+     "link": "https://www.youtube.com/watch?v=7uUF9UpNgAY",
+     "how": ""
+    },
+    "linkedin": {
+     "state": "skip",
+     "why": "not a work topic (LinkedIn: jobs, work permit, IGU, diploma, Ukrainian companies, statistics)"
+    }
+   }
+  }
+ ]
+}

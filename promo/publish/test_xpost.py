@@ -278,3 +278,34 @@ def test_reel_option_picks_that_reel(x, monkeypatch):
         xp.cmd_run(True, "linkedin", reel="00-missing")
     xp.cmd_run(True, "linkedin", reel="98-other")
     assert {r["reel"] for r in xp.ledger()} == {"98-other"}
+
+
+def test_related_version_done_is_refused(x, monkeypatch, capsys):
+    """Owner 01.01.2027: no repeats per platform — a replaced or replacing version (video_families) counts as done."""
+    xp, e, _ = x
+    plan = json.loads(xp.PLAN.read_text())
+    plan["reels"] = [dict(e, reel="53-ad-ukrbiz"), dict(e, order=2, reel="43-ad-jobs")]
+    xp.PLAN.write_text(json.dumps(plan))
+    xp.log(platform="youtube", reel="34-ukrbiz", step="done", url="u")          # old version already on YouTube
+    xp.log(platform="linkedin", reel="54-ad-work-home", step="done", url="u")   # the combo that reuses 43
+    e53, _ = xp.next_entry("youtube")
+    assert e53["reel"] == "43-ad-jobs"                                        # 53 skipped: YouTube has 34
+    assert "already has 34-ukrbiz" in xp.problems(plan["reels"][0], "youtube")[0]
+    e_li, _ = xp.next_entry("linkedin")
+    assert e_li["reel"] == "53-ad-ukrbiz"                                     # LinkedIn has neither 34 nor 53; 43 blocked by 54
+    assert xp.next_entry("linkedin", reel="43-ad-jobs") == (None, False)
+    fake = FakeJaDel(); fake.status = "published"; use(monkeypatch, xp, fake)
+    xp.cmd_run(True, "youtube", reel="53-ad-ukrbiz")
+    assert not any(r["reel"] == "53-ad-ukrbiz" for r in xp.ledger())
+    import video_families as vf
+    assert vf.related("34-ukrbiz") == ["53-ad-ukrbiz"] and "43-ad-jobs" in vf.related("54-ad-work-home")
+
+
+def test_linkedin_keeps_its_own_order(x, monkeypatch):
+    xp, e, _ = x
+    plan = json.loads(xp.PLAN.read_text())
+    a = dict(e, order=1, reel="22-lapse", linkedin=dict(e["linkedin"], order=8))
+    b = dict(e, order=2, reel="11-igu", linkedin=dict(e["linkedin"], order=0))
+    plan["reels"] = [a, b]; xp.PLAN.write_text(json.dumps(plan))
+    assert xp.next_entry("youtube")[0]["reel"] == "22-lapse"
+    assert xp.next_entry("linkedin")[0]["reel"] == "11-igu"

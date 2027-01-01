@@ -43,6 +43,9 @@ import datetime as dt, hashlib, io, json, os, pathlib, secrets, sys, time
 
 import requests
 
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+import video_families  # noqa: E402
+
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 PLAN = ROOT / "docs" / "au-promo-video" / "xpost.json"
 HOME = pathlib.Path(os.environ.get("XPOST_HOME", pathlib.Path.home() / ".au-xpost"))
@@ -162,9 +165,17 @@ def plan():
     return json.loads(PLAN.read_text())["reels"]
 
 
+def done_as_related(platform, reel):
+    """Another version or part of this video already done on this platform (video_families.py), or None."""
+    return next((o for o in video_families.related(reel) if "done" in steps(platform, o)), None)
+
+
 def problems(e, platform):
     """Why this entry may not go out on this platform now ([] = it may)."""
     out = []
+    other = done_as_related(platform, e["reel"])
+    if other:
+        out.append(f"{platform} already has {other}, another version or part of this video (owner 01.01.2027: no repeats)")
     if not e.get("ready"):
         out.append("ready is false: " + (e.get("recheck") or "recheck first"))
     if platform == "linkedin" and "text" not in e["linkedin"]:
@@ -184,6 +195,8 @@ def problems(e, platform):
 
 def next_entry(platform, reel=None):
     rows = plan()
+    if platform == "linkedin":     # LinkedIn keeps its own order (xpost_texts.LI_ORDER); entries without one go last
+        rows = sorted(rows, key=lambda e: (e["linkedin"].get("order") is None, e["linkedin"].get("order") or 0, e["order"]))
     if reel:
         rows = [e for e in rows if e["reel"] == reel]
         if not rows:
