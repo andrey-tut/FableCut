@@ -274,10 +274,10 @@ IGU — це два роки роботи в данській компанії, 
 
 **LinkedIn**: skip — not a work topic (LinkedIn: jobs, work permit, IGU, diploma, Ukrainian companies, statistics)
 
-## 10. 42-ad-flights — ready: no
+## 10. 42-ad-flights — ready: yes
 `promo/pilots/42-ad-flights/out/au-42-ad-flights.mp4` · 25.96 s · sha256 9d3767c961d6
 
-> Recheck: The video says «від 112 kr» (Ryanair 112,05 kr on 28.12.2026) for London STN, Warsaw, Kaunas, Edinburgh, Milan BGY one way from CPH: confirm on #/flights, then set ready and the new date in asof
+> Recheck: Live 01.01.2027 22:40 (QA 062, #/flights from CPH): London STN 112,05, Bergamo 112,06, Edinburgh 112,06, Kaunas 112,06, Warsaw Modlin 112,06 kr — all five still «від 112 kr»; re-read if it waits past mid-January
 
 **YouTube title** (60): Лондон, Варшава, Мілан з Копенгагена — від 112 kr в один бік
 
@@ -293,7 +293,7 @@ IGU — це два роки роботи в данській компанії, 
 Відкрийте в Telegram: https://t.me/ActiveUkrainians_bot?startapp=flights_from_CPH__syt42
 У Shorts посилання не натискається: скопіюйте його або знайдіть у Telegram ＠ActiveUkrainians_bot. Посилання, яке відкривається одним дотиком, — у профілі каналу.
 
-Ціни станом на 28.12.2026, можуть змінитися.
+Ціни станом на 01.01.2027, можуть змінитися.
 
 #українцівданії #данія #копенгаген #подорожі
 ```
@@ -303,7 +303,7 @@ IGU — це два роки роботи в данській компанії, 
 ## 11. 43-ad-jobs — ready: no
 `promo/pilots/43-ad-jobs/out/au-43-ad-jobs.mp4` · 28.44 s · sha256 edbf381a0f22
 
-> Recheck: The video says «понад 800 вакансій» without Danish (27.12.2026): the #/jobs chip «Без данської» must still be ≥ 800, then set ready and the new date in asof and in the LinkedIn text
+> Recheck: NOT TRUE NOW — live 01.01.2027 22:38 (QA 062): chip «Без данської» = 770, the video says «понад 800». Post only if the count is back ≥ 800 (then set ready, the new date in asof and the LinkedIn text), or re-voice with «понад 700»
 
 **YouTube title** (66): Робота в Данії без данської: понад 800 вакансій, назви українською
 
@@ -343,7 +343,7 @@ IGU — це два роки роботи в данській компанії, 
 ## 12. 44-ad-housing — ready: no
 `promo/pilots/44-ad-housing/out/au-44-ad-housing.mp4` · 26.77 s · sha256 a6ac0ab21f5e
 
-> Recheck: The video shows three BoligPortal listings from 27.12.2026 (Horsens 57 m² 2 960 kr, Frederikshavn 55 m² 3 100 kr, Randers 66 m² 3 200 kr): on YouTube they stay for months — post only if the owner accepts a dated example, after checking the listings are still up
+> Recheck: NOT TRUE NOW — live 01.01.2027 22:38 (QA 062, #/housing, 2-кімнатна, cheapest first): the three 27.12 listings shown (Horsens 57 m² 2 960 kr, Frederikshavn 3 100 kr, Randers 3 200 kr) are gone; cheapest 2-room is 3 275 kr, then Randers 3 365, Horsens 42 m² 3 672. Needs a new cut with current listings
 
 **YouTube title** (49): 2 кімнати близько 3 000 kr на місяць. Де в Данії?
 
@@ -367,17 +367,17 @@ IGU — це два роки роботи в данській компанії, 
 
 **LinkedIn**: skip — not a work topic (LinkedIn: jobs, work permit, IGU, diploma, Ukrainian companies, statistics)
 
-## 13. 53-ad-ukrbiz — ready: no
+## 13. 53-ad-ukrbiz — ready: yes
 `promo/pilots/53-ad-ukrbiz/out/au-53-ad-ukrbiz.mp4` · 26.74 s · sha256 43730678cf6c
 
-> Recheck: The video says 513 Ukrainian firms (28.12.2026): re-read #/ukrbiz; if lower, do not post; if not lower, set ready and the new date
+> Recheck: Live 01.01.2027 22:38 (QA 062, #/ukrbiz): «Знайдено 516» ≥ the 513 the video shows (dated 28.12); our text now says «понад 500» so it stays true
 
-**YouTube title** (62): Українське кафе, манікюр чи автосервіс у Данії: 513 фірм поруч
+**YouTube title** (68): Українське кафе, манікюр чи автосервіс у Данії: понад 500 фірм поруч
 
 **YouTube description**
 
 ```
-У застосунку «Активні Українці» — 513 українських фірм. Напишіть, що треба, і своє місто — найближчі будуть зверху.
+У застосунку «Активні Українці» — понад 500 українських фірм. Напишіть, що треба, і своє місто — найближчі будуть зверху.
 
 Кафе, бʼюті, автосервіс та інші послуги.
 Після авторизації дзвоніть або пишіть просто з картки.
@@ -388,7 +388,7 @@ IGU — це два роки роботи в данській компанії, 
 Відкрийте в Telegram: https://t.me/ActiveUkrainians_bot?startapp=ukrbiz__syt53
 У Shorts посилання не натискається: скопіюйте його або знайдіть у Telegram ＠ActiveUkrainians_bot. Посилання, яке відкривається одним дотиком, — у профілі каналу.
 
-Станом на 28.12.2026.
+Станом на 01.01.2027.
 
 #українцівданії #данія #українськийбізнес
 ```
@@ -396,7 +396,7 @@ IGU — це два роки роботи в данській компанії, 
 **LinkedIn**
 
 ```
-Українських фірм у Данії більше, ніж здається. У застосунку «Активні Українці» — 513 українських фірм: кафе, бʼюті, автосервіс та інші послуги.
+Українських фірм у Данії більше, ніж здається. У застосунку «Активні Українці» — понад 500 українських фірм: кафе, бʼюті, автосервіс та інші послуги.
 
 – напишіть, що треба, і своє місто — найближчі будуть зверху
 – після авторизації дзвоніть або пишіть просто з картки
@@ -434,10 +434,10 @@ Kontanthjælp: 37 годин на тиждень; хто вже отримує �
 
 **LinkedIn**: skip — not a work topic (LinkedIn: jobs, work permit, IGU, diploma, Ukrainian companies, statistics)
 
-## 15. 51-ad-events — ready: no
+## 15. 51-ad-events — ready: yes
 `promo/pilots/51-ad-events/out/au-51-ad-events.mp4` · 22.2 s · sha256 dc105926352d
 
-> Recheck: The video says over 400 events, over 200 free (28.12.2026): re-read #/events, then set ready and the new date
+> Recheck: Live 01.01.2027 22:38 (QA 062, #/events): «Знайдено 527» (video: понад 400), «Безкоштовно» 201 (понад 200 — thin margin: re-read if it waits past 3.01), music/concerts, «Українською» and «Ці вихідні» present
 
 **YouTube title** (72): Куди піти на вихідних у Данії? Понад 400 заходів, понад 200 безкоштовних
 
@@ -452,7 +452,7 @@ Kontanthjælp: 37 годин на тиждень; хто вже отримує �
 Відкрийте в Telegram: https://t.me/ActiveUkrainians_bot?startapp=events_weekend__syt51
 У Shorts посилання не натискається: скопіюйте його або знайдіть у Telegram ＠ActiveUkrainians_bot. Посилання, яке відкривається одним дотиком, — у профілі каналу.
 
-Кількість станом на 28.12.2026.
+Кількість станом на 01.01.2027.
 
 #українцівданії #данія #заходиданія
 ```

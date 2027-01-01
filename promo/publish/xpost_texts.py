@@ -151,21 +151,22 @@ REELS = [
      "asof": "Перевірено за офіційними джерелами 23.12.2026. Це коротке пояснення, а не юридична порада.",
      "tags": ["#українцівданії", "#данія", "#kontanthjælp", "#skat", "#2027"], "li": None},
 
-    {"reel": "42-ad-flights", "target": "flights_from_CPH", "ready": False,
-     "recheck": "The video says «від 112 kr» (Ryanair 112,05 kr on 28.12.2026) for London STN, Warsaw, Kaunas, Edinburgh, "
-                "Milan BGY one way from CPH: confirm on #/flights, then set ready and the new date in asof",
+    {"reel": "42-ad-flights", "target": "flights_from_CPH", "ready": True,
+     "recheck": "Live 01.01.2027 22:40 (QA 062, #/flights from CPH): London STN 112,05, Bergamo 112,06, Edinburgh 112,06, "
+                "Kaunas 112,06, Warsaw Modlin 112,06 kr — all five still «від 112 kr»; re-read if it waits past mid-January",
      "yt_title": "Лондон, Варшава, Мілан з Копенгагена — від 112 kr в один бік",
      "yt_body": "Лондон. Варшава. Каунас. Единбург. Мілан. Кожен — від 112,05 kr: квиток в один бік із Копенгагена, "
                 "базовий тариф з однією маленькою сумкою.\n\n"
                 "Застосунок регулярно перевіряє Ryanair і Wizz Air.\n"
                 "Видно найдешевший день у кожному місяці.\n"
                 "Квиток купуєте напряму в авіакомпанії.",
-     "asof": "Ціни станом на 28.12.2026, можуть змінитися.", "tags": ["#українцівданії", "#данія", "#копенгаген", "#подорожі"],
+     "asof": "Ціни станом на 01.01.2027, можуть змінитися.", "tags": ["#українцівданії", "#данія", "#копенгаген", "#подорожі"],
      "li": None},
 
     {"reel": "43-ad-jobs", "target": "jobs_nodanish", "ready": False,
-     "recheck": "The video says «понад 800 вакансій» without Danish (27.12.2026): the #/jobs chip «Без данської» must still be "
-                "≥ 800, then set ready and the new date in asof and in the LinkedIn text",
+     "recheck": "NOT TRUE NOW — live 01.01.2027 22:38 (QA 062): chip «Без данської» = 770, the video says «понад 800». "
+                "Post only if the count is back ≥ 800 (then set ready, the new date in asof and the LinkedIn text), or re-voice "
+                "with «понад 700»",
      "yt_title": "Робота в Данії без данської: понад 800 вакансій, назви українською",
      "yt_body": "У застосунку «Активні Українці» понад 800 вакансій у фільтрі «Без данської» — оголошення, де данську не "
                 "вимагають або не згадують.\n\n"
@@ -183,9 +184,9 @@ REELS = [
            "#роботавданії #Данія #українцівданії #вакансії"},
 
     {"reel": "44-ad-housing", "target": "housing_cheap", "ready": False,
-     "recheck": "The video shows three BoligPortal listings from 27.12.2026 (Horsens 57 m² 2 960 kr, Frederikshavn 55 m² "
-                "3 100 kr, Randers 66 m² 3 200 kr): on YouTube they stay for months — post only if the owner accepts a dated "
-                "example, after checking the listings are still up",
+     "recheck": "NOT TRUE NOW — live 01.01.2027 22:38 (QA 062, #/housing, 2-кімнатна, cheapest first): the three 27.12 "
+                "listings shown (Horsens 57 m² 2 960 kr, Frederikshavn 3 100 kr, Randers 3 200 kr) are gone; cheapest 2-room "
+                "is 3 275 kr, then Randers 3 365, Horsens 42 m² 3 672. Needs a new cut with current listings",
      "yt_title": "2 кімнати близько 3 000 kr на місяць. Де в Данії?",
      "yt_body": "Приклади з BoligPortal:\n"
                 "Горсенс, 57 м²: 2 960,00 kr\n"
@@ -196,18 +197,18 @@ REELS = [
      "asof": "Оренда без комунальних (+600–885 kr), станом на 27.12.2026.",
      "tags": ["#українцівданії", "#данія", "#житловданії"], "li": None},
 
-    {"reel": "53-ad-ukrbiz", "target": "ukrbiz", "ready": False,
-     "recheck": "The video says 513 Ukrainian firms (28.12.2026): re-read #/ukrbiz; if lower, do not post; if not lower, "
-                "set ready and the new date",
-     "yt_title": "Українське кафе, манікюр чи автосервіс у Данії: 513 фірм поруч",
-     "yt_body": "У застосунку «Активні Українці» — 513 українських фірм. Напишіть, що треба, і своє місто — найближчі будуть "
+    {"reel": "53-ad-ukrbiz", "target": "ukrbiz", "ready": True,
+     "recheck": "Live 01.01.2027 22:38 (QA 062, #/ukrbiz): «Знайдено 516» ≥ the 513 the video shows (dated 28.12); our text "
+                "now says «понад 500» so it stays true",
+     "yt_title": "Українське кафе, манікюр чи автосервіс у Данії: понад 500 фірм поруч",
+     "yt_body": "У застосунку «Активні Українці» — понад 500 українських фірм. Напишіть, що треба, і своє місто — найближчі будуть "
                 "зверху.\n\n"
                 "Кафе, бʼюті, автосервіс та інші послуги.\n"
                 "Після авторизації дзвоніть або пишіть просто з картки.\n"
                 "Немає української фірми поруч — застосунок покаже всі фірми поруч.\n\n"
                 "Маєте фірму? Додайте її безкоштовно.",
-     "asof": "Станом на 28.12.2026.", "tags": ["#українцівданії", "#данія", "#українськийбізнес"],
-     "li": "Українських фірм у Данії більше, ніж здається. У застосунку «Активні Українці» — 513 українських фірм: кафе, "
+     "asof": "Станом на 01.01.2027.", "tags": ["#українцівданії", "#данія", "#українськийбізнес"],
+     "li": "Українських фірм у Данії більше, ніж здається. У застосунку «Активні Українці» — понад 500 українських фірм: кафе, "
            "бʼюті, автосервіс та інші послуги.\n\n"
            "– напишіть, що треба, і своє місто — найближчі будуть зверху\n"
            "– після авторизації дзвоніть або пишіть просто з картки\n"
@@ -226,14 +227,15 @@ REELS = [
      "asof": "Станом на 28.12.2026. Джерела: laegemiddelstyrelsen.dk, retsinformation.dk, dsb.dk.",
      "tags": ["#українцівданії", "#данія", "#закониданії"], "li": None},
 
-    {"reel": "51-ad-events", "target": "events_weekend", "ready": False,
-     "recheck": "The video says over 400 events, over 200 free (28.12.2026): re-read #/events, then set ready and the new date",
+    {"reel": "51-ad-events", "target": "events_weekend", "ready": True,
+     "recheck": "Live 01.01.2027 22:38 (QA 062, #/events): «Знайдено 527» (video: понад 400), «Безкоштовно» 201 (понад 200 — "
+                "thin margin: re-read if it waits past 3.01), music/concerts, «Українською» and «Ці вихідні» present",
      "yt_title": "Куди піти на вихідних у Данії? Понад 400 заходів, понад 200 безкоштовних",
      "yt_body": "В Афіші застосунку «Активні Українці» — понад 400 заходів у Данії: для дітей, спорт, музика, свята. "
                 "Понад 200 — безкоштовні, є й українською.\n\n"
                 "Що поруч з вами — угорі.\n"
                 "Фільтри: «Ці вихідні», «Безкоштовно», «Для дітей», «Українською».",
-     "asof": "Кількість станом на 28.12.2026.", "tags": ["#українцівданії", "#данія", "#заходиданія"], "li": None},
+     "asof": "Кількість станом на 01.01.2027.", "tags": ["#українцівданії", "#данія", "#заходиданія"], "li": None},
 ]
 
 LONGFORM = {   # goes first: the Shorts point to it as «related video»; its description link is clickable
