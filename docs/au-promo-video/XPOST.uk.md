@@ -1,22 +1,22 @@
 # AU reels → YouTube Shorts + LinkedIn (texts, not published)
 Built by `promo/publish/xpost_texts.py`; the uploader reads `xpost.json`. `ready: no` = re-read the live number first.
 
-## 0. 60-longform-app — ready: yes
-`promo/pilots/60-longform-app/out/au-60-longform-app.mp4` · 45.0 s · sha256 017edf63582e
+## 0. 60-longform-app — ready: no
+`promo/pilots/60-longform-app/out/au-60-longform-app.mp4` · 54.65 s · sha256 90135871eb1e
 
-> Recheck: no voice, no counts in our text; music: Pixabay track used by the reels (a Content ID claim is possible)
+> Recheck: v2 (1.01.2027): voiced (coral) + lo-fi bed, live screens as QA 062 1.01 22:13–22:18 — WAITS for the owner's approval of the new video (v1 silent was rejected). No counts in voice or text. Music: Pixabay «LoFi Cozy Commercial Music» 465985 (Content License; a Content ID claim is possible)
 
 **YouTube title** (75): Активні Українці: безкоштовний застосунок українською для українців у Данії
 
 **YouTube description**
 
 ```
-Безкоштовний застосунок українською, просто в Telegram:
-– вакансії без данської, назви українською;
-– гіди про дозволи, робочу візу, IGU, садок — коротко й з офіційним джерелом;
-– афіша заходів поруч з вами;
-– календар змін у законах Данії з кнопкою «У календар»;
-– українські фірми поруч.
+Українська кав’ярня, манікюр чи автомайстер поруч із вами в Данії — і ще багато корисного. Безкоштовний застосунок українською, просто в Telegram, нічого не треба встановлювати:
+– українські фірми поруч: подзвонити чи написати просто з картки;
+– вакансії без данської, з назвами українською;
+– афіша: спорт, заходи для дітей, музеї, є й безкоштовні;
+– календар змін у законах: що саме і з якої дати;
+– довідники: робоча віза, IGU, садок — просто й з офіційним джерелом.
 
 Відкрийте в Telegram: https://t.me/ActiveUkrainians_bot?startapp=home__sytapp
 

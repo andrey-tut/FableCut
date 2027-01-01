@@ -52,6 +52,8 @@ from `capture_data/*.json` (real dumps, 2026-12-21) in the same shapes the contr
 
 ## Rules baked in
 
+- Music for new reels (owner 1.01.2027): quiet modern rhythmic beds (lo-fi / soft electronic, no vocals), ducked under the voice — not the piano beds. Default: `media/music/lofi-cozy-commercial-music-465985.mp3` (Pixabay Content License; source and licence in `media/music/manifest.json`, copy in `pilots/60-longform-app/music.json`).
+
 - Write «данської», never «датської».
 - In copy for members, write «авторизуватися», never «підтвердити номер».
 - Never show real members' names, photos or phones.

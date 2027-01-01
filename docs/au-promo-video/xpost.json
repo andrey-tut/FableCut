@@ -9,11 +9,11 @@
    "order": 0,
    "reel": "60-longform-app",
    "longform": true,
-   "ready": true,
-   "recheck": "no voice, no counts in our text; music: Pixabay track used by the reels (a Content ID claim is possible)",
+   "ready": false,
+   "recheck": "v2 (1.01.2027): voiced (coral) + lo-fi bed, live screens as QA 062 1.01 22:13–22:18 — WAITS for the owner's approval of the new video (v1 silent was rejected). No counts in voice or text. Music: Pixabay «LoFi Cozy Commercial Music» 465985 (Content License; a Content ID claim is possible)",
    "video": "promo/pilots/60-longform-app/out/au-60-longform-app.mp4",
-   "sha256": "017edf63582e42b7db096a0d5de8eb6fab9835740faf190e0f152eb1b9d9f558",
-   "duration_s": 45.0,
+   "sha256": "90135871eb1e074788196c34b82120ca1cb1d31df524142d63c6106bfdcb9d21",
+   "duration_s": 54.65,
    "size": [
     1920,
     1080
@@ -22,7 +22,7 @@
    "srt": null,
    "youtube": {
     "title": "Активні Українці: безкоштовний застосунок українською для українців у Данії",
-    "description": "Безкоштовний застосунок українською, просто в Telegram:\n– вакансії без данської, назви українською;\n– гіди про дозволи, робочу візу, IGU, садок — коротко й з офіційним джерелом;\n– афіша заходів поруч з вами;\n– календар змін у законах Данії з кнопкою «У календар»;\n– українські фірми поруч.\n\nВідкрийте в Telegram: https://t.me/ActiveUkrainians_bot?startapp=home__sytapp\n\nАбо знайдіть у Telegram ＠ActiveUkrainians_bot.\n\n#українцівданії #данія #telegram",
+    "description": "Українська кав’ярня, манікюр чи автомайстер поруч із вами в Данії — і ще багато корисного. Безкоштовний застосунок українською, просто в Telegram, нічого не треба встановлювати:\n– українські фірми поруч: подзвонити чи написати просто з картки;\n– вакансії без данської, з назвами українською;\n– афіша: спорт, заходи для дітей, музеї, є й безкоштовні;\n– календар змін у законах: що саме і з якої дати;\n– довідники: робоча віза, IGU, садок — просто й з офіційним джерелом.\n\nВідкрийте в Telegram: https://t.me/ActiveUkrainians_bot?startapp=home__sytapp\n\nАбо знайдіть у Telegram ＠ActiveUkrainians_bot.\n\n#українцівданії #данія #telegram",
     "tags": [
      "українцівданії",
      "данія",

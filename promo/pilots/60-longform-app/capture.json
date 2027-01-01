@@ -1,0 +1,205 @@
+{
+ "host": "prod",
+ "qa_id": 9000000062,
+ "note": "16:9 voiced app film (owner 1.01.2027 22:07 via coordinator). Recorded 1.01 as QA 062 (Aarhus 8000): open/search/scroll and filter chips only; never tap «Подзвонити» (tel:), «Поділитися», «Зберегти», «Додати». Firm and employer names blurred exactly as in 53/54. Shot definitions copied from 53-ad-ukrbiz (cafe/beauty/auto), 54 (jobs), 51 (events, here with the «Безкоштовно» chip), 50 (calendar); guides + igu new.",
+ "shots": {
+  "cafe": {
+   "route": "/ukrbiz",
+   "settle": 3500,
+   "css": ".ct-card:not([data-firm=\"46321499\"]) .ct-card__title,[data-check-co]{filter:blur(11px) grayscale(1) opacity(.55)!important}",
+   "actions": [
+    {
+     "wait": 0.8
+    },
+    {
+     "tap": "input >> nth=0"
+    },
+    {
+     "type": "кав'ярня Орхус",
+     "sel": "input >> nth=0"
+    },
+    {
+     "key": "Enter"
+    },
+    {
+     "wait": 3.2
+    },
+    {
+     "scroll": 200,
+     "dur": 1.2
+    },
+    {
+     "wait": 1.6
+    }
+   ]
+  },
+  "beauty": {
+   "route": "/ukrbiz",
+   "settle": 3500,
+   "css": ".ct-card:not([data-firm=\"46321499\"]) .ct-card__title,[data-check-co]{filter:blur(11px) grayscale(1) opacity(.55)!important}",
+   "actions": [
+    {
+     "wait": 0.8
+    },
+    {
+     "tap": "input >> nth=0"
+    },
+    {
+     "type": "манікюр Орхус",
+     "sel": "input >> nth=0"
+    },
+    {
+     "key": "Enter"
+    },
+    {
+     "wait": 4.2
+    }
+   ]
+  },
+  "auto": {
+   "route": "/ukrbiz",
+   "settle": 3500,
+   "css": ".ct-card:not([data-firm=\"46321499\"]) .ct-card__title,[data-check-co]{filter:blur(11px) grayscale(1) opacity(.55)!important}",
+   "actions": [
+    {
+     "wait": 0.8
+    },
+    {
+     "tap": "input >> nth=0"
+    },
+    {
+     "type": "автомеханік",
+     "sel": "input >> nth=0"
+    },
+    {
+     "key": "Enter"
+    },
+    {
+     "wait": 3.4
+    },
+    {
+     "scroll": 160,
+     "dur": 1.0
+    },
+    {
+     "wait": 1.4
+    }
+   ]
+  },
+  "jobs": {
+   "route": "/jobs",
+   "settle": 6000,
+   "css": ".ai-assist__bubble,.ai-assist{display:none!important}[data-check-co]{filter:blur(11px) grayscale(1) opacity(.55)!important}.ct-pay,.ax-act,.ct-card__orig{display:none!important}",
+   "pre": [
+    {
+     "eval": "(()=>{const up=()=>{const s=new Set([\"Roberta's Society\",\"Roberta's\",\"Bluefin\"]);for(const h of document.querySelectorAll('.ct-card__title')){const m=h.textContent.match(/,\\s*([A-Z][^,]{2,})$/);if(m)s.add(m[1].trim());const m2=h.textContent.match(/^([A-Za-z][A-Za-z'&. ]{2,})\\s+—/);if(m2)s.add(m2[1].trim());}window.__auExtraNames=[...s];};up();window.__auNameTimer=window.__auNameTimer||setInterval(up,150);return true})()",
+     "wait": 200
+    },
+    {
+     "eval": "(()=>{const F='blur(11px) grayscale(1) opacity(.55)';\nconst run=()=>{for(const a of document.querySelectorAll('article.ct-job')){const el=a.querySelector('[data-check-co]');const co=el&&el.dataset.checkCo;if(!co)continue;\nconst names=new Set([co,co.replace(/\\s+(ApS|A\\/S|IVS|P\\/S|K\\/S|I\\/S|AB|AS|GmbH|Ltd\\.?)$/i,'')]);const first=co.split(/\\s+/)[0];if(first.length>3)names.add(first);\n(window.__auExtraNames||[]).forEach(n=>names.add(n));\nconst w=document.createTreeWalker(a,NodeFilter.SHOW_TEXT);const ts=[];while(w.nextNode())ts.push(w.currentNode);\nfor(const t of ts){if(t.parentElement.closest('button,[data-au-blur]'))continue;const s=t.nodeValue;let hit=null;\nfor(const nm of [...names].sort((x,y)=>y.length-x.length)){const i=s.toLowerCase().indexOf(nm.toLowerCase());if(i>=0){hit=[i,nm.length];break;}}\nif(!hit)continue;const r=document.createRange();r.setStart(t,hit[0]);r.setEnd(t,hit[0]+hit[1]);const sp=document.createElement('span');sp.dataset.auBlur='1';sp.style.filter=F;r.surroundContents(sp);}}};\nrun();window.__auBlurTimer=window.__auBlurTimer||setInterval(run,200);return true})()",
+     "wait": 800
+    }
+   ],
+   "actions": [
+    {
+     "wait": 2.2
+    },
+    {
+     "scroll": 420,
+     "dur": 1.6
+    },
+    {
+     "wait": 1.4
+    },
+    {
+     "scroll": 420,
+     "dur": 1.6
+    },
+    {
+     "wait": 1.8
+    }
+   ]
+  },
+  "events": {
+   "route": "/events",
+   "settle": 4500,
+   "css": ".ai-assist__bubble,.ai-assist{display:none!important}",
+   "actions": [
+    {
+     "wait": 1.6
+    },
+    {
+     "tap": "#ev-chips [data-p='free']"
+    },
+    {
+     "wait": 2.6
+    },
+    {
+     "scroll": 380,
+     "dur": 1.6
+    },
+    {
+     "wait": 1.8
+    }
+   ]
+  },
+  "calendar": {
+   "route": "/laws/calendar",
+   "settle": 6000,
+   "css": ".ai-assist__bubble,.ai-assist{display:none!important}button[data-law=\"17\"]{display:none!important}",
+   "actions": [
+    {
+     "wait": 1.4
+    },
+    {
+     "scroll": 420,
+     "dur": 1.8
+    },
+    {
+     "wait": 2.4
+    }
+   ]
+  },
+  "guides": {
+   "route": "/laws/guides",
+   "settle": 3500,
+   "css": ".ai-assist__bubble,.ai-assist{display:none!important}",
+   "actions": [
+    {
+     "wait": 1.6
+    },
+    {
+     "scroll": 320,
+     "dur": 1.6
+    },
+    {
+     "wait": 1.2
+    },
+    {
+     "scroll": 320,
+     "dur": 1.6
+    },
+    {
+     "wait": 1.6
+    }
+   ]
+  },
+  "igu": {
+   "route": "/guide/igu",
+   "settle": 3500,
+   "css": ".ai-assist__bubble,.ai-assist{display:none!important}",
+   "actions": [
+    {
+     "wait": 1.6
+    },
+    {
+     "scroll": 500,
+     "dur": 1.8
+    },
+    {
+     "wait": 2.2
+    }
+   ]
+  }
+ }
+}

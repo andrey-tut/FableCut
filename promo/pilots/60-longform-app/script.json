@@ -1,0 +1,9 @@
+{
+ "engine": "speech",
+ "voice": "coral",
+ "vo": "Українська кав’ярня, манікюр чи автомайстер — поруч із вами, у Данії. Де їх знайти? Дивіться. Кафе, б’юті, ремонт авто — українські фірми в одному списку. Подзвонити чи написати — просто з картки. Шукаєте роботу? Ось вакансії без данської, з назвами українською. Не знаєте, куди піти на вихідних? Спорт, заходи для дітей, музеї — є й безкоштовні. Що змінилося в законах із січня? Календар покаже, що саме і з якої дати. Робоча віза, {IGU,|І-Ге-У,} садок — пояснено просто, з офіційним джерелом. Усе це — в одному безкоштовному застосунку, просто в {Telegram.|Телеграм.} Встановлювати нічого не треба. Посилання — під відео. Відкрийте й подивіться, що є поруч із вами.",
+ "style": "Warm, upbeat and inviting, like a friend showing something genuinely useful; confident and a little brisk; a clear short pause after each sentence and after each question; never rushed, every last word fully spoken.",
+ "tries": 4,
+ "tempo": 1.0,
+ "note": "16:9 voiced app film, owner 1.01.2027 22:07 (via coordinator) + owner's own yes here for the voice (≤ $1). Claims checked live 1.01 22:13–22:18 as QA 062 (Aarhus): cafe/manicure/auto searches list Ukrainian firms (ресторан і кафе; манікюр і педикюр; автосервіс) with «Подзвонити» on most and «Написати» on others → «подзвонити чи написати»; /jobs «Без данської» on, titles in Ukrainian; /events «Безкоштовно» chip → 201, sport (parkrun), children's events, free-museums tip — no concerts seen, so «музеї» instead of «концерти»; /laws/calendar 01.01 «Набуває чинності» items; /laws/guides IGU + «Робоча віза з нижчим порогом»; the «Діти в Данії: садок, школа, допомога» guide is in the live app (borger.dk sources). No counts, no pay."
+}

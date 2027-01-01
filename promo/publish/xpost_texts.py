@@ -237,17 +237,20 @@ REELS = [
 ]
 
 LONGFORM = {   # goes first: the Shorts point to it as «related video»; its description link is clickable
-    "reel": "60-longform-app", "longform": True, "target": "home", "tag": "ytapp", "ready": True,
-    "recheck": "no voice, no counts in our text; music: Pixabay track used by the reels (a Content ID claim is possible)",
+    "reel": "60-longform-app", "longform": True, "target": "home", "tag": "ytapp", "ready": False,
+    "recheck": "v2 (1.01.2027): voiced (coral) + lo-fi bed, live screens as QA 062 1.01 22:13–22:18 — WAITS for the "
+               "owner's approval of the new video (v1 silent was rejected). No counts in voice or text. Music: Pixabay "
+               "«LoFi Cozy Commercial Music» 465985 (Content License; a Content ID claim is possible)",
     "video": "promo/pilots/60-longform-app/out/au-60-longform-app.mp4",
     "cover": "promo/pilots/60-longform-app/out/au-60-longform-app-cover.jpg", "srt": None,
     "yt_title": "Активні Українці: безкоштовний застосунок українською для українців у Данії",
-    "yt_body": "Безкоштовний застосунок українською, просто в Telegram:\n"
-               "– вакансії без данської, назви українською;\n"
-               "– гіди про дозволи, робочу візу, IGU, садок — коротко й з офіційним джерелом;\n"
-               "– афіша заходів поруч з вами;\n"
-               "– календар змін у законах Данії з кнопкою «У календар»;\n"
-               "– українські фірми поруч.",
+    "yt_body": "Українська кав’ярня, манікюр чи автомайстер поруч із вами в Данії — і ще багато корисного. "
+               "Безкоштовний застосунок українською, просто в Telegram, нічого не треба встановлювати:\n"
+               "– українські фірми поруч: подзвонити чи написати просто з картки;\n"
+               "– вакансії без данської, з назвами українською;\n"
+               "– афіша: спорт, заходи для дітей, музеї, є й безкоштовні;\n"
+               "– календар змін у законах: що саме і з якої дати;\n"
+               "– довідники: робоча віза, IGU, садок — просто й з офіційним джерелом.",
     "asof": "", "tags": ["#українцівданії", "#данія", "#telegram"], "li": None,
 }
 
