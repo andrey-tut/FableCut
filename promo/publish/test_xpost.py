@@ -193,3 +193,88 @@ def test_linkedin_refuses_anything_but_the_page(x, monkeypatch, rows):
     with pytest.raises(SystemExit):
         xp.cmd_run(True, "linkedin")
     assert writes == [] and xp.ledger() == []
+
+
+class FakeJaDel:
+    """JaDel as it really answers: POST /assets → {"deduplicated", "asset": {"id"}}; a key reused with another body → 422."""
+    def __init__(self, reuse_first_asset_key=False):
+        self.seen, self.keys, self.reuse, self.status = [], {}, reuse_first_asset_key, "scheduled"
+
+    def __call__(self, method, url, **kw):
+        path = url.split("/api/v1")[1]; h = kw.get("headers", {}); key = h.get("Idempotency-Key")
+        self.seen.append((method, path, key, kw.get("json"), kw.get("data")))
+        if path == "/channels":
+            return Resp(200, {"channels": CHANNELS})
+        if path == "/assets":
+            if self.reuse:                              # first key was used before by an older, different body
+                self.reuse = False; self.keys[key] = b"older body"
+            if key in self.keys and self.keys[key] != kw["data"]:
+                return Resp(422, {"error": "idempotency_key_reused"})
+            self.keys[key] = kw["data"]
+            assert h["Content-Type"].startswith("multipart/form-data; boundary=au-xpost-")
+            return Resp(200, {"deduplicated": False, "asset": {"id": "A1", "kind": "video"}})
+        if path == "/ideas":
+            return Resp(200, {"id": "I1", "variants": []})
+        if path == "/ideas/I1" and method == "GET":
+            return Resp(200, {"variants": [{"id": "V1", "channel_id": "CH", "status": self.status,
+                                            "external_url": "https://linkedin.com/feed/update/9" if self.status == "published" else None}]})
+        if path == "/ideas/I1/variants":
+            return Resp(200, {"id": "V1"})
+        if path.startswith("/assets/attach") or path == "/ideas/I1/schedule":
+            return Resp(200, {})
+        raise AssertionError(path)
+
+    def posts(self, path):
+        return [s for s in self.seen if s[0] == "POST" and s[1] == path]
+
+
+def test_linkedin_nested_asset_answer_and_reused_key(x, monkeypatch):
+    xp, e, _ = x
+    fake = FakeJaDel(reuse_first_asset_key=True); fake.status = "published"; use(monkeypatch, xp, fake)
+    xp.cmd_run(True, "linkedin")
+    a = fake.posts("/assets")
+    assert len(a) == 2 and a[0][2] != a[1][2] and a[0][4] == a[1][4]     # 422 → one retry, fresh key, same bytes
+    assert xp.steps("linkedin", "99-test")["asset"]["asset_id"] == "A1"   # read from {"asset": {"id"}}
+    att = [s for s in fake.seen if s[1].startswith("/assets/attach")][0]
+    assert att[3] == {"asset_ids": ["A1"]} and xp.ledger()[-1]["step"] == "done"
+
+
+def test_linkedin_asset_body_is_byte_identical(x):
+    xp, e, video = x
+    assert xp.li_asset_body(video, e["sha256"]) == xp.li_asset_body(video, e["sha256"])
+
+
+def test_linkedin_run_at_schedules_then_reads_back(x, monkeypatch):
+    xp, e, _ = x
+    fake = FakeJaDel(); use(monkeypatch, xp, fake)
+    t0 = xp.dt.datetime(2027, 1, 1, 22, 0, tzinfo=xp.TZ)
+    monkeypatch.setattr(xp, "now", lambda: t0)
+    with pytest.raises(SystemExit, match="LinkedIn only"):
+        xp.cmd_run(True, None, run_at="2027-01-02T08:00Z")
+    with pytest.raises(SystemExit, match="not in the future"):
+        xp.cmd_run(True, "linkedin", run_at="2027-01-01T08:00Z")
+    xp.cmd_run(True, "linkedin", run_at="2027-01-02T08:00Z")
+    sch = fake.posts("/ideas/I1/schedule")
+    assert [s[3] for s in sch] == [{"run_at": "2027-01-02T08:00Z"}]
+    assert not [s for s in fake.seen if s[:2] == ("GET", "/ideas/I1") and fake.seen.index(s) > fake.seen.index(sch[0])]
+    assert xp.ledger()[-1]["step"] == "scheduled" and xp.waiting_for_run_at("linkedin") == {"99-test"}
+    assert xp.posted_today("linkedin") == []                  # counts for 2.01, the day it goes out
+    n = len(fake.seen)
+    xp.cmd_run(True, "linkedin")                              # before 09:00: not due, nothing sent
+    assert len(fake.seen) == n
+    monkeypatch.setattr(xp, "now", lambda: t0 + xp.dt.timedelta(hours=11, minutes=10))
+    fake.status = "published"
+    xp.cmd_run(True, "linkedin")                              # 2.01 09:10: reads back, no new writes
+    assert len(fake.posts("/ideas/I1/schedule")) == 1 and xp.ledger()[-1]["step"] == "done"
+    assert xp.waiting_for_run_at("linkedin") == set()
+
+
+def test_reel_option_picks_that_reel(x, monkeypatch):
+    xp, e, _ = x
+    plan = json.loads(xp.PLAN.read_text()); e2 = dict(e, order=2, reel="98-other"); plan["reels"].append(e2)
+    xp.PLAN.write_text(json.dumps(plan))
+    fake = FakeJaDel(); fake.status = "published"; use(monkeypatch, xp, fake)
+    with pytest.raises(SystemExit, match="not in"):
+        xp.cmd_run(True, "linkedin", reel="00-missing")
+    xp.cmd_run(True, "linkedin", reel="98-other")
+    assert {r["reel"] for r in xp.ledger()} == {"98-other"}

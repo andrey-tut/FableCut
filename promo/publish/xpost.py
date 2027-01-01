@@ -5,6 +5,8 @@ DRY RUN BY DEFAULT: nothing leaves the machine without --live.
   promo/.venv/bin/python promo/publish/xpost.py status                 # ledger + what would go next
   promo/.venv/bin/python promo/publish/xpost.py run                    # dry run: every check, the exact payloads, no calls
   promo/.venv/bin/python promo/publish/xpost.py run --live [--only youtube|linkedin]
+      [--reel <id>]            that reel instead of the next one (same checks; still one new post a day)
+      [--run-at <ISO time>]    LinkedIn only: schedule for later (e.g. 2027-01-02T08:00Z); a later run reads it back
   promo/.venv/bin/python promo/publish/xpost.py verify                 # read back every posted video (live read, no writes)
   promo/.venv/bin/python promo/publish/xpost.py check-youtube          # refresh the token, name its channel (read only)
   python3 promo/publish/yt_signin.py                                   # one-time owner sign-in, on air (see that file)
@@ -109,10 +111,38 @@ def steps(platform, reel):
     return s
 
 
+def now():
+    return dt.datetime.now(TZ)
+
+
+def parse_time(s):
+    """ISO time with a zone (Z or ±hh:mm) → aware datetime; a time without a zone is refused."""
+    t = dt.datetime.fromisoformat(s.replace("Z", "+00:00"))
+    if t.tzinfo is None:
+        raise SystemExit(f"--run-at {s}: give a zone, e.g. 2027-01-02T08:00Z or 2027-01-02T09:00+01:00")
+    return t
+
+
+def post_day(r):
+    """The day a ledger row's post goes out: its run_at when scheduled for later, else when it was logged."""
+    return (parse_time(r["run_at"]).astimezone(TZ) if r.get("run_at") else dt.datetime.fromisoformat(r["ts"])).date()
+
+
 def posted_today(platform):
-    today = dt.datetime.now(TZ).date().isoformat()
+    today = now().date()
     return [r for r in ledger() if r.get("platform") == platform and r["step"] in ("uploaded", "scheduled")
-            and r["ts"][:10] == today]
+            and post_day(r) == today]
+
+
+def waiting_for_run_at(platform):
+    """Reels scheduled for a time still in the future (started, not done, and that is expected)."""
+    out = set()
+    for e in plan():
+        s = steps(platform, e["reel"])
+        r = s.get("scheduled")
+        if r and "done" not in s and r.get("run_at") and parse_time(r["run_at"]) > now():
+            out.add(e["reel"])
+    return out
 
 
 def check_stop():
@@ -152,10 +182,17 @@ def problems(e, platform):
     return out
 
 
-def next_entry(platform):
-    for e in plan():
+def next_entry(platform, reel=None):
+    rows = plan()
+    if reel:
+        rows = [e for e in rows if e["reel"] == reel]
+        if not rows:
+            raise SystemExit(f"--reel {reel}: not in {PLAN.name}")
+    for e in rows:
         s = steps(platform, e["reel"])
         if "done" in s:
+            if reel:
+                print(f"  --reel {reel}: already done on {platform}")
             continue
         if platform == "linkedin" and ("text" not in e["linkedin"] or e.get("longform")):
             continue
@@ -309,15 +346,30 @@ def yt_finish(e, vid, tok, scope):
 def jd(cfg):
     base = cfg.get("JADEL_BASE", "https://jadel.dk/api/v1").rstrip("/")
 
-    def call(method, path, reel, step, **kw):
-        h = {"Authorization": f"Bearer {cfg['JADEL_API_KEY']}"}
+    def call(method, path, reel, step, key=None, headers=None, **kw):
+        h = {"Authorization": f"Bearer {cfg['JADEL_API_KEY']}", **(headers or {})}
         if method != "GET":
-            h["Idempotency-Key"] = hashlib.sha256(f"au-xpost:{reel}:{step}".encode()).hexdigest()[:40]
+            h["Idempotency-Key"] = hashlib.sha256((key or f"au-xpost:{reel}:{step}").encode()).hexdigest()[:40]
         r = requests.request(method, base + path, headers=h, timeout=300, **kw)
+        if r.status_code == 422 and "idempotency_key_reused" in r.text:
+            raise KeyReused(f"JaDel {method} {path}: {r.text[:200]}")
         if r.status_code >= 300:
             raise SystemExit(f"JaDel {method} {path} → {r.status_code}: {r.text[:400]}")
         return r.json() if r.content else {}
     return call
+
+
+class KeyReused(Exception):
+    """JaDel saw this Idempotency-Key before with a different body (422 idempotency_key_reused)."""
+
+
+def li_asset_body(path, digest):
+    """Multipart body for POST /assets, byte-identical on every attempt (fixed boundary from the file hash), so a
+    retry under the same Idempotency-Key replays the first answer instead of 422 idempotency_key_reused."""
+    from urllib3 import encode_multipart_formdata
+    return encode_multipart_formdata(
+        [("folder", "au-reels"), ("file", (pathlib.Path(path).name, pathlib.Path(path).read_bytes(), "video/mp4"))],
+        boundary="au-xpost-" + digest[:32])
 
 
 def li_channel(cfg):
@@ -336,15 +388,27 @@ def li_channel(cfg):
     return hit[0]["id"]
 
 
-def li_post(e, cfg):
+def li_post(e, cfg, run_at=None):
     call, reel, s = jd(cfg), e["reel"], steps("linkedin", e["reel"])
+    sch = s.get("scheduled", {})
+    if sch.get("run_at") and parse_time(sch["run_at"]) > now() and "done" not in s:
+        print(f"  scheduled for {sch['run_at']} — not due yet; a run after that reads it back")
+        return
     ch, text = li_channel(cfg), e["linkedin"]["text"]
     if "asset" not in s:
         check_stop()
-        with open(ROOT / e["video"], "rb") as f:
-            a = call("POST", "/assets", reel, "asset", files={"file": (pathlib.Path(e["video"]).name, f, "video/mp4")},
-                     data={"folder": "au-reels"})
-        s["asset"] = log(platform="linkedin", reel=reel, step="asset", asset_id=a["id"])
+        body, ctype = li_asset_body(ROOT / e["video"], e["sha256"])
+        key = f"au-xpost:{reel}:asset:{e['sha256'][:16]}"
+        try:
+            a = call("POST", "/assets", reel, "asset", key=key, data=body, headers={"Content-Type": ctype})
+        except KeyReused:
+            # that key went out earlier with another body (an older run); JaDel dedups assets by content, so one
+            # more try under a fresh key cannot make a second asset
+            a = call("POST", "/assets", reel, "asset", key=key + ":retry", data=body, headers={"Content-Type": ctype})
+        # JaDel answers {"deduplicated": …, "asset": {"id": …}}; a flat {"id": …} is read too
+        aid = (a["asset"] if isinstance(a.get("asset"), dict) else a)["id"]
+        s["asset"] = log(platform="linkedin", reel=reel, step="asset", asset_id=aid,
+                         deduplicated=a.get("deduplicated"))
     if "idea" not in s:
         check_stop()
         i = call("POST", "/ideas", reel, "idea", json={"text": text})
@@ -363,8 +427,12 @@ def li_post(e, cfg):
         s["attached"] = log(platform="linkedin", reel=reel, step="attached")
     if "scheduled" not in s:
         check_stop()
-        call("POST", f"/ideas/{idea}/schedule", reel, "schedule", json={"run_at": None})
-        s["scheduled"] = log(platform="linkedin", reel=reel, step="scheduled", idea_id=idea, variant_id=var)
+        call("POST", f"/ideas/{idea}/schedule", reel, "schedule", json={"run_at": run_at})
+        s["scheduled"] = log(platform="linkedin", reel=reel, step="scheduled", idea_id=idea, variant_id=var,
+                             **({"run_at": run_at} if run_at else {}))
+        if run_at:
+            print(f"  scheduled for {run_at}; a run after that reads it back and logs done")
+            return
     for _ in range(40):
         check_stop()
         cur = call("GET", f"/ideas/{idea}", reel, "get")
@@ -379,7 +447,7 @@ def li_post(e, cfg):
 
 # ---------- commands ----------
 
-def dry(e, platform, resume):
+def dry(e, platform, resume, run_at=None):
     print(f"\n[{platform}] next: #{e['order']} {e['reel']}" + (" (resume)" if resume else ""))
     bad = problems(e, platform)
     print("  checks:", "OK" if not bad else bad)
@@ -394,22 +462,28 @@ def dry(e, platform, resume):
               + (" · LONG-FORM (16:9): the Shorts link to it as «related video» (set in YouTube Studio)" if e.get("longform") else ""))
     else:
         print("  JaDel: POST /assets (video) → POST /ideas → POST /ideas/{id}/variants {channel_id} → "
-              "POST /assets/attach → POST /ideas/{id}/schedule {run_at:null} → GET /ideas/{id} until published")
+              "POST /assets/attach → POST /ideas/{id}/schedule {run_at:" + (run_at or "null") + "} → "
+              + ("read back by a later run" if run_at else "GET /ideas/{id} until published"))
         print("  text:", e["linkedin"]["text"][:160].replace("\n", " ") + "…")
     return not bad
 
 
-def cmd_run(live, only):
+def cmd_run(live, only, reel=None, run_at=None):
     check_stop()
     cfg = env()
+    if run_at:
+        if only != "linkedin":
+            raise SystemExit("--run-at is for LinkedIn only: add --only linkedin")
+        if parse_time(run_at) <= now():
+            raise SystemExit(f"--run-at {run_at} is not in the future")
     for platform in ([only] if only else PLATFORMS):
+        e, resume = next_entry(platform, reel)
         today = posted_today(platform)
-        if today:
+        if today and not resume:     # a resume only finishes a post already started; it never makes a new one
             print(f"\n[{platform}] already posted today: {today[-1]['reel']} — one per day, skipping"); continue
-        e, resume = next_entry(platform)
         if not e:
             print(f"\n[{platform}] nothing eligible (all posted, or waiting on ready/recheck)"); continue
-        ok = dry(e, platform, resume)
+        ok = dry(e, platform, resume, run_at)
         if platform == "youtube":
             try:
                 miss = [] if yt_client(cfg) else [f"{CLIENT} (0600)"]
@@ -433,7 +507,7 @@ def cmd_run(live, only):
                 vid = yt_upload(e, tok)
                 yt_finish(e, vid, tok, scope)
             else:
-                li_post(e, cfg)
+                li_post(e, cfg, run_at)
         except Stop as s:
             print(f"  stopped: {s} (rerun resumes)"); return
 
@@ -476,9 +550,10 @@ def cmd_verify():
 def main():
     a = sys.argv[1:]
     cmd = a[0] if a else "status"
-    only = a[a.index("--only") + 1] if "--only" in a else None
+    opt = lambda k: a[a.index(k) + 1] if k in a else None
+    only = opt("--only")
     if cmd == "run":
-        cmd_run("--live" in a, only)
+        cmd_run("--live" in a, only, opt("--reel"), opt("--run-at"))
     elif cmd == "status":
         cmd_status()
     elif cmd == "verify":

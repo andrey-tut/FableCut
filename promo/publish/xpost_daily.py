@@ -38,8 +38,11 @@ def main():
     started = {r["reel"] for r in X.ledger() if r["platform"] == only}
     done = {r["reel"] for r in X.ledger() if r["platform"] == only and r["step"] == "done"}
     print("posted:", sorted(done - before) or "nothing new")
-    if live and started - done:
-        raise SystemExit(f"ERROR: started but not done: {sorted(started - done)}")
+    later = X.waiting_for_run_at(only)          # scheduled with --run-at for a time still ahead: expected
+    if later:
+        print("scheduled for later:", sorted(later))
+    if live and started - done - later:
+        raise SystemExit(f"ERROR: started but not done: {sorted(started - done - later)}")
 
 
 if __name__ == "__main__":
