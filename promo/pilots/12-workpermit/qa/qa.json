@@ -1,13 +1,13 @@
 {
  "file": "au-12-workpermit.mp4",
- "size_mb": 3.71,
- "duration": 26.93,
+ "size_mb": 3.62,
+ "duration": 26.63,
  "asr_model": "local",
- "asr_final_4o": "Робоча віза. Порі зарплати знизили. З 1 січня українцям може вистачити 333 тисяч крон на рік. Зараз, за звичайною схемою, 552 тисячі. Але не в кожній компанії. Повний робочий день, колективна угода і сертифікат сірі у компанії. Відкрите застосунок у Active Ukrainians Bot.",
- "asr_ratio": 0.83,
+ "asr_final_4o": "Робоча віза. Порі зарплати знизили. З 1 січня українцям може вистачити 333 тисяч крон на рік. За звичайною схемою 571 тисяча. Але не в кожній компанії. Повний робочий день, колективна угода і сертифікат сірі у компанії. Відкрите застосунок у Active Ukrainians Bot.",
+ "asr_ratio": 0.826,
  "vo_silences_over_0.6s": 0,
- "loudness_lufs": -14.25,
- "true_peak_db": -1.26,
+ "loudness_lufs": -14.23,
+ "true_peak_db": -1.27,
  "sync_check": [
   {
    "word": "віза:",
@@ -34,20 +34,20 @@
    "word_heard_in_window": false
   },
   {
-   "word": "Зараз",
-   "t": 10.09,
-   "frame": "sync-w15-10.09.png",
-   "audio_window": "9.19-10.79",
-   "heard": "Зараз зазвичайся.",
+   "word": "звичайною",
+   "t": 10.34,
+   "frame": "sync-w16-10.34.png",
+   "audio_window": "9.44-11.04",
+   "heard": "Зазвичайною схемою.",
    "word_heard_in_window": true
   },
   {
-   "word": "робочий",
-   "t": 17.03,
-   "frame": "sync-w26-17.03.png",
-   "audio_window": "16.13-17.73",
-   "heard": "Повми робочий день.",
-   "word_heard_in_window": true
+   "word": "день,",
+   "t": 17.23,
+   "frame": "sync-w26-17.23.png",
+   "audio_window": "16.33-17.93",
+   "heard": "Дякую за перегляд!",
+   "word_heard_in_window": false
   }
  ]
 }
