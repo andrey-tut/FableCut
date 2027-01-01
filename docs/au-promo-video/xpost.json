@@ -74,42 +74,6 @@
   },
   {
    "order": 2,
-   "reel": "12-workpermit",
-   "longform": false,
-   "ready": true,
-   "recheck": "v3 only (571 000 kr); swap the path when v3 replaces au-12-workpermit.mp4",
-   "video": "promo/pilots/12-workpermit/out/au-12-workpermit-v3.mp4",
-   "sha256": "d3703e4ce325af2c55a3e34d401484d3366bf46599d411998bb53e3a6942ea9f",
-   "duration_s": 26.63,
-   "size": [
-    1080,
-    1920
-   ],
-   "cover": "promo/pilots/12-workpermit/out/au-12-workpermit-v3-cover.png",
-   "srt": "promo/pilots/12-workpermit/out/au-12-workpermit-v3.srt",
-   "youtube": {
-    "title": "Робоча віза в Данії: з 2027 року може вистачити 333 000 kr на рік",
-    "description": "З 1 січня 2027 року українцям може вистачити зарплати 333 000 kr на рік (за звичайною схемою у 2027 році — 571 000 kr на рік). Але лише на повний робочий день, за колективною угодою (overenskomst) і в компанії з окремим сертифікатом SIRI.\n\nМаєте дозвіл за спецзаконом? Він тимчасовий, зараз до 17.03.2028, і роки за ним не рахуються для постійного проживання. За робочим дозволом рахуються. Подати можна, поки діє захист.\n\n333 000 kr на рік — рівень 2027 року за даними SIRI. З 1 січня 2027 року фірма подає на сертифікат SIRI, і лише після нього можна просити дозвіл для працівника.\n\nВідкрийте в Telegram: https://t.me/ActiveUkrainians_bot?startapp=guide_workpermit__syt12\nУ Shorts посилання не натискається: скопіюйте його або знайдіть у Telegram ＠ActiveUkrainians_bot. Посилання, яке відкривається одним дотиком, — у профілі каналу.\n\nСтаном на 01.01.2027.\n\n#українцівданії #данія #роботавданії #робочавіза #siri",
-    "tags": [
-     "українцівданії",
-     "данія",
-     "роботавданії",
-     "робочавіза",
-     "siri"
-    ],
-    "link": "https://t.me/ActiveUkrainians_bot?startapp=guide_workpermit__syt12",
-    "category_id": "22",
-    "language": "uk",
-    "made_for_kids": false,
-    "privacy": "public"
-   },
-   "linkedin": {
-    "text": "З 1 січня 2027 року для робочої візи в Данії українцям може вистачити зарплати 333 000 kr на рік. За звичайною схемою у 2027 році — 571 000 kr на рік.\n\nАле не в кожній компанії:\n– робота на повний час і за колективною угодою (overenskomst)\n– компанія має окремий сертифікат SIRI: з 1 січня 2027 року фірма подає на нього, і лише після цього можна просити дозвіл для працівника\n– пенсійні внески в цю суму рахуються, житло й авто — ні\n\nМаєте дозвіл за спецзаконом? Він тимчасовий, зараз до 17.03.2028, і роки за ним не рахуються для постійного проживання. За робочим дозволом рахуються. Подати можна, поки діє захист.\n\nУмови й порівняння двох дозволів — українською, у застосунку «Активні Українці» в Telegram: https://t.me/ActiveUkrainians_bot?startapp=guide_workpermit__sli12\n\nСтаном на 01.01.2027, за даними SIRI.\n\n#робочавіза #Данія #SIRI #українцівданії",
-    "link": "https://t.me/ActiveUkrainians_bot?startapp=guide_workpermit__sli12"
-   }
-  },
-  {
-   "order": 3,
    "reel": "51-ad-events",
    "longform": false,
    "ready": true,
@@ -142,7 +106,7 @@
    }
   },
   {
-   "order": 4,
+   "order": 3,
    "reel": "42-ad-flights",
    "longform": false,
    "ready": true,
@@ -176,7 +140,7 @@
    }
   },
   {
-   "order": 5,
+   "order": 4,
    "reel": "19-jan2027",
    "longform": false,
    "ready": true,
@@ -211,7 +175,7 @@
    }
   },
   {
-   "order": 6,
+   "order": 5,
    "reel": "49-ad-jan2027",
    "longform": false,
    "ready": true,
@@ -244,7 +208,7 @@
    }
   },
   {
-   "order": 7,
+   "order": 6,
    "reel": "50-ad-dates",
    "longform": false,
    "ready": true,
@@ -277,7 +241,7 @@
    }
   },
   {
-   "order": 8,
+   "order": 7,
    "reel": "22-lapse",
    "longform": false,
    "ready": true,
@@ -312,7 +276,7 @@
    }
   },
   {
-   "order": 9,
+   "order": 8,
    "reel": "08-padel",
    "longform": false,
    "ready": true,
@@ -347,7 +311,7 @@
    }
   },
   {
-   "order": 10,
+   "order": 9,
    "reel": "11-igu",
    "longform": false,
    "ready": true,
@@ -383,7 +347,7 @@
    }
   },
   {
-   "order": 11,
+   "order": 10,
    "reel": "18-games",
    "longform": false,
    "ready": true,
@@ -414,6 +378,42 @@
    },
    "linkedin": {
     "skip": "not a work topic (LinkedIn: jobs, work permit, IGU, diploma, Ukrainian companies, statistics)"
+   }
+  },
+  {
+   "order": 11,
+   "reel": "12-workpermit",
+   "longform": false,
+   "ready": true,
+   "recheck": "v3 only (571 000 kr); swap the path when v3 replaces au-12-workpermit.mp4",
+   "video": "promo/pilots/12-workpermit/out/au-12-workpermit-v3.mp4",
+   "sha256": "d3703e4ce325af2c55a3e34d401484d3366bf46599d411998bb53e3a6942ea9f",
+   "duration_s": 26.63,
+   "size": [
+    1080,
+    1920
+   ],
+   "cover": "promo/pilots/12-workpermit/out/au-12-workpermit-v3-cover.png",
+   "srt": "promo/pilots/12-workpermit/out/au-12-workpermit-v3.srt",
+   "youtube": {
+    "title": "Робоча віза в Данії: з 2027 року може вистачити 333 000 kr на рік",
+    "description": "З 1 січня 2027 року українцям може вистачити зарплати 333 000 kr на рік (за звичайною схемою у 2027 році — 571 000 kr на рік). Але лише на повний робочий день, за колективною угодою (overenskomst) і в компанії з окремим сертифікатом SIRI.\n\nМаєте дозвіл за спецзаконом? Він тимчасовий, зараз до 17.03.2028, і роки за ним не рахуються для постійного проживання. За робочим дозволом рахуються. Подати можна, поки діє захист.\n\n333 000 kr на рік — рівень 2027 року за даними SIRI. З 1 січня 2027 року фірма подає на сертифікат SIRI, і лише після нього можна просити дозвіл для працівника.\n\nВідкрийте в Telegram: https://t.me/ActiveUkrainians_bot?startapp=guide_workpermit__syt12\nУ Shorts посилання не натискається: скопіюйте його або знайдіть у Telegram ＠ActiveUkrainians_bot. Посилання, яке відкривається одним дотиком, — у профілі каналу.\n\nСтаном на 01.01.2027.\n\n#українцівданії #данія #роботавданії #робочавіза #siri",
+    "tags": [
+     "українцівданії",
+     "данія",
+     "роботавданії",
+     "робочавіза",
+     "siri"
+    ],
+    "link": "https://t.me/ActiveUkrainians_bot?startapp=guide_workpermit__syt12",
+    "category_id": "22",
+    "language": "uk",
+    "made_for_kids": false,
+    "privacy": "public"
+   },
+   "linkedin": {
+    "text": "З 1 січня 2027 року для робочої візи в Данії українцям може вистачити зарплати 333 000 kr на рік. За звичайною схемою у 2027 році — 571 000 kr на рік.\n\nАле не в кожній компанії:\n– робота на повний час і за колективною угодою (overenskomst)\n– компанія має окремий сертифікат SIRI: з 1 січня 2027 року фірма подає на нього, і лише після цього можна просити дозвіл для працівника\n– пенсійні внески в цю суму рахуються, житло й авто — ні\n\nМаєте дозвіл за спецзаконом? Він тимчасовий, зараз до 17.03.2028, і роки за ним не рахуються для постійного проживання. За робочим дозволом рахуються. Подати можна, поки діє захист.\n\nУмови й порівняння двох дозволів — українською, у застосунку «Активні Українці» в Telegram: https://t.me/ActiveUkrainians_bot?startapp=guide_workpermit__sli12\n\nСтаном на 01.01.2027, за даними SIRI.\n\n#робочавіза #Данія #SIRI #українцівданії",
+    "link": "https://t.me/ActiveUkrainians_bot?startapp=guide_workpermit__sli12"
    }
   },
   {
