@@ -1,5 +1,5 @@
 # Облік відео: що де вийшло і що заплановано
-Згенеровано `promo/publish/video_ledger.py` 2027-01-01 23:15. Не редагувати руками: перезапустити команду. Факти (✅ дата + посилання) — з журналів публікацій, плани (📅) — з черги xpost.json і календаря manifest.json.
+Згенеровано `promo/publish/video_ledger.py` 2027-01-01 23:16. Не редагувати руками: перезапустити команду. Факти (✅ дата + посилання) — з журналів публікацій, плани (📅) — з черги xpost.json і календаря manifest.json.
 
 ✅ вийшло · 📅 заплановано · ⏸ затримано (причина нижче) · 🔁 уже є інша версія цього відео · 🔇 без голосу · ✖ не для LinkedIn · 🕓 пізніше · ⚠️ день минув, запису нема · — не плануємо
 
@@ -7,8 +7,8 @@
 
 | Платформа | вийшло | заплановано | затримано | без голосу | останній план |
 |---|---|---|---|---|---|
-| YouTube | 2 | 24 | 14 | 3 | 25.01 |
-| LinkedIn | 1 | 8 | 14 | 3 | 9.01 |
+| YouTube | 2 | 24 | 14 | 2 | 25.01 |
+| LinkedIn | 1 | 8 | 14 | 2 | 9.01 |
 | FB сторінка | 16 | 20 | 0 | 0 | 21.01 |
 | FB група | 16 | 20 | 0 | 0 | 21.01 |
 | TG канал | 8 | 20 | 0 | 0 | 21.01 |
@@ -43,7 +43,7 @@
 | 24-diploma | Оцінка диплома — безкоштовно | 30 | так |  | 📅 19.01 | 📅 5.01 | 📅 13.01 | 📅 13.01 | 📅 13.01 | 📅 13.01 |
 | 25-bus | Додому автобусом | 21 | так |  | ⏸ | ⏸ | 📅 19.01 (умовно) | 📅 19.01 (умовно) | 📅 19.01 (умовно) | 📅 19.01 (умовно) |
 | 26-flights | Куди полетіти з Данії недорого | 23 | так |  | ⏸ | ⏸ | 📅 15.01 (умовно) | 📅 15.01 (умовно) | 📅 15.01 (умовно) | 📅 15.01 (умовно) |
-| 34-ukrbiz | Українські фірми (стара версія) | 21 | ні | замінено 53-ad-ukrbiz | 🔇 | 🔇 | — | — | — | — |
+| 34-ukrbiz | Українські фірми (стара версія) | 21 | ні | замінено 53-ad-ukrbiz | 🔁 | 🔁 | 🔁 | 🔁 | 🔁 | 🔁 |
 | 35-stats | 9 з 10 — не в Копенгагені | 18 | ні |  | 🔇 | 🔇 | 📅 17.01 | 📅 17.01 | 📅 17.01 | 📅 17.01 |
 | 41-ad-general | Усе в одному застосунку | 33 | так |  | ⏸ | ⏸ | 📅 21.01 ⚠️ | 📅 21.01 ⚠️ | 📅 21.01 ⚠️ | 📅 21.01 ⚠️ |
 | 42-ad-flights | Рейси від 112 kr | 26 | так |  | 📅 3.01 | ✖ | 📅 3.01 | 📅 3.01 | 📅 3.01 | 📅 3.01 |
@@ -51,6 +51,7 @@
 | 44-ad-housing | Житло близько 3 000 kr | 27 | так |  | ⏸ | ⏸ | 📅 5.01 ⚠️ | 📅 5.01 ⚠️ | 📅 5.01 ⚠️ | 📅 5.01 ⚠️ |
 | 45-ad-danish | Безкоштовна данська — не назавжди | 32 | так |  | 📅 18.01 | ✖ | 📅 20.01 | 📅 20.01 | 📅 20.01 | 📅 20.01 |
 | 46-ad-stats | Скільки нас у Данії | 31 | так |  | 📅 16.01 | 📅 7.01 | 📅 11.01 | 📅 11.01 | 📅 11.01 | 📅 11.01 |
+| 47-ad-people | 47-ad-people | 26 | так | замінено 52-ad-together | 🔁 | 🔁 | 🔁 | 🔁 | 🔁 | 🔁 |
 | 48-ad-bus | Додому в Україну — автобусом | 24 | так |  | 📅 6.01 | ✖ | 📅 10.01 | 📅 10.01 | 📅 10.01 | 📅 10.01 |
 | 49-ad-jan2027 | З 1 січня 2027 — що змінилося | 31 | так |  | 📅 5.01 | ✖ | 📅 7.01 | 📅 7.01 | 📅 7.01 | 📅 7.01 |
 | 50-ad-dates | Календар змін | 22 | так |  | 📅 7.01 | ✖ | ✅ [1.01](https://www.facebook.com/reel/1205496408958117/) | ✅ [1.01](https://www.facebook.com/groups/2104546999755421/posts/3362851267258315/) | ✅ [1.01](https://t.me/c/1925016340/1021) | ✅ [1.01](https://t.me/c/1809914587/88498) |
@@ -93,12 +94,14 @@
 - **25-bus** (FB сторінка, FB група, TG канал, TG група): умовно: re-capture the hook frame on hub (capture.py, free) by 18.01 and re-render: the 24.12 frame shows «507 kr, пн 18 січня», a trip date that is past on 19.01; the new sha goes into this manifest
 - **26-flights** (YouTube, LinkedIn): waits for a re-render (calendar 15.01, conditional); its screen is dated 24.12
 - **26-flights** (FB сторінка, FB група, TG канал, TG група): умовно: re-capture the hook frame on hub (capture.py, free) by 14.01 and re-render: the 24.12 frame shows «Рим 112 kr, вт 23 лютого», and Rome had no 112 kr day on 28.12; the new sha goes into this manifest
+- **34-ukrbiz** (YouTube, LinkedIn, FB сторінка, FB група, TG канал, TG група): replaced by 53-ad-ukrbiz; never published again
 - **41-ad-general** (YouTube, LinkedIn): not true now: says «понад 800 вакансій»; live 770 (re-voice like 43 if wanted)
 - **41-ad-general** (FB сторінка, FB група, TG канал, TG група): ⚠️ у календарі, але зараз неправда: not true now: says «понад 800 вакансій»; live 770 (re-voice like 43 if wanted)
 - **42-ad-flights** (LinkedIn): not a work topic (LinkedIn: jobs, work permit, IGU, diploma, Ukrainian companies, statistics)
 - **44-ad-housing** (YouTube, LinkedIn): NOT TRUE NOW — live 01.01.2027 22:38 (QA 062, #/housing, 2-кімнатна, cheapest first): the three 27.12 listings shown (Horsens 57 m² 2 960 kr, Frederikshavn 3 100 kr, Randers 3 200 kr) are gone; cheapest 2-room is 3 275 kr, then Randers 3 365, Horsens 42 m² 3 672. Needs a new cut with current listings
 - **44-ad-housing** (FB сторінка, FB група, TG канал, TG група): ⚠️ у календарі, але зараз неправда: NOT TRUE NOW — live 01.01.2027 22:38 (QA 062, #/housing, 2-кімнатна, cheapest first): the three 27.12 listings shown (Horsens 57 m² 2 960 kr, Frederikshavn 3 100 kr, Randers 3 200 kr) are gone; cheapest 2-room is 3 275 kr, then Randers 3 365, Horsens 42 m² 3 672. Needs a new cut with current listings
 - **45-ad-danish** (LinkedIn): not a work topic (LinkedIn: jobs, work permit, IGU, diploma, Ukrainian companies, statistics)
+- **47-ad-people** (YouTube, LinkedIn, FB сторінка, FB група, TG канал, TG група): replaced by 52-ad-together; never published again
 - **48-ad-bus** (LinkedIn): not a work topic (LinkedIn: jobs, work permit, IGU, diploma, Ukrainian companies, statistics)
 - **49-ad-jan2027** (LinkedIn): about benefits and prices (kontanthjælp, medicine, childcare): nothing about income on LinkedIn
 - **50-ad-dates** (LinkedIn): not a work topic (LinkedIn: jobs, work permit, IGU, diploma, Ukrainian companies, statistics)
@@ -116,7 +119,7 @@
 ## Без голосу
 
 - **20-app-gif-v2** (18 с): app animation ad, no sound (Facebook page story 23.12). Озвучити: ≈ $0.04 (one coral take + checks; up to $0.10 with retakes).
-- **34-ukrbiz** (21 с): replaced by 53-ad-ukrbiz (the voiced version); never published. Озвучити: ≈ $0.04 (one coral take + checks; up to $0.10 with retakes).
+- **34-ukrbiz** (21 с): replaced by 53-ad-ukrbiz (the voiced version); never published — no need to voice. Озвучити: ≈ $0.04 (one coral take + checks; up to $0.10 with retakes).
 - **35-stats** (18 с): music + captions only (Holos take only set the caption clock); Facebook/Telegram 17.01 as is. Озвучити: ≈ $0.04 (one coral take + checks; up to $0.10 with retakes).
 
 ## Версії й спільні теми

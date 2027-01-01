@@ -1,6 +1,6 @@
 {
  "generated_by": "promo/publish/video_ledger.py",
- "at": "2027-01-01T23:15:47+01:00",
+ "at": "2027-01-01T23:16:16+01:00",
  "telegram_error": null,
  "voice_cost_silent": "≈ $0.04 (one coral take + checks; up to $0.10 with retakes)",
  "totals": {
@@ -8,8 +8,9 @@
    "counts": {
     "planned": 24,
     "held": 14,
-    "silent": 3,
-    "done": 2
+    "silent": 2,
+    "done": 2,
+    "covered": 2
    },
    "last_planned": "2027-01-25"
   },
@@ -19,7 +20,8 @@
     "held": 14,
     "planned": 8,
     "done": 1,
-    "silent": 3
+    "silent": 2,
+    "covered": 2
    },
    "last_planned": "2027-01-09"
   },
@@ -27,7 +29,8 @@
    "counts": {
     "planned": 20,
     "done": 16,
-    "none": 7
+    "none": 6,
+    "covered": 2
    },
    "last_planned": "2027-01-21"
   },
@@ -35,7 +38,8 @@
    "counts": {
     "planned": 20,
     "done": 16,
-    "none": 7
+    "none": 6,
+    "covered": 2
    },
    "last_planned": "2027-01-21"
   },
@@ -43,9 +47,10 @@
    "counts": {
     "planned": 20,
     "later": 5,
-    "none": 9,
+    "none": 8,
     "done": 8,
-    "missed": 1
+    "missed": 1,
+    "covered": 2
    },
    "last_planned": "2027-01-21"
   },
@@ -53,9 +58,10 @@
    "counts": {
     "done": 8,
     "later": 5,
-    "none": 9,
+    "none": 8,
     "planned": 19,
-    "missed": 2
+    "missed": 2,
+    "covered": 2
    },
    "last_planned": "2027-01-21"
   }
@@ -1153,12 +1159,28 @@
    ],
    "platforms": {
     "youtube": {
-     "state": "silent",
-     "why": "replaced by 53-ad-ukrbiz (the voiced version); never published"
+     "state": "covered",
+     "why": "replaced by 53-ad-ukrbiz; never published again"
     },
     "linkedin": {
-     "state": "silent",
-     "why": "replaced by 53-ad-ukrbiz (the voiced version); never published"
+     "state": "covered",
+     "why": "replaced by 53-ad-ukrbiz; never published again"
+    },
+    "fb_page": {
+     "state": "covered",
+     "why": "replaced by 53-ad-ukrbiz; never published again"
+    },
+    "fb_group": {
+     "state": "covered",
+     "why": "replaced by 53-ad-ukrbiz; never published again"
+    },
+    "tg_channel": {
+     "state": "covered",
+     "why": "replaced by 53-ad-ukrbiz; never published again"
+    },
+    "tg_group": {
+     "state": "covered",
+     "why": "replaced by 53-ad-ukrbiz; never published again"
     }
    }
   },
@@ -1508,6 +1530,47 @@
      "cond": false,
      "why": "",
      "warn": ""
+    }
+   }
+  },
+  {
+   "reel": "47-ad-people",
+   "file": "promo/pilots/47-ad-people/out/au-47-ad-people.mp4",
+   "duration_s": 26.0,
+   "voice": true,
+   "topic": "47-ad-people",
+   "replaces": [],
+   "replaced_by": [
+    "52-ad-together"
+   ],
+   "reuses": [],
+   "related": [
+    "52-ad-together"
+   ],
+   "platforms": {
+    "youtube": {
+     "state": "covered",
+     "why": "replaced by 52-ad-together; never published again"
+    },
+    "linkedin": {
+     "state": "covered",
+     "why": "replaced by 52-ad-together; never published again"
+    },
+    "fb_page": {
+     "state": "covered",
+     "why": "replaced by 52-ad-together; never published again"
+    },
+    "fb_group": {
+     "state": "covered",
+     "why": "replaced by 52-ad-together; never published again"
+    },
+    "tg_channel": {
+     "state": "covered",
+     "why": "replaced by 52-ad-together; never published again"
+    },
+    "tg_group": {
+     "state": "covered",
+     "why": "replaced by 52-ad-together; never published again"
     }
    }
   },
