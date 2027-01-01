@@ -49,8 +49,10 @@ CAL = [
      "Fares on #/flights: London (STN), Warsaw, Kaunas, Edinburgh, Milan (BGY) one way from CPH still from 112 kr (112,05 kr on 28.12, Ryanair). The texts name all five — if one is gone, tell the coordinator before posting. Rome and Paris are not named."),
     ("2027-01-04", "43-ad-jobs", ("fb", "channel", "group"), None,
      "Count in #/jobs chip «Без данської» still at least 700 (770 on 1.01; reel v2 re-voiced to «понад 700», owner 1.01). Monday: «AU · post · jobs» 09:00 in topic 9 — keep this post at least 90 minutes away from it."),
-    ("2027-01-05", "44-ad-housing", ("fb", "channel", "group"), None,
-     "Housing on #/housing (BoligPortal): Horsens 57 m² 2 960 kr, Frederikshavn 55 m² 3 100 kr, Randers 66 m² 3 200 kr (27.12) — if a listing is gone or the price changed, update facts in posts.py and SOCIAL §44 first."),
+    # 5.01: 44-ad-housing out — its three listings are gone (live 01.01, QA 062); 45 moved here from 20.01 (coordinator 01.01).
+    ("2027-01-05", "45-ad-danish", ("fb", "channel", "group"), None,
+     "Re-read the rules on 4.01 on the official page behind guide_danish (5 years from the day you may start; time back for "
+     "illness, leave, work from 30 h/week without løntilskud; «цієї весни» = spring 2027). Moved from 20.01 (coordinator 01.01: 44 is not true)."),
     ("2027-01-06", "53-ad-ukrbiz", ("fb", "channel", "group"), None,
      "Number of Ukrainian firms on #/ukrbiz (firms, 513 on 28.12). Replaces 34 (34 is not published)."),
     ("2027-01-07", "49-ad-jan2027", ("fb", "channel", "group"), None,
@@ -77,22 +79,31 @@ CAL = [
      "Telegram text: lowest petrol price in Denmark (fuel_min, 13,49 kr on 24.12). Group neighbour that day: IGU post t9 — keep at least 90 minutes apart."),
     ("2027-01-17", "35-stats", ("fb", "channel", "group"), None,
      "«9 of 10 outside Copenhagen kommune» unchanged on #/stats (Statistics Denmark 1.10.2026)."),
-    ("2027-01-18", "01-jobs", ("fb", "channel", "group"),
+    ("2027-01-18", "01-jobs", ("fb", "channel"),
      "check on prod by 17.01 20:00 that «Без данської» still shows at least 200 and the nearest-first list looks like the frame (Aarhus, 1 km cards); under 200 → tell the coordinator, no post",
      "Channel and group the same day (coordinator 28.12). Gated automatically: on 18.01 before 08:00 au-video writes the fresh count (mini app #/jobs chip «Без данської», GET /api/v1/jobs english_total), digits only, to au_engagement_config reel:jobs_count:2027-01-18 on hub (tools/au_engagement/db.py, db.rw inside db.session(), INSERT ... ON DUPLICATE KEY UPDATE, then read back); au-engagement's oneshot (was reel0112, retarget to 18.01) sets reel:ok:2027-01-18 = yes if >=200, else reel_daily skips. Update jobs_no_danish in posts.py. Monday: «AU · post · jobs» 09:00 in topic 9 — at least 90 minutes away."),
     ("2027-01-19", "25-bus", ("fb", "channel", "group"),
      "re-capture the hook frame on hub (capture.py, free) by 18.01 and re-render: the 24.12 frame shows «507 kr, пн 18 січня», a trip date that is past on 19.01; the new sha goes into this manifest",
      "No numbers in the texts on purpose. After the re-render run manifest.py again (new sha) and --verify on hub."),
-    ("2027-01-20", "45-ad-danish", ("fb", "channel", "group"), None,
-     "No live numbers; rules checked 23.12.2026. Group neighbour that day: the stats post — keep at least 90 minutes apart."),
-    ("2027-01-21", "41-ad-general", ("fb", "channel", "group"), None,
-     "Flights from 112 kr (Paris Beauvais) on #/flights, at least 800 jobs «Без данської», two-room rents from 2 960 kr (Horsens) — if one is gone, update facts in posts.py and SOCIAL §41 first. Rome is not named."),
+    ("2027-01-20", "04-games", ("fb", "channel", "group"),
+     "only after its re-voice (coordinator 01.01): «16 ігор» → «понад 90 ігор», new screen, new sha here; never on Facebook or Telegram before",
+     "Games count on #/games (about 90+ cards on 01.01); the texts must say the same number as the new voice."),
+    ("2027-01-21", "41-ad-general", ("fb", "channel", "group"),
+     "only after its re-voice (coordinator 01.01): «понад 800 вакансій» → «понад 700», new sha here",
+     "Flights from 112 kr (Paris Beauvais) on #/flights, at least 700 jobs «Без данської» (770 on 1.01), two-room rents: the "
+     "27.12 ones (2 960 kr Horsens) are gone — the re-voice must use a true line; update facts in posts.py and SOCIAL §41 first. Rome is not named."),
+    # 18-games in the Telegram group: it was refused there on 28.12; 01-jobs already went to the group on 28.12 (clip 88442).
+    # One reel per day in this manifest (reel_daily reads the first entry of a date), so the group gets 18-games on its own day.
+    ("2027-01-22", "18-games", ("group",), None,
+     "Telegram group only (FB and the channel had it on 28.12). Games count: re-read prod /api/v1/games for the caption."),
 ]
 LATER = ("After 21.01 (the coordinator decides): Telegram-only 02, 03, 05, 07, 09 (Facebook had them on 22.12) with numbers refreshed; "
          "#15 (deals) needs a re-record; #17 (events) is not finished. Not published at all: 34 (replaced by 53) and 47 (replaced by 52).")
 
 # Places a day leaves out, and why (default: not scheduled there).
-SKIP = {"21-danish": "already on Facebook (posted by the owner 24.12)"}
+SKIP = {"21-danish": "already on Facebook (posted by the owner 24.12)",
+        "01-jobs": "already in the Telegram group (clip under the jobs digest, 28.12)",
+        "18-games": "already on Facebook and in the channel (28.12)"}
 
 # Telegram days where the video rides on au-engagement's existing post on the same subject (au-engagement 24.12):
 # their caption, our video/cover/button. Their numbers must match the reel (see caption_must_match).

@@ -913,87 +913,77 @@
   },
   {
    "date": "2027-01-05",
-   "reel": "44-ad-housing",
-   "topic": "Житло близько 3 000 kr",
+   "reel": "45-ad-danish",
+   "topic": "Безкоштовна данська — не назавжди",
    "status": "go",
    "condition": null,
    "video": {
-    "path": "/Users/mac/Developer/FableCut/promo/pilots/44-ad-housing/out/au-44-ad-housing.mp4",
-    "bytes": 5710593,
-    "sha256": "a6ac0ab21f5e824d624d02c196986ed1fff60544eeecefc4fa180c26f2fffbd8",
-    "duration_s": 26.77
+    "path": "/Users/mac/Developer/FableCut/promo/pilots/45-ad-danish/out/au-45-ad-danish.mp4",
+    "bytes": 10838626,
+    "sha256": "21df930356ba43dd8f220e985c66ec1a3d8d55e8db8c4f4b76aaf13033c6195d",
+    "duration_s": 32.53
    },
    "cover": {
-    "path": "/Users/mac/Developer/FableCut/promo/pilots/44-ad-housing/out/au-44-ad-housing-cover.png",
-    "bytes": 2797477,
-    "sha256": "e87dcf825a8bdd1950f7167cd73beef04b37ae25499064f1a5289e137c02d069"
+    "path": "/Users/mac/Developer/FableCut/promo/pilots/45-ad-danish/out/au-45-ad-danish-cover.png",
+    "bytes": 2186859,
+    "sha256": "e054df366e4104387f96675aa2c774beb05493997df022f1a340d710fabf72a5"
    },
    "srt": {
-    "path": "/Users/mac/Developer/FableCut/promo/pilots/44-ad-housing/out/au-44-ad-housing.srt",
-    "bytes": 1289,
-    "sha256": "581eb717b0f13b7441a0c893653d114bceb89fcf6f25ae7cd75d177a342bf300"
+    "path": "/Users/mac/Developer/FableCut/promo/pilots/45-ad-danish/out/au-45-ad-danish.srt",
+    "bytes": 1260,
+    "sha256": "25366a70e69e85eae9148a22cd9c65a76b98351e062217db982b7c7d838cfece"
    },
-   "recheck_on_the_day": "Housing on #/housing (BoligPortal): Horsens 57 m² 2 960 kr, Frederikshavn 55 m² 3 100 kr, Randers 66 m² 3 200 kr (27.12) — if a listing is gone or the price changed, update facts in posts.py and SOCIAL §44 first.",
+   "recheck_on_the_day": "Re-read the rules on 4.01 on the official page behind guide_danish (5 years from the day you may start; time back for illness, leave, work from 30 h/week without løntilskud; «цієї весни» = spring 2027). Moved from 20.01 (coordinator 01.01: 44 is not true).",
    "places": {
     "facebook": {
-     "title": "Двокімнатне житло близько 3 000 kr — де?",
-     "description": "2 кімнати, близько 3 000 kr на місяць. Де? Не в Копенгагені 🏠\n\nПриклади з BoligPortal:\n\n– Горсенс, 57 м²: 2 960,00 kr\n– Фредеріксгавн, 55 м²: 3 100,00 kr\n– Раннерс, 66 м²: 3 200,00 kr, на 6 місяців\n\nУ застосунку одразу видно ціну, депозит і комунальні. Не платіть, поки не побачили житло й не підписали договір — кнопка «Як не втратити гроші» підкаже, на що дивитися.\n\nОренда без комунальних (+600–885 kr), станом на 27.12.2026.\n\nУ якому місті шукаєте? 👇\n\n#українцівданії #данія #житловданії",
-     "first_comment": "Шукати житло — відкривається в Telegram 👉 https://t.me/ActiveUkrainians_bot?startapp=housing_cheap__sfb44",
-     "link": "https://t.me/ActiveUkrainians_bot?startapp=housing_cheap__sfb44",
-     "src": "housing_cheap__sfb44",
+     "title": "Безкоштовна данська — не назавжди. Перевірте свій строк",
+     "description": "Безкоштовна данська — не назавжди 📚\n\nЇї дають на строк до 5 років і рахують від дня, коли дозволили почати. Хто почав навесні 2022, для багатьох це до весни 2027.\n\nЦей час можна повернути, якщо були:\n\n– хвороба\n– декрет\n– робота від 30 годин на тиждень (без løntilskud)\n\nТреба попросити комуну. Готовий лист данською є в застосунку: скопіюйте й надішліть.\n\nПеревірено 23.12.2026.\n\nКоли ви почали курси? 👇\n\n#українцівданії #данія #данськамова",
+     "first_comment": "Перевірити свій строк і взяти готовий лист — відкривається в Telegram 👉 https://t.me/ActiveUkrainians_bot?startapp=guide_danish__sfb45",
+     "link": "https://t.me/ActiveUkrainians_bot?startapp=guide_danish__sfb45",
+     "src": "guide_danish__sfb45",
      "note": "first comment right after publishing, then pin it"
     },
     "telegram_channel": {
      "parse_mode": "HTML",
-     "text_html": "🏠 <b>2 кімнати, близько 3 000 kr на місяць. Де? Не в Копенгагені.</b>\n\n• Горсенс, 57 м²: 2 960,00 kr\n• Фредеріксгавн, 55 м²: 3 100,00 kr\n• Раннерс, 66 м²: 3 200,00 kr, на 6 місяців\n\nУ застосунку одразу видно ціну, депозит і комунальні. Не платіть, поки не побачили житло й не підписали договір.\n\nОренда без комунальних, BoligPortal, станом на 27.12.2026.\n\nУ якому місті шукаєте?",
+     "text_html": "📚 <b>Безкоштовна данська — не назавжди.</b>\n\nЇї дають на строк до 5 років. Хто почав навесні 2022, для багатьох це до весни 2027.\n\nЦей час можна повернути, якщо були:\n• хвороба\n• декрет\n• робота від 30 годин на тиждень (без løntilskud)\n\nТреба попросити комуну. Готовий лист данською — у застосунку: скопіюйте й надішліть. Перевірено 23.12.2026.\n\nКоли ви почали курси?",
      "reply_markup": {
       "inline_keyboard": [
        [
         {
-         "text": "🏠 Шукати житло",
-         "url": "https://t.me/ActiveUkrainians_bot/app?startapp=housing_cheap__sch44"
+         "text": "📚 Строк данської",
+         "url": "https://t.me/ActiveUkrainians_bot/app?startapp=guide_danish__sch45"
         },
         {
          "text": "📤 Поділитися",
-         "url": "https://t.me/share/url?url=https%3A%2F%2Ft.me%2FActiveUkrainians_bot%2Fapp%3Fstartapp%3Dhousing_cheap&text=%D0%94%D0%B2%D0%BE%D0%BA%D1%96%D0%BC%D0%BD%D0%B0%D1%82%D0%BD%D0%B5%20%D0%B6%D0%B8%D1%82%D0%BB%D0%BE%20%D0%B2%20%D0%94%D0%B0%D0%BD%D1%96%D1%97%20%D0%B1%D0%BB%D0%B8%D0%B7%D1%8C%D0%BA%D0%BE%203%20000%20kr%20%E2%80%94%20%D0%BF%D1%80%D0%B8%D0%BA%D0%BB%D0%B0%D0%B4%D0%B8"
+         "url": "https://t.me/share/url?url=https%3A%2F%2Ft.me%2FActiveUkrainians_bot%2Fapp%3Fstartapp%3Dguide_danish&text=%D0%91%D0%B5%D0%B7%D0%BA%D0%BE%D1%88%D1%82%D0%BE%D0%B2%D0%BD%D0%B0%20%D0%B4%D0%B0%D0%BD%D1%81%D1%8C%D0%BA%D0%B0%20%E2%80%94%20%D0%B4%D0%BE%205%20%D1%80%D0%BE%D0%BA%D1%96%D0%B2.%20%D0%AF%D0%BA%20%D0%BF%D0%BE%D0%B2%D0%B5%D1%80%D0%BD%D1%83%D1%82%D0%B8%20%D1%87%D0%B0%D1%81"
         }
        ]
       ]
      },
-     "link": "https://t.me/ActiveUkrainians_bot/app?startapp=housing_cheap__sch44",
-     "src": "housing_cheap__sch44",
-     "live_facts": {
-      "horsens": "2 960,00 kr (as of 27.12.2026; app #/housing (BoligPortal))",
-      "frederikshavn": "3 100,00 kr (as of 27.12.2026; app #/housing (BoligPortal))",
-      "randers": "3 200,00 kr (as of 27.12.2026; app #/housing (BoligPortal))",
-      "as_of": "27.12.2026 (as of 27.12.2026; date of the listings)"
-     }
+     "link": "https://t.me/ActiveUkrainians_bot/app?startapp=guide_danish__sch45",
+     "src": "guide_danish__sch45",
+     "live_facts": {}
     },
     "telegram_group": {
      "parse_mode": "HTML",
-     "text_html": "🏠 <b>2 кімнати, близько 3 000 kr на місяць. Де? Не в Копенгагені.</b>\n\n• Горсенс, 57 м²: 2 960,00 kr\n• Фредеріксгавн, 55 м²: 3 100,00 kr\n• Раннерс, 66 м²: 3 200,00 kr, на 6 місяців\n\nУ застосунку одразу видно ціну, депозит і комунальні. Не платіть, поки не побачили житло й не підписали договір.\n\nОренда без комунальних, BoligPortal, станом на 27.12.2026.\n\nУ якому місті шукаєте?",
+     "text_html": "📚 <b>Безкоштовна данська — не назавжди.</b>\n\nЇї дають на строк до 5 років. Хто почав навесні 2022, для багатьох це до весни 2027.\n\nЦей час можна повернути, якщо були:\n• хвороба\n• декрет\n• робота від 30 годин на тиждень (без løntilskud)\n\nТреба попросити комуну. Готовий лист данською — у застосунку: скопіюйте й надішліть. Перевірено 23.12.2026.\n\nКоли ви почали курси?",
      "reply_markup": {
       "inline_keyboard": [
        [
         {
-         "text": "🏠 Шукати житло",
-         "url": "https://t.me/ActiveUkrainians_bot/app?startapp=housing_cheap__sgr44"
+         "text": "📚 Строк данської",
+         "url": "https://t.me/ActiveUkrainians_bot/app?startapp=guide_danish__sgr45"
         },
         {
          "text": "📤 Поділитися",
-         "url": "https://t.me/share/url?url=https%3A%2F%2Ft.me%2FActiveUkrainians_bot%2Fapp%3Fstartapp%3Dhousing_cheap&text=%D0%94%D0%B2%D0%BE%D0%BA%D1%96%D0%BC%D0%BD%D0%B0%D1%82%D0%BD%D0%B5%20%D0%B6%D0%B8%D1%82%D0%BB%D0%BE%20%D0%B2%20%D0%94%D0%B0%D0%BD%D1%96%D1%97%20%D0%B1%D0%BB%D0%B8%D0%B7%D1%8C%D0%BA%D0%BE%203%20000%20kr%20%E2%80%94%20%D0%BF%D1%80%D0%B8%D0%BA%D0%BB%D0%B0%D0%B4%D0%B8"
+         "url": "https://t.me/share/url?url=https%3A%2F%2Ft.me%2FActiveUkrainians_bot%2Fapp%3Fstartapp%3Dguide_danish&text=%D0%91%D0%B5%D0%B7%D0%BA%D0%BE%D1%88%D1%82%D0%BE%D0%B2%D0%BD%D0%B0%20%D0%B4%D0%B0%D0%BD%D1%81%D1%8C%D0%BA%D0%B0%20%E2%80%94%20%D0%B4%D0%BE%205%20%D1%80%D0%BE%D0%BA%D1%96%D0%B2.%20%D0%AF%D0%BA%20%D0%BF%D0%BE%D0%B2%D0%B5%D1%80%D0%BD%D1%83%D1%82%D0%B8%20%D1%87%D0%B0%D1%81"
         }
        ]
       ]
      },
-     "link": "https://t.me/ActiveUkrainians_bot/app?startapp=housing_cheap__sgr44",
-     "src": "housing_cheap__sgr44",
-     "live_facts": {
-      "horsens": "2 960,00 kr (as of 27.12.2026; app #/housing (BoligPortal))",
-      "frederikshavn": "3 100,00 kr (as of 27.12.2026; app #/housing (BoligPortal))",
-      "randers": "3 200,00 kr (as of 27.12.2026; app #/housing (BoligPortal))",
-      "as_of": "27.12.2026 (as of 27.12.2026; date of the listings)"
-     }
+     "link": "https://t.me/ActiveUkrainians_bot/app?startapp=guide_danish__sgr45",
+     "src": "guide_danish__sgr45",
+     "live_facts": {}
     }
    }
   },
@@ -2003,27 +1993,8 @@
      }
     },
     "telegram_group": {
-     "parse_mode": "HTML",
-     "text_html": "💼 <b>Шукаєте роботу без данської?</b>\n\nУ застосунку є фільтр «🇬🇧 Без данської» — вакансії, написані англійською.\n\n• зараз там <b>642 вакансії</b>\n• кожна назва перекладена українською, поруч — оригінал\n• вкажіть свою адресу — найближчі будуть зверху\n\nОфіс, виробництво, IT, склад, кухня — по всій Данії.",
-     "reply_markup": {
-      "inline_keyboard": [
-       [
-        {
-         "text": "📱 Відкрити застосунок",
-         "url": "https://t.me/ActiveUkrainians_bot/app?startapp=jobs__sgr01"
-        },
-        {
-         "text": "📤 Поділитися",
-         "url": "https://t.me/share/url?url=https%3A%2F%2Ft.me%2FActiveUkrainians_bot%2Fapp%3Fstartapp%3Djobs&text=%D0%92%D0%B0%D0%BA%D0%B0%D0%BD%D1%81%D1%96%D1%97%20%D0%B2%20%D0%94%D0%B0%D0%BD%D1%96%D1%97%20%D0%B0%D0%BD%D0%B3%D0%BB%D1%96%D0%B9%D1%81%D1%8C%D0%BA%D0%BE%D1%8E%20%E2%80%94%20%D0%BD%D0%B0%D0%B7%D0%B2%D0%B8%20%D1%83%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%BE%D1%8E"
-        }
-       ]
-      ]
-     },
-     "link": "https://t.me/ActiveUkrainians_bot/app?startapp=jobs__sgr01",
-     "src": "jobs__sgr01",
-     "live_facts": {
-      "jobs_no_danish": "642 (as of 2026-12-24; mini app #/jobs, chip «🇬🇧 Без данської (N)» = GET /api/v1/jobs english_total)"
-     }
+     "skip": true,
+     "reason": "already in the Telegram group (clip under the jobs digest, 28.12)"
     }
    }
   },
@@ -2105,77 +2076,81 @@
   },
   {
    "date": "2027-01-20",
-   "reel": "45-ad-danish",
-   "topic": "Безкоштовна данська — не назавжди",
-   "status": "go",
-   "condition": null,
+   "reel": "04-games",
+   "topic": "Ігри",
+   "status": "conditional",
+   "condition": "only after its re-voice (coordinator 01.01): «16 ігор» → «понад 90 ігор», new screen, new sha here; never on Facebook or Telegram before",
    "video": {
-    "path": "/Users/mac/Developer/FableCut/promo/pilots/45-ad-danish/out/au-45-ad-danish.mp4",
-    "bytes": 10838626,
-    "sha256": "21df930356ba43dd8f220e985c66ec1a3d8d55e8db8c4f4b76aaf13033c6195d",
-    "duration_s": 32.53
+    "path": "/Users/mac/Developer/FableCut/promo/pilots/04-games/out/au-04-games.mp4",
+    "bytes": 4669669,
+    "sha256": "ef2373191bacbd8a539a459aa041ee1bad33d259feaf1c635893cb40e05543fd",
+    "duration_s": 22.46
    },
    "cover": {
-    "path": "/Users/mac/Developer/FableCut/promo/pilots/45-ad-danish/out/au-45-ad-danish-cover.png",
-    "bytes": 2186859,
-    "sha256": "e054df366e4104387f96675aa2c774beb05493997df022f1a340d710fabf72a5"
+    "path": "/Users/mac/Developer/FableCut/promo/pilots/04-games/out/au-04-games-cover.png",
+    "bytes": 1694157,
+    "sha256": "b4a181db3ba8945d2dea016b40f78dbb29f94a2319574b9f59a249b9efb3f4ec"
    },
    "srt": {
-    "path": "/Users/mac/Developer/FableCut/promo/pilots/45-ad-danish/out/au-45-ad-danish.srt",
-    "bytes": 1260,
-    "sha256": "25366a70e69e85eae9148a22cd9c65a76b98351e062217db982b7c7d838cfece"
+    "path": "/Users/mac/Developer/FableCut/promo/pilots/04-games/out/au-04-games.srt",
+    "bytes": 950,
+    "sha256": "9cdf77b263c0442ae80d63a447f28b32bda61f3047b4f59a65147a1a37e36bd3"
    },
-   "recheck_on_the_day": "No live numbers; rules checked 23.12.2026. Group neighbour that day: the stats post — keep at least 90 minutes apart.",
+   "recheck_on_the_day": "Games count on #/games (about 90+ cards on 01.01); the texts must say the same number as the new voice.",
    "places": {
     "facebook": {
-     "title": "Безкоштовна данська — не назавжди. Перевірте свій строк",
-     "description": "Безкоштовна данська — не назавжди 📚\n\nЇї дають на строк до 5 років і рахують від дня, коли дозволили почати. Хто почав навесні 2022, для багатьох це до весни 2027.\n\nЦей час можна повернути, якщо були:\n\n– хвороба\n– декрет\n– робота від 30 годин на тиждень (без løntilskud)\n\nТреба попросити комуну. Готовий лист данською є в застосунку: скопіюйте й надішліть.\n\nПеревірено 23.12.2026.\n\nКоли ви почали курси? 👇\n\n#українцівданії #данія #данськамова",
-     "first_comment": "Перевірити свій строк і взяти готовий лист — відкривається в Telegram 👉 https://t.me/ActiveUkrainians_bot?startapp=guide_danish__sfb45",
-     "link": "https://t.me/ActiveUkrainians_bot?startapp=guide_danish__sfb45",
-     "src": "guide_danish__sfb45",
+     "title": "Ігри українською просто в Telegram",
+     "description": "Маєте п'ять вільних хвилин? 🎮\n\n2048, сапер, анаграми й вікторина про Данію. Нічого не треба завантажувати, все відкривається просто в Telegram. І є рейтинг.\n\nЩо ви знаєте про Данію? Напишіть один факт, який вас здивував 👇\n\nНадішліть другу й перевірте, хто набере більше.\n\n#українцівданії #данія #ігри #вікторина #telegram",
+     "first_comment": "Грати тут, відкривається в Telegram 👉 https://t.me/ActiveUkrainians_bot?startapp=games__sfb04",
+     "link": "https://t.me/ActiveUkrainians_bot?startapp=games__sfb04",
+     "src": "games__sfb04",
      "note": "first comment right after publishing, then pin it"
     },
     "telegram_channel": {
      "parse_mode": "HTML",
-     "text_html": "📚 <b>Безкоштовна данська — не назавжди.</b>\n\nЇї дають на строк до 5 років. Хто почав навесні 2022, для багатьох це до весни 2027.\n\nЦей час можна повернути, якщо були:\n• хвороба\n• декрет\n• робота від 30 годин на тиждень (без løntilskud)\n\nТреба попросити комуну. Готовий лист данською — у застосунку: скопіюйте й надішліть. Перевірено 23.12.2026.\n\nКоли ви почали курси?",
+     "text_html": "🎮 <b>Маєте пʼять вільних хвилин? Пограйте.</b>\n\nУ застосунку Активних Українців — <b>16 ігор</b> просто в Telegram, нічого не треба завантажувати.\n\n• 2048, сапер, анаграми, «Три в ряд»\n• вікторина про Данію: документи, свята, міста\n• у багатьох ігор є рейтинг тижня — позмагайтеся зі своїми\n\nЗібралися компанією — є гра-шоу з ведучим українською.",
      "reply_markup": {
       "inline_keyboard": [
        [
         {
-         "text": "📚 Строк данської",
-         "url": "https://t.me/ActiveUkrainians_bot/app?startapp=guide_danish__sch45"
+         "text": "📱 Відкрити застосунок",
+         "url": "https://t.me/ActiveUkrainians_bot/app?startapp=games__sch04"
         },
         {
          "text": "📤 Поділитися",
-         "url": "https://t.me/share/url?url=https%3A%2F%2Ft.me%2FActiveUkrainians_bot%2Fapp%3Fstartapp%3Dguide_danish&text=%D0%91%D0%B5%D0%B7%D0%BA%D0%BE%D1%88%D1%82%D0%BE%D0%B2%D0%BD%D0%B0%20%D0%B4%D0%B0%D0%BD%D1%81%D1%8C%D0%BA%D0%B0%20%E2%80%94%20%D0%B4%D0%BE%205%20%D1%80%D0%BE%D0%BA%D1%96%D0%B2.%20%D0%AF%D0%BA%20%D0%BF%D0%BE%D0%B2%D0%B5%D1%80%D0%BD%D1%83%D1%82%D0%B8%20%D1%87%D0%B0%D1%81"
+         "url": "https://t.me/share/url?url=https%3A%2F%2Ft.me%2FActiveUkrainians_bot%2Fapp%3Fstartapp%3Dgames&text=16%20%D1%96%D0%B3%D0%BE%D1%80%20%D1%83%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%BE%D1%8E%20%D0%BF%D1%80%D0%BE%D1%81%D1%82%D0%BE%20%D0%B2%20Telegram%20%E2%80%94%20%D0%B1%D0%B5%D0%B7%20%D0%B7%D0%B0%D0%B2%D0%B0%D0%BD%D1%82%D0%B0%D0%B6%D0%B5%D0%BD%D0%BD%D1%8F"
         }
        ]
       ]
      },
-     "link": "https://t.me/ActiveUkrainians_bot/app?startapp=guide_danish__sch45",
-     "src": "guide_danish__sch45",
-     "live_facts": {}
+     "link": "https://t.me/ActiveUkrainians_bot/app?startapp=games__sch04",
+     "src": "games__sch04",
+     "live_facts": {
+      "games_count": "16 (as of 2026-12-22; mini app #/games, cards in «Усі» (prod))"
+     }
     },
     "telegram_group": {
      "parse_mode": "HTML",
-     "text_html": "📚 <b>Безкоштовна данська — не назавжди.</b>\n\nЇї дають на строк до 5 років. Хто почав навесні 2022, для багатьох це до весни 2027.\n\nЦей час можна повернути, якщо були:\n• хвороба\n• декрет\n• робота від 30 годин на тиждень (без løntilskud)\n\nТреба попросити комуну. Готовий лист данською — у застосунку: скопіюйте й надішліть. Перевірено 23.12.2026.\n\nКоли ви почали курси?",
+     "text_html": "🎮 <b>Маєте пʼять вільних хвилин? Пограйте.</b>\n\nУ застосунку Активних Українців — <b>16 ігор</b> просто в Telegram, нічого не треба завантажувати.\n\n• 2048, сапер, анаграми, «Три в ряд»\n• вікторина про Данію: документи, свята, міста\n• у багатьох ігор є рейтинг тижня — позмагайтеся зі своїми\n\nЗібралися компанією — є гра-шоу з ведучим українською.",
      "reply_markup": {
       "inline_keyboard": [
        [
         {
-         "text": "📚 Строк данської",
-         "url": "https://t.me/ActiveUkrainians_bot/app?startapp=guide_danish__sgr45"
+         "text": "📱 Відкрити застосунок",
+         "url": "https://t.me/ActiveUkrainians_bot/app?startapp=games__sgr04"
         },
         {
          "text": "📤 Поділитися",
-         "url": "https://t.me/share/url?url=https%3A%2F%2Ft.me%2FActiveUkrainians_bot%2Fapp%3Fstartapp%3Dguide_danish&text=%D0%91%D0%B5%D0%B7%D0%BA%D0%BE%D1%88%D1%82%D0%BE%D0%B2%D0%BD%D0%B0%20%D0%B4%D0%B0%D0%BD%D1%81%D1%8C%D0%BA%D0%B0%20%E2%80%94%20%D0%B4%D0%BE%205%20%D1%80%D0%BE%D0%BA%D1%96%D0%B2.%20%D0%AF%D0%BA%20%D0%BF%D0%BE%D0%B2%D0%B5%D1%80%D0%BD%D1%83%D1%82%D0%B8%20%D1%87%D0%B0%D1%81"
+         "url": "https://t.me/share/url?url=https%3A%2F%2Ft.me%2FActiveUkrainians_bot%2Fapp%3Fstartapp%3Dgames&text=16%20%D1%96%D0%B3%D0%BE%D1%80%20%D1%83%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%BE%D1%8E%20%D0%BF%D1%80%D0%BE%D1%81%D1%82%D0%BE%20%D0%B2%20Telegram%20%E2%80%94%20%D0%B1%D0%B5%D0%B7%20%D0%B7%D0%B0%D0%B2%D0%B0%D0%BD%D1%82%D0%B0%D0%B6%D0%B5%D0%BD%D0%BD%D1%8F"
         }
        ]
       ]
      },
-     "link": "https://t.me/ActiveUkrainians_bot/app?startapp=guide_danish__sgr45",
-     "src": "guide_danish__sgr45",
-     "live_facts": {}
+     "link": "https://t.me/ActiveUkrainians_bot/app?startapp=games__sgr04",
+     "src": "games__sgr04",
+     "live_facts": {
+      "games_count": "16 (as of 2026-12-22; mini app #/games, cards in «Усі» (prod))"
+     }
     }
    }
   },
@@ -2183,8 +2158,8 @@
    "date": "2027-01-21",
    "reel": "41-ad-general",
    "topic": "Усе в одному застосунку",
-   "status": "go",
-   "condition": null,
+   "status": "conditional",
+   "condition": "only after its re-voice (coordinator 01.01): «понад 800 вакансій» → «понад 700», new sha here",
    "video": {
     "path": "/Users/mac/Developer/FableCut/promo/pilots/41-ad-general/out/au-41-ad-general.mp4",
     "bytes": 9892819,
@@ -2201,7 +2176,7 @@
     "bytes": 1357,
     "sha256": "41bc24436519ca1c8ffe769cd9a9c31f4788f63f939399a66a951ee5cfba3ffb"
    },
-   "recheck_on_the_day": "Flights from 112 kr (Paris Beauvais) on #/flights, at least 800 jobs «Без данської», two-room rents from 2 960 kr (Horsens) — if one is gone, update facts in posts.py and SOCIAL §41 first. Rome is not named.",
+   "recheck_on_the_day": "Flights from 112 kr (Paris Beauvais) on #/flights, at least 700 jobs «Без данської» (770 on 1.01), two-room rents: the 27.12 ones (2 960 kr Horsens) are gone — the re-voice must use a true line; update facts in posts.py and SOCIAL §41 first. Rome is not named.",
    "places": {
     "facebook": {
      "title": "До Парижа за 112 kr? І ще пʼять речей в одному застосунку",
@@ -2264,6 +2239,63 @@
      }
     }
    }
+  },
+  {
+   "date": "2027-01-22",
+   "reel": "18-games",
+   "topic": "Ігри на весь екран",
+   "status": "go",
+   "condition": null,
+   "video": {
+    "path": "/Users/mac/Developer/FableCut/promo/pilots/18-games/out/au-18-games.mp4",
+    "bytes": 3420730,
+    "sha256": "fe0d952e22ac9d773f6dcdc8e765869b4c98504681772a58e0745d64f8caae81",
+    "duration_s": 24.18
+   },
+   "cover": {
+    "path": "/Users/mac/Developer/FableCut/promo/pilots/18-games/out/au-18-games-cover.png",
+    "bytes": 1695392,
+    "sha256": "b99ad589c36cbcb6dc1f6248c74f914666218c8774f12509a87624ea117e7c9e"
+   },
+   "srt": {
+    "path": "/Users/mac/Developer/FableCut/promo/pilots/18-games/out/au-18-games.srt",
+    "bytes": 1075,
+    "sha256": "47d428442c95c13934f186b1e9f52557fc4ccdd694a20551523497c781fb5eec"
+   },
+   "recheck_on_the_day": "Telegram group only (FB and the channel had it on 28.12). Games count: re-read prod /api/v1/games for the caption.",
+   "places": {
+    "facebook": {
+     "skip": true,
+     "reason": "already on Facebook and in the channel (28.12)"
+    },
+    "telegram_channel": {
+     "skip": true,
+     "reason": "already on Facebook and in the channel (28.12)"
+    },
+    "telegram_group": {
+     "parse_mode": "HTML",
+     "text_html": "🚆 <b>У поїзді немає чим зайнятися?</b>\n\nУ застосунку — <b>120 ігор</b>, і на телефоні вони тепер відкриваються на весь екран.\n\n• «Косинка»: карти тягнете пальцем\n• «Захист городу»: не пустіть жуків до картоплі\n• «П’ять літер»: вгадайте слово за шість спроб\n• рейтинг тижня: хто з наших найсильніший\n\nНічого не треба завантажувати: грати можна просто в Telegram.\n\nУ що ви граєте в дорозі?",
+     "reply_markup": {
+      "inline_keyboard": [
+       [
+        {
+         "text": "🎮 Ігри",
+         "url": "https://t.me/ActiveUkrainians_bot/app?startapp=games__sgr18"
+        },
+        {
+         "text": "📤 Поділитися",
+         "url": "https://t.me/share/url?url=https%3A%2F%2Ft.me%2FActiveUkrainians_bot%2Fapp%3Fstartapp%3Dgames&text=120%20%D1%96%D0%B3%D0%BE%D1%80%20%D0%BF%D1%80%D0%BE%D1%81%D1%82%D0%BE%20%D0%B2%20Telegram%20%E2%80%94%20%D0%BD%D0%B0%20%D1%82%D0%B5%D0%BB%D0%B5%D1%84%D0%BE%D0%BD%D1%96%20%D1%82%D0%B5%D0%BF%D0%B5%D1%80%20%D0%BD%D0%B0%20%D0%B2%D0%B5%D1%81%D1%8C%20%D0%B5%D0%BA%D1%80%D0%B0%D0%BD"
+        }
+       ]
+      ]
+     },
+     "link": "https://t.me/ActiveUkrainians_bot/app?startapp=games__sgr18",
+     "src": "games__sgr18",
+     "live_facts": {
+      "games_total": "120 ігор (as of 2026-12-23; prod /api/v1/games as QA 061, 23.12 15:23: 120 games, all with covers (re-check on the day of posting))"
+     }
+    }
+   }
   }
  ],
  "reels": [
@@ -2293,7 +2325,7 @@
    "topic": "Ігри",
    "fb_title": "Ігри українською просто в Telegram",
    "section": "games",
-   "scheduled": null
+   "scheduled": "2027-01-20"
   },
   {
    "reel": "05-prices",
@@ -2475,14 +2507,14 @@
    "topic": "Житло близько 3 000 kr",
    "fb_title": "Двокімнатне житло близько 3 000 kr — де?",
    "section": "housing_cheap",
-   "scheduled": "2027-01-05"
+   "scheduled": null
   },
   {
    "reel": "45-ad-danish",
    "topic": "Безкоштовна данська — не назавжди",
    "fb_title": "Безкоштовна данська — не назавжди. Перевірте свій строк",
    "section": "guide_danish",
-   "scheduled": "2027-01-20"
+   "scheduled": "2027-01-05"
   },
   {
    "reel": "46-ad-stats",

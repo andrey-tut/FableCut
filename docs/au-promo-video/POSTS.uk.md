@@ -86,7 +86,7 @@ Telegram HTML. Живі цифри — станом на 21–22.12.2026 (11–1
 
 ## 04-games — `au-04-games.mp4`
 
-**Куди:** топік general chat (no games topic known) — coordinator picks; коли: Sat or Sun 11:00 — leisure time. Канал: yes, same text + video. Сторіз: video + stories text.
+**Куди:** топік general chat (no games topic known) — coordinator picks; коли: 20.01 (calendar, only after the re-voice «понад 90 ігор»). Канал: yes, same text + video. Сторіз: video + stories text.
 
 **Довгий (332 симв.)**
 
@@ -806,7 +806,7 @@ Telegram HTML. Живі цифри — станом на 21–22.12.2026 (11–1
 
 ## 45-ad-danish — `au-45-ad-danish.mp4`
 
-**Куди:** топік general chat (1); коли: 20.01 (calendar). Канал: yes, same text + video. Сторіз: video + stories text.
+**Куди:** топік general chat (1); коли: 5.01 (calendar; moved from 20.01, coordinator 01.01). Канал: yes, same text + video. Сторіз: video + stories text.
 
 **Довгий (360 симв.)**
 
