@@ -13,7 +13,7 @@ Plans (dates not yet reached): YouTube/LinkedIn = docs/au-promo-video/xpost.json
 LinkedIn 09:05; a not-ready entry is skipped, the next one moves up); Facebook + Telegram = promo/publish/manifest.json days.
 On hub it reads the files directly; anywhere else it runs the same read-only collector over `ssh hub`.
 """
-import datetime as dt, json, pathlib, re, subprocess, sys, zoneinfo
+import datetime as dt, json, pathlib, re, shutil, subprocess, sys, zoneinfo
 
 HERE = pathlib.Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
@@ -24,6 +24,8 @@ ROOT = HERE.parents[1]
 PILOTS = ROOT / "promo" / "pilots"
 DOCS = ROOT / "docs" / "au-promo-video"
 TZ = zoneinfo.ZoneInfo("Europe/Copenhagen")
+FFPROBE = next((str(x) for x in (ROOT / "promo/.venv/bin/ffprobe", pathlib.Path("/opt/homebrew/bin/ffprobe")) if x.exists()),
+               shutil.which("ffprobe") or "ffprobe")
 PLATFORMS = ["youtube", "linkedin", "fb_page", "fb_group", "tg_channel", "tg_group"]
 LABEL = {"youtube": "YouTube", "linkedin": "LinkedIn", "fb_page": "FB сторінка", "fb_group": "FB група",
          "tg_channel": "TG канал", "tg_group": "TG група"}
@@ -157,7 +159,7 @@ def inventory():
         mp4 = d / "out" / VIDEO_FILE.get(d.name, f"au-{d.name}.mp4")
         if not mp4.exists():
             continue
-        r = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(mp4)],
+        r = subprocess.run([FFPROBE, "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(mp4)],
                            capture_output=True, text=True)
         topic = TOPIC.get(d.name) or soc.get(d.name[:2]) or (plan.get(d.name, {}).get("youtube", {}).get("title")) or d.name
         vids.append({"reel": d.name, "file": str(mp4.relative_to(ROOT)), "duration_s": round(float(r.stdout or 0), 1),
