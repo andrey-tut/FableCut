@@ -199,6 +199,11 @@ def build():
     cal = {}
     for d in man["days"]:
         cal.setdefault(d["reel"], []).append(d)
+    PLACE = {"fb_page": "facebook", "fb_group": "facebook", "tg_channel": "telegram_channel", "tg_group": "telegram_group"}
+
+    def on_day(d, p):       # the calendar day posts to this platform (a place marked skip does not)
+        x = (d.get("places") or {}).get(PLACE.get(p, p))
+        return bool(x) and not x.get("skip")
     vids = inventory()
     repeats = []
     for v in vids:
@@ -225,7 +230,7 @@ def build():
                 elif p == "linkedin":
                     st[p] = {"state": "skip", "why": e["linkedin"].get("skip") or "long-form is YouTube only"}
                 continue
-            days = [d for d in cal.get(r, []) if d["date"] >= now.date().isoformat()]
+            days = [d for d in cal.get(r, []) if d["date"] >= now.date().isoformat() and on_day(d, p)]
             tg = p.startswith("tg_")
             if days:
                 d = days[0]
@@ -233,7 +238,7 @@ def build():
                     (pl[r]["recheck"] if r in pl and pl[r]["recheck"].startswith("NOT TRUE NOW") else "")
                 st[p] = {"state": "planned", "date": d["date"], "cond": d["status"] != "go", "why": d.get("condition") or "",
                          "warn": warn}
-            elif any(d["date"] < now.date().isoformat() for d in cal.get(r, [])):
+            elif any(d["date"] < now.date().isoformat() and on_day(d, p) for d in cal.get(r, [])):
                 st[p] = {"state": "missed", "why": "calendar day passed, no record in the ledger"}
             elif tg and r in ("02-weekend", "03-travel", "05-prices", "07-sim", "09-evening"):
                 st[p] = {"state": "later", "why": "after 21.01, Telegram only, numbers refreshed (calendar «later»)"}
@@ -241,7 +246,7 @@ def build():
         for p in PLATFORMS:        # a calendar day for a platform that already has this video (or another version of it)
             for d in cal.get(r, []):
                 s = st.get(p, {})
-                if d["date"] >= now.date().isoformat() and (s.get("state") == "covered" or
+                if d["date"] >= now.date().isoformat() and on_day(d, p) and (s.get("state") == "covered" or
                                                             (s.get("state") == "done" and s["date"] < d["date"])):
                     repeats.append({"reel": r, "platform": LABEL[p], "calendar_day": d["date"],
                                     "already": st[p].get("date") or st[p].get("why")})

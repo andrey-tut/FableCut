@@ -1,29 +1,29 @@
 {
  "generated_by": "promo/publish/video_ledger.py",
- "at": "2027-01-01T23:16:16+01:00",
+ "at": "2027-01-02T10:48:53+01:00",
  "telegram_error": null,
  "voice_cost_silent": "≈ $0.04 (one coral take + checks; up to $0.10 with retakes)",
  "totals": {
   "youtube": {
    "counts": {
-    "planned": 24,
-    "held": 14,
-    "silent": 2,
+    "planned": 30,
+    "held": 9,
+    "silent": 1,
     "done": 2,
     "covered": 2
    },
-   "last_planned": "2027-01-25"
+   "last_planned": "2027-01-31"
   },
   "linkedin": {
    "counts": {
-    "skip": 17,
-    "held": 14,
+    "skip": 22,
+    "held": 9,
+    "done": 2,
     "planned": 8,
-    "done": 1,
-    "silent": 2,
+    "silent": 1,
     "covered": 2
    },
-   "last_planned": "2027-01-09"
+   "last_planned": "2027-01-10"
   },
   "fb_page": {
    "counts": {
@@ -45,10 +45,10 @@
   },
   "tg_channel": {
    "counts": {
-    "planned": 20,
+    "planned": 19,
     "later": 5,
+    "done": 9,
     "none": 8,
-    "done": 8,
     "missed": 1,
     "covered": 2
    },
@@ -56,24 +56,17 @@
   },
   "tg_group": {
    "counts": {
-    "done": 8,
+    "done": 9,
     "later": 5,
-    "none": 8,
     "planned": 19,
-    "missed": 2,
+    "none": 8,
+    "missed": 1,
     "covered": 2
    },
-   "last_planned": "2027-01-21"
+   "last_planned": "2027-01-22"
   }
  },
- "calendar_repeats": [
-  {
-   "reel": "01-jobs",
-   "platform": "TG група",
-   "calendar_day": "2027-01-18",
-   "already": "2026-12-28"
-  }
- ],
+ "calendar_repeats": [],
  "videos": [
   {
    "reel": "01-jobs",
@@ -167,7 +160,7 @@
   {
    "reel": "03-travel",
    "file": "promo/pilots/03-travel/out/au-03-travel.mp4",
-   "duration_s": 24.9,
+   "duration_s": 25.1,
    "voice": true,
    "topic": "Дешево додому",
    "replaces": [],
@@ -176,12 +169,12 @@
    "related": [],
    "platforms": {
     "youtube": {
-     "state": "held",
-     "why": "not true now: says Copenhagen → Kyiv «за 507 kr»; live 01.01.2027 from 517,00 kr (48-ad-bus covers the bus)"
+     "state": "planned",
+     "date": "2027-01-27"
     },
     "linkedin": {
-     "state": "held",
-     "why": "not true now: says Copenhagen → Kyiv «за 507 kr»; live 01.01.2027 from 517,00 kr (48-ad-bus covers the bus)"
+     "state": "skip",
+     "why": "not a work topic (LinkedIn: jobs, work permit, IGU, diploma, Ukrainian companies, statistics)"
     },
     "fb_page": {
      "state": "done",
@@ -208,7 +201,7 @@
   {
    "reel": "04-games",
    "file": "promo/pilots/04-games/out/au-04-games.mp4",
-   "duration_s": 22.5,
+   "duration_s": 24.0,
    "voice": true,
    "topic": "Ігри",
    "replaces": [],
@@ -217,12 +210,40 @@
    "related": [],
    "platforms": {
     "youtube": {
-     "state": "held",
-     "why": "not true now: says «16 ігор»; the app has about 90+ (09-evening and 18-games cover games)"
+     "state": "planned",
+     "date": "2027-01-28"
     },
     "linkedin": {
-     "state": "held",
-     "why": "not true now: says «16 ігор»; the app has about 90+ (09-evening and 18-games cover games)"
+     "state": "skip",
+     "why": "not a work topic (LinkedIn: jobs, work permit, IGU, diploma, Ukrainian companies, statistics)"
+    },
+    "fb_page": {
+     "state": "planned",
+     "date": "2027-01-20",
+     "cond": false,
+     "why": "",
+     "warn": ""
+    },
+    "fb_group": {
+     "state": "planned",
+     "date": "2027-01-20",
+     "cond": false,
+     "why": "",
+     "warn": ""
+    },
+    "tg_channel": {
+     "state": "planned",
+     "date": "2027-01-20",
+     "cond": false,
+     "why": "",
+     "warn": ""
+    },
+    "tg_group": {
+     "state": "planned",
+     "date": "2027-01-20",
+     "cond": false,
+     "why": "",
+     "warn": ""
     }
    }
   },
@@ -319,7 +340,7 @@
   {
    "reel": "07-sim",
    "file": "promo/pilots/07-sim/out/au-07-sim.mp4",
-   "duration_s": 20.3,
+   "duration_s": 22.6,
    "voice": true,
    "topic": "Мобільні тарифи",
    "replaces": [],
@@ -328,12 +349,12 @@
    "related": [],
    "platforms": {
     "youtube": {
-     "state": "held",
-     "why": "not true now: says chip «Дзвінки в Україну»; live the chip is «🌍 Дзвінки за кордон»"
+     "state": "planned",
+     "date": "2027-01-29"
     },
     "linkedin": {
-     "state": "held",
-     "why": "not true now: says chip «Дзвінки в Україну»; live the chip is «🌍 Дзвінки за кордон»"
+     "state": "skip",
+     "why": "not a work topic (LinkedIn: jobs, work permit, IGU, diploma, Ukrainian companies, statistics)"
     },
     "fb_page": {
      "state": "done",
@@ -492,8 +513,10 @@
      "date": "2027-01-10"
     },
     "linkedin": {
-     "state": "planned",
-     "date": "2027-01-02"
+     "state": "done",
+     "date": "2027-01-02",
+     "link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7545037518677671936/",
+     "how": ""
     },
     "fb_page": {
      "state": "done",
@@ -693,12 +716,12 @@
    "related": [],
    "platforms": {
     "youtube": {
-     "state": "held",
-     "why": "out of date: its guide screen shows the 2026 allowance rates (the manifest: must go before 31.12.2026)"
+     "state": "planned",
+     "date": "2027-01-30"
     },
     "linkedin": {
-     "state": "held",
-     "why": "out of date: its guide screen shows the 2026 allowance rates (the manifest: must go before 31.12.2026)"
+     "state": "planned",
+     "date": "2027-01-10"
     },
     "fb_page": {
      "state": "done",
@@ -764,8 +787,11 @@
      "how": ""
     },
     "tg_group": {
-     "state": "missed",
-     "why": "calendar day passed, no record in the ledger"
+     "state": "planned",
+     "date": "2027-01-22",
+     "cond": false,
+     "why": "",
+     "warn": ""
     }
    }
   },
@@ -803,18 +829,16 @@
      "warn": ""
     },
     "tg_channel": {
-     "state": "planned",
+     "state": "done",
      "date": "2027-01-02",
-     "cond": false,
-     "why": "",
-     "warn": ""
+     "link": "https://t.me/c/1925016340/1025",
+     "how": "with the law post jan2027"
     },
     "tg_group": {
-     "state": "planned",
+     "state": "done",
      "date": "2027-01-02",
-     "cond": false,
-     "why": "",
-     "warn": ""
+     "link": "https://t.me/c/1809914587/88507",
+     "how": "with the law post jan2027"
     }
    }
   },
@@ -835,11 +859,11 @@
    "platforms": {
     "youtube": {
      "state": "silent",
-     "why": "app animation ad, no sound (Facebook page story 23.12)"
+     "why": "app animation ad, no sound (Facebook page story 23.12); its slides show 24.12 prices — a voice needs new data first"
     },
     "linkedin": {
      "state": "silent",
-     "why": "app animation ad, no sound (Facebook page story 23.12)"
+     "why": "app animation ad, no sound (Facebook page story 23.12); its slides show 24.12 prices — a voice needs new data first"
     },
     "fb_page": {
      "state": "done",
@@ -1187,8 +1211,8 @@
   {
    "reel": "35-stats",
    "file": "promo/pilots/35-stats/out/au-35-stats.mp4",
-   "duration_s": 18.4,
-   "voice": false,
+   "duration_s": 20.7,
+   "voice": true,
    "topic": "9 з 10 — не в Копенгагені",
    "replaces": [],
    "replaced_by": [],
@@ -1196,12 +1220,12 @@
    "related": [],
    "platforms": {
     "youtube": {
-     "state": "silent",
-     "why": "music + captions only (Holos take only set the caption clock); Facebook/Telegram 17.01 as is"
+     "state": "planned",
+     "date": "2027-01-31"
     },
     "linkedin": {
-     "state": "silent",
-     "why": "music + captions only (Holos take only set the caption clock); Facebook/Telegram 17.01 as is"
+     "state": "skip",
+     "why": "the same statistics as 46-ad-stats, which LinkedIn gets"
     },
     "fb_page": {
      "state": "planned",
@@ -1236,7 +1260,7 @@
   {
    "reel": "41-ad-general",
    "file": "promo/pilots/41-ad-general/out/au-41-ad-general.mp4",
-   "duration_s": 32.8,
+   "duration_s": 29.6,
    "voice": true,
    "topic": "Усе в одному застосунку",
    "replaces": [],
@@ -1245,40 +1269,40 @@
    "related": [],
    "platforms": {
     "youtube": {
-     "state": "held",
-     "why": "not true now: says «понад 800 вакансій»; live 770 (re-voice like 43 if wanted)"
+     "state": "planned",
+     "date": "2027-01-26"
     },
     "linkedin": {
-     "state": "held",
-     "why": "not true now: says «понад 800 вакансій»; live 770 (re-voice like 43 if wanted)"
+     "state": "skip",
+     "why": "not a work topic (LinkedIn: jobs, work permit, IGU, diploma, Ukrainian companies, statistics)"
     },
     "fb_page": {
      "state": "planned",
      "date": "2027-01-21",
      "cond": false,
      "why": "",
-     "warn": "not true now: says «понад 800 вакансій»; live 770 (re-voice like 43 if wanted)"
+     "warn": ""
     },
     "fb_group": {
      "state": "planned",
      "date": "2027-01-21",
      "cond": false,
      "why": "",
-     "warn": "not true now: says «понад 800 вакансій»; live 770 (re-voice like 43 if wanted)"
+     "warn": ""
     },
     "tg_channel": {
      "state": "planned",
      "date": "2027-01-21",
      "cond": false,
      "why": "",
-     "warn": "not true now: says «понад 800 вакансій»; live 770 (re-voice like 43 if wanted)"
+     "warn": ""
     },
     "tg_group": {
      "state": "planned",
      "date": "2027-01-21",
      "cond": false,
      "why": "",
-     "warn": "not true now: says «понад 800 вакансій»; live 770 (re-voice like 43 if wanted)"
+     "warn": ""
     }
    }
   },
@@ -1404,34 +1428,6 @@
     "linkedin": {
      "state": "held",
      "why": "NOT TRUE NOW — live 01.01.2027 22:38 (QA 062, #/housing, 2-кімнатна, cheapest first): the three 27.12 listings shown (Horsens 57 m² 2 960 kr, Frederikshavn 3 100 kr, Randers 3 200 kr) are gone; cheapest 2-room is 3 275 kr, then Randers 3 365, Horsens 42 m² 3 672. Needs a new cut with current listings"
-    },
-    "fb_page": {
-     "state": "planned",
-     "date": "2027-01-05",
-     "cond": false,
-     "why": "",
-     "warn": "NOT TRUE NOW — live 01.01.2027 22:38 (QA 062, #/housing, 2-кімнатна, cheapest first): the three 27.12 listings shown (Horsens 57 m² 2 960 kr, Frederikshavn 3 100 kr, Randers 3 200 kr) are gone; cheapest 2-room is 3 275 kr, then Randers 3 365, Horsens 42 m² 3 672. Needs a new cut with current listings"
-    },
-    "fb_group": {
-     "state": "planned",
-     "date": "2027-01-05",
-     "cond": false,
-     "why": "",
-     "warn": "NOT TRUE NOW — live 01.01.2027 22:38 (QA 062, #/housing, 2-кімнатна, cheapest first): the three 27.12 listings shown (Horsens 57 m² 2 960 kr, Frederikshavn 3 100 kr, Randers 3 200 kr) are gone; cheapest 2-room is 3 275 kr, then Randers 3 365, Horsens 42 m² 3 672. Needs a new cut with current listings"
-    },
-    "tg_channel": {
-     "state": "planned",
-     "date": "2027-01-05",
-     "cond": false,
-     "why": "",
-     "warn": "NOT TRUE NOW — live 01.01.2027 22:38 (QA 062, #/housing, 2-кімнатна, cheapest first): the three 27.12 listings shown (Horsens 57 m² 2 960 kr, Frederikshavn 3 100 kr, Randers 3 200 kr) are gone; cheapest 2-room is 3 275 kr, then Randers 3 365, Horsens 42 m² 3 672. Needs a new cut with current listings"
-    },
-    "tg_group": {
-     "state": "planned",
-     "date": "2027-01-05",
-     "cond": false,
-     "why": "",
-     "warn": "NOT TRUE NOW — live 01.01.2027 22:38 (QA 062, #/housing, 2-кімнатна, cheapest first): the three 27.12 listings shown (Horsens 57 m² 2 960 kr, Frederikshavn 3 100 kr, Randers 3 200 kr) are gone; cheapest 2-room is 3 275 kr, then Randers 3 365, Horsens 42 m² 3 672. Needs a new cut with current listings"
     }
    }
   },
@@ -1456,28 +1452,28 @@
     },
     "fb_page": {
      "state": "planned",
-     "date": "2027-01-20",
+     "date": "2027-01-05",
      "cond": false,
      "why": "",
      "warn": ""
     },
     "fb_group": {
      "state": "planned",
-     "date": "2027-01-20",
+     "date": "2027-01-05",
      "cond": false,
      "why": "",
      "warn": ""
     },
     "tg_channel": {
      "state": "planned",
-     "date": "2027-01-20",
+     "date": "2027-01-05",
      "cond": false,
      "why": "",
      "warn": ""
     },
     "tg_group": {
      "state": "planned",
-     "date": "2027-01-20",
+     "date": "2027-01-05",
      "cond": false,
      "why": "",
      "warn": ""
@@ -1878,7 +1874,7 @@
   {
    "reel": "54-ad-work-home",
    "file": "promo/pilots/54-ad-work-home/out/au-54-ad-work-home.mp4",
-   "duration_s": 29.8,
+   "duration_s": 29.1,
    "voice": true,
    "topic": "Новорічний: робота й житло",
    "replaces": [],
@@ -1894,18 +1890,18 @@
    "platforms": {
     "youtube": {
      "state": "held",
-     "why": "not true now: says «понад 800»; also a New Year combo the owner already posted in groups"
+     "why": "v2 02.01.2027 fixed («понад 700», no greeting) — a combo of 43+44 (video_families): YouTube gets 43; for Facebook/Telegram only"
     },
     "linkedin": {
      "state": "held",
-     "why": "not true now: says «понад 800»; also a New Year combo the owner already posted in groups"
+     "why": "v2 02.01.2027 fixed («понад 700», no greeting) — a combo of 43+44 (video_families): YouTube gets 43; for Facebook/Telegram only"
     }
    }
   },
   {
    "reel": "55-ad-fly-events",
    "file": "promo/pilots/55-ad-fly-events/out/au-55-ad-fly-events.mp4",
-   "duration_s": 29.6,
+   "duration_s": 30.2,
    "voice": true,
    "topic": "Новорічний: рейси й заходи",
    "replaces": [],
@@ -1921,18 +1917,18 @@
    "platforms": {
     "youtube": {
      "state": "held",
-     "why": "seasonal: ends «Щасливого Нового року!» (numbers still true: from 112 kr, 527 events); owner posted it in groups"
+     "why": "v2 02.01.2027 fixed (no greeting) — a combo of 42+51 (video_families): YouTube gets those; for Facebook/Telegram only"
     },
     "linkedin": {
      "state": "held",
-     "why": "seasonal: ends «Щасливого Нового року!» (numbers still true: from 112 kr, 527 events); owner posted it in groups"
+     "why": "v2 02.01.2027 fixed (no greeting) — a combo of 42+51 (video_families): YouTube gets those; for Facebook/Telegram only"
     }
    }
   },
   {
    "reel": "56-ad-firms-deals",
    "file": "promo/pilots/56-ad-firms-deals/out/au-56-ad-firms-deals.mp4",
-   "duration_s": 27.5,
+   "duration_s": 26.9,
    "voice": true,
    "topic": "Новорічний: фірми й знижки",
    "replaces": [],
@@ -1948,11 +1944,11 @@
    "platforms": {
     "youtube": {
      "state": "held",
-     "why": "seasonal: ends «Щасливого Нового року!»; owner posted it in groups"
+     "why": "v2 02.01.2027 fixed (no greeting) — a combo of 53+15 (video_families): YouTube gets 53; for Facebook/Telegram only"
     },
     "linkedin": {
      "state": "held",
-     "why": "seasonal: ends «Щасливого Нового року!»; owner posted it in groups"
+     "why": "v2 02.01.2027 fixed (no greeting) — a combo of 53+15 (video_families): YouTube gets 53; for Facebook/Telegram only"
     }
    }
   },
