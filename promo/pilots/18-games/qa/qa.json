@@ -1,19 +1,20 @@
 {
  "file": "au-18-games.mp4",
- "size_mb": 3.42,
- "duration": 24.18,
- "asr_final_4o": "У поїзді немає чим зайнятися? У застосунку понад сто ігор, і тепер вони на весь екран. Косинка - карти тягнете пальцем. Захист міста - не пустіть жуків до картоплі. П'ять літер - вгадайте слово. А ще є рейтинг тижня. Пограти? Відкрийте застосунок у Active Ukrainians Bot.",
- "asr_ratio": 0.977,
+ "size_mb": 3.45,
+ "duration": 24.2,
+ "asr_model": "gpt-4o-transcribe",
+ "asr_final_4o": "У поїзді немає чим зайнятися? У застосунку понад сто ігор, і тепер вони на весь екран: Косинка — карти тягнете пальцем, Захист міста — не пустіть жуків до картоплі, П'ять літер — вгадайте слово. А ще є рейтинг тижня. Пограти? Відкрийте застосунок у актив юкреініанс бот.",
+ "asr_ratio": 0.907,
  "vo_silences_over_0.6s": 0,
- "loudness_lufs": -14.45,
- "true_peak_db": -1.39,
+ "loudness_lufs": -14.47,
+ "true_peak_db": -1.41,
  "sync_check": [
   {
    "word": "немає",
    "t": 1.36,
    "frame": "sync-w2-1.36.png",
    "audio_window": "0.46-2.06",
-   "heard": "W pociągu nie ma czym zająć.",
+   "heard": "W pociągu nie ma je czym zaj.",
    "word_heard_in_window": false
   },
   {
@@ -21,7 +22,7 @@
    "t": 3.53,
    "frame": "sync-w6-3.53.png",
    "audio_window": "2.63-4.23",
-   "heard": "W zastosunku",
+   "heard": "У застојанку,",
    "word_heard_in_window": true
   },
   {
@@ -29,7 +30,7 @@
    "t": 7.15,
    "frame": "sync-w15-7.15.png",
    "audio_window": "6.25-7.85",
-   "heard": "Kostelní navez ekran.",
+   "heard": "Najves ekran.",
    "word_heard_in_window": true
   },
   {
@@ -37,7 +38,7 @@
    "t": 9.24,
    "frame": "sync-w18-9.24.png",
    "audio_window": "8.34-9.94",
-   "heard": "Kartičahnete pajci.",
+   "heard": "Karti ċafnete pajc.",
    "word_heard_in_window": false
   },
   {

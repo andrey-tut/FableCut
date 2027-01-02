@@ -321,14 +321,14 @@
    "condition": null,
    "video": {
     "path": "/Users/mac/Developer/FableCut/promo/pilots/18-games/out/au-18-games.mp4",
-    "bytes": 3420730,
-    "sha256": "fe0d952e22ac9d773f6dcdc8e765869b4c98504681772a58e0745d64f8caae81",
-    "duration_s": 24.18
+    "bytes": 3451023,
+    "sha256": "36bb5a187fc0be9beab1d2ca8c9cd6a2254badf5ab8f46c490ad4ed283bdbb59",
+    "duration_s": 24.2
    },
    "cover": {
     "path": "/Users/mac/Developer/FableCut/promo/pilots/18-games/out/au-18-games-cover.png",
-    "bytes": 1695392,
-    "sha256": "b99ad589c36cbcb6dc1f6248c74f914666218c8774f12509a87624ea117e7c9e"
+    "bytes": 1683931,
+    "sha256": "837ac766c8a24b49fa375942f9d56196b02d5d608d88eecff925b873e07b90be"
    },
    "srt": {
     "path": "/Users/mac/Developer/FableCut/promo/pilots/18-games/out/au-18-games.srt",
@@ -2248,21 +2248,21 @@
    "condition": null,
    "video": {
     "path": "/Users/mac/Developer/FableCut/promo/pilots/18-games/out/au-18-games.mp4",
-    "bytes": 3420730,
-    "sha256": "fe0d952e22ac9d773f6dcdc8e765869b4c98504681772a58e0745d64f8caae81",
-    "duration_s": 24.18
+    "bytes": 3451023,
+    "sha256": "36bb5a187fc0be9beab1d2ca8c9cd6a2254badf5ab8f46c490ad4ed283bdbb59",
+    "duration_s": 24.2
    },
    "cover": {
     "path": "/Users/mac/Developer/FableCut/promo/pilots/18-games/out/au-18-games-cover.png",
-    "bytes": 1695392,
-    "sha256": "b99ad589c36cbcb6dc1f6248c74f914666218c8774f12509a87624ea117e7c9e"
+    "bytes": 1683931,
+    "sha256": "837ac766c8a24b49fa375942f9d56196b02d5d608d88eecff925b873e07b90be"
    },
    "srt": {
     "path": "/Users/mac/Developer/FableCut/promo/pilots/18-games/out/au-18-games.srt",
     "bytes": 1075,
     "sha256": "47d428442c95c13934f186b1e9f52557fc4ccdd694a20551523497c781fb5eec"
    },
-   "recheck_on_the_day": "Telegram group only (FB and the channel had it on 28.12). Games count: re-read prod /api/v1/games for the caption.",
+   "recheck_on_the_day": "Telegram group only (FB and the channel had it on 28.12). Re-rendered 02.01.2027 (coordinator): on-screen label «понад 100 ігор» (was «120 ігор»), voice unchanged («понад сто»), this sha. On the day: #/games still shows more than 100 (119 on 02.01).",
    "places": {
     "facebook": {
      "skip": true,

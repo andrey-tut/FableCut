@@ -327,7 +327,7 @@ IGU — це два роки роботи в данській компанії, 
 ```
 
 ## 11. 18-games — ready: yes
-`promo/pilots/18-games/out/au-18-games.mp4` · 24.18 s · sha256 fe0d952e22ac
+`promo/pilots/18-games/out/au-18-games.mp4` · 24.2 s · sha256 36bb5a187fc0
 
 **YouTube title** (63): У поїзді нудно? Понад 100 ігор просто в Telegram, на весь екран
 

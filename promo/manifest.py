@@ -95,7 +95,8 @@ CAL = [
     # 18-games in the Telegram group: it was refused there on 28.12; 01-jobs already went to the group on 28.12 (clip 88442).
     # One reel per day in this manifest (reel_daily reads the first entry of a date), so the group gets 18-games on its own day.
     ("2027-01-22", "18-games", ("group",), None,
-     "Telegram group only (FB and the channel had it on 28.12). Games count: re-read prod /api/v1/games for the caption."),
+     "Telegram group only (FB and the channel had it on 28.12). Re-rendered 02.01.2027 (coordinator): on-screen label «понад 100 ігор» "
+     "(was «120 ігор»), voice unchanged («понад сто»), this sha. On the day: #/games still shows more than 100 (119 on 02.01)."),
 ]
 LATER = ("After 21.01 (the coordinator decides): Telegram-only 02, 03, 05, 07, 09 (Facebook had them on 22.12) with numbers refreshed; "
          "#15 (deals) needs a re-record; #17 (events) is not finished. Not published at all: 34 (replaced by 53) and 47 (replaced by 52).")
