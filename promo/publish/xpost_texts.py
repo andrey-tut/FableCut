@@ -412,7 +412,87 @@ REELS = [
      "yt_body": "Шукаєте роботу в Данії, але данської ще немає?\n\n"
                 "У застосунку «Активні Українці» є фільтр «Без данської» — сотні вакансій. Кожна назва українською, поруч оригінал. "
                 "Вкажіть свою адресу — і найближчі будуть зверху.",
-     "asof": "", "tags": ["#українцівданії", "#данія", "#роботавданії", "#вакансії"], "li": None, "li_skip": "the same message as 43-ad-jobs, which LinkedIn gets on 4.01"}
+     "asof": "", "tags": ["#українцівданії", "#данія", "#роботавданії", "#вакансії"], "li": None, "li_skip": "the same message as 43-ad-jobs, which LinkedIn gets on 4.01"},
+    # v2 02.01.2027 (coordinator: fix the held videos while the coral voice still works; owner's yes for the batch in this session)
+    {"reel": "41-ad-general", "target": "home", "ready": True,
+     "recheck": "v2 02.01.2027: re-voiced «понад 700», two rooms «трохи більше за 3 000». Live 02.01 (QA 062): jobs «Без данської» 742 "
+                "(770 on 1.01), cheapest 2-room 3 275 kr (Гольстебро), CPH→Paris-Beauvais 112,06 kr. Re-read all three on the day",
+     "yt_title": "До Парижа за 112 kr? І ще п'ять речей в одному застосунку для українців у Данії",
+     "yt_body": "Рейси з Копенгагена в один бік від 112 kr — так, буває.\n\n"
+                "А ще в застосунку «Активні Українці»:\n"
+                "– понад 700 вакансій у фільтрі «Без данської»\n"
+                "– двокімнатне житло трохи більше за 3 000 kr на місяць, не в Копенгагені\n"
+                "– безкоштовна данська: для багатьох може закінчитися вже навесні 2027\n"
+                "– компанія на падел, пробіжку чи каву\n"
+                "– скільки нас у вашій комуні\n\n"
+                "Українською і безкоштовно.",
+     "asof": "Ціни та кількість станом на 02.01.2027, можуть змінитися. Оренда без комунальних.",
+     "tags": ["#українцівданії", "#данія", "#українці"], "li": None},
+
+    {"reel": "03-travel", "target": "travel", "ready": True,
+     "recheck": "v2 02.01.2027: re-voiced «близько 500 kr», screens recorded live. Live 02.01 (QA 062, #/travel): Копенгаген → Київ "
+                "517,00 kr (19.01, 1 change), cheapest Копенгаген → Луцьк 499; flights from CPH 112,05. Re-read if Kyiv leaves 450–549",
+     "yt_title": "Як дешевше поїхати додому з Данії? Автобус Копенгаген — Київ близько 500 kr",
+     "yt_body": "«Дешево додому» у застосунку «Активні Українці» — найдешевші автобуси з Данії на найближчий місяць: Київ, Львів, "
+                "Луцьк та інші міста. Копенгаген — Київ зараз близько 500 kr.\n\n"
+                "«Дешеві рейси» — Ryanair і Wizz Air з Данії, ціни перевіряємо щоранку. Календар покаже найдешевший день.\n"
+                "Квитки купуєте напряму в перевізника.",
+     "asof": "Ціни станом на 02.01.2027, орієнтовні — перевірте на сайті перевізника.",
+     "tags": ["#українцівданії", "#данія", "#автобус", "#квитки"], "li": None},
+
+    {"reel": "04-games", "target": "games", "ready": True,
+     "recheck": "v2 02.01.2027: re-voiced «понад 90 ігор», new list screen. Live 02.01 (QA 062, #/games): 85 game cards + 34 more in "
+                "«Головоломки (35)» = 119; 2048, сапер (in the collection), вікторина «Данія», ratings present",
+     "yt_title": "Понад 90 ігор українською просто в Telegram — нічого не треба завантажувати",
+     "yt_body": "Маєте п'ять вільних хвилин? Пограйте.\n\n"
+                "У застосунку «Активні Українці» понад 90 ігор: 2048, сапер, шахи, косинка і вікторина про Данію. "
+                "Нічого не треба завантажувати.\n\n"
+                "У багатьох ігор є рейтинг — позмагайтеся зі своїми.",
+     "asof": "Кількість станом на 02.01.2027.", "tags": ["#українцівданії", "#данія", "#ігри", "#вікторина"], "li": None},
+
+    {"reel": "07-sim", "target": "sim", "ready": True,
+     "recheck": "v2 02.01.2027: re-voiced with the chip «Дзвінки за кордон», new screen. Live 02.01 (QA 062, #/sim): chips «до 100 kr», "
+                "«🌍 Дзвінки за кордон»; cheapest 49 kr/міс (first 3 months 19 kr)",
+     "yt_title": "Переплачуєте за мобільний у Данії? Тарифи від дешевших в одному списку",
+     "yt_body": "Данські мобільні тарифи в одному списку, від дешевших: ціна, інтернет і дзвінки.\n\n"
+                "Оберіть «до 100 kr» чи «Дзвінки за кордон» — і бачите лише своє.\n"
+                "Номер можна взяти за день, онлайн.",
+     "asof": "Ціни з сайтів операторів станом на 02.01.2027; умови перевіряйте перед покупкою. Ми не радимо жодного оператора.",
+     "tags": ["#українцівданії", "#данія", "#мобільнийзвязок", "#економія"], "li": None},
+
+    {"reel": "16-igu-pay", "target": "guide_igu", "tag": "yt16", "ready": True,
+     "recheck": "v2 02.01.2027: guide screen re-recorded with the 2027 rates — 15 737 / 11 014 / 7 870 kr a month, checked on "
+                "https://uim.dk/tal-og-statistik/satser/ (TABEL 8, igu). Start by 31.12.2027, up to 1 500 places a year (live guide)",
+     "yt_title": "IGU у Данії: два роки роботи з навчанням — хто за що платить у 2027",
+     "yt_body": "IGU — два роки роботи в данській компанії з навчанням.\n\n"
+                "– за години роботи платить компанія, за ставкою учня (вона нижча за звичайну зарплату)\n"
+                "– за години навчання платить комуна: у 2027 році за повний місяць навчання до податку 7 870 kr, "
+                "з дитиною вдома 11 014 kr, з дитиною і правом на ekstra børnetilskud 15 737 kr\n"
+                "– через два роки — свідоцтво й досвід; заяву до a-kasse треба подати протягом 2 тижнів після завершення\n\n"
+                "Це не віза: дозвіл на проживання вже має бути. Почати можна до 31.12.2027, місць до 1 500 на рік.",
+     "asof": "Ставки 2027: uim.dk/tal-og-statistik/satser (таблиця igu). Перевірено 02.01.2027.",
+     "tags": ["#українцівданії", "#данія", "#igu", "#роботавданії"],
+     "li": "IGU — два роки роботи в данській компанії з навчанням. Ось хто за що платить у 2027 році.\n\n"
+           "– години роботи оплачує компанія, за ставкою учня за колективною угодою галузі\n"
+           "– години навчання оплачує комуна: за повний місяць навчання до податку 7 870 kr, з дитиною вдома 11 014 kr, "
+           "з дитиною і правом на ekstra børnetilskud 15 737 kr\n"
+           "– через два роки — свідоцтво, досвід і право на допомогу з безробіття за ставкою випускника; заяву до a-kasse "
+           "подають протягом 2 тижнів після завершення\n\n"
+           "IGU — не віза: дозвіл на проживання вже має бути. Почати можна до 31.12.2027, у всій Данії до 1 500 місць на рік.\n\n"
+           "Як потрапити на IGU — українською, у Telegram: {link}\n\n"
+           "Джерело ставок: Міністерство імміграції та інтеграції Данії, uim.dk/tal-og-statistik/satser, станом на 02.01.2027.\n\n"
+           "#IGU #Данія #українцівданії #роботавданії"},
+
+    {"reel": "35-stats", "target": "stats", "tag": "yt35", "ready": True,
+     "recheck": "v2 02.01.2027: now voiced (was a silent cut). Live 02.01 (QA 062, #/stats): 64 256, largest commune 6 230 "
+                "(Copenhagen) = 9 of 10 elsewhere; FOLK1C 1.10.2026. Next Statistics Denmark release ~11.02.2027: re-read after it",
+     "yt_title": "Де живуть українці в Данії? 9 із 10 — не в Копенгагені",
+     "yt_body": "Майже всі українці Данії живуть у Копенгагені? Ні: дев'ять із десяти — в інших комунах.\n\n"
+                "Знайдіть свою комуну в застосунку «Активні Українці» — і побачите, скільки нас там і скільки нам років. "
+                "Лише офіційні цифри Статистики Данії, з датою.",
+     "asof": "Люди з походженням з України, Статистика Данії, 1.10.2026.",
+     "tags": ["#українцівданії", "#данія", "#українці", "#статистика"], "li": None,
+     "li_skip": "the same statistics as 46-ad-stats, which LinkedIn gets"},
 ]
 
 LONGFORM = {   # goes first: the Shorts point to it as «related video»; its description link is clickable
@@ -434,23 +514,18 @@ LONGFORM = {   # goes first: the Shorts point to it as «related video»; its de
 }
 
 # LinkedIn has its own order (one post a day, 09:05): the YouTube order above does not apply there.
-LI_ORDER = ["11-igu", "12-workpermit", "53-ad-ukrbiz", "43-ad-jobs", "24-diploma", "13-bank", "46-ad-stats", "23-phone", "22-lapse"]
+LI_ORDER = ["11-igu", "12-workpermit", "53-ad-ukrbiz", "43-ad-jobs", "24-diploma", "13-bank", "46-ad-stats", "23-phone", "22-lapse", "16-igu-pay"]
 
 # Finished videos that are not in the queue, with the reason (live reads 01.01.2027 ~23:00, QA 062). The record of all
 # videos (promo/publish/video_ledger.py → VIDEO-LEDGER.uk.md) shows these too.
 SKIPPED = {
-    "16-igu-pay": "out of date: its guide screen shows the 2026 allowance rates (the manifest: must go before 31.12.2026)",
-    "03-travel": "not true now: says Copenhagen → Kyiv «за 507 kr»; live 01.01.2027 from 517,00 kr (48-ad-bus covers the bus)",
-    "04-games": "not true now: says «16 ігор»; the app has about 90+ (09-evening and 18-games cover games)",
-    "07-sim": "not true now: says chip «Дзвінки в Україну»; live the chip is «🌍 Дзвінки за кордон»",
     "10-stores": "seasonal: Christmas opening hours («Святвечір») — next December",
     "15-deals": "needs a re-record from prod (SOCIAL §15: do not publish until re-recorded)",
     "25-bus": "waits for a re-render (calendar 19.01, conditional); its screen is dated 24.12",
     "26-flights": "waits for a re-render (calendar 15.01, conditional); its screen is dated 24.12",
-    "41-ad-general": "not true now: says «понад 800 вакансій»; live 770 (re-voice like 43 if wanted)",
-    "54-ad-work-home": "not true now: says «понад 800»; also a New Year combo the owner already posted in groups",
-    "55-ad-fly-events": "seasonal: ends «Щасливого Нового року!» (numbers still true: from 112 kr, 527 events); owner posted it in groups",
-    "56-ad-firms-deals": "seasonal: ends «Щасливого Нового року!»; owner posted it in groups",
+    "54-ad-work-home": "v2 02.01.2027 fixed («понад 700», no greeting) — a combo of 43+44 (video_families): YouTube gets 43; for Facebook/Telegram only",
+    "55-ad-fly-events": "v2 02.01.2027 fixed (no greeting) — a combo of 42+51 (video_families): YouTube gets those; for Facebook/Telegram only",
+    "56-ad-firms-deals": "v2 02.01.2027 fixed (no greeting) — a combo of 53+15 (video_families): YouTube gets 53; for Facebook/Telegram only",
 }
 
 NO_LI = "not a work topic (LinkedIn: jobs, work permit, IGU, diploma, Ukrainian companies, statistics)"

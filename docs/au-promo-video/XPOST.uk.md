@@ -920,17 +920,201 @@ IGU — це два роки роботи в данській компанії, 
 
 **LinkedIn**: skip — not a work topic (LinkedIn: jobs, work permit, IGU, diploma, Ukrainian companies, statistics)
 
+## 28. 41-ad-general — ready: yes
+`promo/pilots/41-ad-general/out/au-41-ad-general.mp4` · 29.62 s · sha256 da407dad0c30
+
+> Recheck: v2 02.01.2027: re-voiced «понад 700», two rooms «трохи більше за 3 000». Live 02.01 (QA 062): jobs «Без данської» 742 (770 on 1.01), cheapest 2-room 3 275 kr (Гольстебро), CPH→Paris-Beauvais 112,06 kr. Re-read all three on the day
+
+**YouTube title** (79): До Парижа за 112 kr? І ще п'ять речей в одному застосунку для українців у Данії
+
+**YouTube description**
+
+```
+Рейси з Копенгагена в один бік від 112 kr — так, буває.
+
+А ще в застосунку «Активні Українці»:
+– понад 700 вакансій у фільтрі «Без данської»
+– двокімнатне житло трохи більше за 3 000 kr на місяць, не в Копенгагені
+– безкоштовна данська: для багатьох може закінчитися вже навесні 2027
+– компанія на падел, пробіжку чи каву
+– скільки нас у вашій комуні
+
+Українською і безкоштовно.
+
+«Активні Українці» — волонтерська спільнота українців у Данії. Долучайтеся до групи в Telegram: https://t.me/ukrainians_cph_dk
+
+Для спільноти ми зробили безкоштовний застосунок у Telegram: https://t.me/ActiveUkrainians_bot?startapp=home__syt41
+У Shorts посилання не натискаються: скопіюйте їх або знайдіть у Telegram ＠ActiveUkrainians_bot. Посилання, які відкриваються одним дотиком, — у профілі каналу.
+
+Ціни та кількість станом на 02.01.2027, можуть змінитися. Оренда без комунальних.
+
+#українцівданії #данія #українці
+```
+
+**LinkedIn**: skip — not a work topic (LinkedIn: jobs, work permit, IGU, diploma, Ukrainian companies, statistics)
+
+## 29. 03-travel — ready: yes
+`promo/pilots/03-travel/out/au-03-travel.mp4` · 25.1 s · sha256 ef7f5c7d8a41
+
+> Recheck: v2 02.01.2027: re-voiced «близько 500 kr», screens recorded live. Live 02.01 (QA 062, #/travel): Копенгаген → Київ 517,00 kr (19.01, 1 change), cheapest Копенгаген → Луцьк 499; flights from CPH 112,05. Re-read if Kyiv leaves 450–549
+
+**YouTube title** (75): Як дешевше поїхати додому з Данії? Автобус Копенгаген — Київ близько 500 kr
+
+**YouTube description**
+
+```
+«Дешево додому» у застосунку «Активні Українці» — найдешевші автобуси з Данії на найближчий місяць: Київ, Львів, Луцьк та інші міста. Копенгаген — Київ зараз близько 500 kr.
+
+«Дешеві рейси» — Ryanair і Wizz Air з Данії, ціни перевіряємо щоранку. Календар покаже найдешевший день.
+Квитки купуєте напряму в перевізника.
+
+«Активні Українці» — волонтерська спільнота українців у Данії. Долучайтеся до групи в Telegram: https://t.me/ukrainians_cph_dk
+
+Для спільноти ми зробили безкоштовний застосунок у Telegram: https://t.me/ActiveUkrainians_bot?startapp=travel__syt03
+У Shorts посилання не натискаються: скопіюйте їх або знайдіть у Telegram ＠ActiveUkrainians_bot. Посилання, які відкриваються одним дотиком, — у профілі каналу.
+
+Ціни станом на 02.01.2027, орієнтовні — перевірте на сайті перевізника.
+
+#українцівданії #данія #автобус #квитки
+```
+
+**LinkedIn**: skip — not a work topic (LinkedIn: jobs, work permit, IGU, diploma, Ukrainian companies, statistics)
+
+## 30. 04-games — ready: yes
+`promo/pilots/04-games/out/au-04-games.mp4` · 23.97 s · sha256 e9abafc28e1a
+
+> Recheck: v2 02.01.2027: re-voiced «понад 90 ігор», new list screen. Live 02.01 (QA 062, #/games): 85 game cards + 34 more in «Головоломки (35)» = 119; 2048, сапер (in the collection), вікторина «Данія», ratings present
+
+**YouTube title** (75): Понад 90 ігор українською просто в Telegram — нічого не треба завантажувати
+
+**YouTube description**
+
+```
+Маєте п'ять вільних хвилин? Пограйте.
+
+У застосунку «Активні Українці» понад 90 ігор: 2048, сапер, шахи, косинка і вікторина про Данію. Нічого не треба завантажувати.
+
+У багатьох ігор є рейтинг — позмагайтеся зі своїми.
+
+«Активні Українці» — волонтерська спільнота українців у Данії. Долучайтеся до групи в Telegram: https://t.me/ukrainians_cph_dk
+
+Для спільноти ми зробили безкоштовний застосунок у Telegram: https://t.me/ActiveUkrainians_bot?startapp=games__syt04
+У Shorts посилання не натискаються: скопіюйте їх або знайдіть у Telegram ＠ActiveUkrainians_bot. Посилання, які відкриваються одним дотиком, — у профілі каналу.
+
+Кількість станом на 02.01.2027.
+
+#українцівданії #данія #ігри #вікторина
+```
+
+**LinkedIn**: skip — not a work topic (LinkedIn: jobs, work permit, IGU, diploma, Ukrainian companies, statistics)
+
+## 31. 07-sim — ready: yes
+`promo/pilots/07-sim/out/au-07-sim.mp4` · 22.63 s · sha256 577261a5b01b
+
+> Recheck: v2 02.01.2027: re-voiced with the chip «Дзвінки за кордон», new screen. Live 02.01 (QA 062, #/sim): chips «до 100 kr», «🌍 Дзвінки за кордон»; cheapest 49 kr/міс (first 3 months 19 kr)
+
+**YouTube title** (70): Переплачуєте за мобільний у Данії? Тарифи від дешевших в одному списку
+
+**YouTube description**
+
+```
+Данські мобільні тарифи в одному списку, від дешевших: ціна, інтернет і дзвінки.
+
+Оберіть «до 100 kr» чи «Дзвінки за кордон» — і бачите лише своє.
+Номер можна взяти за день, онлайн.
+
+«Активні Українці» — волонтерська спільнота українців у Данії. Долучайтеся до групи в Telegram: https://t.me/ukrainians_cph_dk
+
+Для спільноти ми зробили безкоштовний застосунок у Telegram: https://t.me/ActiveUkrainians_bot?startapp=sim__syt07
+У Shorts посилання не натискаються: скопіюйте їх або знайдіть у Telegram ＠ActiveUkrainians_bot. Посилання, які відкриваються одним дотиком, — у профілі каналу.
+
+Ціни з сайтів операторів станом на 02.01.2027; умови перевіряйте перед покупкою. Ми не радимо жодного оператора.
+
+#українцівданії #данія #мобільнийзвязок #економія
+```
+
+**LinkedIn**: skip — not a work topic (LinkedIn: jobs, work permit, IGU, diploma, Ukrainian companies, statistics)
+
+## 32. 16-igu-pay — ready: yes
+`promo/pilots/16-igu-pay/out/au-16-igu-pay.mp4` · 30.54 s · sha256 0d3742bc3ec6
+
+> Recheck: v2 02.01.2027: guide screen re-recorded with the 2027 rates — 15 737 / 11 014 / 7 870 kr a month, checked on https://uim.dk/tal-og-statistik/satser/ (TABEL 8, igu). Start by 31.12.2027, up to 1 500 places a year (live guide)
+
+**YouTube title** (67): IGU у Данії: два роки роботи з навчанням — хто за що платить у 2027
+
+**YouTube description**
+
+```
+IGU — два роки роботи в данській компанії з навчанням.
+
+– за години роботи платить компанія, за ставкою учня (вона нижча за звичайну зарплату)
+– за години навчання платить комуна: у 2027 році за повний місяць навчання до податку 7 870 kr, з дитиною вдома 11 014 kr, з дитиною і правом на ekstra børnetilskud 15 737 kr
+– через два роки — свідоцтво й досвід; заяву до a-kasse треба подати протягом 2 тижнів після завершення
+
+Це не віза: дозвіл на проживання вже має бути. Почати можна до 31.12.2027, місць до 1 500 на рік.
+
+«Активні Українці» — волонтерська спільнота українців у Данії. Долучайтеся до групи в Telegram: https://t.me/ukrainians_cph_dk
+
+Для спільноти ми зробили безкоштовний застосунок у Telegram: https://t.me/ActiveUkrainians_bot?startapp=guide_igu__syt16
+У Shorts посилання не натискаються: скопіюйте їх або знайдіть у Telegram ＠ActiveUkrainians_bot. Посилання, які відкриваються одним дотиком, — у профілі каналу.
+
+Ставки 2027: uim.dk/tal-og-statistik/satser (таблиця igu). Перевірено 02.01.2027.
+
+#українцівданії #данія #igu #роботавданії
+```
+
+**LinkedIn**
+
+```
+IGU — два роки роботи в данській компанії з навчанням. Ось хто за що платить у 2027 році.
+
+– години роботи оплачує компанія, за ставкою учня за колективною угодою галузі
+– години навчання оплачує комуна: за повний місяць навчання до податку 7 870 kr, з дитиною вдома 11 014 kr, з дитиною і правом на ekstra børnetilskud 15 737 kr
+– через два роки — свідоцтво, досвід і право на допомогу з безробіття за ставкою випускника; заяву до a-kasse подають протягом 2 тижнів після завершення
+
+IGU — не віза: дозвіл на проживання вже має бути. Почати можна до 31.12.2027, у всій Данії до 1 500 місць на рік.
+
+«Активні Українці» — волонтерська спільнота українців у Данії: спілкування, підтримка, зустрічі. Група в Telegram: https://t.me/ukrainians_cph_dk
+
+Як потрапити на IGU — українською, у Telegram: https://t.me/ActiveUkrainians_bot?startapp=guide_igu__sli16
+
+Джерело ставок: Міністерство імміграції та інтеграції Данії, uim.dk/tal-og-statistik/satser, станом на 02.01.2027.
+
+#IGU #Данія #українцівданії #роботавданії
+```
+
+## 33. 35-stats — ready: yes
+`promo/pilots/35-stats/out/au-35-stats.mp4` · 20.7 s · sha256 ea2f09f1c86d
+
+> Recheck: v2 02.01.2027: now voiced (was a silent cut). Live 02.01 (QA 062, #/stats): 64 256, largest commune 6 230 (Copenhagen) = 9 of 10 elsewhere; FOLK1C 1.10.2026. Next Statistics Denmark release ~11.02.2027: re-read after it
+
+**YouTube title** (54): Де живуть українці в Данії? 9 із 10 — не в Копенгагені
+
+**YouTube description**
+
+```
+Майже всі українці Данії живуть у Копенгагені? Ні: дев'ять із десяти — в інших комунах.
+
+Знайдіть свою комуну в застосунку «Активні Українці» — і побачите, скільки нас там і скільки нам років. Лише офіційні цифри Статистики Данії, з датою.
+
+«Активні Українці» — волонтерська спільнота українців у Данії. Долучайтеся до групи в Telegram: https://t.me/ukrainians_cph_dk
+
+Для спільноти ми зробили безкоштовний застосунок у Telegram: https://t.me/ActiveUkrainians_bot?startapp=stats__syt35
+У Shorts посилання не натискаються: скопіюйте їх або знайдіть у Telegram ＠ActiveUkrainians_bot. Посилання, які відкриваються одним дотиком, — у профілі каналу.
+
+Люди з походженням з України, Статистика Данії, 1.10.2026.
+
+#українцівданії #данія #українці #статистика
+```
+
+**LinkedIn**: skip — not a work topic (LinkedIn: jobs, work permit, IGU, diploma, Ukrainian companies, statistics)
+
 ## Skipped
 
-- 16-igu-pay: out of date: its guide screen shows the 2026 allowance rates (the manifest: must go before 31.12.2026)
-- 03-travel: not true now: says Copenhagen → Kyiv «за 507 kr»; live 01.01.2027 from 517,00 kr (48-ad-bus covers the bus)
-- 04-games: not true now: says «16 ігор»; the app has about 90+ (09-evening and 18-games cover games)
-- 07-sim: not true now: says chip «Дзвінки в Україну»; live the chip is «🌍 Дзвінки за кордон»
 - 10-stores: seasonal: Christmas opening hours («Святвечір») — next December
 - 15-deals: needs a re-record from prod (SOCIAL §15: do not publish until re-recorded)
 - 25-bus: waits for a re-render (calendar 19.01, conditional); its screen is dated 24.12
 - 26-flights: waits for a re-render (calendar 15.01, conditional); its screen is dated 24.12
-- 41-ad-general: not true now: says «понад 800 вакансій»; live 770 (re-voice like 43 if wanted)
-- 54-ad-work-home: not true now: says «понад 800»; also a New Year combo the owner already posted in groups
-- 55-ad-fly-events: seasonal: ends «Щасливого Нового року!» (numbers still true: from 112 kr, 527 events); owner posted it in groups
-- 56-ad-firms-deals: seasonal: ends «Щасливого Нового року!»; owner posted it in groups
+- 54-ad-work-home: v2 02.01.2027 fixed («понад 700», no greeting) — a combo of 43+44 (video_families): YouTube gets 43; for Facebook/Telegram only
+- 55-ad-fly-events: v2 02.01.2027 fixed (no greeting) — a combo of 42+51 (video_families): YouTube gets those; for Facebook/Telegram only
+- 56-ad-firms-deals: v2 02.01.2027 fixed (no greeting) — a combo of 53+15 (video_families): YouTube gets 53; for Facebook/Telegram only

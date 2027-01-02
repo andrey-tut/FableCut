@@ -1,52 +1,53 @@
 {
  "file": "au-07-sim.mp4",
- "size_mb": 2.94,
- "duration": 20.34,
- "asr_final_4o": "Переплачуєте за мобільний? Тут данські тарифи від дешевших ціна. Інтернет і дзвінки. Оберіть до ста крон ще дзвінки в Україну. І бачите лише своє. Номер можна взяти за день, онлайн. Відкрийте застосунок у Active Ukrainian Spot.",
- "asr_ratio": 0.889,
+ "size_mb": 3.28,
+ "duration": 22.63,
+ "asr_model": "gpt-4o-transcribe",
+ "asr_final_4o": "Переблачуйте за мобільний? Тут данські тарифи від дешевших ціна. Інтернет і дзвінки. Оберіть до 100 крон чи дзвінки за кордон. І бачите лише своє. Номер можна взяти за день, онлайн. Відкрийте застосунок у боті Активні Українці.",
+ "asr_ratio": 0.972,
  "vo_silences_over_0.6s": 0,
- "loudness_lufs": -14.26,
- "true_peak_db": -1.45,
+ "loudness_lufs": -14.29,
+ "true_peak_db": -1.44,
  "sync_check": [
   {
    "word": "мобільний?",
-   "t": 2.13,
-   "frame": "sync-w2-2.13.png",
-   "audio_window": "1.23-2.83",
-   "heard": "За мобільний",
+   "t": 1.91,
+   "frame": "sync-w2-1.91.png",
+   "audio_window": "1.01-2.61",
+   "heard": "Чи ти самобільний?",
    "word_heard_in_window": true
   },
   {
-   "word": "дешевших —",
-   "t": 4.64,
-   "frame": "sync-w7-4.64.png",
-   "audio_window": "3.74-5.34",
-   "heard": "Віддашевших ціла.",
+   "word": "тарифи",
+   "t": 3.82,
+   "frame": "sync-w5-3.82.png",
+   "audio_window": "2.92-4.52",
+   "heard": "Данские тарифы",
    "word_heard_in_window": true
   },
   {
-   "word": "Україну» —",
-   "t": 9.8,
-   "frame": "sync-w18-9.80.png",
-   "audio_window": "8.90-10.50",
-   "heard": "дзвінки в Україну",
+   "word": "Оберіть",
+   "t": 8.14,
+   "frame": "sync-w12-8.14.png",
+   "audio_window": "7.24-8.84",
+   "heard": "Ok, cobrarit dos.",
+   "word_heard_in_window": false
+  },
+  {
+   "word": "«Дзвінки",
+   "t": 10.13,
+   "frame": "sync-w16-10.13.png",
+   "audio_window": "9.23-10.83",
+   "heard": "Шыдзвінкі за кордон",
    "word_heard_in_window": true
   },
   {
-   "word": "лише",
-   "t": 11.24,
-   "frame": "sync-w21-11.24.png",
-   "audio_window": "10.34-11.94",
-   "heard": "І бачите лише своє.",
-   "word_heard_in_window": true
-  },
-  {
-   "word": "взяти",
-   "t": 13.2,
-   "frame": "sync-w25-13.20.png",
-   "audio_window": "12.30-13.90",
-   "heard": "Номер можна взяти за день.",
-   "word_heard_in_window": true
+   "word": "день,",
+   "t": 15.29,
+   "frame": "sync-w27-15.29.png",
+   "audio_window": "14.39-15.99",
+   "heard": "Na vzate sadenj,",
+   "word_heard_in_window": false
   }
  ]
 }

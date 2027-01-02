@@ -65,50 +65,50 @@ Telegram HTML. Живі цифри — станом на 21–22.12.2026 (11–1
 **Довгий (373 симв.)**
 
 ```html
-🚌 <b>Копенгаген → Київ від 507,00 kr</b>
+🚌 <b>Копенгаген → Київ від 517,00 kr</b>
 
 У застосунку є «🚌 Дешево додому» — найдешевші автобуси з Данії на найближчий місяць, і «✈️ Дешеві рейси» — Ryanair і Wizz Air з Данії, ціни перевіряємо щоранку.
 
 • календар підкаже, в який день найдешевше
 • квитки купуєте напряму в перевізника — без націнок
 
-<i>Ціна орієнтовна (FlixBus, 18.01, 1 пересадка) — перевірте на сайті перевізника.</i>
+<i>Ціна орієнтовна (FlixBus, 19.01, 1 пересадка) — перевірте на сайті перевізника.</i>
 ```
 **Кнопки:** [📱 Відкрити застосунок](https://t.me/ActiveUkrainians_bot/app?startapp=travel) · [📤 Поділитися](https://t.me/share/url?url=https%3A%2F%2Ft.me%2FActiveUkrainians_bot%2Fapp%3Fstartapp%3Dtravel&text=%D0%94%D0%B5%D1%88%D0%B5%D0%B2%D1%96%20%D0%B0%D0%B2%D1%82%D0%BE%D0%B1%D1%83%D1%81%D0%B8%20%D0%B9%20%D1%80%D0%B5%D0%B9%D1%81%D0%B8%20%D0%B7%20%D0%94%D0%B0%D0%BD%D1%96%D1%97%20%E2%80%94%20%D1%86%D1%96%D0%BD%D0%B8%20%D1%89%D0%BE%D0%B4%D0%BD%D1%8F)
 
 **Сторіз (133 симв.)**
 
 ```
-🚌 Копенгаген → Київ від 507,00 kr. Найдешевші автобуси й рейси з Данії — в одному місці. Відкрийте застосунок у @ActiveUkrainians_bot
+🚌 Копенгаген → Київ від 517,00 kr. Найдешевші автобуси й рейси з Данії — в одному місці. Відкрийте застосунок у @ActiveUkrainians_bot
 ```
-**Живі факти:** `bus_cph_kyiv` = 507,00 kr (GET /api/v1/travel?country=UA → route København→Kyiv min_price (FlixBus)); `bus_cph_kyiv_meta` = FlixBus, 18.01, 1 пересадка (same route: carriers, cheapest_date, legs-1)
+**Живі факти:** `bus_cph_kyiv` = 517,00 kr (app #/travel (prod, QA 062), Копенгаген → Київ (FlixBus); reel v2 says «близько 500»); `bus_cph_kyiv_meta` = FlixBus, 19.01, 1 пересадка (same route: carriers, cheapest_date, legs-1)
 
 
 ## 04-games — `au-04-games.mp4`
 
 **Куди:** топік general chat (no games topic known) — coordinator picks; коли: 20.01 (calendar, only after the re-voice «понад 90 ігор»). Канал: yes, same text + video. Сторіз: video + stories text.
 
-**Довгий (332 симв.)**
+**Довгий (343 симв.)**
 
 ```html
 🎮 <b>Маєте пʼять вільних хвилин? Пограйте.</b>
 
-У застосунку Активних Українців — <b>16 ігор</b> просто в Telegram, нічого не треба завантажувати.
+У застосунку Активних Українців — <b>понад 90 ігор</b> просто в Telegram, нічого не треба завантажувати.
 
-• 2048, сапер, анаграми, «Три в ряд»
+• 2048, сапер, шахи, косинка, «Три в ряд»
 • вікторина про Данію: документи, свята, міста
 • у багатьох ігор є рейтинг тижня — позмагайтеся зі своїми
 
 Зібралися компанією — є гра-шоу з ведучим українською.
 ```
-**Кнопки:** [📱 Відкрити застосунок](https://t.me/ActiveUkrainians_bot/app?startapp=games) · [📤 Поділитися](https://t.me/share/url?url=https%3A%2F%2Ft.me%2FActiveUkrainians_bot%2Fapp%3Fstartapp%3Dgames&text=16%20%D1%96%D0%B3%D0%BE%D1%80%20%D1%83%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%BE%D1%8E%20%D0%BF%D1%80%D0%BE%D1%81%D1%82%D0%BE%20%D0%B2%20Telegram%20%E2%80%94%20%D0%B1%D0%B5%D0%B7%20%D0%B7%D0%B0%D0%B2%D0%B0%D0%BD%D1%82%D0%B0%D0%B6%D0%B5%D0%BD%D0%BD%D1%8F)
+**Кнопки:** [📱 Відкрити застосунок](https://t.me/ActiveUkrainians_bot/app?startapp=games) · [📤 Поділитися](https://t.me/share/url?url=https%3A%2F%2Ft.me%2FActiveUkrainians_bot%2Fapp%3Fstartapp%3Dgames&text=%D0%9F%D0%BE%D0%BD%D0%B0%D0%B4%2090%20%D1%96%D0%B3%D0%BE%D1%80%20%D1%83%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%BE%D1%8E%20%D0%BF%D1%80%D0%BE%D1%81%D1%82%D0%BE%20%D0%B2%20Telegram%20%E2%80%94%20%D0%B1%D0%B5%D0%B7%20%D0%B7%D0%B0%D0%B2%D0%B0%D0%BD%D1%82%D0%B0%D0%B6%D0%B5%D0%BD%D0%BD%D1%8F)
 
-**Сторіз (126 симв.)**
+**Сторіз (132 симв.)**
 
 ```
-🎮 16 ігор просто в Telegram: 2048, сапер, вікторина про Данію. З рейтингом тижня. Відкрийте застосунок у @ActiveUkrainians_bot
+🎮 Понад 90 ігор просто в Telegram: 2048, сапер, вікторина про Данію. З рейтингом тижня. Відкрийте застосунок у @ActiveUkrainians_bot
 ```
-**Живі факти:** `games_count` = 16 (mini app #/games, cards in «Усі» (prod))
+**Живі факти:** `games_count` = 90 (mini app #/games (prod, QA 062): 85 game cards + 34 more in «Головоломки (35)» = 119; reel v2 says «понад 90»)
 
 
 ## 05-prices — `au-05-prices.mp4`
@@ -177,17 +177,17 @@ Telegram HTML. Живі цифри — станом на 21–22.12.2026 (11–1
 «Мобільні тарифи» — данські SIM-тарифи від дешевших: ціна на місяць, інтернет і дзвінки.
 
 • від <b>49,00 kr</b> на місяць, без контракту
-• фільтри «до 100 kr», «50+ ГБ», «📞 Дзвінки в Україну»
+• фільтри «до 100 kr», «50+ ГБ», «🌍 Дзвінки за кордон»
 • номер можна взяти за день, онлайн
 
 <i>Ціни з сайтів операторів; умови перевіряйте перед покупкою.</i>
 ```
-**Кнопки:** [📱 Відкрити застосунок](https://t.me/ActiveUkrainians_bot/app?startapp=sim) · [📤 Поділитися](https://t.me/share/url?url=https%3A%2F%2Ft.me%2FActiveUkrainians_bot%2Fapp%3Fstartapp%3Dsim&text=%D0%94%D0%B0%D0%BD%D1%81%D1%8C%D0%BA%D1%96%20%D0%BC%D0%BE%D0%B1%D1%96%D0%BB%D1%8C%D0%BD%D1%96%20%D1%82%D0%B0%D1%80%D0%B8%D1%84%D0%B8%20%D0%B2%D1%96%D0%B4%20%D0%B4%D0%B5%D1%88%D0%B5%D0%B2%D1%88%D0%B8%D1%85%20%E2%80%94%20%D0%B7%20%D0%B4%D0%B7%D0%B2%D1%96%D0%BD%D0%BA%D0%B0%D0%BC%D0%B8%20%D0%B2%20%D0%A3%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D1%83)
+**Кнопки:** [📱 Відкрити застосунок](https://t.me/ActiveUkrainians_bot/app?startapp=sim) · [📤 Поділитися](https://t.me/share/url?url=https%3A%2F%2Ft.me%2FActiveUkrainians_bot%2Fapp%3Fstartapp%3Dsim&text=%D0%94%D0%B0%D0%BD%D1%81%D1%8C%D0%BA%D1%96%20%D0%BC%D0%BE%D0%B1%D1%96%D0%BB%D1%8C%D0%BD%D1%96%20%D1%82%D0%B0%D1%80%D0%B8%D1%84%D0%B8%20%D0%B2%D1%96%D0%B4%20%D0%B4%D0%B5%D1%88%D0%B5%D0%B2%D1%88%D0%B8%D1%85%20%E2%80%94%20%D0%B7%20%D0%B4%D0%B7%D0%B2%D1%96%D0%BD%D0%BA%D0%B0%D0%BC%D0%B8%20%D0%B7%D0%B0%20%D0%BA%D0%BE%D1%80%D0%B4%D0%BE%D0%BD)
 
 **Сторіз (125 симв.)**
 
 ```
-📱 Переплачуєте за мобільний? Данські тарифи від дешевших, з дзвінками в Україну. Відкрийте застосунок у @ActiveUkrainians_bot
+📱 Переплачуєте за мобільний? Данські тарифи від дешевших, з дзвінками за кордон. Відкрийте застосунок у @ActiveUkrainians_bot
 ```
 **Живі факти:** `sim_min` = 49,00 kr (mini app #/sim first card (Lycamobile, 49 kr/міс, перші 3 міс — 19 kr))
 
@@ -303,7 +303,7 @@ Telegram HTML. Живі цифри — станом на 21–22.12.2026 (11–1
 
 ## 16-igu-pay — `au-16-igu-pay.mp4`
 
-**Куди:** топік «Робота»; коли: coordinator go 22.12; publish by 31.12.2026 (the guide screen shows 2026 allowance rates — re-record after 1.1 when 2027 rates are out); not the same day as reel 11. Канал: yes, same text + video. Сторіз: video + stories text.
+**Куди:** топік «Робота»; коли: posted 22.12; v2 02.01.2027: guide screen re-recorded with the 2027 rates (uim.dk); not the same day as reel 11. Канал: yes, same text + video. Сторіз: video + stories text.
 
 **Довгий (468 симв.)**
 
@@ -690,20 +690,20 @@ Telegram HTML. Живі цифри — станом на 21–22.12.2026 (11–1
 
 **Куди:** топік general chat (1); коли: 21.01 (calendar, last ad reel). Канал: yes, same text + video. Сторіз: video + stories text.
 
-**Довгий (523 симв.)**
+**Довгий (508 симв.)**
 
 ```html
 ✈️ <b>До Парижа за 112 kr? Так, буває.</b>
 
 І це лише одна з речей у застосунку:
 • рейси з Копенгагена в один бік від 112,05 kr
-• понад 800 вакансій у фільтрі «Без данської»
-• двокімнатне житло від 2 960,00 kr на місяць: Горсенс, Раннерс, Фредеріксгавн
+• понад 700 вакансій у фільтрі «Без данської»
+• двокімнатне житло від 3 275,00 kr на місяць, не в Копенгагені
 • безкоштовна данська: для багатьох може закінчитися вже навесні 2027
 • компанія на падел, пробіжку чи каву
 • скільки нас у вашій комуні
 
-Українською і безкоштовно. Ціни та кількість станом на 27.12.2026, можуть змінитися; оренда без комунальних.
+Українською і безкоштовно. Ціни та кількість станом на 02.01.2027, можуть змінитися; оренда без комунальних.
 
 Що з цього подивитеся першим?
 ```
@@ -714,7 +714,7 @@ Telegram HTML. Живі цифри — станом на 21–22.12.2026 (11–1
 ```
 Рейси від 112 kr, робота без данської, житло, данська — усе в одному застосунку. Відкрийте його у @ActiveUkrainians_bot
 ```
-**Живі факти:** `flight_min` = 112,05 kr (app #/flights (Ryanair CPH→BVA)); `jobs_no_danish` = 800 (app #/jobs chip «Без данської»); `home_min` = 2 960,00 kr (app #/housing (BoligPortal, Horsens 57 m²)); `as_of` = 27.12.2026 (date of the numbers above)
+**Живі факти:** `flight_min` = 112,05 kr (app #/flights from CPH (Ryanair; Paris-Beauvais 112,06)); `jobs_no_danish` = 700 (app #/jobs chip «Без данської» (742 as QA 062, 770 on 1.01); reel v2 says «понад 700»); `home_min` = 3 275,00 kr (app #/housing cheapest «2-кімнатна» (BoligPortal, Гольстебро 41 m²)); `as_of` = 02.01.2027 (date of the numbers above)
 
 
 ## 42-ad-flights — `au-42-ad-flights.mp4`

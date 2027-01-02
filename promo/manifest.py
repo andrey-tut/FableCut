@@ -78,20 +78,20 @@ CAL = [
      "re-record the guide frame on hub on 15.01 (no paid calls): the frame shows fuel prices dated «вт, 22 груд.»",
      "Telegram text: lowest petrol price in Denmark (fuel_min, 13,49 kr on 24.12). Group neighbour that day: IGU post t9 — keep at least 90 minutes apart."),
     ("2027-01-17", "35-stats", ("fb", "channel", "group"), None,
-     "«9 of 10 outside Copenhagen kommune» unchanged on #/stats (Statistics Denmark 1.10.2026)."),
+     "v2 02.01.2027: now voiced (this sha). «9 of 10 outside Copenhagen kommune» unchanged on #/stats (Statistics Denmark 1.10.2026)."),
     ("2027-01-18", "01-jobs", ("fb", "channel"),
      "check on prod by 17.01 20:00 that «Без данської» still shows at least 200 and the nearest-first list looks like the frame (Aarhus, 1 km cards); under 200 → tell the coordinator, no post",
      "Channel and group the same day (coordinator 28.12). Gated automatically: on 18.01 before 08:00 au-video writes the fresh count (mini app #/jobs chip «Без данської», GET /api/v1/jobs english_total), digits only, to au_engagement_config reel:jobs_count:2027-01-18 on hub (tools/au_engagement/db.py, db.rw inside db.session(), INSERT ... ON DUPLICATE KEY UPDATE, then read back); au-engagement's oneshot (was reel0112, retarget to 18.01) sets reel:ok:2027-01-18 = yes if >=200, else reel_daily skips. Update jobs_no_danish in posts.py. Monday: «AU · post · jobs» 09:00 in topic 9 — at least 90 minutes away."),
     ("2027-01-19", "25-bus", ("fb", "channel", "group"),
      "re-capture the hook frame on hub (capture.py, free) by 18.01 and re-render: the 24.12 frame shows «507 kr, пн 18 січня», a trip date that is past on 19.01; the new sha goes into this manifest",
      "No numbers in the texts on purpose. After the re-render run manifest.py again (new sha) and --verify on hub."),
-    ("2027-01-20", "04-games", ("fb", "channel", "group"),
-     "only after its re-voice (coordinator 01.01): «16 ігор» → «понад 90 ігор», new screen, new sha here; never on Facebook or Telegram before",
-     "Games count on #/games (about 90+ cards on 01.01); the texts must say the same number as the new voice."),
-    ("2027-01-21", "41-ad-general", ("fb", "channel", "group"),
-     "only after its re-voice (coordinator 01.01): «понад 800 вакансій» → «понад 700», new sha here",
-     "Flights from 112 kr (Paris Beauvais) on #/flights, at least 700 jobs «Без данської» (770 on 1.01), two-room rents: the "
-     "27.12 ones (2 960 kr Horsens) are gone — the re-voice must use a true line; update facts in posts.py and SOCIAL §41 first. Rome is not named."),
+    ("2027-01-20", "04-games", ("fb", "channel", "group"), None,
+     "Re-voiced 02.01.2027 «понад 90 ігор», new screen (this sha). On the day: #/games still shows at least 90 games "
+     "(02.01: 85 cards + 34 more in «Головоломки (35)»); texts say «понад 90». Never on Facebook or Telegram before."),
+    ("2027-01-21", "41-ad-general", ("fb", "channel", "group"), None,
+     "Re-voiced 02.01.2027 «понад 700», two rooms «трохи більше за 3 000» (this sha). On the day: flights from 112 kr (Paris "
+     "Beauvais 112,06 on 02.01) on #/flights, at least 700 jobs «Без данської» (742 as QA 062 on 02.01), cheapest two-room "
+     "above 3 000 kr (3 275 Гольстебро on 02.01); update the facts in posts.py and SOCIAL §41 if they moved. Rome is not named."),
     # 18-games in the Telegram group: it was refused there on 28.12; 01-jobs already went to the group on 28.12 (clip 88442).
     # One reel per day in this manifest (reel_daily reads the first entry of a date), so the group gets 18-games on its own day.
     ("2027-01-22", "18-games", ("group",), None,

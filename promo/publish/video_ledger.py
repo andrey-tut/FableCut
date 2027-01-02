@@ -34,9 +34,8 @@ TG_CHANNEL, TG_GROUP = -1001925016340, -1001809914587
 
 # Silent finished videos (no voice): not queued anywhere that needs a voice; cost = one coral take + checks, as 43 on 1.01
 # ($0.038 for 25 s). OpenAI TTS (gpt-4o-mini-tts) shuts down 06.01.2027 — after that another voice provider is needed.
-SILENT = {"35-stats": "music + captions only (Holos take only set the caption clock); Facebook/Telegram 17.01 as is",
-          "34-ukrbiz": "replaced by 53-ad-ukrbiz (the voiced version); never published — no need to voice",
-          "20-app-gif-v2": "app animation ad, no sound (Facebook page story 23.12)"}
+SILENT = {"34-ukrbiz": "replaced by 53-ad-ukrbiz (the voiced version); never published — no need to voice",
+          "20-app-gif-v2": "app animation ad, no sound (Facebook page story 23.12); its slides show 24.12 prices — a voice needs new data first"}
 VOICE_COST = "≈ $0.04 (one coral take + checks; up to $0.10 with retakes)"
 VIDEO_FILE = {"12-workpermit": "au-12-workpermit-v3.mp4", "20-app-gif-v2": "au-app-ad-v2-story.mp4"}
 NAME_ALIAS = {"app-ad-v2-story": "20-app-gif-v2"}          # au-ads' name for the 23.12 app ad

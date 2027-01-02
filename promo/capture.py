@@ -271,6 +271,7 @@ def record(page, cdp, shot, out_mp4):
 NAME_WATCH = """(() => { const s = window.__auNames = new Set();
   const grab = () => document.querySelectorAll('.ct-card__title, [data-check-co], [data-au-blur]').forEach(e => {
     if (e.matches('.ct-job .ct-card__title')) return;   // a job card's title is the job, not a firm
+    if (e.closest('[data-route]') || /→/.test(e.textContent)) return;   // a bus/flight route card names places, not a firm
     const t = (e.getAttribute('data-check-co') || e.textContent || '').trim(); if (t) s.add(t); });
   grab(); setInterval(grab, 250); })()"""
 

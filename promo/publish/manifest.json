@@ -481,14 +481,14 @@
    "condition": null,
    "video": {
     "path": "/Users/mac/Developer/FableCut/promo/pilots/16-igu-pay/out/au-16-igu-pay.mp4",
-    "bytes": 4381750,
-    "sha256": "295a2565910289193f3654c7a87a72d905faa5f34846c7c1e35beba341a6f0c4",
+    "bytes": 4719518,
+    "sha256": "0d3742bc3ec60bc880468b55f784e9846ed7ea12379e490af3eb805151027f9a",
     "duration_s": 30.54
    },
    "cover": {
     "path": "/Users/mac/Developer/FableCut/promo/pilots/16-igu-pay/out/au-16-igu-pay-cover.png",
-    "bytes": 1672799,
-    "sha256": "7df2a813f96134bccac60518755a50d8f0b56515c4659cb19bc2576a8149d3b9"
+    "bytes": 1852260,
+    "sha256": "159182005e3d5572a5f132426e6535dc98c9f17b8308c36f9d42732b3444c666"
    },
    "srt": {
     "path": "/Users/mac/Developer/FableCut/promo/pilots/16-igu-pay/out/au-16-igu-pay.srt",
@@ -1865,21 +1865,21 @@
    "condition": null,
    "video": {
     "path": "/Users/mac/Developer/FableCut/promo/pilots/35-stats/out/au-35-stats.mp4",
-    "bytes": 2433704,
-    "sha256": "4a80d9973846a684f07e582fff2227cf475d43b8fd1acbd01fb21cb448958f51",
-    "duration_s": 18.4
+    "bytes": 2610025,
+    "sha256": "ea2f09f1c86dfe0eb4b860c987581af228610bc24309a50aaf4425143016b9bc",
+    "duration_s": 20.7
    },
    "cover": {
     "path": "/Users/mac/Developer/FableCut/promo/pilots/35-stats/out/au-35-stats-cover.png",
-    "bytes": 425921,
-    "sha256": "fa7821672d65ec0c4b16af3f2c5903ec106fa85dcd8dae7c78c5a1ca81e0e99c"
+    "bytes": 426474,
+    "sha256": "e55a3c4dd32129c0976f52eeed20271cba6cfb2de8e01b292ad09e5a65182ec5"
    },
    "srt": {
     "path": "/Users/mac/Developer/FableCut/promo/pilots/35-stats/out/au-35-stats.srt",
     "bytes": 863,
-    "sha256": "b1305f29835537aa6df96be6437a3215f475abdb1dcc0a9603afe904d65b1a7b"
+    "sha256": "9d6b8af8fad74a103d8099a8dfdcb2a676f690feefb42c1214098e4eb94e6854"
    },
-   "recheck_on_the_day": "«9 of 10 outside Copenhagen kommune» unchanged on #/stats (Statistics Denmark 1.10.2026).",
+   "recheck_on_the_day": "v2 02.01.2027: now voiced (this sha). «9 of 10 outside Copenhagen kommune» unchanged on #/stats (Statistics Denmark 1.10.2026).",
    "places": {
     "facebook": {
      "title": "Де живуть українці Данії? 9 з 10 — не в Копенгагені",
@@ -2078,29 +2078,29 @@
    "date": "2027-01-20",
    "reel": "04-games",
    "topic": "Ігри",
-   "status": "conditional",
-   "condition": "only after its re-voice (coordinator 01.01): «16 ігор» → «понад 90 ігор», new screen, new sha here; never on Facebook or Telegram before",
+   "status": "go",
+   "condition": null,
    "video": {
     "path": "/Users/mac/Developer/FableCut/promo/pilots/04-games/out/au-04-games.mp4",
-    "bytes": 4669669,
-    "sha256": "ef2373191bacbd8a539a459aa041ee1bad33d259feaf1c635893cb40e05543fd",
-    "duration_s": 22.46
+    "bytes": 5734766,
+    "sha256": "e9abafc28e1a072878540d393706e9992ed64e8bb33426cc682fa6c53d5cebea",
+    "duration_s": 23.97
    },
    "cover": {
     "path": "/Users/mac/Developer/FableCut/promo/pilots/04-games/out/au-04-games-cover.png",
-    "bytes": 1694157,
-    "sha256": "b4a181db3ba8945d2dea016b40f78dbb29f94a2319574b9f59a249b9efb3f4ec"
+    "bytes": 590623,
+    "sha256": "7c89889f012b7fc3c8c20c54952144acc4d44141f41ebc73b06ef3931f1fa424"
    },
    "srt": {
     "path": "/Users/mac/Developer/FableCut/promo/pilots/04-games/out/au-04-games.srt",
-    "bytes": 950,
-    "sha256": "9cdf77b263c0442ae80d63a447f28b32bda61f3047b4f59a65147a1a37e36bd3"
+    "bytes": 875,
+    "sha256": "44e11280b25ff983971b70e2edf2012b522437e7c75fad4843337a367b755d46"
    },
-   "recheck_on_the_day": "Games count on #/games (about 90+ cards on 01.01); the texts must say the same number as the new voice.",
+   "recheck_on_the_day": "Re-voiced 02.01.2027 «понад 90 ігор», new screen (this sha). On the day: #/games still shows at least 90 games (02.01: 85 cards + 34 more in «Головоломки (35)»); texts say «понад 90». Never on Facebook or Telegram before.",
    "places": {
     "facebook": {
      "title": "Ігри українською просто в Telegram",
-     "description": "Маєте п'ять вільних хвилин? 🎮\n\n2048, сапер, анаграми й вікторина про Данію. Нічого не треба завантажувати, все відкривається просто в Telegram. І є рейтинг.\n\nЩо ви знаєте про Данію? Напишіть один факт, який вас здивував 👇\n\nНадішліть другу й перевірте, хто набере більше.\n\n#українцівданії #данія #ігри #вікторина #telegram",
+     "description": "Маєте п'ять вільних хвилин? 🎮\n\nПонад 90 ігор: 2048, сапер, шахи й вікторина про Данію. Нічого не треба завантажувати, все відкривається просто в Telegram. І є рейтинг.\n\nЩо ви знаєте про Данію? Напишіть один факт, який вас здивував 👇\n\nНадішліть другу й перевірте, хто набере більше.\n\n#українцівданії #данія #ігри #вікторина #telegram",
      "first_comment": "Грати тут, відкривається в Telegram 👉 https://t.me/ActiveUkrainians_bot?startapp=games__sfb04",
      "link": "https://t.me/ActiveUkrainians_bot?startapp=games__sfb04",
      "src": "games__sfb04",
@@ -2108,7 +2108,7 @@
     },
     "telegram_channel": {
      "parse_mode": "HTML",
-     "text_html": "🎮 <b>Маєте пʼять вільних хвилин? Пограйте.</b>\n\nУ застосунку Активних Українців — <b>16 ігор</b> просто в Telegram, нічого не треба завантажувати.\n\n• 2048, сапер, анаграми, «Три в ряд»\n• вікторина про Данію: документи, свята, міста\n• у багатьох ігор є рейтинг тижня — позмагайтеся зі своїми\n\nЗібралися компанією — є гра-шоу з ведучим українською.",
+     "text_html": "🎮 <b>Маєте пʼять вільних хвилин? Пограйте.</b>\n\nУ застосунку Активних Українців — <b>понад 90 ігор</b> просто в Telegram, нічого не треба завантажувати.\n\n• 2048, сапер, шахи, косинка, «Три в ряд»\n• вікторина про Данію: документи, свята, міста\n• у багатьох ігор є рейтинг тижня — позмагайтеся зі своїми\n\nЗібралися компанією — є гра-шоу з ведучим українською.",
      "reply_markup": {
       "inline_keyboard": [
        [
@@ -2118,7 +2118,7 @@
         },
         {
          "text": "📤 Поділитися",
-         "url": "https://t.me/share/url?url=https%3A%2F%2Ft.me%2FActiveUkrainians_bot%2Fapp%3Fstartapp%3Dgames&text=16%20%D1%96%D0%B3%D0%BE%D1%80%20%D1%83%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%BE%D1%8E%20%D0%BF%D1%80%D0%BE%D1%81%D1%82%D0%BE%20%D0%B2%20Telegram%20%E2%80%94%20%D0%B1%D0%B5%D0%B7%20%D0%B7%D0%B0%D0%B2%D0%B0%D0%BD%D1%82%D0%B0%D0%B6%D0%B5%D0%BD%D0%BD%D1%8F"
+         "url": "https://t.me/share/url?url=https%3A%2F%2Ft.me%2FActiveUkrainians_bot%2Fapp%3Fstartapp%3Dgames&text=%D0%9F%D0%BE%D0%BD%D0%B0%D0%B4%2090%20%D1%96%D0%B3%D0%BE%D1%80%20%D1%83%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%BE%D1%8E%20%D0%BF%D1%80%D0%BE%D1%81%D1%82%D0%BE%20%D0%B2%20Telegram%20%E2%80%94%20%D0%B1%D0%B5%D0%B7%20%D0%B7%D0%B0%D0%B2%D0%B0%D0%BD%D1%82%D0%B0%D0%B6%D0%B5%D0%BD%D0%BD%D1%8F"
         }
        ]
       ]
@@ -2126,12 +2126,12 @@
      "link": "https://t.me/ActiveUkrainians_bot/app?startapp=games__sch04",
      "src": "games__sch04",
      "live_facts": {
-      "games_count": "16 (as of 2026-12-22; mini app #/games, cards in «Усі» (prod))"
+      "games_count": "90 (as of 2027-01-02; mini app #/games (prod, QA 062): 85 game cards + 34 more in «Головоломки (35)» = 119; reel v2 says «понад 90»)"
      }
     },
     "telegram_group": {
      "parse_mode": "HTML",
-     "text_html": "🎮 <b>Маєте пʼять вільних хвилин? Пограйте.</b>\n\nУ застосунку Активних Українців — <b>16 ігор</b> просто в Telegram, нічого не треба завантажувати.\n\n• 2048, сапер, анаграми, «Три в ряд»\n• вікторина про Данію: документи, свята, міста\n• у багатьох ігор є рейтинг тижня — позмагайтеся зі своїми\n\nЗібралися компанією — є гра-шоу з ведучим українською.",
+     "text_html": "🎮 <b>Маєте пʼять вільних хвилин? Пограйте.</b>\n\nУ застосунку Активних Українців — <b>понад 90 ігор</b> просто в Telegram, нічого не треба завантажувати.\n\n• 2048, сапер, шахи, косинка, «Три в ряд»\n• вікторина про Данію: документи, свята, міста\n• у багатьох ігор є рейтинг тижня — позмагайтеся зі своїми\n\nЗібралися компанією — є гра-шоу з ведучим українською.",
      "reply_markup": {
       "inline_keyboard": [
        [
@@ -2141,7 +2141,7 @@
         },
         {
          "text": "📤 Поділитися",
-         "url": "https://t.me/share/url?url=https%3A%2F%2Ft.me%2FActiveUkrainians_bot%2Fapp%3Fstartapp%3Dgames&text=16%20%D1%96%D0%B3%D0%BE%D1%80%20%D1%83%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%BE%D1%8E%20%D0%BF%D1%80%D0%BE%D1%81%D1%82%D0%BE%20%D0%B2%20Telegram%20%E2%80%94%20%D0%B1%D0%B5%D0%B7%20%D0%B7%D0%B0%D0%B2%D0%B0%D0%BD%D1%82%D0%B0%D0%B6%D0%B5%D0%BD%D0%BD%D1%8F"
+         "url": "https://t.me/share/url?url=https%3A%2F%2Ft.me%2FActiveUkrainians_bot%2Fapp%3Fstartapp%3Dgames&text=%D0%9F%D0%BE%D0%BD%D0%B0%D0%B4%2090%20%D1%96%D0%B3%D0%BE%D1%80%20%D1%83%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%BE%D1%8E%20%D0%BF%D1%80%D0%BE%D1%81%D1%82%D0%BE%20%D0%B2%20Telegram%20%E2%80%94%20%D0%B1%D0%B5%D0%B7%20%D0%B7%D0%B0%D0%B2%D0%B0%D0%BD%D1%82%D0%B0%D0%B6%D0%B5%D0%BD%D0%BD%D1%8F"
         }
        ]
       ]
@@ -2149,7 +2149,7 @@
      "link": "https://t.me/ActiveUkrainians_bot/app?startapp=games__sgr04",
      "src": "games__sgr04",
      "live_facts": {
-      "games_count": "16 (as of 2026-12-22; mini app #/games, cards in «Усі» (prod))"
+      "games_count": "90 (as of 2027-01-02; mini app #/games (prod, QA 062): 85 game cards + 34 more in «Головоломки (35)» = 119; reel v2 says «понад 90»)"
      }
     }
    }
@@ -2158,29 +2158,29 @@
    "date": "2027-01-21",
    "reel": "41-ad-general",
    "topic": "Усе в одному застосунку",
-   "status": "conditional",
-   "condition": "only after its re-voice (coordinator 01.01): «понад 800 вакансій» → «понад 700», new sha here",
+   "status": "go",
+   "condition": null,
    "video": {
     "path": "/Users/mac/Developer/FableCut/promo/pilots/41-ad-general/out/au-41-ad-general.mp4",
-    "bytes": 9892819,
-    "sha256": "60f8550a8ae9484bb7b36199ebd4ceb032d18df51b7fe88e6ca07ca01b0db790",
-    "duration_s": 32.84
+    "bytes": 8711662,
+    "sha256": "da407dad0c30c3a53b067fcc0eae403f8681e9e60dffbf4330a7aee655ca1093",
+    "duration_s": 29.62
    },
    "cover": {
     "path": "/Users/mac/Developer/FableCut/promo/pilots/41-ad-general/out/au-41-ad-general-cover.png",
-    "bytes": 2300775,
-    "sha256": "3c68af8b48c63b27620f5170a11920b4eecfc2a5d1266c4b80b9114d04eb8e64"
+    "bytes": 2291228,
+    "sha256": "fed8e3efd5d437c0c285206244f80fa4317112e3b7d3d0b332340970846f33d5"
    },
    "srt": {
     "path": "/Users/mac/Developer/FableCut/promo/pilots/41-ad-general/out/au-41-ad-general.srt",
-    "bytes": 1357,
-    "sha256": "41bc24436519ca1c8ffe769cd9a9c31f4788f63f939399a66a951ee5cfba3ffb"
+    "bytes": 1303,
+    "sha256": "90692a4a684edf8eac9a94d279d0e7ffad9f1e5a4b4e40dba1cce52aed5c06b2"
    },
-   "recheck_on_the_day": "Flights from 112 kr (Paris Beauvais) on #/flights, at least 700 jobs «Без данської» (770 on 1.01), two-room rents: the 27.12 ones (2 960 kr Horsens) are gone — the re-voice must use a true line; update facts in posts.py and SOCIAL §41 first. Rome is not named.",
+   "recheck_on_the_day": "Re-voiced 02.01.2027 «понад 700», two rooms «трохи більше за 3 000» (this sha). On the day: flights from 112 kr (Paris Beauvais 112,06 on 02.01) on #/flights, at least 700 jobs «Без данської» (742 as QA 062 on 02.01), cheapest two-room above 3 000 kr (3 275 Гольстебро on 02.01); update the facts in posts.py and SOCIAL §41 if they moved. Rome is not named.",
    "places": {
     "facebook": {
      "title": "До Парижа за 112 kr? І ще пʼять речей в одному застосунку",
-     "description": "До Парижа за 112 kr? Так, буває ✈️\n\nІ це лише одна з речей у застосунку «Активні Українці»:\n\n– рейси з Копенгагена в один бік від 112,05 kr\n– понад 800 вакансій у фільтрі «Без данської»\n– двокімнатне житло від 2 960,00 kr на місяць: Горсенс, Раннерс, Фредеріксгавн\n– безкоштовна данська: для багатьох може закінчитися вже навесні 2027 — як повернути час\n– компанія на падел, пробіжку чи каву\n– скільки нас у вашій комуні\n\nУкраїнською, безкоштовно, просто в Telegram. Ціни та кількість станом на 27.12.2026, можуть змінитися. Оренда без комунальних.\n\nЩо з цього подивитеся першим? 👇\n\n#українцівданії #данія #українці",
+     "description": "До Парижа за 112 kr? Так, буває ✈️\n\nІ це лише одна з речей у застосунку «Активні Українці»:\n\n– рейси з Копенгагена в один бік від 112,05 kr\n– понад 700 вакансій у фільтрі «Без данської»\n– двокімнатне житло від 3 275,00 kr на місяць, не в Копенгагені\n– безкоштовна данська: для багатьох може закінчитися вже навесні 2027 — як повернути час\n– компанія на падел, пробіжку чи каву\n– скільки нас у вашій комуні\n\nУкраїнською, безкоштовно, просто в Telegram. Ціни та кількість станом на 02.01.2027, можуть змінитися. Оренда без комунальних.\n\nЩо з цього подивитеся першим? 👇\n\n#українцівданії #данія #українці",
      "first_comment": "Усе це — в одному застосунку, відкривається в Telegram 👉 https://t.me/ActiveUkrainians_bot?startapp=home__sfb41",
      "link": "https://t.me/ActiveUkrainians_bot?startapp=home__sfb41",
      "src": "home__sfb41",
@@ -2188,7 +2188,7 @@
     },
     "telegram_channel": {
      "parse_mode": "HTML",
-     "text_html": "✈️ <b>До Парижа за 112 kr? Так, буває.</b>\n\nІ це лише одна з речей у застосунку:\n• рейси з Копенгагена в один бік від 112,05 kr\n• понад 800 вакансій у фільтрі «Без данської»\n• двокімнатне житло від 2 960,00 kr на місяць: Горсенс, Раннерс, Фредеріксгавн\n• безкоштовна данська: для багатьох може закінчитися вже навесні 2027\n• компанія на падел, пробіжку чи каву\n• скільки нас у вашій комуні\n\nУкраїнською і безкоштовно. Ціни та кількість станом на 27.12.2026, можуть змінитися; оренда без комунальних.\n\nЩо з цього подивитеся першим?",
+     "text_html": "✈️ <b>До Парижа за 112 kr? Так, буває.</b>\n\nІ це лише одна з речей у застосунку:\n• рейси з Копенгагена в один бік від 112,05 kr\n• понад 700 вакансій у фільтрі «Без данської»\n• двокімнатне житло від 3 275,00 kr на місяць, не в Копенгагені\n• безкоштовна данська: для багатьох може закінчитися вже навесні 2027\n• компанія на падел, пробіжку чи каву\n• скільки нас у вашій комуні\n\nУкраїнською і безкоштовно. Ціни та кількість станом на 02.01.2027, можуть змінитися; оренда без комунальних.\n\nЩо з цього подивитеся першим?",
      "reply_markup": {
       "inline_keyboard": [
        [
@@ -2206,15 +2206,15 @@
      "link": "https://t.me/ActiveUkrainians_bot/app?startapp=home__sch41",
      "src": "home__sch41",
      "live_facts": {
-      "flight_min": "112,05 kr (as of 27.12.2026; app #/flights (Ryanair CPH→BVA))",
-      "jobs_no_danish": "800 (as of 27.12.2026; app #/jobs chip «Без данської»)",
-      "home_min": "2 960,00 kr (as of 27.12.2026; app #/housing (BoligPortal, Horsens 57 m²))",
-      "as_of": "27.12.2026 (as of 27.12.2026; date of the numbers above)"
+      "flight_min": "112,05 kr (as of 02.01.2027; app #/flights from CPH (Ryanair; Paris-Beauvais 112,06))",
+      "jobs_no_danish": "700 (as of 02.01.2027; app #/jobs chip «Без данської» (742 as QA 062, 770 on 1.01); reel v2 says «понад 700»)",
+      "home_min": "3 275,00 kr (as of 02.01.2027; app #/housing cheapest «2-кімнатна» (BoligPortal, Гольстебро 41 m²))",
+      "as_of": "02.01.2027 (as of 02.01.2027; date of the numbers above)"
      }
     },
     "telegram_group": {
      "parse_mode": "HTML",
-     "text_html": "✈️ <b>До Парижа за 112 kr? Так, буває.</b>\n\nІ це лише одна з речей у застосунку:\n• рейси з Копенгагена в один бік від 112,05 kr\n• понад 800 вакансій у фільтрі «Без данської»\n• двокімнатне житло від 2 960,00 kr на місяць: Горсенс, Раннерс, Фредеріксгавн\n• безкоштовна данська: для багатьох може закінчитися вже навесні 2027\n• компанія на падел, пробіжку чи каву\n• скільки нас у вашій комуні\n\nУкраїнською і безкоштовно. Ціни та кількість станом на 27.12.2026, можуть змінитися; оренда без комунальних.\n\nЩо з цього подивитеся першим?",
+     "text_html": "✈️ <b>До Парижа за 112 kr? Так, буває.</b>\n\nІ це лише одна з речей у застосунку:\n• рейси з Копенгагена в один бік від 112,05 kr\n• понад 700 вакансій у фільтрі «Без данської»\n• двокімнатне житло від 3 275,00 kr на місяць, не в Копенгагені\n• безкоштовна данська: для багатьох може закінчитися вже навесні 2027\n• компанія на падел, пробіжку чи каву\n• скільки нас у вашій комуні\n\nУкраїнською і безкоштовно. Ціни та кількість станом на 02.01.2027, можуть змінитися; оренда без комунальних.\n\nЩо з цього подивитеся першим?",
      "reply_markup": {
       "inline_keyboard": [
        [
@@ -2232,10 +2232,10 @@
      "link": "https://t.me/ActiveUkrainians_bot/app?startapp=home__sgr41",
      "src": "home__sgr41",
      "live_facts": {
-      "flight_min": "112,05 kr (as of 27.12.2026; app #/flights (Ryanair CPH→BVA))",
-      "jobs_no_danish": "800 (as of 27.12.2026; app #/jobs chip «Без данської»)",
-      "home_min": "2 960,00 kr (as of 27.12.2026; app #/housing (BoligPortal, Horsens 57 m²))",
-      "as_of": "27.12.2026 (as of 27.12.2026; date of the numbers above)"
+      "flight_min": "112,05 kr (as of 02.01.2027; app #/flights from CPH (Ryanair; Paris-Beauvais 112,06))",
+      "jobs_no_danish": "700 (as of 02.01.2027; app #/jobs chip «Без данської» (742 as QA 062, 770 on 1.01); reel v2 says «понад 700»)",
+      "home_min": "3 275,00 kr (as of 02.01.2027; app #/housing cheapest «2-кімнатна» (BoligPortal, Гольстебро 41 m²))",
+      "as_of": "02.01.2027 (as of 02.01.2027; date of the numbers above)"
      }
     }
    }
@@ -2316,7 +2316,7 @@
   {
    "reel": "03-travel",
    "topic": "Дешево додому",
-   "fb_title": "Копенгаген — Київ автобусом за 507 kr",
+   "fb_title": "Копенгаген — Київ автобусом близько 500 kr",
    "section": "travel",
    "scheduled": null
   },

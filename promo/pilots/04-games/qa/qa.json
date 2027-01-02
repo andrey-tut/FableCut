@@ -1,51 +1,52 @@
 {
  "file": "au-04-games.mp4",
- "size_mb": 4.67,
- "duration": 22.46,
- "asr_final_4o": "Маєте п'ять вільних хвилин? Пограйте! 16 ігор просто в застосунку. Нічого не треба завантажувати: 2048, сапер, анаграми і вікторина про Данію. У багатьох ігор є рейтинг - позмагайтеся зі своїми! Відкрийте застосунок у Active Ukrainians Bot.",
- "asr_ratio": 0.974,
+ "size_mb": 5.73,
+ "duration": 23.97,
+ "asr_model": "gpt-4o-transcribe",
+ "asr_final_4o": "Маєте п'ять вільних хвилин? Пограйте! Понад 90 ігор просто в застосунку. Нічого не треба завантажувати. 2048, сапер і вікторина про Данію. У багатьох ігор є рейтинг. Позмагайтеся зі своїми! Відкрийте застосунок у боті \"Активні українці\".",
+ "asr_ratio": 1.0,
  "vo_silences_over_0.6s": 0,
- "loudness_lufs": -14.33,
- "true_peak_db": -1.42,
+ "loudness_lufs": -14.27,
+ "true_peak_db": -1.38,
  "sync_check": [
   {
    "word": "пʼять",
-   "t": 1.16,
-   "frame": "sync-w1-1.16.png",
-   "audio_window": "0.26-1.86",
-   "heard": "Маєте п'ять вільних.",
-   "word_heard_in_window": true
-  },
-  {
-   "word": "вільних",
-   "t": 1.63,
-   "frame": "sync-w2-1.63.png",
-   "audio_window": "0.73-2.33",
-   "heard": "Тепьят вільних хвилин",
-   "word_heard_in_window": true
-  },
-  {
-   "word": "Пограйте!",
-   "t": 3.17,
-   "frame": "sync-w4-3.17.png",
-   "audio_window": "2.27-3.87",
-   "heard": "Porraita, xi",
+   "t": 1.15,
+   "frame": "sync-w1-1.15.png",
+   "audio_window": "0.25-1.85",
+   "heard": "Μάγετε πιάτς βιλδ.",
    "word_heard_in_window": false
   },
   {
-   "word": "сапер,",
-   "t": 10.36,
-   "frame": "sync-w15-10.36.png",
-   "audio_window": "9.46-11.06",
-   "heard": "Saper anak。",
+   "word": "Пограйте!",
+   "t": 3.05,
+   "frame": "sync-w4-3.05.png",
+   "audio_window": "2.15-3.75",
+   "heard": "Blin, pohrajte!",
    "word_heard_in_window": true
   },
   {
-   "word": "вікторина",
-   "t": 12.01,
-   "frame": "sync-w18-12.01.png",
-   "audio_window": "11.11-12.71",
-   "heard": "Пряма и викторина про данія",
+   "word": "треба",
+   "t": 8.29,
+   "frame": "sync-w13-8.29.png",
+   "audio_window": "7.39-8.99",
+   "heard": "Нічого не треба завантажувати",
+   "word_heard_in_window": true
+  },
+  {
+   "word": "2048,",
+   "t": 10.25,
+   "frame": "sync-w15-10.25.png",
+   "audio_window": "9.35-10.95",
+   "heard": "2048.",
+   "word_heard_in_window": true
+  },
+  {
+   "word": "позмагайтеся",
+   "t": 16.51,
+   "frame": "sync-w26-16.51.png",
+   "audio_window": "15.61-17.21",
+   "heard": "Posmahaite se si",
    "word_heard_in_window": true
   }
  ]

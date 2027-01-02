@@ -1,9 +1,10 @@
 {
  "engine": "speech",
  "voice": "coral",
- "vo": "Шукаєте українську їжу, манікюр чи автосервіс? Напишіть, що треба, і своє місто. І знижки в магазинах поруч. А ще робота, житло, квитки й заходи. Додайте своє: вакансію, фірму чи захід — ми перевіряємо. Група українців у Данії — суворий антиспам, тільки з данським номером. Безкоштовно, від волонтерів. Щасливого Нового року!",
+ "vo": "Шукаєте українську їжу, манікюр чи автосервіс? Напишіть, що треба, і своє місто. І знижки в магазинах поруч. А ще робота, житло, квитки й заходи. Додайте своє: вакансію, фірму чи захід — ми перевіряємо. Група українців у Данії — суворий антиспам, тільки з данським номером. Безкоштовно, від волонтерів.",
  "style": "Calm, warm and helpful, like a friend sharing useful news; clear and a little brisk; short natural pauses only between sentences.",
  "tries": 5,
  "tempo": 1.06,
- "note": "New Year reel for Ukrainian groups, owner posts himself; au-video 29.12.2026 (coordinator brief); figures from prod QA 062 29.12 18:30-18:35; v2 29.12 evening: shortened to fit 30 s (owner: finish regardless of budget)"
+ "note": "New Year reel for Ukrainian groups, owner posts himself; au-video 29.12.2026 (coordinator brief); figures from prod QA 062 29.12 18:30-18:35; v2 29.12 evening: shortened to fit 30 s (owner: finish regardless of budget) | v2 02.01.2027 (coordinator, owner «так, додай буджет на аудіо»): New Year greeting removed",
+ "vo_v1": "Шукаєте українську їжу, манікюр чи автосервіс? Напишіть, що треба, і своє місто. І знижки в магазинах поруч. А ще робота, житло, квитки й заходи. Додайте своє: вакансію, фірму чи захід — ми перевіряємо. Група українців у Данії — суворий антиспам, тільки з данським номером. Безкоштовно, від волонтерів. Щасливого Нового року!"
 }

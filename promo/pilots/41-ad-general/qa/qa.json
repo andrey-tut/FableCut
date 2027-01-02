@@ -1,52 +1,53 @@
 {
  "file": "au-41-ad-general.mp4",
- "size_mb": 9.71,
- "duration": 32.84,
- "asr_final_4o": "До Парижа за 112 крон? Так, буває. Понад 800 вакансій без данської. Двокімнатне житло близько трьох тисяч крон на місяць. Безкоштовна данська, яка для багатьох може закінчитися вже навесні. Компанія нападе про біжку чи каву. І скільки нас у вашій комуні? Усе це в одному застосунку. Українською і безкоштовно. Тисніть кнопку і дивіться самі.",
- "asr_ratio": 0.945,
+ "size_mb": 8.71,
+ "duration": 29.62,
+ "asr_model": "gpt-4o-transcribe",
+ "asr_final_4o": "До Парижа за 112 крон. Так буває. Понад 700 вакансій без данської. Двокімнатне житло – трохи більше за 3000 крон на місяць. Безкоштовна данська, яка для багатьох може закінчитися вже навесні. Компанія на падел, пробіжку чи каву. І скільки нас у вашій комуні? Усе це в одному зо стосунку. Українською і безкоштовно. Тисніть кнопку і дивіться самі.",
+ "asr_ratio": 0.974,
  "vo_silences_over_0.6s": 0,
- "loudness_lufs": -14.34,
- "true_peak_db": -1.41,
+ "loudness_lufs": -14.4,
+ "true_peak_db": -1.4,
  "sync_check": [
   {
    "word": "буває.",
-   "t": 4.58,
-   "frame": "sync-w5-4.58.png",
-   "audio_window": "3.68-5.28",
+   "t": 3.82,
+   "frame": "sync-w5-3.82.png",
+   "audio_window": "2.92-4.52",
    "heard": "Так буває.",
    "word_heard_in_window": true
   },
   {
-   "word": "800",
-   "t": 6.11,
-   "frame": "sync-w7-6.11.png",
-   "audio_window": "5.21-6.81",
-   "heard": "Понад вісімсот вакансій",
+   "word": "Понад",
+   "t": 4.55,
+   "frame": "sync-w6-4.55.png",
+   "audio_window": "3.65-5.25",
+   "heard": "Uvaia, ponad simso",
    "word_heard_in_window": true
   },
   {
-   "word": "житло —",
-   "t": 9.66,
-   "frame": "sync-w12-9.66.png",
-   "audio_window": "8.76-10.36",
-   "heard": "Двухкімнатнае святло.",
-   "word_heard_in_window": false
-  },
-  {
-   "word": "падел,",
-   "t": 19.35,
-   "frame": "sync-w28-19.35.png",
-   "audio_window": "18.45-20.05",
-   "heard": "Нападел, проби",
+   "word": "Двокімнатне",
+   "t": 7.7,
+   "frame": "sync-w11-7.70.png",
+   "audio_window": "6.80-8.40",
+   "heard": "двокімнатне житло",
    "word_heard_in_window": true
   },
   {
-   "word": "вашій",
-   "t": 22.81,
-   "frame": "sync-w36-22.81.png",
-   "audio_window": "21.91-23.51",
-   "heard": "Kinas u waszi komunie.",
-   "word_heard_in_window": false
+   "word": "закінчитися",
+   "t": 14.92,
+   "frame": "sync-w25-14.92.png",
+   "audio_window": "14.02-15.62",
+   "heard": "Всьох може закінчитися вже.",
+   "word_heard_in_window": true
+  },
+  {
+   "word": "каву.",
+   "t": 18.64,
+   "frame": "sync-w33-18.64.png",
+   "audio_window": "17.74-19.34",
+   "heard": "Probišku če kavo.",
+   "word_heard_in_window": true
   }
  ]
 }

@@ -69,25 +69,25 @@ POSTS = [
          "<i>Ціна орієнтовна ({bus_cph_kyiv_meta}) — перевірте на сайті перевізника.</i>"),
      "stories": "🚌 Копенгаген → Київ від {bus_cph_kyiv}. Найдешевші автобуси й рейси з Данії — в одному місці. "
                 "Відкрийте застосунок у @ActiveUkrainians_bot",
-     "facts": {"bus_cph_kyiv": {"value": "507,00 kr", "as_of": "2026-12-21",
-                                "source": "GET /api/v1/travel?country=UA → route København→Kyiv min_price (FlixBus)"},
-               "bus_cph_kyiv_meta": {"value": "FlixBus, 18.01, 1 пересадка", "as_of": "2026-12-21",
+     "facts": {"bus_cph_kyiv": {"value": "517,00 kr", "as_of": "2027-01-02",
+                                "source": "app #/travel (prod, QA 062), Копенгаген → Київ (FlixBus); reel v2 says «близько 500»"},
+               "bus_cph_kyiv_meta": {"value": "FlixBus, 19.01, 1 пересадка", "as_of": "2027-01-02",
                                      "source": "same route: carriers, cheapest_date, legs-1"}},
      "placement": {"topic": "16367 «Туризм/подорожі»",
                    "when": "Sun or Mon 18:00 — not Thursday, the scheduled «AU · post · travel» already lands in this topic at 18:00",
                    "channel": "yes, same text + video", "stories": "video + stories text"}},
     {"pilot": "04-games", "video": "au-04-games.mp4", "section": "games",
-     "share_text": "16 ігор українською просто в Telegram — без завантаження",
+     "share_text": "Понад 90 ігор українською просто в Telegram — без завантаження",
      "long": (
          "🎮 <b>Маєте пʼять вільних хвилин? Пограйте.</b>\n\n"
-         "У застосунку Активних Українців — <b>{games_count} ігор</b> просто в Telegram, нічого не треба завантажувати.\n\n"
-         "• 2048, сапер, анаграми, «Три в ряд»\n"
+         "У застосунку Активних Українців — <b>понад {games_count} ігор</b> просто в Telegram, нічого не треба завантажувати.\n\n"
+         "• 2048, сапер, шахи, косинка, «Три в ряд»\n"
          "• вікторина про Данію: документи, свята, міста\n"
          "• у багатьох ігор є рейтинг тижня — позмагайтеся зі своїми\n\n"
          "Зібралися компанією — є гра-шоу з ведучим українською."),
-     "stories": "🎮 {games_count} ігор просто в Telegram: 2048, сапер, вікторина про Данію. З рейтингом тижня. "
+     "stories": "🎮 Понад {games_count} ігор просто в Telegram: 2048, сапер, вікторина про Данію. З рейтингом тижня. "
                 "Відкрийте застосунок у @ActiveUkrainians_bot",
-     "facts": {"games_count": {"value": "16", "as_of": "2026-12-22", "source": "mini app #/games, cards in «Усі» (prod)"}},
+     "facts": {"games_count": {"value": "90", "as_of": "2027-01-02", "source": "mini app #/games (prod, QA 062): 85 game cards + 34 more in «Головоломки (35)» = 119; reel v2 says «понад 90»"}},
      "placement": {"topic": "general chat (no games topic known) — coordinator picks",
                    "when": "20.01 (calendar, only after the re-voice «понад 90 ігор»)",
                    "channel": "yes, same text + video", "stories": "video + stories text"}},
@@ -124,17 +124,17 @@ POSTS = [
      "placement": {"topic": "general chat — coordinator picks", "when": "Mon or Tue 19:00 — evening chores",
                    "channel": "yes, same text + video", "stories": "video + stories text"}},
     {"pilot": "07-sim", "video": "au-07-sim.mp4", "section": "sim",
-     "share_text": "Данські мобільні тарифи від дешевших — з дзвінками в Україну",
+     "share_text": "Данські мобільні тарифи від дешевших — з дзвінками за кордон",
      "long": (
          "📱 <b>Переплачуєте за мобільний?</b>\n\n"
          "«Мобільні тарифи» — данські SIM-тарифи від дешевших: ціна на місяць, інтернет і дзвінки.\n\n"
          "• від <b>{sim_min}</b> на місяць, без контракту\n"
-         "• фільтри «до 100 kr», «50+ ГБ», «📞 Дзвінки в Україну»\n"
+         "• фільтри «до 100 kr», «50+ ГБ», «🌍 Дзвінки за кордон»\n"
          "• номер можна взяти за день, онлайн\n\n"
          "<i>Ціни з сайтів операторів; умови перевіряйте перед покупкою.</i>"),
-     "stories": "📱 Переплачуєте за мобільний? Данські тарифи від дешевших, з дзвінками в Україну. "
+     "stories": "📱 Переплачуєте за мобільний? Данські тарифи від дешевших, з дзвінками за кордон. "
                 "Відкрийте застосунок у @ActiveUkrainians_bot",
-     "facts": {"sim_min": {"value": "49,00 kr", "as_of": "2026-12-22",
+     "facts": {"sim_min": {"value": "49,00 kr", "as_of": "2027-01-02",
                            "source": "mini app #/sim first card (Lycamobile, 49 kr/міс, перші 3 міс — 19 kr)"}},
      "placement": {"topic": "general chat — coordinator picks", "when": "Thu 18:00",
                    "channel": "yes, same text + video", "stories": "video + stories text"}},
@@ -217,7 +217,7 @@ POSTS = [
                 "Це не віза. Відкрийте застосунок у @ActiveUkrainians_bot",
      "facts": {},
      "placement": {"topic": "«Робота»",
-                   "when": "coordinator go 22.12; publish by 31.12.2026 (the guide screen shows 2026 allowance rates — re-record after 1.1 when 2027 rates are out); not the same day as reel 11",
+                   "when": "posted 22.12; v2 02.01.2027: guide screen re-recorded with the 2027 rates (uim.dk); not the same day as reel 11",
                    "channel": "yes, same text + video", "stories": "video + stories text"},
      "source": "coordinator-checked IGU material 22.12 (LBK 466/2026, integrationogjob.dk/igu, cabiweb a-kasse 2 weeks)"},
     {"pilot": "12-workpermit", "video": "au-12-workpermit.mp4", "section": "guide_workpermit", "button": "📄 Умови й порівняння",
@@ -436,17 +436,17 @@ POSTS = [
          "І це лише одна з речей у застосунку:\n"
          "• рейси з Копенгагена в один бік від {flight_min}\n"
          "• понад {jobs_no_danish} вакансій у фільтрі «Без данської»\n"
-         "• двокімнатне житло від {home_min} на місяць: Горсенс, Раннерс, Фредеріксгавн\n"
+         "• двокімнатне житло від {home_min} на місяць, не в Копенгагені\n"
          "• безкоштовна данська: для багатьох може закінчитися вже навесні 2027\n"
          "• компанія на падел, пробіжку чи каву\n"
          "• скільки нас у вашій комуні\n\n"
          "Українською і безкоштовно. Ціни та кількість станом на {as_of}, можуть змінитися; оренда без комунальних.\n\n"
          "Що з цього подивитеся першим?"),
      "stories": "Рейси від 112 kr, робота без данської, житло, данська — усе в одному застосунку. Відкрийте його у @ActiveUkrainians_bot",
-     "facts": {"flight_min": {"value": "112,05 kr", "as_of": "27.12.2026", "source": "app #/flights (Ryanair CPH→BVA)"},
-               "jobs_no_danish": {"value": "800", "as_of": "27.12.2026", "source": "app #/jobs chip «Без данської»"},
-               "home_min": {"value": "2 960,00 kr", "as_of": "27.12.2026", "source": "app #/housing (BoligPortal, Horsens 57 m²)"},
-               "as_of": {"value": "27.12.2026", "as_of": "27.12.2026", "source": "date of the numbers above"}},
+     "facts": {"flight_min": {"value": "112,05 kr", "as_of": "02.01.2027", "source": "app #/flights from CPH (Ryanair; Paris-Beauvais 112,06)"},
+               "jobs_no_danish": {"value": "700", "as_of": "02.01.2027", "source": "app #/jobs chip «Без данської» (742 as QA 062, 770 on 1.01); reel v2 says «понад 700»"},
+               "home_min": {"value": "3 275,00 kr", "as_of": "02.01.2027", "source": "app #/housing cheapest «2-кімнатна» (BoligPortal, Гольстебро 41 m²)"},
+               "as_of": {"value": "02.01.2027", "as_of": "02.01.2027", "source": "date of the numbers above"}},
      "placement": {"topic": "general chat (1)", "when": "21.01 (calendar, last ad reel)", "channel": "yes, same text + video", "stories": "video + stories text"},
      "source": "au-ads ad-v4/general text (Rome left out on purpose); reel 41 badges dated 27.12"},
     {"pilot": "42-ad-flights", "video": "au-42-ad-flights.mp4", "section": "flights_from_CPH", "button": "✈️ Куди полетіти",

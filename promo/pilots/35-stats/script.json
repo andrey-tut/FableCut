@@ -1,6 +1,9 @@
 {
- "engine": "holos",
- "voice": "Speaker_67",
- "vo": "Майже всі українці Данії живуть у Копенгагені? Ні. Дев'ять із десяти — в інших комунах. Знайдіть свою комуну — і побачите, скільки нас там і скільки нам {років|рокі+в}. Офіційні цифри Статистики Данії, з датою. Відкрийте застосунок у {@ActiveUkrainians_bot|боті «Активні Українці»}.",
- "note": "W6 weekly (coordinator 25.12). SILENT CUT: the Holos take only sets the caption clock; finish.py --silent mutes it. Hook number: 9 of 10 live outside Copenhagen kommune (6 230 of 64 256 = 9.7 %, FOLK1C 1.10.2026). In frames: «походження з України», never «громадянство»; no pay figures; icons, not emoji. Figures change ~11.02.2027 (re-check the 9 of 10 then; the voice has no other number). 26.12 coordinator: opening reworded (no «Думаєте», heard as «Думаю, це»), number a second earlier; opening picture = ten person icons, nine light up at «Дев'ять із десяти»."
+ "voice": "coral",
+ "vo": "Майже всі українці Данії живуть у Копенгагені? Ні. Дев'ять із десяти — в інших комунах. Знайдіть свою комуну — і побачите, скільки нас там і скільки нам років. Офіційні цифри Статистики Данії, з датою. Відкрийте застосунок у {@ActiveUkrainians_bot|боті «Активні Українці»}.",
+ "note": "W6 weekly (coordinator 25.12). SILENT CUT: the Holos take only sets the caption clock; finish.py --silent mutes it. Hook number: 9 of 10 live outside Copenhagen kommune (6 230 of 64 256 = 9.7 %, FOLK1C 1.10.2026). In frames: «походження з України», never «громадянство»; no pay figures; icons, not emoji. Figures change ~11.02.2027 (re-check the 9 of 10 then; the voice has no other number). 26.12 coordinator: opening reworded (no «Думаєте», heard as «Думаю, це»), number a second earlier; opening picture = ten person icons, nine light up at «Дев'ять із десяти». | v2 02.01.2027 (coordinator): voiced with coral (was a silent cut with a Holos caption clock); 9 of 10 outside Copenhagen live 01.01 (6 230 of 64 256)",
+ "style": "Calm, warm and helpful, like a friend sharing useful news; clear and a little brisk; short natural pauses only between sentences.",
+ "tempo": 1.06,
+ "tries": 5,
+ "vo_v1": "Майже всі українці Данії живуть у Копенгагені? Ні. Дев'ять із десяти — в інших комунах. Знайдіть свою комуну — і побачите, скільки нас там і скільки нам {років|рокі+в}. Офіційні цифри Статистики Данії, з датою. Відкрийте застосунок у {@ActiveUkrainians_bot|боті «Активні Українці»}."
 }

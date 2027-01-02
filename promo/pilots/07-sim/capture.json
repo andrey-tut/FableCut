@@ -16,7 +16,7 @@
      "wait": 1.25
     },
     {
-     "tap": "button:has-text('Дзвінки в Україну')"
+     "tap": "button:has-text('Дзвінки за кордон')"
     },
     {
      "wait": 1.6

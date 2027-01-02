@@ -1,52 +1,52 @@
 {
  "file": "au-55-ad-fly-events.mp4",
- "size_mb": 3.5,
- "duration": 29.58,
- "asr_model": "local",
- "asr_final_4o": "Куди полетіти, куди піти? Париж, Варшава, Венеція від 112 крон. І понад 500 заходів по Данії. А ще робота, житло, знижки й українські фірми. Додайте своє, вакансію, фірму чи захід, ми перевіряємо. Група українців у Данії – суворий антиспам. Тільки з данським номером. Безкоштовно від волонтерів. Щасливого Нового року!",
- "asr_ratio": 0.949,
+ "size_mb": 3.47,
+ "duration": 30.17,
+ "asr_model": "gpt-4o-transcribe",
+ "asr_final_4o": "УДИ, полетіти, куди піти? Париж, Варшава, Венеція від 112 крон і понад 500 заходів по Данії. А ще робота, житло, знижки і українські фірми. Додайте своє, вакансію, фірму чи захід, ми перевіряємо. Група українців у Данії суворий антиспам, тільки з данським номером. Безкоштовно від волонтерів.",
+ "asr_ratio": 0.903,
  "vo_silences_over_0.6s": 0,
- "loudness_lufs": -14.22,
- "true_peak_db": -1.32,
+ "loudness_lufs": -14.36,
+ "true_peak_db": -1.31,
  "sync_check": [
   {
    "word": "піти?",
-   "t": 2.11,
-   "frame": "sync-w4-2.11.png",
-   "audio_window": "1.21-2.81",
-   "heard": "Сіти, куди, піти.",
-   "word_heard_in_window": true
+   "t": 2.49,
+   "frame": "sync-w4-2.49.png",
+   "audio_window": "1.59-3.19",
+   "heard": "GPT、コーディGPT",
+   "word_heard_in_window": false
   },
   {
    "word": "Париж,",
-   "t": 2.96,
-   "frame": "sync-w5-2.96.png",
-   "audio_window": "2.06-3.66",
-   "heard": "Париж-Баршава",
+   "t": 3.34,
+   "frame": "sync-w5-3.34.png",
+   "audio_window": "2.44-4.04",
+   "heard": "Pitet, Parvish!",
+   "word_heard_in_window": false
+  },
+  {
+   "word": "понад",
+   "t": 8.23,
+   "frame": "sync-w11-8.23.png",
+   "audio_window": "7.33-8.93",
+   "heard": "і понад 500",
    "word_heard_in_window": true
   },
   {
-   "word": "500",
-   "t": 7.81,
-   "frame": "sync-w12-7.81.png",
-   "audio_window": "6.91-8.51",
-   "heard": "і понад 500 софтів.",
+   "word": "вакансію,",
+   "t": 17.21,
+   "frame": "sync-w26-17.21.png",
+   "audio_window": "16.31-17.91",
+   "heard": "To je vakanciju.",
    "word_heard_in_window": true
   },
   {
-   "word": "фірму",
-   "t": 16.5,
-   "frame": "sync-w27-16.50.png",
-   "audio_window": "15.60-17.20",
-   "heard": "Вакансію, фірму, чизати.",
-   "word_heard_in_window": true
-  },
-  {
-   "word": "Данії —",
-   "t": 20.44,
-   "frame": "sync-w35-20.44.png",
-   "audio_window": "19.54-21.14",
-   "heard": "Українців у Данії.",
+   "word": "українців",
+   "t": 21.64,
+   "frame": "sync-w33-21.64.png",
+   "audio_window": "20.74-22.34",
+   "heard": "Група українців у Данії",
    "word_heard_in_window": true
   }
  ]

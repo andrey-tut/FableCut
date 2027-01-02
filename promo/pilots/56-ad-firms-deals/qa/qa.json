@@ -1,53 +1,53 @@
 {
  "file": "au-56-ad-firms-deals.mp4",
- "size_mb": 3.08,
- "duration": 27.5,
- "asr_model": "local",
- "asr_final_4o": "Шукаєте українську їжу, манігюр чи автосервіс? Напишіть, що треба, і своє місто. І знижки в магазинах поруч. А ще робота, житло, квитки й заходи. Додайте своє, вакансію, фірму чи захід. Ми перевіряємо. Група українців у Данії – суворий антиспам. Тільки з данським номером. Безкоштовно від волонтерів. Щасливого нового року!",
- "asr_ratio": 0.979,
+ "size_mb": 2.84,
+ "duration": 26.9,
+ "asr_model": "gpt-4o-transcribe",
+ "asr_final_4o": "Шукаєте українську їжу, манікюр чи автосервіс? Напишіть, що треба, і своє місто, і змишки в магазинах поруч. А ще робота, житло, квитки і заходи. Додайте своє: вакансію, фірму чи захід - ми перевіряємо. Група українців у Данії - суворий антиспам, тільки з данським номером. Безкоштовно, від волонтерів.",
+ "asr_ratio": 0.956,
  "vo_silences_over_0.6s": 0,
- "loudness_lufs": -14.21,
- "true_peak_db": -1.45,
+ "loudness_lufs": -14.4,
+ "true_peak_db": -1.43,
  "sync_check": [
   {
    "word": "манікюр",
-   "t": 2.54,
-   "frame": "sync-w3-2.54.png",
-   "audio_window": "1.64-3.24",
-   "heard": "Їжу, манігюрче авто.",
+   "t": 2.95,
+   "frame": "sync-w3-2.95.png",
+   "audio_window": "2.05-3.65",
+   "heard": "Gisu, manikjurče.",
    "word_heard_in_window": true
   },
   {
    "word": "автосервіс?",
-   "t": 3.32,
-   "frame": "sync-w5-3.32.png",
-   "audio_window": "2.42-4.02",
-   "heard": "Нигиурче автосервис?",
+   "t": 3.91,
+   "frame": "sync-w5-3.91.png",
+   "audio_window": "3.01-4.61",
+   "heard": "Kurče autoservis!",
    "word_heard_in_window": true
   },
   {
    "word": "знижки",
-   "t": 7.29,
-   "frame": "sync-w13-7.29.png",
-   "audio_window": "6.39-7.99",
-   "heard": "Із мішки в махазин",
+   "t": 7.96,
+   "frame": "sync-w13-7.96.png",
+   "audio_window": "7.06-8.66",
+   "heard": "Ismeixciv magazin",
    "word_heard_in_window": false
   },
   {
    "word": "захід —",
-   "t": 15.33,
-   "frame": "sync-w29-15.33.png",
-   "audio_window": "14.43-16.03",
-   "heard": "фірму чи захід.",
+   "t": 16.13,
+   "frame": "sync-w29-16.13.png",
+   "audio_window": "15.23-16.83",
+   "heard": "Кірму чи захід?",
    "word_heard_in_window": true
   },
   {
    "word": "суворий",
-   "t": 19.48,
-   "frame": "sync-w36-19.48.png",
-   "audio_window": "18.58-20.18",
-   "heard": "Субтитрувальниця Оля Шор",
-   "word_heard_in_window": false
+   "t": 20.24,
+   "frame": "sync-w36-20.24.png",
+   "audio_window": "19.34-20.94",
+   "heard": "Suvore antispam",
+   "word_heard_in_window": true
   }
  ]
 }

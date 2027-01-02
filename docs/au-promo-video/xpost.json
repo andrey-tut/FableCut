@@ -2,18 +2,13 @@
  "generated_by": "promo/publish/xpost_texts.py",
  "bot": "ActiveUkrainians_bot",
  "skipped": {
-  "16-igu-pay": "out of date: its guide screen shows the 2026 allowance rates (the manifest: must go before 31.12.2026)",
-  "03-travel": "not true now: says Copenhagen → Kyiv «за 507 kr»; live 01.01.2027 from 517,00 kr (48-ad-bus covers the bus)",
-  "04-games": "not true now: says «16 ігор»; the app has about 90+ (09-evening and 18-games cover games)",
-  "07-sim": "not true now: says chip «Дзвінки в Україну»; live the chip is «🌍 Дзвінки за кордон»",
   "10-stores": "seasonal: Christmas opening hours («Святвечір») — next December",
   "15-deals": "needs a re-record from prod (SOCIAL §15: do not publish until re-recorded)",
   "25-bus": "waits for a re-render (calendar 19.01, conditional); its screen is dated 24.12",
   "26-flights": "waits for a re-render (calendar 15.01, conditional); its screen is dated 24.12",
-  "41-ad-general": "not true now: says «понад 800 вакансій»; live 770 (re-voice like 43 if wanted)",
-  "54-ad-work-home": "not true now: says «понад 800»; also a New Year combo the owner already posted in groups",
-  "55-ad-fly-events": "seasonal: ends «Щасливого Нового року!» (numbers still true: from 112 kr, 527 events); owner posted it in groups",
-  "56-ad-firms-deals": "seasonal: ends «Щасливого Нового року!»; owner posted it in groups"
+  "54-ad-work-home": "v2 02.01.2027 fixed («понад 700», no greeting) — a combo of 43+44 (video_families): YouTube gets 43; for Facebook/Telegram only",
+  "55-ad-fly-events": "v2 02.01.2027 fixed (no greeting) — a combo of 42+51 (video_families): YouTube gets those; for Facebook/Telegram only",
+  "56-ad-firms-deals": "v2 02.01.2027 fixed (no greeting) — a combo of 53+15 (video_families): YouTube gets 53; for Facebook/Telegram only"
  },
  "reels": [
   {
@@ -983,6 +978,211 @@
    },
    "linkedin": {
     "skip": "the same message as 43-ad-jobs, which LinkedIn gets on 4.01"
+   }
+  },
+  {
+   "order": 28,
+   "reel": "41-ad-general",
+   "longform": false,
+   "ready": true,
+   "recheck": "v2 02.01.2027: re-voiced «понад 700», two rooms «трохи більше за 3 000». Live 02.01 (QA 062): jobs «Без данської» 742 (770 on 1.01), cheapest 2-room 3 275 kr (Гольстебро), CPH→Paris-Beauvais 112,06 kr. Re-read all three on the day",
+   "video": "promo/pilots/41-ad-general/out/au-41-ad-general.mp4",
+   "sha256": "da407dad0c30c3a53b067fcc0eae403f8681e9e60dffbf4330a7aee655ca1093",
+   "duration_s": 29.62,
+   "size": [
+    1080,
+    1920
+   ],
+   "cover": "promo/pilots/41-ad-general/out/au-41-ad-general-cover.png",
+   "srt": "promo/pilots/41-ad-general/out/au-41-ad-general.srt",
+   "youtube": {
+    "title": "До Парижа за 112 kr? І ще п'ять речей в одному застосунку для українців у Данії",
+    "description": "Рейси з Копенгагена в один бік від 112 kr — так, буває.\n\nА ще в застосунку «Активні Українці»:\n– понад 700 вакансій у фільтрі «Без данської»\n– двокімнатне житло трохи більше за 3 000 kr на місяць, не в Копенгагені\n– безкоштовна данська: для багатьох може закінчитися вже навесні 2027\n– компанія на падел, пробіжку чи каву\n– скільки нас у вашій комуні\n\nУкраїнською і безкоштовно.\n\n«Активні Українці» — волонтерська спільнота українців у Данії. Долучайтеся до групи в Telegram: https://t.me/ukrainians_cph_dk\n\nДля спільноти ми зробили безкоштовний застосунок у Telegram: https://t.me/ActiveUkrainians_bot?startapp=home__syt41\nУ Shorts посилання не натискаються: скопіюйте їх або знайдіть у Telegram ＠ActiveUkrainians_bot. Посилання, які відкриваються одним дотиком, — у профілі каналу.\n\nЦіни та кількість станом на 02.01.2027, можуть змінитися. Оренда без комунальних.\n\n#українцівданії #данія #українці",
+    "tags": [
+     "українцівданії",
+     "данія",
+     "українці"
+    ],
+    "link": "https://t.me/ActiveUkrainians_bot?startapp=home__syt41",
+    "category_id": "22",
+    "language": "uk",
+    "made_for_kids": false,
+    "privacy": "public"
+   },
+   "linkedin": {
+    "skip": "not a work topic (LinkedIn: jobs, work permit, IGU, diploma, Ukrainian companies, statistics)"
+   }
+  },
+  {
+   "order": 29,
+   "reel": "03-travel",
+   "longform": false,
+   "ready": true,
+   "recheck": "v2 02.01.2027: re-voiced «близько 500 kr», screens recorded live. Live 02.01 (QA 062, #/travel): Копенгаген → Київ 517,00 kr (19.01, 1 change), cheapest Копенгаген → Луцьк 499; flights from CPH 112,05. Re-read if Kyiv leaves 450–549",
+   "video": "promo/pilots/03-travel/out/au-03-travel.mp4",
+   "sha256": "ef7f5c7d8a41f876af943b0aa435fb11ac9016553abad9613c0638a23c5b97dd",
+   "duration_s": 25.1,
+   "size": [
+    1080,
+    1920
+   ],
+   "cover": "promo/pilots/03-travel/out/au-03-travel-cover.png",
+   "srt": "promo/pilots/03-travel/out/au-03-travel.srt",
+   "youtube": {
+    "title": "Як дешевше поїхати додому з Данії? Автобус Копенгаген — Київ близько 500 kr",
+    "description": "«Дешево додому» у застосунку «Активні Українці» — найдешевші автобуси з Данії на найближчий місяць: Київ, Львів, Луцьк та інші міста. Копенгаген — Київ зараз близько 500 kr.\n\n«Дешеві рейси» — Ryanair і Wizz Air з Данії, ціни перевіряємо щоранку. Календар покаже найдешевший день.\nКвитки купуєте напряму в перевізника.\n\n«Активні Українці» — волонтерська спільнота українців у Данії. Долучайтеся до групи в Telegram: https://t.me/ukrainians_cph_dk\n\nДля спільноти ми зробили безкоштовний застосунок у Telegram: https://t.me/ActiveUkrainians_bot?startapp=travel__syt03\nУ Shorts посилання не натискаються: скопіюйте їх або знайдіть у Telegram ＠ActiveUkrainians_bot. Посилання, які відкриваються одним дотиком, — у профілі каналу.\n\nЦіни станом на 02.01.2027, орієнтовні — перевірте на сайті перевізника.\n\n#українцівданії #данія #автобус #квитки",
+    "tags": [
+     "українцівданії",
+     "данія",
+     "автобус",
+     "квитки"
+    ],
+    "link": "https://t.me/ActiveUkrainians_bot?startapp=travel__syt03",
+    "category_id": "22",
+    "language": "uk",
+    "made_for_kids": false,
+    "privacy": "public"
+   },
+   "linkedin": {
+    "skip": "not a work topic (LinkedIn: jobs, work permit, IGU, diploma, Ukrainian companies, statistics)"
+   }
+  },
+  {
+   "order": 30,
+   "reel": "04-games",
+   "longform": false,
+   "ready": true,
+   "recheck": "v2 02.01.2027: re-voiced «понад 90 ігор», new list screen. Live 02.01 (QA 062, #/games): 85 game cards + 34 more in «Головоломки (35)» = 119; 2048, сапер (in the collection), вікторина «Данія», ratings present",
+   "video": "promo/pilots/04-games/out/au-04-games.mp4",
+   "sha256": "e9abafc28e1a072878540d393706e9992ed64e8bb33426cc682fa6c53d5cebea",
+   "duration_s": 23.97,
+   "size": [
+    1080,
+    1920
+   ],
+   "cover": "promo/pilots/04-games/out/au-04-games-cover.png",
+   "srt": "promo/pilots/04-games/out/au-04-games.srt",
+   "youtube": {
+    "title": "Понад 90 ігор українською просто в Telegram — нічого не треба завантажувати",
+    "description": "Маєте п'ять вільних хвилин? Пограйте.\n\nУ застосунку «Активні Українці» понад 90 ігор: 2048, сапер, шахи, косинка і вікторина про Данію. Нічого не треба завантажувати.\n\nУ багатьох ігор є рейтинг — позмагайтеся зі своїми.\n\n«Активні Українці» — волонтерська спільнота українців у Данії. Долучайтеся до групи в Telegram: https://t.me/ukrainians_cph_dk\n\nДля спільноти ми зробили безкоштовний застосунок у Telegram: https://t.me/ActiveUkrainians_bot?startapp=games__syt04\nУ Shorts посилання не натискаються: скопіюйте їх або знайдіть у Telegram ＠ActiveUkrainians_bot. Посилання, які відкриваються одним дотиком, — у профілі каналу.\n\nКількість станом на 02.01.2027.\n\n#українцівданії #данія #ігри #вікторина",
+    "tags": [
+     "українцівданії",
+     "данія",
+     "ігри",
+     "вікторина"
+    ],
+    "link": "https://t.me/ActiveUkrainians_bot?startapp=games__syt04",
+    "category_id": "22",
+    "language": "uk",
+    "made_for_kids": false,
+    "privacy": "public"
+   },
+   "linkedin": {
+    "skip": "not a work topic (LinkedIn: jobs, work permit, IGU, diploma, Ukrainian companies, statistics)"
+   }
+  },
+  {
+   "order": 31,
+   "reel": "07-sim",
+   "longform": false,
+   "ready": true,
+   "recheck": "v2 02.01.2027: re-voiced with the chip «Дзвінки за кордон», new screen. Live 02.01 (QA 062, #/sim): chips «до 100 kr», «🌍 Дзвінки за кордон»; cheapest 49 kr/міс (first 3 months 19 kr)",
+   "video": "promo/pilots/07-sim/out/au-07-sim.mp4",
+   "sha256": "577261a5b01bf6116245bc6194c412b8c012d45e0cbcfee2a08599a4a16c7466",
+   "duration_s": 22.63,
+   "size": [
+    1080,
+    1920
+   ],
+   "cover": "promo/pilots/07-sim/out/au-07-sim-cover.png",
+   "srt": "promo/pilots/07-sim/out/au-07-sim.srt",
+   "youtube": {
+    "title": "Переплачуєте за мобільний у Данії? Тарифи від дешевших в одному списку",
+    "description": "Данські мобільні тарифи в одному списку, від дешевших: ціна, інтернет і дзвінки.\n\nОберіть «до 100 kr» чи «Дзвінки за кордон» — і бачите лише своє.\nНомер можна взяти за день, онлайн.\n\n«Активні Українці» — волонтерська спільнота українців у Данії. Долучайтеся до групи в Telegram: https://t.me/ukrainians_cph_dk\n\nДля спільноти ми зробили безкоштовний застосунок у Telegram: https://t.me/ActiveUkrainians_bot?startapp=sim__syt07\nУ Shorts посилання не натискаються: скопіюйте їх або знайдіть у Telegram ＠ActiveUkrainians_bot. Посилання, які відкриваються одним дотиком, — у профілі каналу.\n\nЦіни з сайтів операторів станом на 02.01.2027; умови перевіряйте перед покупкою. Ми не радимо жодного оператора.\n\n#українцівданії #данія #мобільнийзвязок #економія",
+    "tags": [
+     "українцівданії",
+     "данія",
+     "мобільнийзвязок",
+     "економія"
+    ],
+    "link": "https://t.me/ActiveUkrainians_bot?startapp=sim__syt07",
+    "category_id": "22",
+    "language": "uk",
+    "made_for_kids": false,
+    "privacy": "public"
+   },
+   "linkedin": {
+    "skip": "not a work topic (LinkedIn: jobs, work permit, IGU, diploma, Ukrainian companies, statistics)"
+   }
+  },
+  {
+   "order": 32,
+   "reel": "16-igu-pay",
+   "longform": false,
+   "ready": true,
+   "recheck": "v2 02.01.2027: guide screen re-recorded with the 2027 rates — 15 737 / 11 014 / 7 870 kr a month, checked on https://uim.dk/tal-og-statistik/satser/ (TABEL 8, igu). Start by 31.12.2027, up to 1 500 places a year (live guide)",
+   "video": "promo/pilots/16-igu-pay/out/au-16-igu-pay.mp4",
+   "sha256": "0d3742bc3ec60bc880468b55f784e9846ed7ea12379e490af3eb805151027f9a",
+   "duration_s": 30.54,
+   "size": [
+    1080,
+    1920
+   ],
+   "cover": "promo/pilots/16-igu-pay/out/au-16-igu-pay-cover.png",
+   "srt": "promo/pilots/16-igu-pay/out/au-16-igu-pay.srt",
+   "youtube": {
+    "title": "IGU у Данії: два роки роботи з навчанням — хто за що платить у 2027",
+    "description": "IGU — два роки роботи в данській компанії з навчанням.\n\n– за години роботи платить компанія, за ставкою учня (вона нижча за звичайну зарплату)\n– за години навчання платить комуна: у 2027 році за повний місяць навчання до податку 7 870 kr, з дитиною вдома 11 014 kr, з дитиною і правом на ekstra børnetilskud 15 737 kr\n– через два роки — свідоцтво й досвід; заяву до a-kasse треба подати протягом 2 тижнів після завершення\n\nЦе не віза: дозвіл на проживання вже має бути. Почати можна до 31.12.2027, місць до 1 500 на рік.\n\n«Активні Українці» — волонтерська спільнота українців у Данії. Долучайтеся до групи в Telegram: https://t.me/ukrainians_cph_dk\n\nДля спільноти ми зробили безкоштовний застосунок у Telegram: https://t.me/ActiveUkrainians_bot?startapp=guide_igu__syt16\nУ Shorts посилання не натискаються: скопіюйте їх або знайдіть у Telegram ＠ActiveUkrainians_bot. Посилання, які відкриваються одним дотиком, — у профілі каналу.\n\nСтавки 2027: uim.dk/tal-og-statistik/satser (таблиця igu). Перевірено 02.01.2027.\n\n#українцівданії #данія #igu #роботавданії",
+    "tags": [
+     "українцівданії",
+     "данія",
+     "igu",
+     "роботавданії"
+    ],
+    "link": "https://t.me/ActiveUkrainians_bot?startapp=guide_igu__syt16",
+    "category_id": "22",
+    "language": "uk",
+    "made_for_kids": false,
+    "privacy": "public"
+   },
+   "linkedin": {
+    "text": "IGU — два роки роботи в данській компанії з навчанням. Ось хто за що платить у 2027 році.\n\n– години роботи оплачує компанія, за ставкою учня за колективною угодою галузі\n– години навчання оплачує комуна: за повний місяць навчання до податку 7 870 kr, з дитиною вдома 11 014 kr, з дитиною і правом на ekstra børnetilskud 15 737 kr\n– через два роки — свідоцтво, досвід і право на допомогу з безробіття за ставкою випускника; заяву до a-kasse подають протягом 2 тижнів після завершення\n\nIGU — не віза: дозвіл на проживання вже має бути. Почати можна до 31.12.2027, у всій Данії до 1 500 місць на рік.\n\n«Активні Українці» — волонтерська спільнота українців у Данії: спілкування, підтримка, зустрічі. Група в Telegram: https://t.me/ukrainians_cph_dk\n\nЯк потрапити на IGU — українською, у Telegram: https://t.me/ActiveUkrainians_bot?startapp=guide_igu__sli16\n\nДжерело ставок: Міністерство імміграції та інтеграції Данії, uim.dk/tal-og-statistik/satser, станом на 02.01.2027.\n\n#IGU #Данія #українцівданії #роботавданії",
+    "link": "https://t.me/ActiveUkrainians_bot?startapp=guide_igu__sli16",
+    "order": 9
+   }
+  },
+  {
+   "order": 33,
+   "reel": "35-stats",
+   "longform": false,
+   "ready": true,
+   "recheck": "v2 02.01.2027: now voiced (was a silent cut). Live 02.01 (QA 062, #/stats): 64 256, largest commune 6 230 (Copenhagen) = 9 of 10 elsewhere; FOLK1C 1.10.2026. Next Statistics Denmark release ~11.02.2027: re-read after it",
+   "video": "promo/pilots/35-stats/out/au-35-stats.mp4",
+   "sha256": "ea2f09f1c86dfe0eb4b860c987581af228610bc24309a50aaf4425143016b9bc",
+   "duration_s": 20.7,
+   "size": [
+    1080,
+    1920
+   ],
+   "cover": "promo/pilots/35-stats/out/au-35-stats-cover.png",
+   "srt": "promo/pilots/35-stats/out/au-35-stats.srt",
+   "youtube": {
+    "title": "Де живуть українці в Данії? 9 із 10 — не в Копенгагені",
+    "description": "Майже всі українці Данії живуть у Копенгагені? Ні: дев'ять із десяти — в інших комунах.\n\nЗнайдіть свою комуну в застосунку «Активні Українці» — і побачите, скільки нас там і скільки нам років. Лише офіційні цифри Статистики Данії, з датою.\n\n«Активні Українці» — волонтерська спільнота українців у Данії. Долучайтеся до групи в Telegram: https://t.me/ukrainians_cph_dk\n\nДля спільноти ми зробили безкоштовний застосунок у Telegram: https://t.me/ActiveUkrainians_bot?startapp=stats__syt35\nУ Shorts посилання не натискаються: скопіюйте їх або знайдіть у Telegram ＠ActiveUkrainians_bot. Посилання, які відкриваються одним дотиком, — у профілі каналу.\n\nЛюди з походженням з України, Статистика Данії, 1.10.2026.\n\n#українцівданії #данія #українці #статистика",
+    "tags": [
+     "українцівданії",
+     "данія",
+     "українці",
+     "статистика"
+    ],
+    "link": "https://t.me/ActiveUkrainians_bot?startapp=stats__syt35",
+    "category_id": "22",
+    "language": "uk",
+    "made_for_kids": false,
+    "privacy": "public"
+   },
+   "linkedin": {
+    "skip": "the same statistics as 46-ad-stats, which LinkedIn gets"
    }
   }
  ]
