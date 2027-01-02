@@ -30,15 +30,15 @@ POSTS = [
      "long": (
          "💼 <b>Шукаєте роботу без данської?</b>\n\n"
          "У застосунку є фільтр «🇬🇧 Без данської» — вакансії, написані англійською.\n\n"
-         "• зараз там <b>{jobs_no_danish} вакансії</b>\n"
+         "• зараз там <b>понад {jobs_no_danish} вакансій</b>\n"
          "• кожна назва перекладена українською, поруч — оригінал\n"
          "• вкажіть свою адресу — найближчі будуть зверху\n\n"
          "Офіс, виробництво, IT, склад, кухня — по всій Данії."),
-     "stories": "💼 {jobs_no_danish} вакансії в Данії англійською. Назви — українською, найближчі — зверху. "
+     "stories": "💼 Понад {jobs_no_danish} вакансій у Данії англійською. Назви — українською, найближчі — зверху. "
                 "Відкрийте застосунок у @ActiveUkrainians_bot",
-     "facts": {"jobs_no_danish": {"value": "642", "as_of": "2026-12-24",
-                                  "source": "mini app #/jobs, chip «🇬🇧 Без данської (N)» = GET /api/v1/jobs english_total",
-                                  "note": "Ukrainian plural: 2–4 → «вакансії», 5–20 → «вакансій», 21/31… → «вакансія»"}},
+     "facts": {"jobs_no_danish": {"value": "700", "as_of": "2027-01-02",
+                                  "source": "mini app #/jobs chip «Без данської» (742 as QA 062 on 02.01, 770 on 1.01); «понад 700», the same words as 41 and 43",
+                                  "note": "round down to the hundred under the count of the day; text reads «понад N вакансій»"}},
      "placement": {"topic": "9 «Робота, пошук»",
                    "when": "Wed 6.01.2027 (coordinator 24.12; conditional: ≥200 without Danish on 5.01). Topic 9, never within 90 min of another post. Not Monday, the scheduled «AU · post · jobs» already lands in this topic at 09:00",
                    "channel": "yes, same text + video", "stories": "video + stories text"}},
@@ -290,7 +290,7 @@ POSTS = [
                    "when": "HOLD: recorded 23.12 ~19:00; coffee cards on screen end 24.12 (Bilka), 26.12 (føtex), 31.12 (365discount limit card) — publish by 24.12 or re-record with the next flyers; coordinator says go",
                    "channel": "yes, same text + video", "stories": "video + stories text"},
      "source": "mini app #/deals on prod (QA 061), 22.12: 13 chains, 1 591 offers; script approved by the coordinator 22.12"},    {"pilot": "18-games", "video": "au-18-games.mp4", "section": "games", "button": "🎮 Ігри",
-     "share_text": "120 ігор просто в Telegram — на телефоні тепер на весь екран",
+     "share_text": "Понад 100 ігор просто в Telegram — на телефоні тепер на весь екран",
      "long": (
          "🚆 <b>У поїзді немає чим зайнятися?</b>\n\n"
          "У застосунку — <b>{games_total}</b>, і на телефоні вони тепер відкриваються на весь екран.\n\n"
@@ -302,7 +302,7 @@ POSTS = [
          "У що ви граєте в дорозі?"),
      "stories": "🚆 У поїзді нудно? {games_total} просто в Telegram, на телефоні — на весь екран. "
                 "Відкрийте застосунок у @ActiveUkrainians_bot",
-     "facts": {"games_total": {"value": "120 ігор", "as_of": "2026-12-23", "source": "prod /api/v1/games as QA 061, 23.12 15:23: 120 games, all with covers (re-check on the day of posting)"}},
+     "facts": {"games_total": {"value": "понад 100 ігор", "as_of": "2027-01-02", "source": "mini app #/games as QA 062, 02.01: 85 game cards + 34 more in «Головоломки (35)» = 119; the reel's voice says «понад сто» (04 on 20.01 says «понад 90», also true)"}},
      "placement": {"topic": "general chat — coordinator picks",
                    "when": "approved by the coordinator 23.12; not the same day as reel 09 (also games); re-check the game count on the day",
                    "channel": "yes, same text + video", "stories": "video + stories text"},

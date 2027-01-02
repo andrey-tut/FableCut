@@ -9,14 +9,14 @@ Telegram HTML. Живі цифри — станом на 21–22.12.2026 (11–1
 
 **Куди:** топік 9 «Робота, пошук»; коли: Wed 6.01.2027 (coordinator 24.12; conditional: ≥200 without Danish on 5.01). Topic 9, never within 90 min of another post. Not Monday, the scheduled «AU · post · jobs» already lands in this topic at 09:00. Канал: yes, same text + video. Сторіз: video + stories text.
 
-**Довгий (289 симв.)**
+**Довгий (295 симв.)**
 
 ```html
 💼 <b>Шукаєте роботу без данської?</b>
 
 У застосунку є фільтр «🇬🇧 Без данської» — вакансії, написані англійською.
 
-• зараз там <b>642 вакансії</b>
+• зараз там <b>понад 700 вакансій</b>
 • кожна назва перекладена українською, поруч — оригінал
 • вкажіть свою адресу — найближчі будуть зверху
 
@@ -24,12 +24,12 @@ Telegram HTML. Живі цифри — станом на 21–22.12.2026 (11–1
 ```
 **Кнопки:** [📱 Відкрити застосунок](https://t.me/ActiveUkrainians_bot/app?startapp=jobs) · [📤 Поділитися](https://t.me/share/url?url=https%3A%2F%2Ft.me%2FActiveUkrainians_bot%2Fapp%3Fstartapp%3Djobs&text=%D0%92%D0%B0%D0%BA%D0%B0%D0%BD%D1%81%D1%96%D1%97%20%D0%B2%20%D0%94%D0%B0%D0%BD%D1%96%D1%97%20%D0%B0%D0%BD%D0%B3%D0%BB%D1%96%D0%B9%D1%81%D1%8C%D0%BA%D0%BE%D1%8E%20%E2%80%94%20%D0%BD%D0%B0%D0%B7%D0%B2%D0%B8%20%D1%83%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%BE%D1%8E)
 
-**Сторіз (121 симв.)**
+**Сторіз (127 симв.)**
 
 ```
-💼 642 вакансії в Данії англійською. Назви — українською, найближчі — зверху. Відкрийте застосунок у @ActiveUkrainians_bot
+💼 Понад 700 вакансій у Данії англійською. Назви — українською, найближчі — зверху. Відкрийте застосунок у @ActiveUkrainians_bot
 ```
-**Живі факти:** `jobs_no_danish` = 642 (mini app #/jobs, chip «🇬🇧 Без данської (N)» = GET /api/v1/jobs english_total)
+**Живі факти:** `jobs_no_danish` = 700 (mini app #/jobs chip «Без данської» (742 as QA 062 on 02.01, 770 on 1.01); «понад 700», the same words as 41 and 43)
 
 
 ## 02-weekend — `au-02-weekend.mp4`
@@ -446,12 +446,12 @@ Telegram HTML. Живі цифри — станом на 21–22.12.2026 (11–1
 
 **Куди:** топік general chat — coordinator picks; коли: approved by the coordinator 23.12; not the same day as reel 09 (also games); re-check the game count on the day. Канал: yes, same text + video. Сторіз: video + stories text.
 
-**Довгий (373 симв.)**
+**Довгий (379 симв.)**
 
 ```html
 🚆 <b>У поїзді немає чим зайнятися?</b>
 
-У застосунку — <b>120 ігор</b>, і на телефоні вони тепер відкриваються на весь екран.
+У застосунку — <b>понад 100 ігор</b>, і на телефоні вони тепер відкриваються на весь екран.
 
 • «Косинка»: карти тягнете пальцем
 • «Захист городу»: не пустіть жуків до картоплі
@@ -462,14 +462,14 @@ Telegram HTML. Живі цифри — станом на 21–22.12.2026 (11–1
 
 У що ви граєте в дорозі?
 ```
-**Кнопки:** [🎮 Ігри](https://t.me/ActiveUkrainians_bot/app?startapp=games) · [📤 Поділитися](https://t.me/share/url?url=https%3A%2F%2Ft.me%2FActiveUkrainians_bot%2Fapp%3Fstartapp%3Dgames&text=120%20%D1%96%D0%B3%D0%BE%D1%80%20%D0%BF%D1%80%D0%BE%D1%81%D1%82%D0%BE%20%D0%B2%20Telegram%20%E2%80%94%20%D0%BD%D0%B0%20%D1%82%D0%B5%D0%BB%D0%B5%D1%84%D0%BE%D0%BD%D1%96%20%D1%82%D0%B5%D0%BF%D0%B5%D1%80%20%D0%BD%D0%B0%20%D0%B2%D0%B5%D1%81%D1%8C%20%D0%B5%D0%BA%D1%80%D0%B0%D0%BD)
+**Кнопки:** [🎮 Ігри](https://t.me/ActiveUkrainians_bot/app?startapp=games) · [📤 Поділитися](https://t.me/share/url?url=https%3A%2F%2Ft.me%2FActiveUkrainians_bot%2Fapp%3Fstartapp%3Dgames&text=%D0%9F%D0%BE%D0%BD%D0%B0%D0%B4%20100%20%D1%96%D0%B3%D0%BE%D1%80%20%D0%BF%D1%80%D0%BE%D1%81%D1%82%D0%BE%20%D0%B2%20Telegram%20%E2%80%94%20%D0%BD%D0%B0%20%D1%82%D0%B5%D0%BB%D0%B5%D1%84%D0%BE%D0%BD%D1%96%20%D1%82%D0%B5%D0%BF%D0%B5%D1%80%20%D0%BD%D0%B0%20%D0%B2%D0%B5%D1%81%D1%8C%20%D0%B5%D0%BA%D1%80%D0%B0%D0%BD)
 
-**Сторіз (119 симв.)**
+**Сторіз (125 симв.)**
 
 ```
-🚆 У поїзді нудно? 120 ігор просто в Telegram, на телефоні — на весь екран. Відкрийте застосунок у @ActiveUkrainians_bot
+🚆 У поїзді нудно? понад 100 ігор просто в Telegram, на телефоні — на весь екран. Відкрийте застосунок у @ActiveUkrainians_bot
 ```
-**Живі факти:** `games_total` = 120 ігор (prod /api/v1/games as QA 061, 23.12 15:23: 120 games, all with covers (re-check on the day of posting))
+**Живі факти:** `games_total` = понад 100 ігор (mini app #/games as QA 062, 02.01: 85 game cards + 34 more in «Головоломки (35)» = 119; the reel's voice says «понад сто» (04 on 20.01 says «понад 90», also true))
 
 
 ## 19-jan2027 — `au-19-jan2027.mp4`
